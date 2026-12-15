@@ -1,0 +1,3801 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-05",
+  "partition": "sorted unique food IDs, last 107 of 214",
+  "meta": {
+    "foods": 107,
+    "cases": 142,
+    "newAssertions": 302,
+    "alternativeGroups": 106,
+    "sourceReadReceipts": 107,
+    "uniqueSourceUrls": 105,
+    "dispositions": {
+      "split_source_supported": 134,
+      "supported_no_change": 6,
+      "supported_existing_split": 1,
+      "scope_unresolved": 1
+    },
+    "sourcePolicy": "Wikipedia food-specific paragraphs only in this B pass; no inferred absence; no new food IDs.",
+    "allAssignedCasesDispositioned": true,
+    "allRecipesComplete": false
+  },
+  "cases": [
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1112_01",
+      "foodId": "WP_D1112",
+      "compositionId": "WP_C1112",
+      "assertionId": "WP_C1112_I003",
+      "raw": "Gnaphalium affine or Chinese mugwort",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chhau-a-koe"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1112"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "01:L157-159",
+      "reasonKo": "반죽에 넣는 두 식물의 조리한 페이스트가 대안으로 명시됨. 식물별 다른 부분이나 함유량은 미확인.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1112_01_01",
+        "R41_EXPR_B_WP_D1112_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1112_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1118_01",
+      "foodId": "WP_D1118",
+      "compositionId": "WP_C1118",
+      "assertionId": "WP_C1118_I002",
+      "raw": "scallions or garlic chives",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bánh_hỏi"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1118"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "01:L121,L140",
+      "reasonKo": "기름에 볶아 올리는 두 향채의 대안. 특정 지역의 부추 사용을 모든 조리형에 적용하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1118_01_01",
+        "R41_EXPR_B_WP_D1118_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1118_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1119_01",
+      "foodId": "WP_D1119",
+      "compositionId": "WP_C1119",
+      "assertionId": "WP_C1119_I002",
+      "raw": "fermented fish paste or fermented shrimp paste",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bún_mắm"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1119"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "01:L122",
+      "reasonKo": "발효 생선 또는 새우 페이스트라는 두 대안을 분리함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1119_01_01",
+        "R41_EXPR_B_WP_D1119_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1119_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1119_02",
+      "foodId": "WP_D1119",
+      "compositionId": "WP_C1119",
+      "assertionId": "WP_C1119_I003",
+      "raw": "fresh greens and herbs",
+      "disposition": "split_source_supported",
+      "semanticOperation": "AND",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bún_mắm"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1119"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "01:L126",
+      "reasonKo": "함께 곁들이는 잎채소와 향초 범주를 나눔. 세부 식물종은 확정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1119_02_01",
+        "R41_EXPR_B_WP_D1119_02_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D112_01",
+      "foodId": "WP_D112",
+      "compositionId": "WP_C112",
+      "assertionId": "WP_C112_I001",
+      "raw": "beef, lamb, goat, ram or chicken",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Suya"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D112"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "03:L128",
+      "reasonKo": "여러 고기와 내장·해산물도 가능한 음식군이므로 다섯 명칭은 예시이며 완전한 선택지 목록이 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D112_01_01",
+        "R41_EXPR_B_WP_D112_01_02",
+        "R41_EXPR_B_WP_D112_01_03",
+        "R41_EXPR_B_WP_D112_01_04",
+        "R41_EXPR_B_WP_D112_01_05"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D112_02",
+      "foodId": "WP_D112",
+      "compositionId": "WP_C112",
+      "assertionId": "WP_C112_I006",
+      "raw": "hot chili and cayenne",
+      "disposition": "split_source_supported",
+      "semanticOperation": "AND",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Suya"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D112"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "03:L129",
+      "reasonKo": "야지 양념 구성 문장의 고추와 카옌고추를 분리함. 양념에 관한 서술이며 독립된 모든 레시피의 필수 배합은 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D112_02_01",
+        "R41_EXPR_B_WP_D112_02_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1122_01",
+      "foodId": "WP_D1122",
+      "compositionId": "WP_C1122",
+      "assertionId": "WP_C1122_I007",
+      "raw": "lettuce or watercress",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Shaking_beef"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1122"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "03:L120,L130",
+      "reasonKo": "음식을 얹는 상추 또는 물냉이 바닥 채소를 분리함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1122_01_01",
+        "R41_EXPR_B_WP_D1122_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1122_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1125_01",
+      "foodId": "WP_D1125",
+      "compositionId": "WP_C1125",
+      "assertionId": "WP_C1125_I002",
+      "raw": "vegetables and herbs",
+      "disposition": "split_source_supported",
+      "semanticOperation": "AND",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kaeng_khae"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1125"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "03:L129-130",
+      "reasonKo": "기본 구성의 두 범주를 분리하되 명시된 모든 채소를 동시에 요구하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1125_01_01",
+        "R41_EXPR_B_WP_D1125_01_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1129_01",
+      "foodId": "WP_D1129",
+      "compositionId": "WP_C1129",
+      "assertionId": "WP_C1129_I005",
+      "raw": "fresh vegetables and pickles",
+      "disposition": "split_source_supported",
+      "semanticOperation": "AND",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Khanom_chin"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1129"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "03:L145",
+      "reasonKo": "곁들이는 생채소와 절임을 구별함. 지역별 종류는 달라질 수 있음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1129_01_01",
+        "R41_EXPR_B_WP_D1129_01_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1131_01",
+      "foodId": "WP_D1131",
+      "compositionId": "WP_C1131",
+      "assertionId": "WP_C1131_I001",
+      "raw": "chicken or duck eggs",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Yam_khai_dao"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1131"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "03:L112-114",
+      "reasonKo": "공통 수식어 eggs를 양쪽에 보존함. 닭고기 또는 오리고기라는 뜻이 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1131_01_01",
+        "R41_EXPR_B_WP_D1131_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1131_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1132_01",
+      "foodId": "WP_D1132",
+      "compositionId": "WP_C1132",
+      "assertionId": "WP_C1132_I003",
+      "raw": "sweet potato or cassava",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tinutuan"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1132"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "03:L128",
+      "reasonKo": "죽의 전분 재료에 제시된 고구마와 카사바 대안을 나눔.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1132_01_01",
+        "R41_EXPR_B_WP_D1132_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1132_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1132_02",
+      "foodId": "WP_D1132",
+      "compositionId": "WP_C1132",
+      "assertionId": "WP_C1132_I007",
+      "raw": "smoked or salted fish",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tinutuan"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1132"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "03:L128",
+      "reasonKo": "선택 곁들임의 두 가공 형태를 구별함. 생선 종은 원문에서 미확정.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1132_02_01",
+        "R41_EXPR_B_WP_D1132_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1132_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1134_01",
+      "foodId": "WP_D1134",
+      "compositionId": "WP_C1134",
+      "assertionId": "WP_C1134_I003",
+      "raw": "herbs and spices",
+      "disposition": "split_source_supported",
+      "semanticOperation": "AND",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Lawar_(food)"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1134"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "03:L119-125",
+      "reasonKo": "향초와 향신료의 범주를 나눔. 뒤의 특정 닭고기 조리법을 일반 구성으로 옮기지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1134_01_01",
+        "R41_EXPR_B_WP_D1134_01_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1137_01",
+      "foodId": "WP_D1137",
+      "compositionId": "WP_C1137",
+      "assertionId": "WP_C1137_I007",
+      "raw": "tempeh, tofu, or anchovy",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Botok"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1137"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "03:L130,L137,L156",
+      "reasonKo": "단독 대안뿐 아니라 함께 쓰는 조합도 명시되므로 동시에 선택할 수 있는 OR임.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1137_01_01",
+        "R41_EXPR_B_WP_D1137_01_02",
+        "R41_EXPR_B_WP_D1137_01_03"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1137_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1138_01",
+      "foodId": "WP_D1138",
+      "compositionId": "WP_C1138",
+      "assertionId": "WP_C1138_I004",
+      "raw": "egg yolk or beaten egg",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Perkedel"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1138"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "04:L143",
+      "reasonKo": "튀기기 전 묻히는 달걀의 두 형태를 나눔. 서로 다른 알레르기 범주로 해석하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1138_01_01",
+        "R41_EXPR_B_WP_D1138_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1138_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D114_01",
+      "foodId": "WP_D114",
+      "compositionId": "WP_C114",
+      "assertionId": "WP_C114_I001",
+      "raw": "black-eyed peas or cowpeas",
+      "disposition": "supported_no_change",
+      "semanticOperation": "KEEP",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Akara"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D114"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "14:L156,L169",
+      "reasonKo": "black-eyed peas와 cowpeas는 겹치는 콩 범주로 쓰임. 원문은 나이지리아와 브라질 설명에서 각각 사용하며 서로 배타적인 별개 성분이라고 확정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D114_02",
+      "foodId": "WP_D114",
+      "compositionId": "WP_C114",
+      "assertionId": "WP_C114_I004",
+      "raw": "vegetable or palm oil",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Akara"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D114"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "14:L156-161",
+      "reasonKo": "튀김용 기름의 대안이 명시됨. 팜유 역시 식물성이라는 범주 중첩을 보존함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D114_02_01",
+        "R41_EXPR_B_WP_D114_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D114_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1140_01",
+      "foodId": "WP_D1140",
+      "compositionId": "WP_C1140",
+      "assertionId": "WP_C1140_I008",
+      "raw": "sweet and spicy nut sauce",
+      "disposition": "supported_no_change",
+      "semanticOperation": "KEEP",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pasembur"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1140"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "04:L121",
+      "reasonKo": "and는 단맛과 매운맛이라는 소스의 성질을 연결함. 독립 재료 둘로 분해할 근거가 없고 견과 종도 미확인.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1142_01",
+      "foodId": "WP_D1142",
+      "compositionId": "WP_C1142",
+      "assertionId": "WP_C1142_I003",
+      "raw": "beef or fish floss",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nasi_tumpang"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1142"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "04:L136",
+      "reasonKo": "원문의 beef or fish floss 표현에서 확실한 두 명칭만 분리함. beef에 floss라는 가공법을 임의로 추가하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1142_01_01",
+        "R41_EXPR_B_WP_D1142_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1142_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1142_02",
+      "foodId": "WP_D1142",
+      "compositionId": "WP_C1142",
+      "assertionId": "WP_C1142_I004",
+      "raw": "shrimp or fish gulai",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nasi_tumpang"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1142"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "04:L136",
+      "reasonKo": "굴라이의 새우형과 생선형 대안을 나눔. 굴라이 내부 향신료·소스는 이 문장만으로 확정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1142_02_01",
+        "R41_EXPR_B_WP_D1142_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1142_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1145_01",
+      "foodId": "WP_D1145",
+      "compositionId": "WP_C1145",
+      "assertionId": "WP_C1145_I002",
+      "raw": "chicken curry or chicken stewed in soy sauce",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nasi_ambeng"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1145"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "04:L119",
+      "reasonKo": "곁들이는 닭고기의 커리형과 간장 조림형을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1145_01_01",
+        "R41_EXPR_B_WP_D1145_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1145_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1145_02",
+      "foodId": "WP_D1145",
+      "compositionId": "WP_C1145",
+      "assertionId": "WP_C1145_I003",
+      "raw": "beef or chicken rendang",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nasi_ambeng"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1145"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "04:L119",
+      "reasonKo": "렌당의 두 고기 조리형을 나눔. 각각의 전체 배합은 이 문장에 없음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1145_02_01",
+        "R41_EXPR_B_WP_D1145_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1145_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1145_03",
+      "foodId": "WP_D1145",
+      "compositionId": "WP_C1145",
+      "assertionId": "WP_C1145_R38B_I001",
+      "raw": "chicken in curry or soy-stewed preparation",
+      "disposition": "supported_existing_split",
+      "semanticOperation": "REUSE",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nasi_ambeng"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1145"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "04:L119",
+      "reasonKo": "같은 음식의 chicken curry or chicken stewed in soy sauce와 같은 조리형 설명임. 위에서 분리한 두 행으로 표시하고 과거 교정 진술은 보존함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [],
+      "alternativeGroupIds": [],
+      "reusedAssertionIds": [
+        "R41_EXPR_B_WP_D1145_01_01",
+        "R41_EXPR_B_WP_D1145_01_02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1147_01",
+      "foodId": "WP_D1147",
+      "compositionId": "WP_C1147",
+      "assertionId": "WP_C1147_I004",
+      "raw": "minced lamb, sardines, or chicken",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Roti_john"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1147"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "04:L126",
+      "reasonKo": "단백질의 예시 목록으로 제시됨. 세 재료가 동시에 들어가거나 세 가지뿐이라고 단정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1147_01_01",
+        "R41_EXPR_B_WP_D1147_01_02",
+        "R41_EXPR_B_WP_D1147_01_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1148_01",
+      "foodId": "WP_D1148",
+      "compositionId": "WP_C1148",
+      "assertionId": "WP_C1148_I002",
+      "raw": "kokum or tamarind",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Rasam_(dish)"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1148"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "14:L148,L153",
+      "reasonKo": "새콤한 바탕의 흔한 두 대안. Ingredients 절은 지역별 다른 산미 원료도 열거하므로 목록은 비완전함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1148_01_01",
+        "R41_EXPR_B_WP_D1148_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1148_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D115_01",
+      "foodId": "WP_D115",
+      "compositionId": "WP_C115",
+      "assertionId": "WP_C115_I003",
+      "raw": "red sorghum leaf sheaths or stalks",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Waakye"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D115"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "04:L130",
+      "reasonKo": "붉은 수수의 잎집 또는 줄기로 조리하고 먹기 전에 건져내는 형태. 곡물 낟알로 바꾸지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D115_01_01",
+        "R41_EXPR_B_WP_D115_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D115_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1153_01",
+      "foodId": "WP_D1153",
+      "compositionId": "WP_C1153",
+      "assertionId": "WP_C1153_I001",
+      "raw": "jowar or bajra flour",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bhakri"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1153"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "05:L126,L131-138",
+      "reasonKo": "공통 flour를 각각에 보존한 두 흔한 곡물가루. 문서의 다른 곡물형도 있으므로 선택지 전체를 확정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1153_01_01",
+        "R41_EXPR_B_WP_D1153_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1153_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1154_01",
+      "foodId": "WP_D1154",
+      "compositionId": "WP_C1154",
+      "assertionId": "WP_C1154_I001",
+      "raw": "wheat flour or maida flour",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Puran_poli"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1154"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "05:L152",
+      "reasonKo": "지역별 반죽의 두 명칭을 분리하되 마이다도 밀 제품이므로 서로 배타적인 곡물 범주로 보지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1154_01_01",
+        "R41_EXPR_B_WP_D1154_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1154_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1154_02",
+      "foodId": "WP_D1154",
+      "compositionId": "WP_C1154",
+      "assertionId": "WP_C1154_I003",
+      "raw": "jaggery or cane sugar",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Puran_poli"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1154"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "05:L152",
+      "reasonKo": "속의 단맛 재료로 제시된 대안을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1154_02_01",
+        "R41_EXPR_B_WP_D1154_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1154_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1157_01",
+      "foodId": "WP_D1157",
+      "compositionId": "WP_C1157",
+      "assertionId": "WP_C1157_I007",
+      "raw": "raisins or sultanas",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Breudher"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1157"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "05:L115",
+      "reasonKo": "가정별 조리형의 건포도 명칭 두 가지. 범주가 겹칠 수 있어 서로 다른 알레르기 정체성으로 취급하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1157_01_01",
+        "R41_EXPR_B_WP_D1157_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1157_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D118_01",
+      "foodId": "WP_D118",
+      "compositionId": "WP_C118",
+      "assertionId": "WP_C118_I001",
+      "raw": "pita or bread dough",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Hawawshi"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D118"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "05:L125;14:L126",
+      "reasonKo": "일반 피타형과 알렉산드리아의 두 반죽층 형태를 구별함. 나라 선택만으로 한 형태를 확정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D118_01_01",
+        "R41_EXPR_B_WP_D118_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D118_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D119_01",
+      "foodId": "WP_D119",
+      "compositionId": "WP_C119",
+      "assertionId": "WP_C119_I003",
+      "raw": "beef or lamb",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bobotie"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D119"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "05:L158",
+      "reasonKo": "흔한 고기 대안이며 문서에는 돼지고기 가능성도 있어 두 가지로 전체 변형을 제한하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D119_01_01",
+        "R41_EXPR_B_WP_D119_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D119_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D119_02",
+      "foodId": "WP_D119",
+      "compositionId": "WP_C119",
+      "assertionId": "WP_C119_I006",
+      "raw": "raisins or sultanas",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bobotie"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D119"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "05:L158",
+      "reasonKo": "말린 과일의 예시로 제시된 겹치는 건포도 종류이며 반드시 둘 중 하나만 사용한다는 뜻은 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D119_02_01",
+        "R41_EXPR_B_WP_D119_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D119_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D121_01",
+      "foodId": "WP_D121",
+      "compositionId": "WP_C121",
+      "assertionId": "WP_C121_I003",
+      "raw": "milk or cream",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Malva_pudding"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D121"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "14:L134-135",
+      "reasonKo": "반죽의 주요 재료 문장에 나온 대안. 별도 소스의 크림과 역할이 다름.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D121_01_01",
+        "R41_EXPR_B_WP_D121_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D121_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D121_02",
+      "foodId": "WP_D121",
+      "compositionId": "WP_C121",
+      "assertionId": "WP_C121_I009",
+      "raw": "custard or ice cream",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Malva_pudding"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D121"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "14:L129",
+      "reasonKo": "and/or로 명시된 선택 곁들임으로 하나 또는 둘 다 가능함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D121_02_01",
+        "R41_EXPR_B_WP_D121_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D121_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D124_01",
+      "foodId": "WP_D124",
+      "compositionId": "WP_C124",
+      "assertionId": "WP_C124_I003",
+      "raw": "chicken or pork",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pozole"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D124"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "05:L139,L145",
+      "reasonKo": "흔한 고기 두 가지이며 채식 변형까지 포함한 모든 음식군에 필수라고 확대하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D124_01_01",
+        "R41_EXPR_B_WP_D124_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D124_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D124_02",
+      "foodId": "WP_D124",
+      "compositionId": "WP_C124",
+      "assertionId": "WP_C124_I005",
+      "raw": "salsa verde or salsa roja",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pozole"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D124"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "05:L146-147",
+      "reasonKo": "녹색형·붉은형 변형 소스이며 흰색형에는 생략될 수 있음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D124_02_01",
+        "R41_EXPR_B_WP_D124_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D124_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D125_01",
+      "foodId": "WP_D125",
+      "compositionId": "WP_C125",
+      "assertionId": "WP_C125_I002",
+      "raw": "green or red salsa",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chilaquiles"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D125"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "05:L145",
+      "reasonKo": "칩에 끼얹는 소스의 두 조리형을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D125_01_01",
+        "R41_EXPR_B_WP_D125_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D125_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D129_01",
+      "foodId": "WP_D129",
+      "compositionId": "WP_C129",
+      "assertionId": "WP_C129_I001",
+      "raw": "sweet and sour cassava flour",
+      "disposition": "split_source_supported",
+      "semanticOperation": "AND",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D129"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "06:L140,L152",
+      "reasonKo": "전통 브라질 배합에서 두 가루를 함께 사용하는 AND를 보존함. 단맛·신맛이라는 독립 성분으로 분해하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D129_01_01",
+        "R41_EXPR_B_WP_D129_01_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D129_02",
+      "foodId": "WP_D129",
+      "compositionId": "WP_C129",
+      "assertionId": "WP_C129_I008",
+      "raw": "margarine or butter",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D129"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "06:L152",
+      "reasonKo": "소량 추가하는 선택 지방의 대안을 나눔.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D129_02_01",
+        "R41_EXPR_B_WP_D129_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D129_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1291_01",
+      "foodId": "WP_D1291",
+      "compositionId": "WP_C1291",
+      "assertionId": "WP_C1291_I003",
+      "raw": "chicken stock or broth",
+      "disposition": "supported_no_change",
+      "semanticOperation": "KEEP",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Egyptian_cuisine"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1291"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "06:L387",
+      "reasonKo": "chicken stock or broth는 육수 명칭의 중첩과 수식 범위가 불명확함. 채소 육수라는 새로운 대안을 만들지 않고 원문 표현을 유지함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1299_01",
+      "foodId": "WP_D1299",
+      "compositionId": "WP_C1299",
+      "assertionId": "WP_C1299_I002",
+      "raw": "mutton or lamb",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/South_African_cuisine"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1299"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "06:L307",
+      "reasonKo": "더반 커리에 흔한 두 양고기 명칭을 구별함. 서로 다른 동물 종으로 간주하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1299_01_01",
+        "R41_EXPR_B_WP_D1299_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D1299_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1351_01",
+      "foodId": "WP_D1351",
+      "compositionId": "WP_C1351",
+      "assertionId": "WP_C1351_I001",
+      "raw": "pork scraps and trimmings",
+      "disposition": "supported_no_change",
+      "semanticOperation": "KEEP",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Scrapple"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1351"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "06:L128",
+      "reasonKo": "pork scraps and trimmings는 돼지고기 자투리의 집합적 표현임. 원문이 독립된 두 성분 배합을 확정하지 않으므로 단일 범주로 보존함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D1356_01",
+      "foodId": "WP_D1356",
+      "compositionId": "WP_C1356",
+      "assertionId": "WP_C1356_I007",
+      "raw": "water and chicken soup flavoring",
+      "disposition": "split_source_supported",
+      "semanticOperation": "AND_BRANCH",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mexican_rice"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D1356"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "06:L145,L147",
+      "reasonKo": "물과 닭고기 수프 조미료는 함께 쓰는 한 대안 가지임. 다른 육수 대안과 분리하고 물만 독립 OR 선택지로 만들지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D1356_01_01",
+        "R41_EXPR_B_WP_D1356_01_02"
+      ],
+      "alternativeGroupIds": [
+        "WP_C1356_OR01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D136_01",
+      "foodId": "WP_D136",
+      "compositionId": "WP_C136",
+      "assertionId": "WP_C136_I002",
+      "raw": "corn or hominy",
+      "disposition": "supported_no_change",
+      "semanticOperation": "KEEP",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Locro"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D136"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "06:L151-152",
+      "reasonKo": "corn과 hominy는 옥수수와 그 가공 형태라는 중첩 관계. 조리형 별도 근거 없이 독립 필수 재료 둘이나 배타적 대안으로 재해석하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D136_02",
+      "foodId": "WP_D136",
+      "compositionId": "WP_C136",
+      "assertionId": "WP_C136_I005",
+      "raw": "beef, beef jerky or chorizo",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Locro"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D136"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "06:L152",
+      "reasonKo": "고기 예시를 각각 기록하되 모든 선택지나 동시에 포함되는 배합이라고 보지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D136_02_01",
+        "R41_EXPR_B_WP_D136_02_02",
+        "R41_EXPR_B_WP_D136_02_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D138_01",
+      "foodId": "WP_D138",
+      "compositionId": "WP_C138",
+      "assertionId": "WP_C138_I006",
+      "raw": "ham or sausage",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Provoleta"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D138"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "06:L123",
+      "reasonKo": "속을 채운 프로볼레타의 선택 속재료 예시. 기본 치즈구이 전체에 필수로 확대하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D138_01_01",
+        "R41_EXPR_B_WP_D138_01_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D141_01",
+      "foodId": "WP_D141",
+      "compositionId": "WP_C141",
+      "assertionId": "WP_C141_I005",
+      "raw": "oil, shortening or lard",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Frybread"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D141"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "07:L136",
+      "reasonKo": "튀김에 사용할 지방 선택지를 분리함. 일반 oil의 원료는 원문에서 미확정.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D141_01_01",
+        "R41_EXPR_B_WP_D141_01_02",
+        "R41_EXPR_B_WP_D141_01_03"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D141_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D141_02",
+      "foodId": "WP_D141",
+      "compositionId": "WP_C141",
+      "assertionId": "WP_C141_I006",
+      "raw": "honey, jam or powdered sugar",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Frybread"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D141"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "07:L138",
+      "reasonKo": "선택 토핑의 예시로 함께 또는 따로 쓸 수 있음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D141_02_01",
+        "R41_EXPR_B_WP_D141_02_02",
+        "R41_EXPR_B_WP_D141_02_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D141_03",
+      "foodId": "WP_D141",
+      "compositionId": "WP_C141",
+      "assertionId": "WP_C141_I007",
+      "raw": "venison or beef",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Frybread"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D141"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "07:L165",
+      "reasonKo": "타코 형태의 선택 고기 토핑 두 가지를 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D141_03_01",
+        "R41_EXPR_B_WP_D141_03_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D141_G03"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D142_01",
+      "foodId": "WP_D142",
+      "compositionId": "WP_C142",
+      "assertionId": "WP_C142_I002",
+      "raw": "meat and/or seafood",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Jambalaya"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D142"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "07:L198,L206",
+      "reasonKo": "고기와 해산물 중 하나 또는 둘 다 가능한 and/or이며 배타적 선택으로 만들지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D142_01_01",
+        "R41_EXPR_B_WP_D142_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D142_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D143_01",
+      "foodId": "WP_D143",
+      "compositionId": "WP_C143",
+      "assertionId": "WP_C143_I005",
+      "raw": "milk or cream",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Clam_chowder"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D143"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "07:L142,L159",
+      "reasonKo": "뉴잉글랜드형 조개의 차우더에 한정된 유제품 대안. 모든 지역형에 적용하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D143_01_01",
+        "R41_EXPR_B_WP_D143_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D143_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D145_01",
+      "foodId": "WP_D145",
+      "compositionId": "WP_C145",
+      "assertionId": "WP_C145_I001",
+      "raw": "butter cake or sponge cake",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Lamington"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D145"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "07:L146",
+      "reasonKo": "바탕 케이크 종류를 나눔. 케이크 내부 배합은 별도 자료 확인이 필요함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D145_01_01",
+        "R41_EXPR_B_WP_D145_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D145_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D149_01",
+      "foodId": "WP_D149",
+      "compositionId": "WP_C149",
+      "assertionId": "WP_C149_I006",
+      "raw": "legumes, roots or nuts",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bush_bread"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D149"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "07:L124",
+      "reasonKo": "계절에 따라 쓰는 재료 범주의 예시이며 특정 종이나 완전한 목록은 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D149_01_01",
+        "R41_EXPR_B_WP_D149_01_02",
+        "R41_EXPR_B_WP_D149_01_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D199_01",
+      "foodId": "WP_D199",
+      "compositionId": "WP_C199",
+      "assertionId": "WP_C199_R38B_I001",
+      "raw": "shrimp or crab filling",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Xiaolongbao"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D199"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "07:L223,L257",
+      "reasonKo": "현대적인 속재료 변형이며 기본 소룡포의 필수 성분으로 해석하지 않음. 혼합 가능성을 배제하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D199_01_01",
+        "R41_EXPR_B_WP_D199_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D199_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D221_01",
+      "foodId": "WP_D221",
+      "compositionId": "WP_C221",
+      "assertionId": "WP_C221_I008",
+      "raw": "meat or seafood",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pad_see_ew"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D221"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "07:L149",
+      "reasonKo": "고기·해산물 변형을 구별하며 문서의 두부형 가능성도 남김.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D221_01_01",
+        "R41_EXPR_B_WP_D221_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D221_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D228_01",
+      "foodId": "WP_D228",
+      "compositionId": "WP_C228",
+      "assertionId": "WP_C228_I002",
+      "raw": "meat or seafood",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Thai_fried_rice"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D228"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "07:L130",
+      "reasonKo": "원문이 흔한 단백질로 직접 명시한 세 예시로 구체화함. 모든 재료 조합을 열거한 것은 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D228_01_01",
+        "R41_EXPR_B_WP_D228_01_02",
+        "R41_EXPR_B_WP_D228_01_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D250_01",
+      "foodId": "WP_D250",
+      "compositionId": "WP_C250",
+      "assertionId": "WP_C250_I001",
+      "raw": "onion or shallot",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Seeni_sambol"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D250"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L107,L111,L113",
+      "reasonKo": "정보상자의 red onion/shallots와 본문의 양파를 대조한 명칭 구별. 종류가 겹칠 수 있고 배타성은 미확정.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D250_01_01",
+        "R41_EXPR_B_WP_D250_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D250_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D271_01",
+      "foodId": "WP_D271",
+      "compositionId": "WP_C271",
+      "assertionId": "WP_C271_I002",
+      "raw": "lamb or mutton",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Rogan_josh"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D271"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "08:L141;14:L137",
+      "reasonKo": "정보상자의 lamb와 본문의 mutton을 각각 확인. 염소형도 있어 양고기 두 명칭만 완전한 선택지로 보지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D271_01_01",
+        "R41_EXPR_B_WP_D271_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D271_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D291_01",
+      "foodId": "WP_D291",
+      "compositionId": "WP_C291",
+      "assertionId": "WP_C291_I003",
+      "raw": "milk or cream",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Quiche"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D291"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "08:L183",
+      "reasonKo": "우유·크림 또는 둘 다라는 문장을 보존한 포괄적 OR.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D291_01_01",
+        "R41_EXPR_B_WP_D291_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D291_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D294_01",
+      "foodId": "WP_D294",
+      "compositionId": "WP_C294",
+      "assertionId": "WP_C294_I004",
+      "raw": "anchovy or tuna",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Salade_ni%C3%A7oise"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D294"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "14:L146,L158,L172",
+      "reasonKo": "기본 설명은 대안이지만 일부 조리형은 두 생선을 함께 넣음. 배타적 OR로 제한하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D294_01_01",
+        "R41_EXPR_B_WP_D294_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D294_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D296_01",
+      "foodId": "WP_D296",
+      "compositionId": "WP_C296",
+      "assertionId": "WP_C296_I002",
+      "raw": "stock or water",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/French_onion_soup"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D296"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "08:L150,L171",
+      "reasonKo": "원문의 meat stock 또는 water를 보존함. 육수 고기의 종은 별도 조리형에 따라 달라짐.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D296_01_01",
+        "R41_EXPR_B_WP_D296_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D296_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D298_01",
+      "foodId": "WP_D298",
+      "compositionId": "WP_C298",
+      "assertionId": "WP_C298_I002",
+      "raw": "fromage blanc or creme fraiche",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Flammekueche"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D298"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "08:L141",
+      "reasonKo": "반죽 위에 바르는 두 유제품 조리형을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D298_01_01",
+        "R41_EXPR_B_WP_D298_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D298_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D304_01",
+      "foodId": "WP_D304",
+      "compositionId": "WP_C304",
+      "assertionId": "WP_C304_I003",
+      "raw": "eggplant or courgette",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pisto"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D304"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "08:L126",
+      "reasonKo": "채소 배합에 제시된 두 대안. 함께 쓰는 가능성은 배제하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D304_01_01",
+        "R41_EXPR_B_WP_D304_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D304_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D309_01",
+      "foodId": "WP_D309",
+      "compositionId": "WP_C309",
+      "assertionId": "WP_C309_I008",
+      "raw": "water or fish stock",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tuna_pot"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D309"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "08:L148",
+      "reasonKo": "국물의 물 또는 생선 육수 대안을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D309_01_01",
+        "R41_EXPR_B_WP_D309_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D309_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D328_01",
+      "foodId": "WP_D328",
+      "compositionId": "WP_C328",
+      "assertionId": "WP_C328_I004",
+      "raw": "rice starch or wheat flour",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ovos_moles"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D328"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "08:L141",
+      "reasonKo": "바깥 웨이퍼의 쌀전분형과 밀가루형. 속의 달걀 구성과 혼동하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D328_01_01",
+        "R41_EXPR_B_WP_D328_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D328_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D336_01",
+      "foodId": "WP_D336",
+      "compositionId": "WP_C336",
+      "assertionId": "WP_C336_I001",
+      "raw": "salted meat or corned beef",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Labskaus"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D336"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "08:L137",
+      "reasonKo": "염장 고기와 그 중첩 가능한 소고기 제품 명칭을 구별함. 염장 고기를 특정 동물로 추정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D336_01_01",
+        "R41_EXPR_B_WP_D336_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D336_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D338_01",
+      "foodId": "WP_D338",
+      "compositionId": "WP_C338",
+      "assertionId": "WP_C338_I001",
+      "raw": "rye or wheat flour",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Schupfnudel"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D338"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "08:L131,L157",
+      "reasonKo": "두 곡물가루 조리형. 감자·달걀 포함 여부는 다른 변형 문장과 분리함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D338_01_01",
+        "R41_EXPR_B_WP_D338_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D338_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D341_01",
+      "foodId": "WP_D341",
+      "compositionId": "WP_C341",
+      "assertionId": "WP_C341_I004",
+      "raw": "dried or candied fruit",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Stollen"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D341"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "08:L152,L161",
+      "reasonKo": "두 과일 가공 형태이며 함께 들어가는 조합도 가능함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D341_01_01",
+        "R41_EXPR_B_WP_D341_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D341_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D342_01",
+      "foodId": "WP_D342",
+      "compositionId": "WP_C342",
+      "assertionId": "WP_C342_I003",
+      "raw": "custard or buttercream or cream",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bienenstich"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D342"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "09:L128",
+      "reasonKo": "케이크 속의 세 가지 조리형을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D342_01_01",
+        "R41_EXPR_B_WP_D342_01_02",
+        "R41_EXPR_B_WP_D342_01_03"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D342_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D342_02",
+      "foodId": "WP_D342",
+      "compositionId": "WP_C342",
+      "assertionId": "WP_C342_I005",
+      "raw": "sugar or honey",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bienenstich"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D342"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "09:L131",
+      "reasonKo": "토핑 단맛 재료의 대안을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D342_02_01",
+        "R41_EXPR_B_WP_D342_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D342_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D345_01",
+      "foodId": "WP_D345",
+      "compositionId": "WP_C345",
+      "assertionId": "WP_C345_I001",
+      "raw": "eggplant or potato",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Moussaka"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D345"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "09:L203,L208,L210",
+      "reasonKo": "지역에 따라 대체하거나 함께 쓰는 두 채소. 양배추 등 다른 변형을 배제하는 완전한 목록은 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D345_01_01",
+        "R41_EXPR_B_WP_D345_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D345_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D346_01",
+      "foodId": "WP_D346",
+      "compositionId": "WP_C346",
+      "assertionId": "WP_C346_I007",
+      "raw": "cheese or egg",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pastitsio"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D346"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "09:L152",
+      "reasonKo": "그리스형 조리법에서 결합에 쓰는 대안을 변형 범위로 보존함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D346_01_01",
+        "R41_EXPR_B_WP_D346_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D346_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D350_01",
+      "foodId": "WP_D350",
+      "compositionId": "WP_C350",
+      "assertionId": "WP_C350_I002",
+      "raw": "potato or walnut or almond or bread",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Skordalia"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D350"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "14:L134",
+      "reasonKo": "마늘 퓌레의 바탕을 이루는 네 가지 대안. 빵은 물에 적신 형태로 기술됨.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D350_01_01",
+        "R41_EXPR_B_WP_D350_01_02",
+        "R41_EXPR_B_WP_D350_01_03",
+        "R41_EXPR_B_WP_D350_01_04"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D350_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D356_01",
+      "foodId": "WP_D356",
+      "compositionId": "WP_C356",
+      "assertionId": "WP_C356_I003",
+      "raw": "syrup or honey",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Lokma"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D356"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "09:L188",
+      "reasonKo": "튀긴 디저트에 적시는 단맛 재료의 대안. 시럽의 원료는 이 명칭만으로 정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D356_01_01",
+        "R41_EXPR_B_WP_D356_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D356_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D357_01",
+      "foodId": "WP_D357",
+      "compositionId": "WP_C357",
+      "assertionId": "WP_C357_I002",
+      "raw": "lamb or goat",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kleftiko"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D357"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "09:L110",
+      "reasonKo": "전통적으로 흔한 고기 대안이며 문서의 돼지고기형도 남김.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D357_01_01",
+        "R41_EXPR_B_WP_D357_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D357_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D360_01",
+      "foodId": "WP_D360",
+      "compositionId": "WP_C360",
+      "assertionId": "WP_C360_I002",
+      "raw": "pork or beef",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Go%C5%82%C4%85bki"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D360"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "09:L135",
+      "reasonKo": "양배추말이 속의 다진 고기 대안을 나눔.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D360_01_01",
+        "R41_EXPR_B_WP_D360_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D360_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D360_02",
+      "foodId": "WP_D360",
+      "compositionId": "WP_C360",
+      "assertionId": "WP_C360_I004",
+      "raw": "rice or groats or potato",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Go%C5%82%C4%85bki"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D360"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "09:L135",
+      "reasonKo": "속의 탄수화물 예시. 곡물의 종과 각 조리형 배합은 미확정.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D360_02_01",
+        "R41_EXPR_B_WP_D360_02_02",
+        "R41_EXPR_B_WP_D360_02_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D361_01",
+      "foodId": "WP_D361",
+      "compositionId": "WP_C361",
+      "assertionId": "WP_C361_I005",
+      "raw": "lard or oil",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kotlet_schabowy"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D361"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "09:L123-124",
+      "reasonKo": "튀기는 지방의 대안이며 일반 기름의 원료는 특정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D361_01_01",
+        "R41_EXPR_B_WP_D361_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D361_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D364_01",
+      "foodId": "WP_D364",
+      "compositionId": "WP_C364",
+      "assertionId": "WP_C364_I004",
+      "raw": "oil or butter",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ros%C3%B3%C5%82"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D364"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "09:L125",
+      "reasonKo": "채식 변형에서 고기를 대신하는 지방 대안에 한정함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D364_01_01",
+        "R41_EXPR_B_WP_D364_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D364_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D365_01",
+      "foodId": "WP_D365",
+      "compositionId": "WP_C365",
+      "assertionId": "WP_C365_I001",
+      "raw": "vegetable or meat broth",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Krupnik_(soup)"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D365"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "09:L123",
+      "reasonKo": "공통 broth를 양쪽에 보존하고 각각의 내부 배합은 미확정으로 남김.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D365_01_01",
+        "R41_EXPR_B_WP_D365_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D365_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D366_01",
+      "foodId": "WP_D366",
+      "compositionId": "WP_C366",
+      "assertionId": "WP_C366_I001",
+      "raw": "meat or meat-vegetable stock",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Zupa_og%C3%B3rkowa"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D366"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L132",
+      "reasonKo": "폴란드어 원문의 두 육수형을 번역해 구별함. 두 번째를 채소만의 육수로 잘못 분리하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D366_01_01",
+        "R41_EXPR_B_WP_D366_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D366_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D369_01",
+      "foodId": "WP_D369",
+      "compositionId": "WP_C369",
+      "assertionId": "WP_C369_I001",
+      "raw": "wheat or rye or buckwheat dough",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Lazanki"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D369"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L129",
+      "reasonKo": "곡물 수식어를 각각 반죽에 연결함. 곡물 자체를 그대로 먹는 재료로 바꾸지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D369_01_01",
+        "R41_EXPR_B_WP_D369_01_02",
+        "R41_EXPR_B_WP_D369_01_03"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D369_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D372_01",
+      "foodId": "WP_D372",
+      "compositionId": "WP_C372",
+      "assertionId": "WP_C372_I002",
+      "raw": "egg yolk or egg",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Faworki"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D372"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "10:L135",
+      "reasonKo": "폴란드어 조리 설명의 노른자 또는 전란을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D372_01_01",
+        "R41_EXPR_B_WP_D372_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D372_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D372_02",
+      "foodId": "WP_D372",
+      "compositionId": "WP_C372",
+      "assertionId": "WP_C372_I005",
+      "raw": "spirit or vinegar",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Faworki"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D372"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "10:L135",
+      "reasonKo": "증류주 대신 식초를 사용할 수 있다는 조리 설명을 보존함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D372_02_01",
+        "R41_EXPR_B_WP_D372_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D372_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D373_01",
+      "foodId": "WP_D373",
+      "compositionId": "WP_C373",
+      "assertionId": "WP_C373_I001",
+      "raw": "flour (wheat or rye or buckwheat)",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pampushka"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D373"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L149",
+      "reasonKo": "효모 반죽에 사용하는 세 곡물가루 대안으로 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D373_01_01",
+        "R41_EXPR_B_WP_D373_01_02",
+        "R41_EXPR_B_WP_D373_01_03"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D373_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D373_02",
+      "foodId": "WP_D373",
+      "compositionId": "WP_C373",
+      "assertionId": "WP_C373_I004",
+      "raw": "fruit or berry or poppy filling",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pampushka"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D373"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L149-150",
+      "reasonKo": "달콤한 빵의 속재료 예시이며 잼류 등 다른 속도 가능함. 짭짤한 형의 무충전과 구분함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D373_02_01",
+        "R41_EXPR_B_WP_D373_02_02",
+        "R41_EXPR_B_WP_D373_02_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D375_01",
+      "foodId": "WP_D375",
+      "compositionId": "WP_C375",
+      "assertionId": "WP_C375_I003",
+      "raw": "water or milk",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Yavoriv_pie"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D375"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L152",
+      "reasonKo": "반죽 액체의 대안으로 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D375_01_01",
+        "R41_EXPR_B_WP_D375_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D375_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D375_02",
+      "foodId": "WP_D375",
+      "compositionId": "WP_C375",
+      "assertionId": "WP_C375_I005",
+      "raw": "olive oil or butter",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Yavoriv_pie"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D375"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L152",
+      "reasonKo": "반죽에 들어가는 올리브유 또는 녹인 버터를 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D375_02_01",
+        "R41_EXPR_B_WP_D375_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D375_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D380_01",
+      "foodId": "WP_D380",
+      "compositionId": "WP_C380",
+      "assertionId": "WP_C380_I005",
+      "raw": "flour or millet",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%A8%D0%BF%D1%83%D0%BD%D0%B4%D1%80%D0%B0"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D380"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L113",
+      "reasonKo": "우크라이나어 설명은 가루 또는 찌고 간 기장류로 농도를 더한다고 함. 가루를 밀로 확정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D380_01_01",
+        "R41_EXPR_B_WP_D380_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D380_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D381_01",
+      "foodId": "WP_D381",
+      "compositionId": "WP_C381",
+      "assertionId": "WP_C381_I001",
+      "raw": "meat or poultry",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D381"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L107",
+      "reasonKo": "가축 고기·가금류 또는 혼합이라는 원문을 보존함. 배타적 대안이 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D381_01_01",
+        "R41_EXPR_B_WP_D381_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D381_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D381_02",
+      "foodId": "WP_D381",
+      "compositionId": "WP_C381",
+      "assertionId": "WP_C381_I007",
+      "raw": "water or meat broth",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D381"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L108",
+      "reasonKo": "끓는 물 또는 고기 국물로 조리하는 대안. 육수의 동물 종은 특정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D381_02_01",
+        "R41_EXPR_B_WP_D381_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D381_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D381_03",
+      "foodId": "WP_D381",
+      "compositionId": "WP_C381",
+      "assertionId": "WP_C381_I008",
+      "raw": "whey or sour cream",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D381"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L108",
+      "reasonKo": "종종 넣는 유청 또는 사워크림의 선택적 사용을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D381_03_01",
+        "R41_EXPR_B_WP_D381_03_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D381_G03"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D382_01",
+      "foodId": "WP_D382",
+      "compositionId": "WP_C382",
+      "assertionId": "WP_C382_I001",
+      "raw": "meat or fish",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D382"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L111",
+      "reasonKo": "속을 감싸는 얇은 고기 또는 생선으로 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D382_01_01",
+        "R41_EXPR_B_WP_D382_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D382_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D382_02",
+      "foodId": "WP_D382",
+      "compositionId": "WP_C382",
+      "assertionId": "WP_C382_I002",
+      "raw": "filling (vegetables or grains or mushrooms or cheese)",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D382"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L111",
+      "reasonKo": "속재료 범주 예시이며 함께 넣을 수 있음. 세부 종류와 완전한 배합은 미확정.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D382_02_01",
+        "R41_EXPR_B_WP_D382_02_02",
+        "R41_EXPR_B_WP_D382_02_03",
+        "R41_EXPR_B_WP_D382_02_04"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D382_03",
+      "foodId": "WP_D382",
+      "compositionId": "WP_C382",
+      "assertionId": "WP_C382_I003",
+      "raw": "fat (lard or butter)",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D382"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L111",
+      "reasonKo": "볶는 지방의 두 대안을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D382_03_01",
+        "R41_EXPR_B_WP_D382_03_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D382_G03"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D384_01",
+      "foodId": "WP_D384",
+      "compositionId": "WP_C384",
+      "assertionId": "WP_C384_I001",
+      "raw": "flour (wheat or buckwheat)",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%93%D0%B0%D0%BB%D1%83%D1%88%D0%BA%D0%B8"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D384"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L159",
+      "reasonKo": "밀가루·메밀가루 또는 혼합이라는 문장을 반영함. 다른 세몰리나·감자 조리형도 있으므로 비완전한 목록.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D384_01_01",
+        "R41_EXPR_B_WP_D384_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D384_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D384_02",
+      "foodId": "WP_D384",
+      "compositionId": "WP_C384",
+      "assertionId": "WP_C384_I008",
+      "raw": "butter or cracklings or fried onion",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%93%D0%B0%D0%BB%D1%83%D1%88%D0%BA%D0%B8"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D384"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "15:L160",
+      "reasonKo": "삶은 반죽에 끼얹는 선택 재료 예시. cracklings의 동물 종은 문장만으로 확정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D384_02_01",
+        "R41_EXPR_B_WP_D384_02_02",
+        "R41_EXPR_B_WP_D384_02_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D385_01",
+      "foodId": "WP_D385",
+      "compositionId": "WP_C385",
+      "assertionId": "WP_C385_I002",
+      "raw": "quark or cottage cheese",
+      "disposition": "supported_no_change",
+      "semanticOperation": "KEEP",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mandryky"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D385"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "16:L111,L126",
+      "reasonKo": "도입부의 cottage cheese/quark는 치즈 명칭을 병기함. 슬래시만으로 배타적 조리법 대안을 확정하거나 두 성분이 함께 필수라고 하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D387_01",
+      "foodId": "WP_D387",
+      "compositionId": "WP_C387",
+      "assertionId": "WP_C387_I001",
+      "raw": "apple or apple jam",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Yabchanka"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D387"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L126",
+      "reasonKo": "구운 사과 또는 사과잼의 두 바탕 재료를 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D387_01_01",
+        "R41_EXPR_B_WP_D387_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D387_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D387_02",
+      "foodId": "WP_D387",
+      "compositionId": "WP_C387",
+      "assertionId": "WP_C387_I004",
+      "raw": "sour cream or whipped cream",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Yabchanka"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D387"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L126",
+      "reasonKo": "유제품을 섞는 변형에 해당하는 두 대안.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D387_02_01",
+        "R41_EXPR_B_WP_D387_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D387_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D387_03",
+      "foodId": "WP_D387",
+      "compositionId": "WP_C387",
+      "assertionId": "WP_C387_I005",
+      "raw": "white wine or rum",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Yabchanka"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D387"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L126",
+      "reasonKo": "사워크림을 쓰는 변형의 소량 주류 대안. 모든 사과 수프에 적용하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D387_03_01",
+        "R41_EXPR_B_WP_D387_03_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D387_G03"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D388_01",
+      "foodId": "WP_D388",
+      "compositionId": "WP_C388",
+      "assertionId": "WP_C388_I006",
+      "raw": "poppy or flax or sunflower seed",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Simit"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D388"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L155",
+      "reasonKo": "보통 참깨 외에 덜 흔한 씨앗 대안이며 예시 목록임.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D388_01_01",
+        "R41_EXPR_B_WP_D388_01_02",
+        "R41_EXPR_B_WP_D388_01_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D389_01",
+      "foodId": "WP_D389",
+      "compositionId": "WP_C389",
+      "assertionId": "WP_C389_I004",
+      "raw": "butter or oil",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/G%C3%B6zleme"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D389"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "16:L137",
+      "reasonKo": "반죽 겉에 바르는 지방의 대안을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D389_01_01",
+        "R41_EXPR_B_WP_D389_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D389_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D389_02",
+      "foodId": "WP_D389",
+      "compositionId": "WP_C389",
+      "assertionId": "WP_C389_I005",
+      "raw": "filling (meat or vegetables or cheese etc)",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/G%C3%B6zleme"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D389"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "16:L138",
+      "reasonKo": "지역과 취향별 여러 속재료 예시. 버섯·알·향초 등도 가능하고 목록의 세 가지가 동시에 필수는 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D389_02_01",
+        "R41_EXPR_B_WP_D389_02_02",
+        "R41_EXPR_B_WP_D389_02_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D393_01",
+      "foodId": "WP_D393",
+      "compositionId": "WP_C393",
+      "assertionId": "WP_C393_I001",
+      "raw": "lamb or chicken",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/%C4%B0skender_kebap"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D393"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L140",
+      "reasonKo": "케밥 고기의 대안을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D393_01_01",
+        "R41_EXPR_B_WP_D393_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D393_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D396_01",
+      "foodId": "WP_D396",
+      "compositionId": "WP_C396",
+      "assertionId": "WP_C396_I005",
+      "raw": "Aleppo pepper or paprika",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/%C3%87%C4%B1lb%C4%B1r"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D396"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L122",
+      "reasonKo": "알레포고추를 파프리카로 대체할 수 있다는 서술을 보존함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D396_01_01",
+        "R41_EXPR_B_WP_D396_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D396_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D400_01",
+      "foodId": "WP_D400",
+      "compositionId": "WP_C400",
+      "assertionId": "WP_C400_I003",
+      "raw": "cherry plum or tkemali",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chakapuli"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D400"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L128",
+      "reasonKo": "과실 또는 그 소스형의 대안을 구별함. 소스 내부 배합은 이 문장만으로 확정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D400_01_01",
+        "R41_EXPR_B_WP_D400_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D400_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D400_02",
+      "foodId": "WP_D400",
+      "compositionId": "WP_C400",
+      "assertionId": "WP_C400_I011",
+      "raw": "lamb or veal",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chakapuli"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D400"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L128",
+      "reasonKo": "일반 설명의 두 고기 대안을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D400_02_01",
+        "R41_EXPR_B_WP_D400_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D400_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D400_03",
+      "foodId": "WP_D400",
+      "compositionId": "WP_C400",
+      "assertionId": "WP_C400_I012",
+      "raw": "beef or mushroom",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chakapuli"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D400"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L128",
+      "reasonKo": "다른 조리형의 소고기 또는 버섯 대체를 변형 범위로 기록함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D400_03_01",
+        "R41_EXPR_B_WP_D400_03_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D400_G03"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D403_01",
+      "foodId": "WP_D403",
+      "compositionId": "WP_C403",
+      "assertionId": "WP_C403_I002",
+      "raw": "egg or yolk",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chikhirtma"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D403"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "16:L125",
+      "reasonKo": "국물을 걸쭉하게 하는 전란 또는 노른자만의 대안.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D403_01_01",
+        "R41_EXPR_B_WP_D403_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D403_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D403_02",
+      "foodId": "WP_D403",
+      "compositionId": "WP_C403",
+      "assertionId": "WP_C403_I003",
+      "raw": "chicken or turkey",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chikhirtma"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D403"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "16:L123",
+      "reasonKo": "정보상자에 명시된 두 가금류 고기를 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D403_02_01",
+        "R41_EXPR_B_WP_D403_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D403_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D408_01",
+      "foodId": "WP_D408",
+      "compositionId": "WP_C408",
+      "assertionId": "WP_C408_I002",
+      "raw": "meat (lamb or kid or pork)",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kubdari"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D408"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L120,L123",
+      "reasonKo": "속의 세 고기 명칭을 구별함. kid를 어린이로 오역하지 않고 어린 염소로 보존함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D408_01_01",
+        "R41_EXPR_B_WP_D408_01_02",
+        "R41_EXPR_B_WP_D408_01_03"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D408_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D409_01",
+      "foodId": "WP_D409",
+      "compositionId": "WP_C409",
+      "assertionId": "WP_C409_I001",
+      "raw": "nuts (walnut or hazelnut)",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Churchkhela"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D409"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "16:L159",
+      "reasonKo": "가장 흔히 꿰는 두 견과를 구별하며 다른 견과 가능성을 배제하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D409_01_01",
+        "R41_EXPR_B_WP_D409_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D409_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D409_02",
+      "foodId": "WP_D409",
+      "compositionId": "WP_C409",
+      "assertionId": "WP_C409_I002",
+      "raw": "grape concentrate or other fruit juice",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Churchkhela"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D409"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "16:L159-160",
+      "reasonKo": "농축 포도즙·뽕나무 열매즙 등 과일즙 대안. 과일즙 범주와 포도즙은 겹치며 특정 미기재 과일을 추정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D409_02_01",
+        "R41_EXPR_B_WP_D409_02_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D409_G02"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D409_03",
+      "foodId": "WP_D409",
+      "compositionId": "WP_C409",
+      "assertionId": "WP_C409_I003",
+      "raw": "wheat or corn flour",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Churchkhela"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D409"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "16:L159-161",
+      "reasonKo": "동부의 밀가루와 서부의 옥수수가루 조리형을 구별함. 선택 국가만으로 특정 지역형을 확정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D409_03_01",
+        "R41_EXPR_B_WP_D409_03_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D409_G03"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D411_01",
+      "foodId": "WP_D411",
+      "compositionId": "WP_C411",
+      "assertionId": "WP_C411_I002",
+      "raw": "flour and/or corn flour",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pelamushi"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D411"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L120",
+      "reasonKo": "flour and/or corn flour라는 포괄 OR를 보존함. 일반 flour가 어느 곡물인지 추정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D411_01_01",
+        "R41_EXPR_B_WP_D411_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D411_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D414_01",
+      "foodId": "WP_D414",
+      "compositionId": "WP_C414",
+      "assertionId": "WP_C414_I001",
+      "raw": "chickpea or fava bean",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Falafel"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D414"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L243",
+      "reasonKo": "두 콩 중 하나 또는 혼합을 허용한 원문. 배타적 OR가 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D414_01_01",
+        "R41_EXPR_B_WP_D414_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D414_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D416_01",
+      "foodId": "WP_D416",
+      "compositionId": "WP_C416",
+      "assertionId": "WP_C416_I002",
+      "raw": "filling (meat or spinach or cheese)",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Fatayer"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D416"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "11:L143",
+      "reasonKo": "고기·시금치·치즈 속 조리형을 구별함. 고기 종이나 치즈 배합은 미확정.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D416_01_01",
+        "R41_EXPR_B_WP_D416_01_02",
+        "R41_EXPR_B_WP_D416_01_03"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D416_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D418_01",
+      "foodId": "WP_D418",
+      "compositionId": "WP_C418",
+      "assertionId": "WP_C418_I002",
+      "raw": "yogurt and lemon juice or tomato puree",
+      "disposition": "scope_unresolved",
+      "semanticOperation": "PARTIAL",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Shish_taouk"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D418"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "12:L145",
+      "reasonKo": "세 이름은 양념 문장에 명시되지만 yogurt and lemon juice or tomato puree의 괄호 범위는 불명확함. 각각 가능한 양념으로만 보강하고 필수·완전한 OR 가지는 보류함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D418_01_01",
+        "R41_EXPR_B_WP_D418_01_02",
+        "R41_EXPR_B_WP_D418_01_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D420_01",
+      "foodId": "WP_D420",
+      "compositionId": "WP_C420",
+      "assertionId": "WP_C420_I008",
+      "raw": "cinnamon or sumac or pomegranate molasses",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sfiha"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D420"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "12:L156",
+      "reasonKo": "향미료의 예시 목록이며 동시에 쓸 수 있고 필수·완전한 대안이 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D420_01_01",
+        "R41_EXPR_B_WP_D420_01_02",
+        "R41_EXPR_B_WP_D420_01_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D423_01",
+      "foodId": "WP_D423",
+      "compositionId": "WP_C423",
+      "assertionId": "WP_C423_I003",
+      "raw": "filling (dates or figs or nuts)",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ma%27amoul"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D423"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "12:L145",
+      "reasonKo": "속재료 예시를 구별함. 치즈 등 다른 변형도 있으므로 세 가지로 전체를 제한하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D423_01_01",
+        "R41_EXPR_B_WP_D423_01_02",
+        "R41_EXPR_B_WP_D423_01_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D428_01",
+      "foodId": "WP_D428",
+      "compositionId": "WP_C428",
+      "assertionId": "WP_C428_I004",
+      "raw": "oil or butter",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mirza_ghassemi"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D428"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "12:L128",
+      "reasonKo": "조리 지방의 대안을 구별하며 일반 oil의 원료는 미확정.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D428_01_01",
+        "R41_EXPR_B_WP_D428_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D428_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D430_01",
+      "foodId": "WP_D430",
+      "compositionId": "WP_C430",
+      "assertionId": "WP_C430_I005",
+      "raw": "chive or scallion",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sabzi_polo"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D430"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "16:L125",
+      "reasonKo": "흔한 향채 구성의 차이브 또는 파를 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D430_01_01",
+        "R41_EXPR_B_WP_D430_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D430_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D431_01",
+      "foodId": "WP_D431",
+      "compositionId": "WP_C431",
+      "assertionId": "WP_C431_I003",
+      "raw": "beef or lamb or chicken",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Loobia_polo"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D431"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "12:L120",
+      "reasonKo": "소고기 대신 양고기 또는 닭고기를 쓸 수 있다는 문장을 보존함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D431_01_01",
+        "R41_EXPR_B_WP_D431_01_02",
+        "R41_EXPR_B_WP_D431_01_03"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D431_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D433_01",
+      "foodId": "WP_D433",
+      "compositionId": "WP_C433",
+      "assertionId": "WP_C433_I001",
+      "raw": "meat (lamb or beef)",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Abgoosht"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D433"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "12:L158,L163",
+      "reasonKo": "양고기형과 아시리아·아르메니아 등의 소고기형을 구별함. 지역형을 선택 국가로 확정하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D433_01_01",
+        "R41_EXPR_B_WP_D433_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D433_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D434_01",
+      "foodId": "WP_D434",
+      "compositionId": "WP_C434",
+      "assertionId": "WP_C434_I005",
+      "raw": "rice or lavash",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Jujeh_kabab"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D434"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "12:L120",
+      "reasonKo": "함께 제공할 수 있는 밥 또는 빵으로서 선택 곁들임을 유지함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D434_01_01",
+        "R41_EXPR_B_WP_D434_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D434_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D434_02",
+      "foodId": "WP_D434",
+      "compositionId": "WP_C434",
+      "assertionId": "WP_C434_I006",
+      "raw": "tomato or pepper",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Jujeh_kabab"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D434"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "12:L120",
+      "reasonKo": "선택 곁들임의 목록으로 두 재료가 함께 가능함. 원문의 include를 배타적 OR로 바꾸지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D434_02_01",
+        "R41_EXPR_B_WP_D434_02_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D435_01",
+      "foodId": "WP_D435",
+      "compositionId": "WP_C435",
+      "assertionId": "WP_C435_I006",
+      "raw": "lima or kidney or fava beans",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Baghali_ghatogh"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D435"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "12:L123",
+      "reasonKo": "길란 밖에서 구할 수 있는 큰 콩의 예시. 기본 지역 조리형 전체의 필수 성분이 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D435_01_01",
+        "R41_EXPR_B_WP_D435_01_02",
+        "R41_EXPR_B_WP_D435_01_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D436_01",
+      "foodId": "WP_D436",
+      "compositionId": "WP_C436",
+      "assertionId": "WP_C436_I001",
+      "raw": "starch (potato arrowroot maize or rice)",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Faloodeh"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D436"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "12:L157",
+      "reasonKo": "네 식물의 전분이라는 공통 수식어를 보존함. 통감자·통곡물을 원재료로 잘못 분리하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D436_01_01",
+        "R41_EXPR_B_WP_D436_01_02",
+        "R41_EXPR_B_WP_D436_01_03",
+        "R41_EXPR_B_WP_D436_01_04"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D436_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D438_01",
+      "foodId": "WP_D438",
+      "compositionId": "WP_C438",
+      "assertionId": "WP_C438_I005",
+      "raw": "beef or poultry",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kabab_koobideh"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D438"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "17:L143",
+      "reasonKo": "전통형에서 벗어난 변형의 소고기와 닭고기가 직접 열거됨. 일반 가금류 전체로 확대하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D438_01_01",
+        "R41_EXPR_B_WP_D438_01_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D438_02",
+      "foodId": "WP_D438",
+      "compositionId": "WP_C438",
+      "assertionId": "WP_C438_I006",
+      "raw": "egg or breadcrumbs or flour",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kabab_koobideh"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D438"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "17:L143",
+      "reasonKo": "비전통적 첨가 예시이며 세 재료 중 반드시 하나가 필요하거나 서로 배타적이라는 뜻이 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D438_02_01",
+        "R41_EXPR_B_WP_D438_02_02",
+        "R41_EXPR_B_WP_D438_02_03"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D441_01",
+      "foodId": "WP_D441",
+      "compositionId": "WP_C441",
+      "assertionId": "WP_C441_I003",
+      "raw": "sesame or poppy seeds",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sangak"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D441"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "12:L143",
+      "reasonKo": "선택 씨앗 토핑이며 드문 다른 씨앗도 있어 완전한 목록은 아님.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D441_01_01",
+        "R41_EXPR_B_WP_D441_01_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D442_01",
+      "foodId": "WP_D442",
+      "compositionId": "WP_C442",
+      "assertionId": "WP_C442_I004",
+      "raw": "sesame or black caraway",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Barbari_bread"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D442"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "13:L128",
+      "reasonKo": "빵 위에 흔히 뿌리는 두 씨앗 명칭을 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D442_01_01",
+        "R41_EXPR_B_WP_D442_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D442_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D569_01",
+      "foodId": "WP_D569",
+      "compositionId": "WP_C569",
+      "assertionId": "WP_C569_R38B_I001",
+      "raw": "lamb or mutton",
+      "disposition": "split_source_supported",
+      "semanticOperation": "EXAMPLES",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pachamanca"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D569"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "13:L122",
+      "reasonKo": "여러 고기 예시 중 두 양고기 명칭이며 다른 육류형도 명시됨.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D569_01_01",
+        "R41_EXPR_B_WP_D569_01_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D574_01",
+      "foodId": "WP_D574",
+      "compositionId": "WP_C574",
+      "assertionId": "WP_C574_I001",
+      "raw": "shrimp or crayfish",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chupe"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D574"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "13:L119",
+      "reasonKo": "Chupe de camarones의 원래 민물가재형과 흔해진 새우형을 구별함. 다른 모든 chupe에 확대하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D574_01_01",
+        "R41_EXPR_B_WP_D574_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D574_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D575_01",
+      "foodId": "WP_D575",
+      "compositionId": "WP_C575",
+      "assertionId": "WP_C575_I002",
+      "raw": "beef and pork sausage",
+      "disposition": "split_source_supported",
+      "semanticOperation": "AND",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chorip%C3%A1n"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D575"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "13:L141,L147,L164",
+      "reasonKo": "아르헨티나형 소시지에 소고기와 돼지고기가 함께 들어간다는 직접 설명. 다른 나라의 돼지고기만 쓰는 조리형과 구별함.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D575_01_01",
+        "R41_EXPR_B_WP_D575_01_02"
+      ],
+      "alternativeGroupIds": []
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D691_01",
+      "foodId": "WP_D691",
+      "compositionId": "WP_C691",
+      "assertionId": "WP_C691_I004",
+      "raw": "chicken or pork blood cake",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nam_ngiao"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D691"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "13:L132",
+      "reasonKo": "공통 blood cake를 양쪽에 보존함. 닭 살코기 또는 돼지 살코기 대안으로 잘못 나누지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D691_01_01",
+        "R41_EXPR_B_WP_D691_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D691_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D739_01",
+      "foodId": "WP_D739",
+      "compositionId": "WP_C739",
+      "assertionId": "WP_C739_I001",
+      "raw": "cattle or goat stomach",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sri_Lankan_cuisine"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D739"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "13:L287",
+      "reasonKo": "공통 stomach를 양쪽에 보존한 내장 종류 대안. 다른 부위로 확대하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D739_01_01",
+        "R41_EXPR_B_WP_D739_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D739_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D928_01",
+      "foodId": "WP_D928",
+      "compositionId": "WP_C928",
+      "assertionId": "WP_C928_I001",
+      "raw": "lamb or beef",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Merguez"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D928"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "13:L142",
+      "reasonKo": "양고기·소고기 또는 혼합으로 만든다는 포괄 OR. 두 가지를 동시에 사용할 수 있음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D928_01_01",
+        "R41_EXPR_B_WP_D928_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D928_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D989_01",
+      "foodId": "WP_D989",
+      "compositionId": "WP_C989",
+      "assertionId": "WP_C989_I001",
+      "raw": "lamb tail or flank",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/South_African_cuisine"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D989"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "13:L297",
+      "reasonKo": "공통 lamb를 두 부위에 보존함. 종을 알 수 없는 임의 flank로 분리하지 않음.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D989_01_01",
+        "R41_EXPR_B_WP_D989_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D989_G01"
+      ]
+    },
+    {
+      "id": "R41_EXPR_B_CASE_WP_D995_01",
+      "foodId": "WP_D995",
+      "compositionId": "WP_C995",
+      "assertionId": "WP_C995_I001",
+      "raw": "cow or sheep head",
+      "disposition": "split_source_supported",
+      "semanticOperation": "OR",
+      "sourceReadStatus": "read",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/South_African_cuisine"
+      ],
+      "sourceIds": [
+        "R41_EXPR_B_SRC_WP_D995"
+      ],
+      "readDate": "2026-11-05",
+      "evidenceLocator": "16:L328",
+      "reasonKo": "공통 head를 두 동물에 보존한 머리 부위 대안.",
+      "fullRecipeReview": false,
+      "newAssertionIds": [
+        "R41_EXPR_B_WP_D995_01_01",
+        "R41_EXPR_B_WP_D995_01_02"
+      ],
+      "alternativeGroupIds": [
+        "R41_EXPR_B_WP_D995_G01"
+      ]
+    }
+  ]
+}

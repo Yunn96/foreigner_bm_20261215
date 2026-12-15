@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""Connect using repository-local .env; parse values as data, not shell code."""
+import os
+from pathlib import Path
+import shlex
+import sys
+
+root = Path(__file__).resolve().parent.parent
+values = {}
+try:
+    for line in (root / ".env").read_text().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        key, separator, raw = line.partition("=")
+        if not separator:
+            raise ValueError(".env must contain KEY=value lines")
+        if key.strip().startswith("DEV_SSH_"):
+            parts = shlex.split(raw, comments=True)
+            if len(parts) > 1:
+                raise ValueError("Quote values containing spaces in .env")
+            values[key.strip()] = parts[0] if parts else ""
+    for key in ("DEV_SSH_HOST", "DEV_SSH_USER", "DEV_SSH_PORT",
+                "DEV_SSH_IDENTITY_FILE", "DEV_SSH_KNOWN_HOSTS"):
+        if not values.get(key):
+            raise ValueError(f"Set {key} in .env")
+    if not 1 <= int(values["DEV_SSH_PORT"]) <= 65535:
+        raise ValueError("Invalid SSH port")
+
+    def local_path(key):
+        path = Path(values[key]).expanduser()
+        return path if path.is_absolute() else root / path
+
+    identity = local_path("DEV_SSH_IDENTITY_FILE")
+    known_hosts = local_path("DEV_SSH_KNOWN_HOSTS")
+    if not identity.is_file() or not known_hosts.is_file():
+        raise ValueError("SSH identity or known_hosts file is missing; see ops/development-server.md")
+except (OSError, ValueError) as error:
+    sys.exit(str(error))
+
+arguments = sys.argv[1:]
+interactive = bool(arguments and arguments[0] == "--interactive")
+if interactive:
+    arguments.pop(0)
+command = [
+    "ssh", "-F", "/dev/null",
+    "-o", f"HostName={values['DEV_SSH_HOST']}",
+    "-o", f"User={values['DEV_SSH_USER']}",
+    "-p", values["DEV_SSH_PORT"],
+    "-i", str(identity), "-o", "IdentitiesOnly=yes",
+    "-o", f"UserKnownHostsFile={known_hosts}",
+    "-o", "StrictHostKeyChecking=yes", "-o", "ForwardAgent=no",
+    "-o", "ConnectTimeout=10",
+    "-o", "ServerAliveInterval=30", "-o", "ServerAliveCountMax=3",
+    "-o", f"BatchMode={'no' if interactive else 'yes'}",
+    "foreigner-dev", *arguments,
+]
+os.execvp(command[0], command)

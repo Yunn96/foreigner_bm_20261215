@@ -1,0 +1,922 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-04",
+  "status": "source_reviewed_proposal_not_applied",
+  "baselineSha256": "a5ffa920b9fbd3ee74bedc56c8bb7ba7be35a85f2b8c352b68902d1c13dbffea",
+  "limits": [
+    "No ingredient absence or venue safety inferred.",
+    "This file repairs exactly the confirmed 18 pairs; other confirmed-old or newly suspected pairs require separate review.",
+    "required/exhaustive refer only to the explicitly scoped documented composition."
+  ],
+  "counts": {
+    "foods": 7,
+    "decisions": 18
+  },
+  "foods": [
+    {
+      "foodId": "WP_D1206",
+      "compositionId": "WP_C1206",
+      "auditCaseId": "BTI014",
+      "phase": "confirmed_7",
+      "nameEn": "Tirokafteri",
+      "originalScopeKo": "Tirokafteri의 Dips L327 명명 구성. 기재된 부분 배합만이며 모든 조리법·업소의 고정 레시피가 아님.",
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "expected": "exclude",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1206_I001"
+          ],
+          "reasonKo": "기재 페타 치즈는 유제품으로 해당 제외 범위와 충돌한다.",
+          "reasonEn": "The documented feta is dairy and conflicts with this exclusion.",
+          "scopeKo": "Greek cuisine Dips에 기재된 페타 치즈·요구르트 구성. 다른 조리법 전체로 확장하지 않음.",
+          "status": "source_reviewed",
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine",
+            "https://en.wikipedia.org/wiki/Feta"
+          ]
+        },
+        {
+          "optionId": "E004",
+          "expected": "exclude",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1206_I001"
+          ],
+          "reasonKo": "기재 페타 치즈는 유제품으로 해당 제외 범위와 충돌한다.",
+          "reasonEn": "The documented feta is dairy and conflicts with this exclusion.",
+          "scopeKo": "Greek cuisine Dips에 기재된 페타 치즈·요구르트 구성. 다른 조리법 전체로 확장하지 않음.",
+          "status": "source_reviewed",
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine",
+            "https://en.wikipedia.org/wiki/Feta"
+          ]
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Spreads and dips / Tirokafteri, L327",
+          "paraphraseKo": "티로카프테리의 페타 치즈와 요구르트가 명시됨.",
+          "readScope": "해당 절을 직접 읽음. 페이지 전체 또는 모든 원 인용자료를 검수했다는 뜻 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Feta",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead, L180–186",
+          "paraphraseKo": "페타는 양 또는 양·염소 젖으로 만드는 치즈로 정의됨.",
+          "readScope": "해당 절을 직접 읽음. 페이지 전체 또는 모든 원 인용자료를 검수했다는 뜻 아님."
+        }
+      ],
+      "scopeNoteKo": "Greek cuisine Dips에 기재된 페타 치즈·요구르트 구성. 다른 조리법 전체로 확장하지 않음.",
+      "scopeNoteEn": "Only the named article-described composition; not every recipe or restaurant version.",
+      "addIngredients": []
+    },
+    {
+      "foodId": "WP5_ASX_026",
+      "compositionId": "WP5_ASX_C026",
+      "auditCaseId": "BTI038",
+      "phase": "confirmed_7",
+      "nameEn": "Nan gyi thoke",
+      "originalScopeKo": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "P003",
+          "expected": "exclude",
+          "kind": "core",
+          "ingredientIds": [
+            "WP5_ASX_C026_R36_FISH_SAUCE"
+          ],
+          "reasonKo": "기재 조리·혼합 단계의 액젓은 수산동물 유래다.",
+          "reasonEn": "Fish sauce in the described preparation is derived from aquatic animals.",
+          "scopeKo": "Nan gyi thoke의 기사에 기술된 닭고기 커리·혼합 구성. 가변 고명이나 다른 mont di 전체로 확장하지 않음.",
+          "status": "source_reviewed",
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke",
+            "https://en.wikipedia.org/wiki/Fish_sauce"
+          ]
+        },
+        {
+          "optionId": "P008",
+          "expected": "exclude",
+          "kind": "core",
+          "ingredientIds": [
+            "WP5_ASX_C026_R36_GARLIC",
+            "WP5_ASX_C026_R36_ONION"
+          ],
+          "reasonKo": "기재 커리 조리에 마늘과 양파가 포함된다.",
+          "reasonEn": "The documented curry preparation includes garlic and onion.",
+          "scopeKo": "Nan gyi thoke의 기사에 기술된 닭고기 커리·혼합 구성. 가변 고명이나 다른 mont di 전체로 확장하지 않음.",
+          "status": "source_reviewed",
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+          ]
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nan_gyi_thoke",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Ingredients and Preparation, L155–178",
+          "paraphraseKo": "커리 조리에 마늘·양파가 들어가고 액젓은 조리와 최종 혼합에 명시됨.",
+          "readScope": "해당 절을 직접 읽음. 페이지 전체 또는 모든 원 인용자료를 검수했다는 뜻 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fish_sauce",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead and Ingredients, L247,286",
+          "paraphraseKo": "액젓은 생선 또는 갑각류 등 수산동물에서 유래하는 소스로 설명됨.",
+          "readScope": "해당 절을 직접 읽음. 페이지 전체 또는 모든 원 인용자료를 검수했다는 뜻 아님."
+        }
+      ],
+      "scopeNoteKo": "Nan gyi thoke의 기사에 기술된 닭고기 커리·혼합 구성. 가변 고명이나 다른 mont di 전체로 확장하지 않음.",
+      "scopeNoteEn": "Only the named article-described composition; not every recipe or restaurant version.",
+      "addIngredients": [
+        {
+          "id": "WP5_ASX_C026_R36_FISH_SAUCE",
+          "termId": "QA_TERM_0526",
+          "nameKo": "액젓",
+          "nameEn": "fish sauce",
+          "raw": "fish sauce",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 명명 구성의 원문 재열람; 미기재 세부 배합 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke",
+            "https://en.wikipedia.org/wiki/Fish_sauce"
+          ],
+          "parentIngredientId": "WP5_ASX_C026_I002"
+        },
+        {
+          "id": "WP5_ASX_C026_R36_GARLIC",
+          "termId": "QA_TERM_0576",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 명명 구성의 원문 재열람; 미기재 세부 배합 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+          ],
+          "parentIngredientId": "WP5_ASX_C026_I002"
+        },
+        {
+          "id": "WP5_ASX_C026_R36_ONION",
+          "termId": "WP5_AS_T004",
+          "nameKo": "양파",
+          "nameEn": "onion",
+          "raw": "onion",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 명명 구성의 원문 재열람; 미기재 세부 배합 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+          ],
+          "parentIngredientId": "WP5_ASX_C026_I002"
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1335",
+      "compositionId": "WP_C1335",
+      "auditCaseId": "BTI056",
+      "phase": "confirmed_7",
+      "nameEn": "Patachi",
+      "originalScopeKo": "Wikipedia Patachi의 인용 위치에 기술된 부분 구성. 원문에 이름 붙은 조리형·대안·일반 성분 범위를 보존하며 모든 레시피나 업소 배합이 아님. ",
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E003",
+          "expected": "exclude",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1335_I004"
+          ],
+          "reasonKo": "기재 목록 구성의 쇠고기는 육류 제외 범위와 충돌한다. 개별 축종 조건 P001/P002에는 이 교정을 전용하지 않는다.",
+          "reasonEn": "Beef in the named list composition conflicts with the meat exclusions; species-specific exclusions remain outside this repair.",
+          "scopeKo": "List of Peruvian dishes Patachi 항목의 밀·콩·베이컨·쇠고기·민트 수프 구성. 일반 Patachi의 개별 축종을 고정하지 않음.",
+          "status": "source_reviewed",
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ]
+        },
+        {
+          "optionId": "E004",
+          "expected": "exclude",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1335_I004"
+          ],
+          "reasonKo": "기재 목록 구성의 쇠고기는 육류 제외 범위와 충돌한다. 개별 축종 조건 P001/P002에는 이 교정을 전용하지 않는다.",
+          "reasonEn": "Beef in the named list composition conflicts with the meat exclusions; species-specific exclusions remain outside this repair.",
+          "scopeKo": "List of Peruvian dishes Patachi 항목의 밀·콩·베이컨·쇠고기·민트 수프 구성. 일반 Patachi의 개별 축종을 고정하지 않음.",
+          "status": "source_reviewed",
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ]
+        },
+        {
+          "optionId": "E005",
+          "expected": "exclude",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1335_I004"
+          ],
+          "reasonKo": "기재 목록 구성의 쇠고기는 육류 제외 범위와 충돌한다. 개별 축종 조건 P001/P002에는 이 교정을 전용하지 않는다.",
+          "reasonEn": "Beef in the named list composition conflicts with the meat exclusions; species-specific exclusions remain outside this repair.",
+          "scopeKo": "List of Peruvian dishes Patachi 항목의 밀·콩·베이컨·쇠고기·민트 수프 구성. 일반 Patachi의 개별 축종을 고정하지 않음.",
+          "status": "source_reviewed",
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ]
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Traditional dishes / Patachi, L209",
+          "paraphraseKo": "명명된 목록 구성에 베이컨·쇠고기가 명시됨.",
+          "readScope": "해당 절을 직접 읽음. 페이지 전체 또는 모든 원 인용자료를 검수했다는 뜻 아님."
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Patachi",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead and Preparación, L111–124",
+          "paraphraseKo": "넓은 음식군의 소·양·돼지 고기 대안은 특정 한 종의 필수성을 뒷받침하지 않음.",
+          "readScope": "해당 절을 직접 읽음. 페이지 전체 또는 모든 원 인용자료를 검수했다는 뜻 아님."
+        }
+      ],
+      "notDecided": [
+        "P001",
+        "P002"
+      ],
+      "scopeNoteKo": "List of Peruvian dishes Patachi 항목의 밀·콩·베이컨·쇠고기·민트 수프 구성. 일반 Patachi의 개별 축종을 고정하지 않음.",
+      "scopeNoteEn": "Only the named article-described composition; not every recipe or restaurant version.",
+      "addIngredients": []
+    },
+    {
+      "foodId": "WP7_EU_278",
+      "compositionId": "WP7_EU_278_C",
+      "auditCaseId": "BTI080",
+      "phase": "confirmed_7",
+      "nameEn": "Parmo",
+      "originalScopeKo": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E002",
+          "expected": "exclude",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP7_EU_278_C_R36_CHICKEN",
+            "WP7_EU_278_C_R36_PORK"
+          ],
+          "reasonKo": "기사의 필수 커틀릿 대안 둘 다 육류다. 돼지고기만 항상 든다는 뜻은 아니다.",
+          "reasonEn": "Both documented cutlet alternatives are meat; this does not make pork mandatory.",
+          "scopeKo": "Parmo 문서 도입부의 닭고기 또는 돼지고기 커틀릿 형태. 역사적 가지 요리나 미기재 채식 대체형은 이 구성에 포함하지 않음.",
+          "status": "source_reviewed",
+          "choiceGroup": {
+            "id": "WP7_EU_278_R36_OR01",
+            "required": true,
+            "exhaustive": true,
+            "scopeKo": "Parmo 문서 도입부의 닭고기 또는 돼지고기 커틀릿 형태. 역사적 가지 요리나 미기재 채식 대체형은 이 구성에 포함하지 않음.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Parmo"
+            ],
+            "alternatives": [
+              {
+                "id": "WP7_EU_278_R36_OR01_A1",
+                "ingredientIds": [
+                  "WP7_EU_278_C_R36_CHICKEN"
+                ]
+              },
+              {
+                "id": "WP7_EU_278_R36_OR01_A2",
+                "ingredientIds": [
+                  "WP7_EU_278_C_R36_PORK"
+                ]
+              }
+            ]
+          },
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Parmo"
+          ]
+        },
+        {
+          "optionId": "E003",
+          "expected": "exclude",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP7_EU_278_C_R36_CHICKEN",
+            "WP7_EU_278_C_R36_PORK"
+          ],
+          "reasonKo": "기사의 필수 커틀릿 대안 둘 다 육류다. 돼지고기만 항상 든다는 뜻은 아니다.",
+          "reasonEn": "Both documented cutlet alternatives are meat; this does not make pork mandatory.",
+          "scopeKo": "Parmo 문서 도입부의 닭고기 또는 돼지고기 커틀릿 형태. 역사적 가지 요리나 미기재 채식 대체형은 이 구성에 포함하지 않음.",
+          "status": "source_reviewed",
+          "choiceGroup": {
+            "id": "WP7_EU_278_R36_OR01",
+            "required": true,
+            "exhaustive": true,
+            "scopeKo": "Parmo 문서 도입부의 닭고기 또는 돼지고기 커틀릿 형태. 역사적 가지 요리나 미기재 채식 대체형은 이 구성에 포함하지 않음.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Parmo"
+            ],
+            "alternatives": [
+              {
+                "id": "WP7_EU_278_R36_OR01_A1",
+                "ingredientIds": [
+                  "WP7_EU_278_C_R36_CHICKEN"
+                ]
+              },
+              {
+                "id": "WP7_EU_278_R36_OR01_A2",
+                "ingredientIds": [
+                  "WP7_EU_278_C_R36_PORK"
+                ]
+              }
+            ]
+          },
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Parmo"
+          ]
+        },
+        {
+          "optionId": "E005",
+          "expected": "exclude",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP7_EU_278_C_R36_CHICKEN",
+            "WP7_EU_278_C_R36_PORK"
+          ],
+          "reasonKo": "기사의 필수 커틀릿 대안 둘 다 육류다. 돼지고기만 항상 든다는 뜻은 아니다.",
+          "reasonEn": "Both documented cutlet alternatives are meat; this does not make pork mandatory.",
+          "scopeKo": "Parmo 문서 도입부의 닭고기 또는 돼지고기 커틀릿 형태. 역사적 가지 요리나 미기재 채식 대체형은 이 구성에 포함하지 않음.",
+          "status": "source_reviewed",
+          "choiceGroup": {
+            "id": "WP7_EU_278_R36_OR01",
+            "required": true,
+            "exhaustive": true,
+            "scopeKo": "Parmo 문서 도입부의 닭고기 또는 돼지고기 커틀릿 형태. 역사적 가지 요리나 미기재 채식 대체형은 이 구성에 포함하지 않음.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Parmo"
+            ],
+            "alternatives": [
+              {
+                "id": "WP7_EU_278_R36_OR01_A1",
+                "ingredientIds": [
+                  "WP7_EU_278_C_R36_CHICKEN"
+                ]
+              },
+              {
+                "id": "WP7_EU_278_R36_OR01_A2",
+                "ingredientIds": [
+                  "WP7_EU_278_C_R36_PORK"
+                ]
+              }
+            ]
+          },
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Parmo"
+          ]
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Parmo",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox and lead, L121–125",
+          "paraphraseKo": "현행 정의는 닭 또는 돼지 커틀릿에 소스·치즈를 얹는 형태. 역사적 원형은 별도.",
+          "readScope": "해당 절을 직접 읽음. 페이지 전체 또는 모든 원 인용자료를 검수했다는 뜻 아님."
+        }
+      ],
+      "notDecided": [
+        "P001"
+      ],
+      "scopeNoteKo": "Parmo 문서 도입부의 닭고기 또는 돼지고기 커틀릿 형태. 역사적 가지 요리나 미기재 채식 대체형은 이 구성에 포함하지 않음.",
+      "scopeNoteEn": "Only the named article-described composition; not every recipe or restaurant version.",
+      "addIngredients": [
+        {
+          "id": "WP7_EU_278_C_R36_CHICKEN",
+          "termId": "WP9_OT_T0049",
+          "nameKo": "닭고기",
+          "nameEn": "chicken",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 명명 구성의 원문 재열람; 미기재 세부 배합 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Parmo"
+          ],
+          "choiceGroupId": "WP7_EU_278_R36_OR01",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP7_EU_278_C_R36_PORK",
+          "termId": "WP9_OT_T0050",
+          "nameKo": "돼지고기",
+          "nameEn": "pork",
+          "raw": "pork",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 명명 구성의 원문 재열람; 미기재 세부 배합 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Parmo"
+          ],
+          "choiceGroupId": "WP7_EU_278_R36_OR01",
+          "choiceOperator": "OR"
+        }
+      ]
+    },
+    {
+      "foodId": "WP8_OT_001",
+      "compositionId": "WP8_OT_C001",
+      "auditCaseId": "BTI097",
+      "phase": "confirmed_7",
+      "nameEn": "Ghanaian fried rice",
+      "originalScopeKo": "Ghana 절의 달걀·채소 포함 볶음밥 구성. chicken/beef/shrimp는 선택 예시로 전부 동시 포함하지 않음. Check Check를 양저우 볶음밥 또는 태국 볶음밥과 동일 구성으로 취급하지 않음.",
+      "ingredientPatches": [
+        {
+          "choiceGroupId": "WP8_OT_C001_OR01",
+          "choiceOperator": "OR",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "id": "WP8_OT_001_I004",
+          "language": "en",
+          "nameEn": "chicken",
+          "nameKo": "닭고기",
+          "presence": "core",
+          "raw": "chicken",
+          "researchTermId": "WP8_OT_T004",
+          "role": "article-described component",
+          "sourceLanguage": "en",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "status": "supported",
+          "termId": "QA_TERM_0242",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "choiceGroupId": "WP8_OT_C001_OR01",
+          "choiceOperator": "OR",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "id": "WP8_OT_001_I005",
+          "language": "en",
+          "nameEn": "beef",
+          "nameKo": "쇠고기",
+          "presence": "core",
+          "raw": "beef",
+          "researchTermId": "WP8_OT_T005",
+          "role": "article-described component",
+          "sourceLanguage": "en",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "status": "supported",
+          "termId": "QA_TERM_0081",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "choiceGroupId": "WP8_OT_C001_OR01",
+          "choiceOperator": "OR",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "id": "WP8_OT_001_I006",
+          "language": "en",
+          "nameEn": "shrimp",
+          "nameKo": "새우",
+          "presence": "core",
+          "raw": "shrimp",
+          "researchTermId": "WP8_OT_T006",
+          "role": "article-described component",
+          "sourceLanguage": "en",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "status": "supported",
+          "termId": "QA_TERM_1306",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E002",
+          "expected": "exclude",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP8_OT_001_I004",
+            "WP8_OT_001_I005",
+            "WP8_OT_001_I006"
+          ],
+          "reasonKo": "기재 고기 대안은 닭·소·새우이며 모두 동물 몸 성분이다. 어느 한 축종이나 육상동물 조건으로 확대하지 않는다.",
+          "reasonEn": "Each listed meat choice is animal flesh; no single species or land-animal exclusion is inferred.",
+          "scopeKo": "Fried rice Ghana 절에 기술된 달걀·채소 및 chicken/beef/shrimp 중 선택한 고기 포함 구성. 해당 진술 안의 열거 대안을 닫힌 집합으로 표현하며 모든 업소·채식 변형의 전체 집합을 주장하지 않음.",
+          "status": "source_reviewed",
+          "choiceGroup": {
+            "id": "WP8_OT_C001_OR01",
+            "required": true,
+            "exhaustive": true,
+            "scopeKo": "Fried rice Ghana 절에 기술된 달걀·채소 및 chicken/beef/shrimp 중 선택한 고기 포함 구성. 해당 진술 안의 열거 대안을 닫힌 집합으로 표현하며 모든 업소·채식 변형의 전체 집합을 주장하지 않음.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Fried_rice"
+            ],
+            "alternatives": [
+              {
+                "id": "WP8_OT_C001_OR01_A1",
+                "ingredientIds": [
+                  "WP8_OT_001_I004"
+                ]
+              },
+              {
+                "id": "WP8_OT_C001_OR01_A2",
+                "ingredientIds": [
+                  "WP8_OT_001_I005"
+                ]
+              },
+              {
+                "id": "WP8_OT_C001_OR01_A3",
+                "ingredientIds": [
+                  "WP8_OT_001_I006"
+                ]
+              }
+            ]
+          },
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ]
+        },
+        {
+          "optionId": "E004",
+          "expected": "exclude",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP8_OT_001_I004",
+            "WP8_OT_001_I005",
+            "WP8_OT_001_I006"
+          ],
+          "reasonKo": "기재 고기 대안은 닭·소·새우이며 모두 동물 몸 성분이다. 어느 한 축종이나 육상동물 조건으로 확대하지 않는다.",
+          "reasonEn": "Each listed meat choice is animal flesh; no single species or land-animal exclusion is inferred.",
+          "scopeKo": "Fried rice Ghana 절에 기술된 달걀·채소 및 chicken/beef/shrimp 중 선택한 고기 포함 구성. 해당 진술 안의 열거 대안을 닫힌 집합으로 표현하며 모든 업소·채식 변형의 전체 집합을 주장하지 않음.",
+          "status": "source_reviewed",
+          "choiceGroup": {
+            "id": "WP8_OT_C001_OR01",
+            "required": true,
+            "exhaustive": true,
+            "scopeKo": "Fried rice Ghana 절에 기술된 달걀·채소 및 chicken/beef/shrimp 중 선택한 고기 포함 구성. 해당 진술 안의 열거 대안을 닫힌 집합으로 표현하며 모든 업소·채식 변형의 전체 집합을 주장하지 않음.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Fried_rice"
+            ],
+            "alternatives": [
+              {
+                "id": "WP8_OT_C001_OR01_A1",
+                "ingredientIds": [
+                  "WP8_OT_001_I004"
+                ]
+              },
+              {
+                "id": "WP8_OT_C001_OR01_A2",
+                "ingredientIds": [
+                  "WP8_OT_001_I005"
+                ]
+              },
+              {
+                "id": "WP8_OT_C001_OR01_A3",
+                "ingredientIds": [
+                  "WP8_OT_001_I006"
+                ]
+              }
+            ]
+          },
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ]
+        },
+        {
+          "optionId": "P008",
+          "expected": "exclude",
+          "kind": "core",
+          "ingredientIds": [
+            "WP8_OT_C001_R36_SPRING_ONION"
+          ],
+          "reasonKo": "Ghana 절의 채소 목록에 파가 명시된다.",
+          "reasonEn": "Spring onion is explicitly listed in the Ghana composition.",
+          "scopeKo": "Fried rice Ghana 절에 기술된 달걀·채소 및 chicken/beef/shrimp 중 선택한 고기 포함 구성. 해당 진술 안의 열거 대안을 닫힌 집합으로 표현하며 모든 업소·채식 변형의 전체 집합을 주장하지 않음.",
+          "status": "source_reviewed",
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ]
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fried_rice",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Africa / Ghana, L432",
+          "paraphraseKo": "기재 볶음밥에 spring onions와 선택한 고기(chicken, beef, shrimp)가 명시됨. 소스는 usually로 구분됨.",
+          "readScope": "해당 절을 직접 읽음. 페이지 전체 또는 모든 원 인용자료를 검수했다는 뜻 아님."
+        }
+      ],
+      "notDecided": [
+        "E005",
+        "P002",
+        "P003"
+      ],
+      "scopeNoteKo": "Fried rice Ghana 절에 기술된 달걀·채소 및 chicken/beef/shrimp 중 선택한 고기 포함 구성. 해당 진술 안의 열거 대안을 닫힌 집합으로 표현하며 모든 업소·채식 변형의 전체 집합을 주장하지 않음.",
+      "scopeNoteEn": "Only the named article-described composition; not every recipe or restaurant version.",
+      "addIngredients": [
+        {
+          "id": "WP8_OT_C001_R36_SPRING_ONION",
+          "termId": "QA_TERM_1357",
+          "nameKo": "파",
+          "nameEn": "spring onion",
+          "raw": "spring onion",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 명명 구성의 원문 재열람; 미기재 세부 배합 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "parentIngredientId": "WP8_OT_001_I002"
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D784",
+      "compositionId": "WP_C784",
+      "auditCaseId": "BTI101",
+      "phase": "confirmed_7",
+      "nameEn": "Chirbuli",
+      "originalScopeKo": "Wikipedia의 기재 구성 또는 이름에 적은 구체 형태만. 완전 레시피가 아니며 optional에는 선택 성분과 대안군을 포함한다. 일반형 전체의 고정 배합으로 간주하지 않음.",
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "expected": "exclude",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C784_R36_EGG"
+          ],
+          "reasonKo": "명명된 오믈렛 구성의 달걀을 근거로 판정한다.",
+          "reasonEn": "The named omelette component explicitly entails eggs.",
+          "scopeKo": "Georgian cuisine Adjara의 호두·토마토 오믈렛 chirbuli 구성. 오믈렛의 명시적 달걀 정의만 연결하며 우유·버터·다른 속재료는 추론하지 않음.",
+          "status": "source_reviewed",
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Omelette"
+          ]
+        },
+        {
+          "optionId": "E003",
+          "expected": "exclude",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C784_R36_EGG"
+          ],
+          "reasonKo": "명명된 오믈렛 구성의 달걀을 근거로 판정한다.",
+          "reasonEn": "The named omelette component explicitly entails eggs.",
+          "scopeKo": "Georgian cuisine Adjara의 호두·토마토 오믈렛 chirbuli 구성. 오믈렛의 명시적 달걀 정의만 연결하며 우유·버터·다른 속재료는 추론하지 않음.",
+          "status": "source_reviewed",
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Omelette"
+          ]
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Adjara, L191",
+          "paraphraseKo": "Chirbuli는 호두·토마토 오믈렛으로 명명됨.",
+          "readScope": "해당 절을 직접 읽음. 페이지 전체 또는 모든 원 인용자료를 검수했다는 뜻 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Omelette",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox and lead, L202–207",
+          "paraphraseKo": "오믈렛을 달걀 요리로 정의하며 우유 등 첨가·조리유는 가변적으로 기술됨.",
+          "readScope": "해당 절을 직접 읽음. 페이지 전체 또는 모든 원 인용자료를 검수했다는 뜻 아님."
+        }
+      ],
+      "scopeNoteKo": "Georgian cuisine Adjara의 호두·토마토 오믈렛 chirbuli 구성. 오믈렛의 명시적 달걀 정의만 연결하며 우유·버터·다른 속재료는 추론하지 않음.",
+      "scopeNoteEn": "Only the named article-described composition; not every recipe or restaurant version.",
+      "addIngredients": [
+        {
+          "id": "WP_C784_R36_EGG",
+          "termId": "WP9_OT_T0029",
+          "nameKo": "달걀",
+          "nameEn": "egg",
+          "raw": "egg",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 명명 구성의 원문 재열람; 미기재 세부 배합 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Omelette"
+          ],
+          "parentIngredientId": "WP_C784_I001"
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1138",
+      "compositionId": "WP_C1138",
+      "auditCaseId": "BTI116",
+      "phase": "confirmed_7",
+      "nameEn": "Perkedel",
+      "originalScopeKo": "해당 Wikipedia 위치의 명명 구성/선택한 조리형. core는 이 진술에 한정하며 전체 음식명·모든 레시피·실제 업소로 확대하지 않는다.",
+      "ingredientPatches": [
+        {
+          "id": "WP_C1138_I002",
+          "termId": "QA_TERM_1258",
+          "nameKo": "파",
+          "nameEn": "scallion",
+          "raw": "scallion",
+          "language": "en",
+          "presence": "core",
+          "role": "main",
+          "form": "chopped",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Perkedel"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "expected": "exclude",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP_C1138_R36_EGG_YOLK",
+            "WP_C1138_R36_BEATEN_EGG"
+          ],
+          "reasonKo": "기재 필수 코팅 대안은 둘 다 달걀 성분이다.",
+          "reasonEn": "Both documented required coating alternatives contain egg.",
+          "scopeKo": "Perkedel Ingredients의 감자 패티·파·달걀 코팅 조리형. 옥수수/두부/다른 조리형은 결합하지 않음. 고기는 생략 가능.",
+          "status": "source_reviewed",
+          "choiceGroup": {
+            "id": "WP_C1138_OR01",
+            "required": true,
+            "exhaustive": true,
+            "scopeKo": "Perkedel Ingredients의 감자 패티·파·달걀 코팅 조리형. 옥수수/두부/다른 조리형은 결합하지 않음. 고기는 생략 가능.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Perkedel"
+            ],
+            "alternatives": [
+              {
+                "id": "WP_C1138_OR01_A1",
+                "ingredientIds": [
+                  "WP_C1138_R36_EGG_YOLK"
+                ]
+              },
+              {
+                "id": "WP_C1138_OR01_A2",
+                "ingredientIds": [
+                  "WP_C1138_R36_BEATEN_EGG"
+                ]
+              }
+            ]
+          },
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Perkedel"
+          ]
+        },
+        {
+          "optionId": "E003",
+          "expected": "exclude",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP_C1138_R36_EGG_YOLK",
+            "WP_C1138_R36_BEATEN_EGG"
+          ],
+          "reasonKo": "기재 필수 코팅 대안은 둘 다 달걀 성분이다.",
+          "reasonEn": "Both documented required coating alternatives contain egg.",
+          "scopeKo": "Perkedel Ingredients의 감자 패티·파·달걀 코팅 조리형. 옥수수/두부/다른 조리형은 결합하지 않음. 고기는 생략 가능.",
+          "status": "source_reviewed",
+          "choiceGroup": {
+            "id": "WP_C1138_OR01",
+            "required": true,
+            "exhaustive": true,
+            "scopeKo": "Perkedel Ingredients의 감자 패티·파·달걀 코팅 조리형. 옥수수/두부/다른 조리형은 결합하지 않음. 고기는 생략 가능.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Perkedel"
+            ],
+            "alternatives": [
+              {
+                "id": "WP_C1138_OR01_A1",
+                "ingredientIds": [
+                  "WP_C1138_R36_EGG_YOLK"
+                ]
+              },
+              {
+                "id": "WP_C1138_OR01_A2",
+                "ingredientIds": [
+                  "WP_C1138_R36_BEATEN_EGG"
+                ]
+              }
+            ]
+          },
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Perkedel"
+          ]
+        },
+        {
+          "optionId": "P008",
+          "expected": "exclude",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1138_I002"
+          ],
+          "reasonKo": "감자 패티 혼합물에 파가 명시되어 있다.",
+          "reasonEn": "Scallion is explicit in the potato patty mixture.",
+          "scopeKo": "Perkedel Ingredients의 감자 패티·파·달걀 코팅 조리형. 옥수수/두부/다른 조리형은 결합하지 않음. 고기는 생략 가능.",
+          "status": "source_reviewed",
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Perkedel"
+          ]
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Perkedel",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Ingredients, L140–144",
+          "paraphraseKo": "감자 혼합물에 파를 넣고 노른자 또는 푼 달걀을 입혀 튀기는 조리형. 고기는 생략 가능.",
+          "readScope": "해당 절을 직접 읽음. 페이지 전체 또는 모든 원 인용자료를 검수했다는 뜻 아님."
+        }
+      ],
+      "scopeNoteKo": "Perkedel Ingredients의 감자 패티·파·달걀 코팅 조리형. 옥수수/두부/다른 조리형은 결합하지 않음. 고기는 생략 가능.",
+      "scopeNoteEn": "Only the named article-described composition; not every recipe or restaurant version.",
+      "addIngredients": [
+        {
+          "id": "WP_C1138_R36_EGG_YOLK",
+          "termId": "QA_TERM_0469",
+          "nameKo": "달걀노른자",
+          "nameEn": "egg yolk",
+          "raw": "egg yolk",
+          "language": "en",
+          "presence": "core",
+          "role": "coating",
+          "form": "Wikipedia 명명 구성의 원문 재열람; 미기재 세부 배합 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Perkedel"
+          ],
+          "parentIngredientId": "WP_C1138_I004",
+          "choiceGroupId": "WP_C1138_OR01",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP_C1138_R36_BEATEN_EGG",
+          "termId": "QA_TERM_1880",
+          "nameKo": "푼 달걀",
+          "nameEn": "beaten egg",
+          "raw": "beaten egg",
+          "language": "en",
+          "presence": "core",
+          "role": "coating",
+          "form": "Wikipedia 명명 구성의 원문 재열람; 미기재 세부 배합 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Perkedel"
+          ],
+          "parentIngredientId": "WP_C1138_I004",
+          "choiceGroupId": "WP_C1138_OR01",
+          "choiceOperator": "OR"
+        }
+      ]
+    }
+  ],
+  "terms": []
+}

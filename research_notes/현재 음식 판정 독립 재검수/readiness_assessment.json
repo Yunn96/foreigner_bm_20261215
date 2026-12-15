@@ -1,0 +1,65 @@
+{
+  "recordedAt": "2026-11-10T14:51:46.527376+00:00",
+  "status": "FAIL_DIETARY_READINESS",
+  "scope": "Audit candidate only; current5194unchanged",
+  "selected35": {
+    "adjudicatedPairs": 315,
+    "definitePairs": 101,
+    "possiblePairs": 89,
+    "candidateDefiniteOrPossibleExposed": 0,
+    "unassessedPairs": 21,
+    "unassessedExposed": 17,
+    "strictGatePass": false
+  },
+  "fresh": {
+    "plannedFoods": 60,
+    "cleanFoods": 49,
+    "arms": {
+      "probability": {
+        "intentionToAudit": {
+          "definiteExposureZero": false,
+          "possibleAppFailZero": false,
+          "allUnassessedExposureZero": false,
+          "wholeCaseSourceScopeComplete": false,
+          "passed": false
+        },
+        "strictClean": {
+          "definiteExposureZero": false,
+          "possibleAppFailZero": false,
+          "allUnassessedExposureZero": false,
+          "wholeCaseSourceScopeComplete": false,
+          "passed": false
+        }
+      },
+      "risk_targeted": {
+        "intentionToAudit": {
+          "definiteExposureZero": true,
+          "possibleAppFailZero": false,
+          "allUnassessedExposureZero": false,
+          "wholeCaseSourceScopeComplete": false,
+          "passed": false
+        },
+        "strictClean": {
+          "definiteExposureZero": true,
+          "possibleAppFailZero": false,
+          "allUnassessedExposureZero": false,
+          "wholeCaseSourceScopeComplete": false,
+          "passed": false
+        }
+      }
+    },
+    "status": "Unadjudicated observations; no same-round repairs"
+  },
+  "integrityAndMechanismValidation": "PASS; not equivalent to dietary correctness or real-world suitability",
+  "prior38Gate": "Not cleared",
+  "strictModeVisibleInFreshPairs": 0,
+  "strictModeInterpretation": "No TRUE pair observed in this sample; empty strict candidates do not demonstrate useful coverage or correctness",
+  "additionalPossibleExposureNotCountedAsConfirmedError": {
+    "probabilityClean": 41,
+    "riskClean": 14
+  },
+  "acceptanceTiming": "Nine predicate definitions and initial protocol existed before blind reads. Conservative clarification of ambiguous unassessed wording was recorded2026-11-10T14:33:04Z while fresh reading was ongoing, before receiving/reading fresh reference outcomes. This is not a claim every interpretation predated the first fresh source read.",
+  "coverage": "F42_002access failure and F42_045operational-source mismatch remain in denominators and fail coverage.",
+  "contamination": "11cases excluded only from secondary strict-clean view; all60retained. No replacements.",
+  "sourceScope": "General shared ingredient definitions and original collection/illustration exposure limit independence; two AI readings are not external human validation."
+}

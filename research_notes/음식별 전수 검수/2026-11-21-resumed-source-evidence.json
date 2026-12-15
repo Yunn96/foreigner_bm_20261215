@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-21",
+  "purpose": "출처 확대 승인 뒤 잔여9개 재개 탐색. 채택1개와 원문 확보/범위 미확정 자료를 구별한다.",
+  "authorization": "2026-11-21-expanded-source-policy.json",
+  "baseline": "2026-11-21-resumed-source-before.json",
+  "application": "review copy only",
+  "adopted": [
+    {
+      "foodId": "WP_D1237",
+      "name": "Lu Dudey",
+      "source": "https://agronews.ge/lazuri-kulinaria-_-qaphshia-taghanai-lududei-lazuru-bureghi-mukhlama/",
+      "author": "Keti Kvichidze",
+      "namedCook": "Nazimi (나지미), 조지아에서 태어난 라즈 여성",
+      "publicationDate": "2018-05-30",
+      "fieldReportDate": "2017-12",
+      "readScope": "AgroNews62 조리자·68 명명 음식/지방 비교·81 명칭·86 원저자 연결. 원저자 게시물17·22·31·36·38 대조.",
+      "status": "directly_read",
+      "quote": "საქონლის ცხიმის გარეშე",
+      "interpretation": "상부 아자리아 유사 요리는 라즈형과 달리 가축 지방 없이 버터만 쓴다는 문맥에서, 라즈 Lu Dudey의 가축 지방 사용 가능성을 판독했다. 식이 운영에 연결한 문맥/번역 해석은 검수자 판단이다.",
+      "scopeLimits": [
+        "축종을 확정하지 않으며 P001/P002 특정 축종 판정은 만들지 않는다.",
+        "인접 멸치전·옥수수빵·디저트 및 유사 요리의 버터를 현재 음식에 전용하지 않는다.",
+        "특정 가정 취재형의 가능성만 기록하며 모든 라즈/Sarpi 조리형의 필수가 아니다.",
+        "red pkhali 식물/조리물 의미와 기관 Luqu Dudei/Lukududei 관계는 미해결."
+      ],
+      "newAssertions": 1,
+      "possibleHoldOptions": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "E005"
+      ],
+      "newFalse": 0,
+      "newTrue": 0,
+      "reviewRemainsPartial": true,
+      "provenance": [
+        {
+          "url": "https://culinaryexpeditiongeorgia.wordpress.com/2018/02/16/the-journey-begins/",
+          "status": "directly_read",
+          "role": "AgroNews가 연결한 동일 취재의 원저자·실제 조리자 확인. 독립2근거가 아니다."
+        },
+        {
+          "url": "https://agronews.ge/sametsniero-sabtcho/",
+          "status": "directly_read",
+          "readScope": "매체소개41–59·편집진",
+          "role": "농업 전문매체의 발행·편집 주체 확인. 개별 취재의 동료심사 인증 아님."
+        },
+        {
+          "url": "https://culinaryconnection.winefest.ge/en/participant/keti-kvichidze/",
+          "status": "directly_read",
+          "readScope": "6–18",
+          "role": "식문화 취재·조리교육 경력 확인. 재료 근거 아님."
+        },
+        {
+          "url": "https://ru.wikipedia.org/wiki/Лазская_кухня",
+          "status": "directly_read",
+          "readScope": "95·111",
+          "role": "Lu Dudey와 조지아어 명칭 및 기존4구성 대응. 같은 AgroNews 연결이므로 독립 교차확인 수를 부풀리지 않음."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "directly_read",
+          "readScope": "Lazeti 명명 행",
+          "role": "기존 음식/국가/구성 범위 재대조"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "foodId": "WP_D1237",
+      "url": "https://www.nplg.gov.ge/greenstone3/library/collection/dictiona/document/HASH02a8b79764c28bc1315d45%3Bjsessionid%3DE02CCAD9A2F5CFBBE39AAC20AEBDD4DE?ed=1",
+      "status": "tool_rewritten_summary_read_original_unavailable",
+      "readScope": "도구 반환15200행 중 서지151–177·표제5112·동의명8435/8925–8926. 출처 헤더가 rewritten summary라고 명시됨.",
+      "finding": "사전은 red pkhali·sotolia의 식물명 해석 단서를 제공한다.",
+      "reason": "표준 공개 URL 원문은 web timeout, 일반 curl410. 검색 도구 재작성 사본을 직접 원문 판독으로 세지 않고 원재료 이름을 치환하지 않는다. 이전 실패 기록을 유지한다."
+    },
+    {
+      "foodId": "WP9_OT_014",
+      "url": "https://lopinion.ma/fr/actu-maroc/interview-avec-adrien-pantanella--actuellement-tous-les-ingredients-sont-reunis-pour-investir-au-maroc_a67234",
+      "status": "public_html_body_read",
+      "author": "Mina Elkhodari",
+      "publicationDate": "2023-10-30",
+      "interviewee": "Adrien Pantanella, Machi Mouchkil 운영자",
+      "readScope": "공개 응답 본문 중 판매 메뉴 질문/답변 및 운영·협업 답변",
+      "finding": "Khanez ou Bnine를 여러 속재료를 쓰는 샌드위치 유형으로 설명한다.",
+      "reason": "저자·운영자는 명시되나 실제 해당 배합 조리자 귀속·전 배합은 미확인. 식당의 별도 셰프 행사와 임의 연결하지 않는다. 재료/판정 실행 입력으로 사용하지 않음.",
+      "acquisition": "web cache miss 후 일반 공개 HTTP200 HTML에 포함된 본문을 읽음. 로그인·유료벽 우회 없음.",
+      "sha256": "8c62b5c7294a4e84d1dc4ca22353b836ea8a12a474f4f98bc410ab8e8aeef785"
+    },
+    {
+      "foodId": "WP9_OT_014",
+      "url": "https://machimouchkil.ma/collab-hyatt-place-taghazout-bay-x-machi-mouchkil/",
+      "status": "directly_read",
+      "readScope": "K.O.B. 의미·5종 및 행사 셰프 Mehdi Rguieg·매체 취재 연결",
+      "reason": "식당 자체 행사 소개이며 실명 전문 매체 조리 배합이 아님. 호텔 협업만으로 전문 조리기관 자료가 되지 않음."
+    },
+    {
+      "foodId": "WP9_OT_014",
+      "url": "https://www.achkayen.com/447341/.html",
+      "status": "search_only_web_cache_miss_then_http403",
+      "finding": "실명 판매자 역사 및 배합 단서가 검색에 나타남.",
+      "reason": "본문 접근 거부를 우회하지 않았고 검색만으로 재료를 채택하지 않음."
+    },
+    {
+      "foodId": "WP9_OT_014",
+      "url": "https://telquel.ma/2023/07/28/adrien-pantanella-jai-cree-machi-mouchkil-et-finalement-cest-quand-me%CC%82me-beaucoup-de-problemes_1823884",
+      "status": "search_preview_then_web_cache_miss",
+      "reason": "본문 레시피 미확보. 인터뷰 존재를 재료 검수로 세지 않음."
+    },
+    {
+      "foodId": "WP7_OT_073",
+      "url": "https://laroussecocina.mx/palabra/xispola/",
+      "status": "directly_read",
+      "readScope": "51–54",
+      "finding": "Xispola/síspola를 huacasis caldu와 연결하며 쇠고기·병아리콩·양배추·양념 배합을 설명.",
+      "reason": "현재 ID의 Chispola 철자를 직접 연결하지 않는다. 정부 조리책의 sispolá/huacasis 구분과도 차이가 있어 전역 동의명이나 새 양파 판정으로 전파하지 않음."
+    }
+  ],
+  "searchOnlyLeads": [
+    {
+      "foodId": "WP7_OT_073",
+      "url": "https://alertachiapas.com/2025/03/12/sispola-un-platillo-que-mantiene-viva-la-tradicion-zoque/",
+      "note": "Erick Chandomi 취재·María Esthela Chandoquí 명명. 본문/현재 이름 관계 미확인."
+    },
+    {
+      "foodId": "WP_D1288",
+      "url": "https://agris.fao.org/search/en/providers/122535/records/65ddffab6eef00c2ce9f1974",
+      "note": "1969 Alice Dede 서지. 1995판의16쪽 실제 레시피가 확보된 것이 아님."
+    },
+    {
+      "foodId": "WP_D1288",
+      "url": "https://www.foodanddrink.amdigital.co.uk/Documents/Preview",
+      "note": "교재 디지털 소장 단서. 요리 본문 열람·접근권한 미확인."
+    },
+    {
+      "foodId": "WP7_AS_130",
+      "url": "https://www.telegraphindia.com/my-kolkata/food/zow-shungo-to-ema-datshi-ara-to-ngaja-traditional-dishes-you-must-try-on-your-next-trip-to-bhutan/cid/2046904",
+      "note": "기존 확대 검토에서 이미 미채택한 가이드 귀속 자료가 재검색됨. 새 원문/실제 조리자 확인으로 중복 계상하지 않음."
+    }
+  ],
+  "remainingCoverage": [
+    {
+      "foodId": "WP_D785",
+      "result": "기존 GNTA 치즈 명칭 충돌을 풀 새 정정/관계 근거 미확보."
+    },
+    {
+      "foodId": "WP_D1237",
+      "result": "새 지방 가능성1진술·5보류를 검수 사본에 보강. 명칭·식물 의미 공백 유지."
+    },
+    {
+      "foodId": "WP_D1245",
+      "result": "기존 상업홍보·백과 전재와 충돌 배합만 재검색. 자격 있는 새 실제 배합 미확보."
+    },
+    {
+      "foodId": "WP_D1248",
+      "result": "기존 메뉴명·양고기/감자 소개 외 상세 배합 미확보."
+    },
+    {
+      "foodId": "WP_D1251",
+      "result": "새 검색은 개인 블로그/불명확 콩 번역으로 기존 원문 충돌 해소 못함. 이전 Hami 보강 유지."
+    },
+    {
+      "foodId": "WP_D1288",
+      "result": "요리책 서지·목차만 확인. 실제16쪽 배합 미확보."
+    },
+    {
+      "foodId": "WP7_AS_130",
+      "result": "기존 취재 재검색 및 조리자 없는 소개를 새 배합으로 세지 않음."
+    },
+    {
+      "foodId": "WP7_OT_073",
+      "result": "Larousse 명명형 추가 판독. 현재 Chispola와 연결 미확정."
+    },
+    {
+      "foodId": "WP9_OT_014",
+      "result": "실명 운영자 인터뷰 원문 추가 확보. 실제 조리자/배합의 범위 자격 미충족으로 실행 미반영."
+    }
+  ],
+  "limits": [
+    "새 완료0. 누적 검수 범위 완료2235/2244·부분9를 유지한다.",
+    "유지되는 부분 상태는 무오류·안전·해당 재료 부재 판정이 아니다.",
+    "원문 검색 진척과 실제 새 재료/판정 반영 수를 구별한다.",
+    "최종 후보 변화·현행 입력 보존은 별도 재실행 검증 후 기록한다."
+  ]
+}

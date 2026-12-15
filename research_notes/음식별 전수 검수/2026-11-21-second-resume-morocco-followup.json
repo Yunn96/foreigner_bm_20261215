@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-21",
+  "purpose": "Khanz u-bnin의 Wikipedia 직접 인용 기사 및 실제 조리자 귀속·명명 배합 경로 추가 확인",
+  "policy": "2026-11-21-expanded-source-policy.json",
+  "scope": {
+    "foodIds": [
+      "WP9_OT_014"
+    ],
+    "otherFoodsNewlyReviewed": 0
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moroccan_cuisine",
+      "status": "기존 음식 문단 재확인 및 직접 인용 추적",
+      "revision": "1385654911",
+      "readRange": "Snacks and fast food260행; References326행의39번 인용",
+      "finding": "저렴하고 자주 보이는 길거리 샌드위치라는 기존 문장에는 재료가 없다. Assabah의2018년 현장 기사로 직접 연결된다. 인접 maaqouda·mhlaba·snail 재료는 이 음식에 옮기지 않는다.",
+      "runtimeAdopted": false
+    },
+    {
+      "url": "https://assabah.ma/287880.html",
+      "publisher": "Assabah / جريدة الصباح",
+      "title": "ربورتاج … عشـاق “خانـز وبنيـن”",
+      "publicationDate": "2018-02-10",
+      "status": "제목·도입·접근 안내 직접 확인; 기사 본문 미열람",
+      "readRange": "50–64행 및82행",
+      "finding": "Rabat Al-Bouiba의 상점에 관한 도입 뒤 구독 또는 광고 영상 시청 안내가 표시된다. 공개된 부분에는 조리자 이름·재료표가 없다. 광고를 시청하거나 구독하지 않았으며 숨은 본문을 추출하거나 제한을 우회하지 않았다. Wikipedia 인용이라는 사실만으로 재료 원문 확인으로 세지 않는다.",
+      "runtimeAdopted": false
+    },
+    {
+      "url": "https://machimouchkil.ma/hyatt-place-taghazout-bay/",
+      "publisher": "Machi Mouchkil 자체 사업 소개",
+      "status": "공개 본문 직접 확인; 재료 근거로 미채택",
+      "readRange": "16–18행 호텔 행사 소개;24–33행5종 샌드위치 및 빵 설명",
+      "finding": "5종 샌드위치의 속·소스와 자체 빵 설명이 있다.18행의 Mehdi Rguieg·Issam Rhachi는 호텔의 별도 Almoggar des Chefs 행사 소개에 등장하며, 이를24–30행5종 배합의 실제 조리자 귀속으로 단정할 수 없다. 식당 자체 메뉴이고 허용된 실명 전문 매체 현장 취재·전문 조리기관 레시피 요건을 새로 충족하지 않는다. 소스 구성과 빵 전성분도 미확인이다.",
+      "runtimeAdopted": false
+    }
+  ],
+  "limitedOrRepeatedLeads": [
+    {
+      "url": "https://www.achkayen.com/447341/.html",
+      "status": "기존 검색 단서 재등장; 동일 URL 웹 열람 cache miss",
+      "finding": "검색 결과의 Mohamed Dounia 역사 기사·Ba Lbahja 조리 서술 단서는 있으나 직접 본문을 확보하지 못했다. 과거 일반 접속403 기록을 유지하며 이번 다른 경로 우회나 반복 일반 요청 없음. 검색 결과의 재료를 현재 음식 사실로 추가하지 않았다."
+    },
+    {
+      "url": "https://machimouchkil.ma/presse/",
+      "status": "웹 도구가 rewritten summary로 표시한 결과만 확인",
+      "finding": "Tel Quel·Luxe Radio·L’Opinion 로고 단서를 원문 직접 확인으로 세지 않는다. Luxe Radio의 목표 조리법 본문·실제 조리자 귀속은 확보하지 못했다."
+    },
+    {
+      "url": "https://machimouchkil.ma/collab-hyatt-place-taghazout-bay-x-machi-mouchkil/",
+      "status": "기존 직접 확인 자료가 검색에 재등장",
+      "finding": "Mehdi Rguieg의 문어 샤와르마·탄지아 행사형과 기본5종을 구별한 이전 처분 유지. 별도 셰프 메뉴명을 기본5종의 조리자 증거로 전용하지 않는다. 이번 새 전문 매체 배합이나 새 원문 판독으로 세지 않음."
+    }
+  ],
+  "result": {
+    "newCompletedReviews": 0,
+    "newIngredientAssertions": 0,
+    "newOptionChanges": 0,
+    "recordedScopeReviewsClosed": 2235,
+    "partialReviews": 9,
+    "remainingToStart": 0,
+    "fullCandidateValidationRerun": false,
+    "application": "review copy unchanged; live app unchanged",
+    "dietaryReliabilityGate": "failed; unchanged"
+  },
+  "blockerAudit": {
+    "previousTurnClassification": "no progress toward closure; additional book metadata did not resolve any remaining recipe or scope gap",
+    "freshAuditAfterUserResume": true,
+    "precedingResumedRecord": "2026-11-21-second-resume-ghana-iran-followup.json",
+    "precedingBlockedRecord": "2026-11-21-resumed-impasse-audit.json",
+    "historicalBlockedTurnCountCarriedForward": false,
+    "consecutiveResumedGoalTurnsWithoutResolution": 2,
+    "sameCondition": "남은9개의 허용 상세 배합 또는 명명/구성 충돌 해소 원문 부족",
+    "status": "active; fresh resumed blocked audit threshold not yet reached",
+    "authorizationIsNotTheBlocker": true,
+    "next": "현재 잔여9개의 구체 근거 요건과 실제 대장·접근 이력을 대조하여 새로 진행할 수 있는 경로가 남았는지 판단한다. 제한된 기사나 반복 메뉴를 완료 근거로 전용하지 않는다."
+  },
+  "integrity": {
+    "reviewInputHashesChecked": 186,
+    "liveInputHashesChecked": 56,
+    "artifactsPreserved": {
+      "validation.json": "09df161c0f12496f719bde0e37e885e3b472f2383a7539f7400c57971abbb04a",
+      "food-register.json": "82bb9d4998adc3c659678f851765b0a659a8f0ca674b70cdbcb7630595f65f58",
+      "verified-foods.md": "4e1630aa3dc2982668b40f70c11b58bd451fa10735c806c4707e7cea0a6609df"
+    },
+    "reviewedDecisions": 16054,
+    "newBlocks": 7301,
+    "priorFullCandidateChecks": 684540,
+    "newFullCandidateChecks": 0
+  },
+  "externalContactOrPurchase": false,
+  "remoteDeployCommitPush": false
+}

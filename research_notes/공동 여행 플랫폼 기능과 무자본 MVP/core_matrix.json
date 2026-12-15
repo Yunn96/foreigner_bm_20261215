@@ -1,0 +1,2085 @@
+{
+  "scopeDate": "2026-10-21",
+  "codes": {
+    "C": "오늘 읽은 공식 주장",
+    "P": "부분/수동대안",
+    "H": "2026-10-18~19 직접시험 재사용",
+    "U": "공개근거 미확인; 없음 아님",
+    "X": "명시적 제외"
+  },
+  "features": [
+    {
+      "id": 1,
+      "name": "여행 구성원별 독립 입력",
+      "threshold": "각 사람이 자신의 조건·희망을 직접 제출하고 사람별로 구별한다."
+    },
+    {
+      "id": 2,
+      "name": "걷기 선호 입력",
+      "threshold": "걷기 선호/허용량을 명시적으로 저장한다. 자유메모만 있으면 부분."
+    },
+    {
+      "id": 3,
+      "name": "활동·여행 페이스 입력",
+      "threshold": "활동 강도와 느린 일정·휴식 희망을 입력한다."
+    },
+    {
+      "id": 4,
+      "name": "꼭 가고 싶은 장소 입력",
+      "threshold": "구체 장소를 개인의 필수희망으로 남긴다. 일반 관심만 있으면 부분."
+    },
+    {
+      "id": 5,
+      "name": "먹고 싶은 음식 입력",
+      "threshold": "구체 음식/음식 경험 희망을 남긴다. 비건 선택만으로 충족 아님."
+    },
+    {
+      "id": 6,
+      "name": "여행의 우선순위 입력",
+      "threshold": "음식 중심·가성비·휴식 등 여행 우선순위를 남긴다."
+    },
+    {
+      "id": 7,
+      "name": "예산·한도 입력",
+      "threshold": "개인 예산 범위/상한을 입력한다. 실제 가격검증과 구별."
+    },
+    {
+      "id": 8,
+      "name": "식이 조건 입력",
+      "threshold": "개인별 식생활 제한·알레르기 요구를 기록한다. 안전판정과 구별."
+    },
+    {
+      "id": 9,
+      "name": "일행 전체 조건 통합",
+      "threshold": "여러 사람의 입력이 공동 판단/계획에 전달된다. 한 명만 시험하면 다인통합 미검증."
+    },
+    {
+      "id": 10,
+      "name": "서로 다른 요구 조정",
+      "threshold": "충돌을 드러내고 조정/선택 경로를 준다. 투표만으로 필수조건 보호 입증 안 됨."
+    },
+    {
+      "id": 11,
+      "name": "개인별 희망 반영",
+      "threshold": "누구의 무엇이 반영/미충족인지 추적한다. 모든 희망 동시충족 보장은 아님."
+    },
+    {
+      "id": 12,
+      "name": "함께 식사할 수 있는 식당·메뉴 찾기",
+      "threshold": "같은 업소에서 각자 적합한 구체 메뉴와 현재 근거·불확실성을 확인한다. 식이입력/식당라벨만으론 부분."
+    },
+    {
+      "id": 13,
+      "name": "조건에 맞는 여행 장소 추천",
+      "threshold": "입력 조건으로 방문장소 후보를 추천한다."
+    },
+    {
+      "id": 14,
+      "name": "맛집 중심 탐색",
+      "threshold": "음식 우선순위로 식당 후보/일정을 구성한다. 일반 관광명소만으론 미충족."
+    },
+    {
+      "id": 15,
+      "name": "가성비 비교",
+      "threshold": "비교 가능한 날짜·인원·상품조건으로 가격과 편의를 비교한다. 예산입력/AI추정만으론 부분."
+    },
+    {
+      "id": 16,
+      "name": "리뷰를 고려한 후보 평가",
+      "threshold": "리뷰 출처·평가가 후보선정에 쓰였음을 확인한다. 점수·자체신뢰표시만으론 미확인."
+    },
+    {
+      "id": 17,
+      "name": "여행 루트 자동 구성",
+      "threshold": "장소를 방문 순서·시간·이동으로 자동 연결한다. 수동일정표는 부분."
+    },
+    {
+      "id": 18,
+      "name": "일행 조건을 반영한 루트 최적화",
+      "threshold": "여러 조건을 반영해 동선을 조정하고 위반·양보를 드러낸다. 최적/완전충족 결과는 별도 검증."
+    },
+    {
+      "id": 19,
+      "name": "실행할 최종 일정 제시",
+      "threshold": "시간·장소·이동·식사 등 따라갈 일정이 남는다. 생성텍스트와 현장실행 검증 구분."
+    },
+    {
+      "id": 20,
+      "name": "조건에 맞는 항공편 검색·비교",
+      "threshold": "일행 출발지·날짜·인원·요금조건으로 실제 항공편을 조회/비교한다. 검색 링크만은 부분."
+    },
+    {
+      "id": 21,
+      "name": "예약 링크 제공",
+      "threshold": "추천 대상에 맞는 외부예약 경로. 목적지만 전달하면 부분, 예약확정/결제는 별도."
+    },
+    {
+      "id": 22,
+      "name": "숙박 검색·예약 통합",
+      "threshold": "조건에 맞는 숙소 검색·예약경로와 계획이 이어진다. 숙박성향/수동예약메모만은 부분."
+    },
+    {
+      "id": 23,
+      "name": "빠르고 쉬운 이용 흐름",
+      "threshold": "참여 진입·입력 흐름과 실제 완료시간/부담을 구분한다. 빠르다는 홍보는 효과검증 아님."
+    },
+    {
+      "id": 24,
+      "name": "여행 준비의 통합 관리",
+      "threshold": "조건→추천→합의→일정→예약준비를 연결한다. 일부만 연결되면 부분."
+    },
+    {
+      "id": 25,
+      "name": "한국 외 목적지 지원",
+      "threshold": "한국 밖 목적지로 계획을 구성한다. 모든나라 동등한 데이터 품질을 뜻하지 않음."
+    }
+  ],
+  "records": [
+    {
+      "product": "Rondinello",
+      "featureId": 1,
+      "feature": "여행 구성원별 독립 입력",
+      "threshold": "각 사람이 자신의 조건·희망을 직접 제출하고 사람별로 구별한다.",
+      "status": "C+H",
+      "coverage": "무가입 A/B 입력",
+      "qualityOutcome": "기존 가상2명 시험; 실사용자 효과 미검증",
+      "evidenceIds": [
+        "HR",
+        "R1"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 2,
+      "feature": "걷기 선호 입력",
+      "threshold": "걷기 선호/허용량을 명시적으로 저장한다. 자유메모만 있으면 부분.",
+      "status": "C+H",
+      "coverage": "걷기 입력",
+      "qualityOutcome": "입력 존재와 경로준수 구분",
+      "evidenceIds": [
+        "HR",
+        "R1"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 3,
+      "feature": "활동·여행 페이스 입력",
+      "threshold": "활동 강도와 느린 일정·휴식 희망을 입력한다.",
+      "status": "C+H",
+      "coverage": "페이스·휴식 입력",
+      "qualityOutcome": "45분 휴식은 공원으로 대체",
+      "evidenceIds": [
+        "HR",
+        "R1"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 4,
+      "feature": "꼭 가고 싶은 장소 입력",
+      "threshold": "구체 장소를 개인의 필수희망으로 남긴다. 일반 관심만 있으면 부분.",
+      "status": "C+H",
+      "coverage": "Required places",
+      "qualityOutcome": "경복궁·홍대 반영",
+      "evidenceIds": [
+        "HR",
+        "R2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/about"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 5,
+      "feature": "먹고 싶은 음식 입력",
+      "threshold": "구체 음식/음식 경험 희망을 남긴다. 비건 선택만으로 충족 아님.",
+      "status": "P+H",
+      "coverage": "자유기술 음식희망",
+      "qualityOutcome": "개인메뉴 결과 미완성",
+      "evidenceIds": [
+        "HR"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 6,
+      "feature": "여행의 우선순위 입력",
+      "threshold": "음식 중심·가성비·휴식 등 여행 우선순위를 남긴다.",
+      "status": "C+H",
+      "coverage": "Foodie 등 스타일",
+      "qualityOutcome": "음식중심 완성도 미검증",
+      "evidenceIds": [
+        "HR",
+        "R2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/about"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 7,
+      "feature": "예산·한도 입력",
+      "threshold": "개인 예산 범위/상한을 입력한다. 실제 가격검증과 구별.",
+      "status": "C+H",
+      "coverage": "개인 예산범위",
+      "qualityOutcome": "실제가격 대조 미검증",
+      "evidenceIds": [
+        "HR",
+        "R1"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 8,
+      "feature": "식이 조건 입력",
+      "threshold": "개인별 식생활 제한·알레르기 요구를 기록한다. 안전판정과 구별.",
+      "status": "C+H",
+      "coverage": "식이 선택·상세기술",
+      "qualityOutcome": "성분·현장안전 검증 아님",
+      "evidenceIds": [
+        "HR",
+        "R1"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 9,
+      "feature": "일행 전체 조건 통합",
+      "threshold": "여러 사람의 입력이 공동 판단/계획에 전달된다. 한 명만 시험하면 다인통합 미검증.",
+      "status": "C+H",
+      "coverage": "2명 요약→생성",
+      "qualityOutcome": "다인수집 관찰; 전조건 준수 미검증",
+      "evidenceIds": [
+        "HR",
+        "R1"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 10,
+      "feature": "서로 다른 요구 조정",
+      "threshold": "충돌을 드러내고 조정/선택 경로를 준다. 투표만으로 필수조건 보호 입증 안 됨.",
+      "status": "C+P+H",
+      "coverage": "조건설명·대체",
+      "qualityOutcome": "식사 미정; 카페 대신 공원",
+      "evidenceIds": [
+        "HR",
+        "R2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/about"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 11,
+      "feature": "개인별 희망 반영",
+      "threshold": "누구의 무엇이 반영/미충족인지 추적한다. 모든 희망 동시충족 보장은 아님.",
+      "status": "C+P+H",
+      "coverage": "필수장소·조건표시",
+      "qualityOutcome": "고기희망 포함 개인별 충족 미완",
+      "evidenceIds": [
+        "HR",
+        "R2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/about"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 12,
+      "feature": "함께 식사할 수 있는 식당·메뉴 찾기",
+      "threshold": "같은 업소에서 각자 적합한 구체 메뉴와 현재 근거·불확실성을 확인한다. 식이입력/식당라벨만으론 부분.",
+      "status": "P+H",
+      "coverage": "식이 계획 주장",
+      "qualityOutcome": "10/19 식사 전체 미정; 메뉴쌍 미확보",
+      "evidenceIds": [
+        "HR",
+        "R1"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 13,
+      "feature": "조건에 맞는 여행 장소 추천",
+      "threshold": "입력 조건으로 방문장소 후보를 추천한다.",
+      "status": "C+H",
+      "coverage": "명소 추천",
+      "qualityOutcome": "현행영업 대조 미검증",
+      "evidenceIds": [
+        "HR",
+        "R2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/about"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 14,
+      "feature": "맛집 중심 탐색",
+      "threshold": "음식 우선순위로 식당 후보/일정을 구성한다. 일반 관광명소만으론 미충족.",
+      "status": "C+P+H",
+      "coverage": "음식 스타일 입력",
+      "qualityOutcome": "10/19 식당추천 결과 없음",
+      "evidenceIds": [
+        "HR",
+        "R1"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 15,
+      "feature": "가성비 비교",
+      "threshold": "비교 가능한 날짜·인원·상품조건으로 가격과 편의를 비교한다. 예산입력/AI추정만으론 부분.",
+      "status": "P",
+      "coverage": "예산·선택제휴링크",
+      "qualityOutcome": "동일조건 실시간 가격비교 미확인",
+      "evidenceIds": [
+        "R2"
+      ],
+      "evidenceUrls": [
+        "https://www.rondinello.com/about"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 16,
+      "feature": "리뷰를 고려한 후보 평가",
+      "threshold": "리뷰 출처·평가가 후보선정에 쓰였음을 확인한다. 점수·자체신뢰표시만으론 미확인.",
+      "status": "U",
+      "coverage": "리뷰 반영 미확인",
+      "qualityOutcome": "신뢰표시를 리뷰분석으로 세지 않음",
+      "evidenceIds": [
+        "R2"
+      ],
+      "evidenceUrls": [
+        "https://www.rondinello.com/about"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 17,
+      "feature": "여행 루트 자동 구성",
+      "threshold": "장소를 방문 순서·시간·이동으로 자동 연결한다. 수동일정표는 부분.",
+      "status": "C+H",
+      "coverage": "순서·시간·이동 생성",
+      "qualityOutcome": "서울 외부도보 링크 바로 사용 실패",
+      "evidenceIds": [
+        "HR",
+        "R2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/about"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 18,
+      "feature": "일행 조건을 반영한 루트 최적화",
+      "threshold": "여러 조건을 반영해 동선을 조정하고 위반·양보를 드러낸다. 최적/완전충족 결과는 별도 검증.",
+      "status": "C+P+H",
+      "coverage": "조건별 동선·휴식",
+      "qualityOutcome": "식사 미정인데4/4; 최적해 입증 아님",
+      "evidenceIds": [
+        "HR",
+        "R1"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 19,
+      "feature": "실행할 최종 일정 제시",
+      "threshold": "시간·장소·이동·식사 등 따라갈 일정이 남는다. 생성텍스트와 현장실행 검증 구분.",
+      "status": "P+H",
+      "coverage": "공유 일정 생성",
+      "qualityOutcome": "식사 미정·지도인계 한계로 실행완료 미검증",
+      "evidenceIds": [
+        "HR"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 20,
+      "feature": "조건에 맞는 항공편 검색·비교",
+      "threshold": "일행 출발지·날짜·인원·요금조건으로 실제 항공편을 조회/비교한다. 검색 링크만은 부분.",
+      "status": "U",
+      "coverage": "항공 실시간검색 미확인",
+      "qualityOutcome": "시험 하루계획에서 항공링크도 미발견; 없음 단정 불가",
+      "evidenceIds": [
+        "HR",
+        "R2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/about"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 21,
+      "feature": "예약 링크 제공",
+      "threshold": "추천 대상에 맞는 외부예약 경로. 목적지만 전달하면 부분, 예약확정/결제는 별도.",
+      "status": "C+P+H",
+      "coverage": "Booking 서울 링크",
+      "qualityOutcome": "날짜 공란·인원전달 미확인",
+      "evidenceIds": [
+        "HR",
+        "R2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/about"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 22,
+      "feature": "숙박 검색·예약 통합",
+      "threshold": "조건에 맞는 숙소 검색·예약경로와 계획이 이어진다. 숙박성향/수동예약메모만은 부분.",
+      "status": "P+H",
+      "coverage": "외부 숙소검색 연결",
+      "qualityOutcome": "목적지 전달; 현행재고·예약연결 완결 미검증",
+      "evidenceIds": [
+        "HR"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 23,
+      "feature": "빠르고 쉬운 이용 흐름",
+      "threshold": "참여 진입·입력 흐름과 실제 완료시간/부담을 구분한다. 빠르다는 홍보는 효과검증 아님.",
+      "status": "P+H",
+      "coverage": "무가입 링크 진입",
+      "qualityOutcome": "실제여행자 입력시간/완료율 미검증",
+      "evidenceIds": [
+        "HR"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 24,
+      "feature": "여행 준비의 통합 관리",
+      "threshold": "조건→추천→합의→일정→예약준비를 연결한다. 일부만 연결되면 부분.",
+      "status": "P+H",
+      "coverage": "조건→일정→지도/링크",
+      "qualityOutcome": "식사·수정·날짜전달 미완",
+      "evidenceIds": [
+        "HR",
+        "R2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+        "https://www.rondinello.com/about"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Rondinello",
+      "featureId": 25,
+      "feature": "한국 외 목적지 지원",
+      "threshold": "한국 밖 목적지로 계획을 구성한다. 모든나라 동등한 데이터 품질을 뜻하지 않음.",
+      "status": "C",
+      "coverage": "여러대륙 도시",
+      "qualityOutcome": "국가별 품질 미검증",
+      "evidenceIds": [
+        "R3"
+      ],
+      "evidenceUrls": [
+        "https://www.rondinello.com/destinations"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 1,
+      "feature": "여행 구성원별 독립 입력",
+      "threshold": "각 사람이 자신의 조건·희망을 직접 제출하고 사람별로 구별한다.",
+      "status": "C+P+H",
+      "coverage": "정식프로필·게스트투표",
+      "qualityOutcome": "정식1명만 시험; 2정식프로필 미검증",
+      "evidenceIds": [
+        "HT",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 2,
+      "feature": "걷기 선호 입력",
+      "threshold": "걷기 선호/허용량을 명시적으로 저장한다. 자유메모만 있으면 부분.",
+      "status": "C+H",
+      "coverage": "도보범위 입력",
+      "qualityOutcome": "일정 초과 경고 관찰",
+      "evidenceIds": [
+        "HT",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 3,
+      "feature": "활동·여행 페이스 입력",
+      "threshold": "활동 강도와 느린 일정·휴식 희망을 입력한다.",
+      "status": "C+H",
+      "coverage": "활동수준·휴식기술",
+      "qualityOutcome": "45분 카페 생성·저장 관찰",
+      "evidenceIds": [
+        "HT",
+        "T3"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/use-cases/friends"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 4,
+      "feature": "꼭 가고 싶은 장소 입력",
+      "threshold": "구체 장소를 개인의 필수희망으로 남긴다. 일반 관심만 있으면 부분.",
+      "status": "P+H",
+      "coverage": "Hard no로 장소입력",
+      "qualityOutcome": "전용필수장소 입력 미확인",
+      "evidenceIds": [
+        "HT"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 5,
+      "feature": "먹고 싶은 음식 입력",
+      "threshold": "구체 음식/음식 경험 희망을 남긴다. 비건 선택만으로 충족 아님.",
+      "status": "P+H",
+      "coverage": "Hard no·방향문장",
+      "qualityOutcome": "B 요구는 운영자 입력; 실제고기 누락",
+      "evidenceIds": [
+        "HT"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 6,
+      "feature": "여행의 우선순위 입력",
+      "threshold": "음식 중심·가성비·휴식 등 여행 우선순위를 남긴다.",
+      "status": "C+H",
+      "coverage": "여행스타일·관심",
+      "qualityOutcome": "음식희망 전부반영 아님",
+      "evidenceIds": [
+        "HT",
+        "T3"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/use-cases/friends"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 7,
+      "feature": "예산·한도 입력",
+      "threshold": "개인 예산 범위/상한을 입력한다. 실제 가격검증과 구별.",
+      "status": "C+H",
+      "coverage": "개인일일/여행예산",
+      "qualityOutcome": "프로필일일예산과 익명여행예산 구분",
+      "evidenceIds": [
+        "HT",
+        "T2",
+        "T3"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq",
+        "https://www.tripwave.co/use-cases/friends"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 8,
+      "feature": "식이 조건 입력",
+      "threshold": "개인별 식생활 제한·알레르기 요구를 기록한다. 안전판정과 구별.",
+      "status": "C+H",
+      "coverage": "식이·Hard no",
+      "qualityOutcome": "메뉴적합성 증거 아님",
+      "evidenceIds": [
+        "HT",
+        "T3"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/use-cases/friends"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 9,
+      "feature": "일행 전체 조건 통합",
+      "threshold": "여러 사람의 입력이 공동 판단/계획에 전달된다. 한 명만 시험하면 다인통합 미검증.",
+      "status": "C+P+H",
+      "coverage": "그룹프로필→초안",
+      "qualityOutcome": "2정식프로필 통합 미검증",
+      "evidenceIds": [
+        "HT",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 10,
+      "feature": "서로 다른 요구 조정",
+      "threshold": "충돌을 드러내고 조정/선택 경로를 준다. 투표만으로 필수조건 보호 입증 안 됨.",
+      "status": "C+P+H",
+      "coverage": "충돌·감사·투표",
+      "qualityOutcome": "걷기초과 경고; 필수조건 해결 미완",
+      "evidenceIds": [
+        "HT",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 11,
+      "feature": "개인별 희망 반영",
+      "threshold": "누구의 무엇이 반영/미충족인지 추적한다. 모든 희망 동시충족 보장은 아님.",
+      "status": "C+P+H",
+      "coverage": "그룹적합 설명",
+      "qualityOutcome": "11시시작·B고기희망 미반영",
+      "evidenceIds": [
+        "HT",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 12,
+      "feature": "함께 식사할 수 있는 식당·메뉴 찾기",
+      "threshold": "같은 업소에서 각자 적합한 구체 메뉴와 현재 근거·불확실성을 확인한다. 식이입력/식당라벨만으론 부분.",
+      "status": "P+H",
+      "coverage": "혼합옵션 후보 설명",
+      "qualityOutcome": "개인메뉴/성분/현장증거 미확인",
+      "evidenceIds": [
+        "H19",
+        "HT"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research/19_trip_planner_hands_on_comparison.md",
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 13,
+      "feature": "조건에 맞는 여행 장소 추천",
+      "threshold": "입력 조건으로 방문장소 후보를 추천한다.",
+      "status": "C+H",
+      "coverage": "장소 포함 초안",
+      "qualityOutcome": "업소·메뉴 일부 현행확인 공백",
+      "evidenceIds": [
+        "HT",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 14,
+      "feature": "맛집 중심 탐색",
+      "threshold": "음식 우선순위로 식당 후보/일정을 구성한다. 일반 관광명소만으론 미충족.",
+      "status": "C+P+H",
+      "coverage": "음식관심·식사초안",
+      "qualityOutcome": "음식중심 경로품질 미검증",
+      "evidenceIds": [
+        "HT",
+        "T3"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/use-cases/friends"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 15,
+      "feature": "가성비 비교",
+      "threshold": "비교 가능한 날짜·인원·상품조건으로 가격과 편의를 비교한다. 예산입력/AI추정만으론 부분.",
+      "status": "P",
+      "coverage": "예산대조·비용추정",
+      "qualityOutcome": "실시간 동일상품 가격비교 미확인",
+      "evidenceIds": [
+        "T2",
+        "T3"
+      ],
+      "evidenceUrls": [
+        "https://www.tripwave.co/faq",
+        "https://www.tripwave.co/use-cases/friends"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 16,
+      "feature": "리뷰를 고려한 후보 평가",
+      "threshold": "리뷰 출처·평가가 후보선정에 쓰였음을 확인한다. 점수·자체신뢰표시만으론 미확인.",
+      "status": "U",
+      "coverage": "리뷰 반영 미확인",
+      "qualityOutcome": "그룹Fit Score는 리뷰점수 아님",
+      "evidenceIds": [
+        "T2",
+        "T3"
+      ],
+      "evidenceUrls": [
+        "https://www.tripwave.co/faq",
+        "https://www.tripwave.co/use-cases/friends"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 17,
+      "feature": "여행 루트 자동 구성",
+      "threshold": "장소를 방문 순서·시간·이동으로 자동 연결한다. 수동일정표는 부분.",
+      "status": "C+H",
+      "coverage": "일별 자동초안",
+      "qualityOutcome": "저장 시간표 관찰; 경로최적성 미검증",
+      "evidenceIds": [
+        "HT",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 18,
+      "feature": "일행 조건을 반영한 루트 최적화",
+      "threshold": "여러 조건을 반영해 동선을 조정하고 위반·양보를 드러낸다. 최적/완전충족 결과는 별도 검증.",
+      "status": "C+P+H",
+      "coverage": "프로필계획·규칙감사",
+      "qualityOutcome": "초과도보·시간조건충돌; 수정2회 반영 미확인",
+      "evidenceIds": [
+        "HT",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 19,
+      "feature": "실행할 최종 일정 제시",
+      "threshold": "시간·장소·이동·식사 등 따라갈 일정이 남는다. 생성텍스트와 현장실행 검증 구분.",
+      "status": "P+H",
+      "coverage": "투표→저장 일정",
+      "qualityOutcome": "카페1항목 연결; 두사람 현장실행 미검증",
+      "evidenceIds": [
+        "HT",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 20,
+      "feature": "조건에 맞는 항공편 검색·비교",
+      "threshold": "일행 출발지·날짜·인원·요금조건으로 실제 항공편을 조회/비교한다. 검색 링크만은 부분.",
+      "status": "P+H",
+      "coverage": "Google Flights 링크",
+      "qualityOutcome": "목적지만 전달; 실제항공비교 아님",
+      "evidenceIds": [
+        "HT"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 21,
+      "feature": "예약 링크 제공",
+      "threshold": "추천 대상에 맞는 외부예약 경로. 목적지만 전달하면 부분, 예약확정/결제는 별도.",
+      "status": "P+H",
+      "coverage": "외부검색/수동 URL",
+      "qualityOutcome": "확정날짜·인원 자동전달 미확인",
+      "evidenceIds": [
+        "HT",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 22,
+      "feature": "숙박 검색·예약 통합",
+      "threshold": "조건에 맞는 숙소 검색·예약경로와 계획이 이어진다. 숙박성향/수동예약메모만은 부분.",
+      "status": "P",
+      "coverage": "숙박성향·링크/정보보관",
+      "qualityOutcome": "숙박재고검색·예약완결 미확인",
+      "evidenceIds": [
+        "T2",
+        "T3"
+      ],
+      "evidenceUrls": [
+        "https://www.tripwave.co/faq",
+        "https://www.tripwave.co/use-cases/friends"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 23,
+      "feature": "빠르고 쉬운 이용 흐름",
+      "threshold": "참여 진입·입력 흐름과 실제 완료시간/부담을 구분한다. 빠르다는 홍보는 효과검증 아님.",
+      "status": "C+P+H",
+      "coverage": "프로필 재사용·이메일인증",
+      "qualityOutcome": "게스트 목적지투표와 정식참여 다름; 효과 미검증",
+      "evidenceIds": [
+        "HT",
+        "T3"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/use-cases/friends"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 24,
+      "feature": "여행 준비의 통합 관리",
+      "threshold": "조건→추천→합의→일정→예약준비를 연결한다. 일부만 연결되면 부분.",
+      "status": "C+P+H",
+      "coverage": "프로필→투표→일정·준비",
+      "qualityOutcome": "예약실행·조건보존 전체완료 미검증",
+      "evidenceIds": [
+        "HT",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Tripwave.co",
+      "featureId": 25,
+      "feature": "한국 외 목적지 지원",
+      "threshold": "한국 밖 목적지로 계획을 구성한다. 모든나라 동등한 데이터 품질을 뜻하지 않음.",
+      "status": "C",
+      "coverage": "해외목적지 투표/계획",
+      "qualityOutcome": "목적지별 품질 미검증",
+      "evidenceIds": [
+        "T1",
+        "T2"
+      ],
+      "evidenceUrls": [
+        "https://www.tripwave.co/",
+        "https://www.tripwave.co/faq"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 1,
+      "feature": "여행 구성원별 독립 입력",
+      "threshold": "각 사람이 자신의 조건·희망을 직접 제출하고 사람별로 구별한다.",
+      "status": "C",
+      "coverage": "링크별 개인희망",
+      "qualityOutcome": "실행 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 2,
+      "feature": "걷기 선호 입력",
+      "threshold": "걷기 선호/허용량을 명시적으로 저장한다. 자유메모만 있으면 부분.",
+      "status": "P",
+      "coverage": "Easy walking·must-have",
+      "qualityOutcome": "구조화 보행한도 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 3,
+      "feature": "활동·여행 페이스 입력",
+      "threshold": "활동 강도와 느린 일정·휴식 희망을 입력한다.",
+      "status": "C",
+      "coverage": "개인페이스·쉬는아침",
+      "qualityOutcome": "실행 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 4,
+      "feature": "꼭 가고 싶은 장소 입력",
+      "threshold": "구체 장소를 개인의 필수희망으로 남긴다. 일반 관심만 있으면 부분.",
+      "status": "P",
+      "coverage": "must-have 자유요구",
+      "qualityOutcome": "구체장소 보존 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 5,
+      "feature": "먹고 싶은 음식 입력",
+      "threshold": "구체 음식/음식 경험 희망을 남긴다. 비건 선택만으로 충족 아님.",
+      "status": "P",
+      "coverage": "음식희망 예시",
+      "qualityOutcome": "구체요리 입력/보존 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 6,
+      "feature": "여행의 우선순위 입력",
+      "threshold": "음식 중심·가성비·휴식 등 여행 우선순위를 남긴다.",
+      "status": "C",
+      "coverage": "음식·휴식 등 관심",
+      "qualityOutcome": "실행 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 7,
+      "feature": "예산·한도 입력",
+      "threshold": "개인 예산 범위/상한을 입력한다. 실제 가격검증과 구별.",
+      "status": "C",
+      "coverage": "개인예산",
+      "qualityOutcome": "가격 대조 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 8,
+      "feature": "식이 조건 입력",
+      "threshold": "개인별 식생활 제한·알레르기 요구를 기록한다. 안전판정과 구별.",
+      "status": "U",
+      "coverage": "식이/알레르기 전용 미확인",
+      "qualityOutcome": "일반must-have를 식이엔진으로 세지 않음",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 9,
+      "feature": "일행 전체 조건 통합",
+      "threshold": "여러 사람의 입력이 공동 판단/계획에 전달된다. 한 명만 시험하면 다인통합 미검증.",
+      "status": "C",
+      "coverage": "그룹적합 비교",
+      "qualityOutcome": "실행 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 10,
+      "feature": "서로 다른 요구 조정",
+      "threshold": "충돌을 드러내고 조정/선택 경로를 준다. 투표만으로 필수조건 보호 입증 안 됨.",
+      "status": "C",
+      "coverage": "빠진희망·타협·투표",
+      "qualityOutcome": "공개 예시; 실사용 아님",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 11,
+      "feature": "개인별 희망 반영",
+      "threshold": "누구의 무엇이 반영/미충족인지 추적한다. 모든 희망 동시충족 보장은 아님.",
+      "status": "C",
+      "coverage": "개인별 미충족 표시",
+      "qualityOutcome": "공개 예시; 보존품질 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 12,
+      "feature": "함께 식사할 수 있는 식당·메뉴 찾기",
+      "threshold": "같은 업소에서 각자 적합한 구체 메뉴와 현재 근거·불확실성을 확인한다. 식이입력/식당라벨만으론 부분.",
+      "status": "U",
+      "coverage": "같은업소 메뉴쌍 미확인",
+      "qualityOutcome": "함께저녁 예시는 적합성 증거 아님",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 13,
+      "feature": "조건에 맞는 여행 장소 추천",
+      "threshold": "입력 조건으로 방문장소 후보를 추천한다.",
+      "status": "C",
+      "coverage": "목적지 추천·비교",
+      "qualityOutcome": "구체 POI 수준은 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 14,
+      "feature": "맛집 중심 탐색",
+      "threshold": "음식 우선순위로 식당 후보/일정을 구성한다. 일반 관광명소만으론 미충족.",
+      "status": "P",
+      "coverage": "Food-first 예시",
+      "qualityOutcome": "실제 맛집탐색 결과 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 15,
+      "feature": "가성비 비교",
+      "threshold": "비교 가능한 날짜·인원·상품조건으로 가격과 편의를 비교한다. 예산입력/AI추정만으론 부분.",
+      "status": "P",
+      "coverage": "총비용 AI추정",
+      "qualityOutcome": "실시간 가성비 비교 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 16,
+      "feature": "리뷰를 고려한 후보 평가",
+      "threshold": "리뷰 출처·평가가 후보선정에 쓰였음을 확인한다. 점수·자체신뢰표시만으론 미확인.",
+      "status": "U",
+      "coverage": "리뷰 반영 미확인",
+      "qualityOutcome": "공개소개 범위",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 17,
+      "feature": "여행 루트 자동 구성",
+      "threshold": "장소를 방문 순서·시간·이동으로 자동 연결한다. 수동일정표는 부분.",
+      "status": "C",
+      "coverage": "일별일정 생성 주장",
+      "qualityOutcome": "실행·이동경로 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 18,
+      "feature": "일행 조건을 반영한 루트 최적화",
+      "threshold": "여러 조건을 반영해 동선을 조정하고 위반·양보를 드러낸다. 최적/완전충족 결과는 별도 검증.",
+      "status": "C+P",
+      "coverage": "그룹페이스 조정 주장",
+      "qualityOutcome": "수학적최적·필수조건준수 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 19,
+      "feature": "실행할 최종 일정 제시",
+      "threshold": "시간·장소·이동·식사 등 따라갈 일정이 남는다. 생성텍스트와 현장실행 검증 구분.",
+      "status": "C",
+      "coverage": "수정가능 일별계획",
+      "qualityOutcome": "실행 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 20,
+      "feature": "조건에 맞는 항공편 검색·비교",
+      "threshold": "일행 출발지·날짜·인원·요금조건으로 실제 항공편을 조회/비교한다. 검색 링크만은 부분.",
+      "status": "U",
+      "coverage": "항공검색 미확인",
+      "qualityOutcome": "예약/확약은 제공하지 않는다고 명시",
+      "evidenceIds": [
+        "P1",
+        "PX"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/",
+        "https://www.trippal.app/room"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 21,
+      "feature": "예약 링크 제공",
+      "threshold": "추천 대상에 맞는 외부예약 경로. 목적지만 전달하면 부분, 예약확정/결제는 별도.",
+      "status": "U",
+      "coverage": "예약링크 미확인",
+      "qualityOutcome": "Book & Prepare 검색표시만; 예약확약과 구별",
+      "evidenceIds": [
+        "P1",
+        "PX"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/",
+        "https://www.trippal.app/room"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 22,
+      "feature": "숙박 검색·예약 통합",
+      "threshold": "조건에 맞는 숙소 검색·예약경로와 계획이 이어진다. 숙박성향/수동예약메모만은 부분.",
+      "status": "U",
+      "coverage": "숙박통합 미확인",
+      "qualityOutcome": "한숙소 예시는 재고검색 증거 아님",
+      "evidenceIds": [
+        "P1",
+        "PX"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/",
+        "https://www.trippal.app/room"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 23,
+      "feature": "빠르고 쉬운 이용 흐름",
+      "threshold": "참여 진입·입력 흐름과 실제 완료시간/부담을 구분한다. 빠르다는 홍보는 효과검증 아님.",
+      "status": "C",
+      "coverage": "무가입 친구참여 주장",
+      "qualityOutcome": "진입직접읽기 실패; 편의 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 24,
+      "feature": "여행 준비의 통합 관리",
+      "threshold": "조건→추천→합의→일정→예약준비를 연결한다. 일부만 연결되면 부분.",
+      "status": "P",
+      "coverage": "희망→비교→투표→일정 주장",
+      "qualityOutcome": "예약실행 미검증; 예약/확약 제외명시",
+      "evidenceIds": [
+        "P1",
+        "PX"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/",
+        "https://www.trippal.app/room"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Trippal.app",
+      "featureId": 25,
+      "feature": "한국 외 목적지 지원",
+      "threshold": "한국 밖 목적지로 계획을 구성한다. 모든나라 동등한 데이터 품질을 뜻하지 않음.",
+      "status": "C",
+      "coverage": "일본·미국·유럽 예시",
+      "qualityOutcome": "실제 생성품질 미검증",
+      "evidenceIds": [
+        "P1"
+      ],
+      "evidenceUrls": [
+        "https://www.trippal.app/"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 1,
+      "feature": "여행 구성원별 독립 입력",
+      "threshold": "각 사람이 자신의 조건·희망을 직접 제출하고 사람별로 구별한다.",
+      "status": "C",
+      "coverage": "개인 설문응답",
+      "qualityOutcome": "실사용 미검증",
+      "evidenceIds": [
+        "J1",
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/",
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 2,
+      "feature": "걷기 선호 입력",
+      "threshold": "걷기 선호/허용량을 명시적으로 저장한다. 자유메모만 있으면 부분.",
+      "status": "P",
+      "coverage": "사용자정의 설문 활용",
+      "qualityOutcome": "보행전용 필드 미확인; 수동질문",
+      "evidenceIds": [
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 3,
+      "feature": "활동·여행 페이스 입력",
+      "threshold": "활동 강도와 느린 일정·휴식 희망을 입력한다.",
+      "status": "P",
+      "coverage": "활동·자유시간 설문",
+      "qualityOutcome": "자동일정 반영 미확인",
+      "evidenceIds": [
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 4,
+      "feature": "꼭 가고 싶은 장소 입력",
+      "threshold": "구체 장소를 개인의 필수희망으로 남긴다. 일반 관심만 있으면 부분.",
+      "status": "P",
+      "coverage": "must-do 설문",
+      "qualityOutcome": "수집후 운영자가 조정",
+      "evidenceIds": [
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 5,
+      "feature": "먹고 싶은 음식 입력",
+      "threshold": "구체 음식/음식 경험 희망을 남긴다. 비건 선택만으로 충족 아님.",
+      "status": "P",
+      "coverage": "음식희망 질문으로 수집",
+      "qualityOutcome": "전용 요리입력·추천 미확인",
+      "evidenceIds": [
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 6,
+      "feature": "여행의 우선순위 입력",
+      "threshold": "음식 중심·가성비·휴식 등 여행 우선순위를 남긴다.",
+      "status": "P",
+      "coverage": "여행성향 설문",
+      "qualityOutcome": "수동해석 필요",
+      "evidenceIds": [
+        "J1",
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/",
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 7,
+      "feature": "예산·한도 입력",
+      "threshold": "개인 예산 범위/상한을 입력한다. 실제 가격검증과 구별.",
+      "status": "C",
+      "coverage": "예산범위 설문",
+      "qualityOutcome": "자동한도 적용 미확인",
+      "evidenceIds": [
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 8,
+      "feature": "식이 조건 입력",
+      "threshold": "개인별 식생활 제한·알레르기 요구를 기록한다. 안전판정과 구별.",
+      "status": "C",
+      "coverage": "식이·알레르기 설문",
+      "qualityOutcome": "적합메뉴 자동매칭 미확인",
+      "evidenceIds": [
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 9,
+      "feature": "일행 전체 조건 통합",
+      "threshold": "여러 사람의 입력이 공동 판단/계획에 전달된다. 한 명만 시험하면 다인통합 미검증.",
+      "status": "P",
+      "coverage": "응답을 모아 공동계획",
+      "qualityOutcome": "자동그룹 최적화 미확인",
+      "evidenceIds": [
+        "J1",
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/",
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 10,
+      "feature": "서로 다른 요구 조정",
+      "threshold": "충돌을 드러내고 조정/선택 경로를 준다. 투표만으로 필수조건 보호 입증 안 됨.",
+      "status": "P",
+      "coverage": "설문·의사결정 질문",
+      "qualityOutcome": "사람의 조정; 자동충돌해결 미확인",
+      "evidenceIds": [
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 11,
+      "feature": "개인별 희망 반영",
+      "threshold": "누구의 무엇이 반영/미충족인지 추적한다. 모든 희망 동시충족 보장은 아님.",
+      "status": "P",
+      "coverage": "희망수집·공동편집",
+      "qualityOutcome": "개인별 자동추적 미확인",
+      "evidenceIds": [
+        "J3",
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning",
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 12,
+      "feature": "함께 식사할 수 있는 식당·메뉴 찾기",
+      "threshold": "같은 업소에서 각자 적합한 구체 메뉴와 현재 근거·불확실성을 확인한다. 식이입력/식당라벨만으론 부분.",
+      "status": "U",
+      "coverage": "적합한 메뉴쌍 미확인",
+      "qualityOutcome": "식이질문과 메뉴검증 구분",
+      "evidenceIds": [
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 13,
+      "feature": "조건에 맞는 여행 장소 추천",
+      "threshold": "입력 조건으로 방문장소 후보를 추천한다.",
+      "status": "U",
+      "coverage": "조건기반 자동추천 미확인",
+      "qualityOutcome": "자체여행블로그 존재와 구별",
+      "evidenceIds": [
+        "J1",
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/",
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 14,
+      "feature": "맛집 중심 탐색",
+      "threshold": "음식 우선순위로 식당 후보/일정을 구성한다. 일반 관광명소만으론 미충족.",
+      "status": "P",
+      "coverage": "맛집/식사 수동일정",
+      "qualityOutcome": "자동 맛집중심탐색 미확인",
+      "evidenceIds": [
+        "J3",
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning",
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 15,
+      "feature": "가성비 비교",
+      "threshold": "비교 가능한 날짜·인원·상품조건으로 가격과 편의를 비교한다. 예산입력/AI추정만으론 부분.",
+      "status": "U",
+      "coverage": "자동 가격비교 미확인",
+      "qualityOutcome": "예산설문·예약입력과 구별",
+      "evidenceIds": [
+        "J3",
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning",
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 16,
+      "feature": "리뷰를 고려한 후보 평가",
+      "threshold": "리뷰 출처·평가가 후보선정에 쓰였음을 확인한다. 점수·자체신뢰표시만으론 미확인.",
+      "status": "U",
+      "coverage": "리뷰기반 평가 미확인",
+      "qualityOutcome": "공개설명 범위",
+      "evidenceIds": [
+        "J1",
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/",
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 17,
+      "feature": "여행 루트 자동 구성",
+      "threshold": "장소를 방문 순서·시간·이동으로 자동 연결한다. 수동일정표는 부분.",
+      "status": "P",
+      "coverage": "그룹이 직접 일정입력",
+      "qualityOutcome": "자동경로 생성 미확인",
+      "evidenceIds": [
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 18,
+      "feature": "일행 조건을 반영한 루트 최적화",
+      "threshold": "여러 조건을 반영해 동선을 조정하고 위반·양보를 드러낸다. 최적/완전충족 결과는 별도 검증.",
+      "status": "U",
+      "coverage": "조건별 자동경로 미확인",
+      "qualityOutcome": "수동편집 가능",
+      "evidenceIds": [
+        "J3",
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning",
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 19,
+      "feature": "실행할 최종 일정 제시",
+      "threshold": "시간·장소·이동·식사 등 따라갈 일정이 남는다. 생성텍스트와 현장실행 검증 구분.",
+      "status": "C+P",
+      "coverage": "날짜/시간별 공동일정",
+      "qualityOutcome": "수동완성; 실제사용 미검증",
+      "evidenceIds": [
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 20,
+      "feature": "조건에 맞는 항공편 검색·비교",
+      "threshold": "일행 출발지·날짜·인원·요금조건으로 실제 항공편을 조회/비교한다. 검색 링크만은 부분.",
+      "status": "U",
+      "coverage": "항공검색 미확인",
+      "qualityOutcome": "항공정보 수동입력은 있음",
+      "evidenceIds": [
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 21,
+      "feature": "예약 링크 제공",
+      "threshold": "추천 대상에 맞는 외부예약 경로. 목적지만 전달하면 부분, 예약확정/결제는 별도.",
+      "status": "P",
+      "coverage": "예약정보 수동정리",
+      "qualityOutcome": "자동예약추천/링크생성 미확인",
+      "evidenceIds": [
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 22,
+      "feature": "숙박 검색·예약 통합",
+      "threshold": "조건에 맞는 숙소 검색·예약경로와 계획이 이어진다. 숙박성향/수동예약메모만은 부분.",
+      "status": "P",
+      "coverage": "숙소성향·예약일정 정리",
+      "qualityOutcome": "실시간숙소검색 미확인",
+      "evidenceIds": [
+        "J3",
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning",
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 23,
+      "feature": "빠르고 쉬운 이용 흐름",
+      "threshold": "참여 진입·입력 흐름과 실제 완료시간/부담을 구분한다. 빠르다는 홍보는 효과검증 아님.",
+      "status": "C",
+      "coverage": "웹앱·초대·RSVP",
+      "qualityOutcome": "실제완료시간/참여율 미검증",
+      "evidenceIds": [
+        "J1",
+        "J2"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/",
+        "https://www.letsjetty.com/faqs"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 24,
+      "feature": "여행 준비의 통합 관리",
+      "threshold": "조건→추천→합의→일정→예약준비를 연결한다. 일부만 연결되면 부분.",
+      "status": "P",
+      "coverage": "설문→공동일정·예약정보",
+      "qualityOutcome": "검색·자동조율·예약완결 미확인",
+      "evidenceIds": [
+        "J1",
+        "J4"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/",
+        "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    },
+    {
+      "product": "Let's Jetty",
+      "featureId": 25,
+      "feature": "한국 외 목적지 지원",
+      "threshold": "한국 밖 목적지로 계획을 구성한다. 모든나라 동등한 데이터 품질을 뜻하지 않음.",
+      "status": "C",
+      "coverage": "해외여행 설문예시",
+      "qualityOutcome": "지역데이터 추천품질과 구별",
+      "evidenceIds": [
+        "J3"
+      ],
+      "evidenceUrls": [
+        "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning"
+      ],
+      "currentInspectionDate": "2026-10-21",
+      "currentExecutionTest": false
+    }
+  ],
+  "sources": {
+    "R1": {
+      "url": "https://www.rondinello.com/",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "개인 예산·음식·보행·must-do 수집, 조건별 경로, 무료 생성·공유, 선택적 예약 링크. 영업·재고·식이 세부 재확인 필요.",
+      "limitation": "공식 공급 주장; 현재 실행·품질 검증 아님"
+    },
+    "R2": {
+      "url": "https://www.rondinello.com/about",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "무료 핵심계획, 선택 제휴 수익, 위치·시간 기반 일정, 가능한 범위의 신뢰·조건 점검과 현행정보 재확인.",
+      "limitation": "웹도구 캐시 표시 2개월 전; 오늘 읽은 공식 원문, 오늘 배포상태 증명 아님"
+    },
+    "R3": {
+      "url": "https://www.rondinello.com/destinations",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "유럽·미주·아시아·오세아니아·아프리카 도시 가이드 목록.",
+      "limitation": "웹도구 캐시 표시 3개월 전; 도시별 품질 동등성 미검증"
+    },
+    "T1": {
+      "url": "https://www.tripwave.co/",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "그룹 날짜·목적지·비공개예산, Smart Plan과 투표. 모든기능 무료 표방.",
+      "limitation": "같은 페이지에 iPhone coming soon과 App Store 이용가능 설명이 공존"
+    },
+    "T2": {
+      "url": "https://www.tripwave.co/faq",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "참석자 프로필 기반 생성·투표승격·하루수정·규칙감사, 10회 성공생성/24시간. 링크·예약정보 수동보관.",
+      "limitation": "공식 기능 설명, 실제 다수 참석자·모든 조건 충족 재시험 없음"
+    },
+    "T3": {
+      "url": "https://www.tripwave.co/use-cases/friends",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "개인프로필 재사용, 식이요약·활동차이·숙박성향 충돌, 출발공항·개인일일예산 맥락.",
+      "limitation": "웹도구 캐시 4주 전; 항공·호텔 실시간 검색/발권 증거 아님"
+    },
+    "P1": {
+      "url": "https://www.trippal.app/",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "링크별 개인 입력·목적지 비교·개인별 빠진 희망·타협·투표·일별계획 주장. AI추정이며 예약/확약 아님 명시.",
+      "limitation": "공개 예시는 실제 여행자 답변 아님; 실행 미검증"
+    },
+    "J1": {
+      "url": "https://www.letsjetty.com/",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "웹기반 초대·설문·RSVP·공동 일정.",
+      "limitation": "가입 후 실사용 미검증"
+    },
+    "J2": {
+      "url": "https://www.letsjetty.com/faqs",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "무료 가입/이용, 프리미엄 업그레이드. 모바일 홈화면 추가 방식.",
+      "limitation": "유료가격/무료설문 수량 미기재"
+    },
+    "J3": {
+      "url": "https://www.letsjetty.com/blog/planning-a-group-trip-here-are-12-questions-to-ask-your-group-before-itinerary-planning",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "자사 설문에 예산·필수활동·이동·휴식·의사결정·알레르기/식이 질문을 넣도록 안내.",
+      "limitation": "질문 수집이며 자동해결/성분검증 아님"
+    },
+    "J4": {
+      "url": "https://www.letsjetty.com/blog/plan-the-perfect-trip-with-our-free-travel-itinerary-maker",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "그룹이 일정을 직접 입력·수정하고 항공·예약·활동을 날짜/시간별 정리, 변경 알림.",
+      "limitation": "자동경로·실시간예약 검색 설명 아님"
+    },
+    "J5": {
+      "url": "https://www.letsjetty.com/blog/introducing-first-class-trips-with-more-planning-power",
+      "kind": "current_official_read",
+      "readDate": "2026-10-21",
+      "fact": "First Class 유료 업그레이드의 무제한 설문·맞춤 초대·신기능 조기 접근.",
+      "limitation": "공개 가격 미기재"
+    },
+    "HR": {
+      "url": "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/rondinello.md",
+      "kind": "prior_direct_test_reused",
+      "readDate": "2026-10-21",
+      "observedDate": "2026-10-19",
+      "fact": "가상 A/B 무가입 입력·신규 생성, 식사 미정·카페 공원대체·4/4 표시, 재계획 오류, 지도/숙박 링크 결과.",
+      "limitation": "두 사람 실사용/별도기기 시험 아님; 오늘 재실행 아님"
+    },
+    "HT": {
+      "url": "/Users/jeongyun_shin/foreigner_bm/research_notes/여행 플랫폼 연결성과 이용 규모/tripwave.md",
+      "kind": "prior_direct_test_reused",
+      "readDate": "2026-10-21",
+      "observedDate": "2026-10-19",
+      "fact": "정식1명+게스트 목적지 투표. 상세Hard no 및200자수정 확인, 67자정상생성·카페투표저장, 시작시각/고기희망 누락, 항공목적지전달.",
+      "limitation": "두 정식계정 통합/별도기기 동기화 미검증; 오늘 재실행 아님"
+    },
+    "H19": {
+      "url": "/Users/jeongyun_shin/foreigner_bm/research/19_trip_planner_hands_on_comparison.md",
+      "kind": "prior_direct_test_reused",
+      "readDate": "2026-10-21",
+      "observedDate": "2026-10-18",
+      "fact": "Rondinello 최초입력·계획, Tripwave 제한된조건의 혼합메뉴 후보·투표저장.",
+      "limitation": "80자 때문에 상세요구 입력불가라는 해석은10/19 정정으로 대체; 최초 부정확입력은 성능비교 제외"
+    },
+    "H18": {
+      "url": "/Users/jeongyun_shin/foreigner_bm/research/18_collaborative_dietary_trip_planning.md",
+      "kind": "prior_research_reused",
+      "readDate": "2026-10-21",
+      "observedDate": "2026-10-18",
+      "fact": "공급 설명·사용관찰·수요의 구분 및 기존 비교 범위.",
+      "limitation": "새로운 소비자 효과 검증 아님"
+    },
+    "PX": {
+      "url": "https://www.trippal.app/room",
+      "kind": "current_search_only_direct_fetch_failed",
+      "readDate": "2026-10-21",
+      "fact": "검색 반환에는 5단계와 Book & Prepare가 보임.",
+      "limitation": "직접 열기/홈링크/후행슬래시 모두 Cache miss; 이를 기능 실행 증거로 쓰지 않음"
+    },
+    "RX": {
+      "url": "https://www.rondinello.com/pricing",
+      "kind": "current_fetch_failed",
+      "readDate": "2026-10-21",
+      "fact": "직접 읽기 실패.",
+      "limitation": "무료 정책은 읽힌 홈/about으로만 판단"
+    }
+  }
+}

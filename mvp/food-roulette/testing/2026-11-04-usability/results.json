@@ -1,0 +1,84 @@
+{
+  "completedAt": "2026-11-04T08:57:23.188412+00:00",
+  "testKind": "AI-operated UI functional walkthrough; not human usability validation",
+  "humanParticipants": 0,
+  "participantAvailability": "User replied no participants yet",
+  "automatedTests": {
+    "tests": 85,
+    "pass": 85,
+    "fail": 0
+  },
+  "syntaxCheck": "node --check src/app.js PASS",
+  "scenarios": [
+    {
+      "id": "U01",
+      "status": "PASS",
+      "observation": "Isolated first visit:KR53meals/80total,0saved/nohistory; Korean-to-English labels and title updated."
+    },
+    {
+      "id": "U02",
+      "status": "PASS",
+      "observation": "English Taiwan and Korean 한국 searches worked; Taiwan17meals/58total, full candidate DOM count58; KR80total/53meals after switch."
+    },
+    {
+      "id": "U03",
+      "status": "PASS",
+      "observation": "Full58 draw selected Phat kaphrao; result ingredients, uncertainty, sources and search controls displayed; nextdraw57 while58remainlisted."
+    },
+    {
+      "id": "U04",
+      "status": "PASS_WITH_EXTERNAL_LIMIT",
+      "observation": "Clicked Maps link Phat kaphrao Taipei; new Google Maps tab opened a Taipei Thai restaurant result. Exact menu availability/dietary suitability not checked. Local-name query was 비빔밥 Bibimbap Seoul."
+    },
+    {
+      "id": "U05",
+      "status": "PASS_BEHAVIOR_ONLY",
+      "observation": "TWvegan0verified/51excluded/7unknown; drawdisableduntil explicitexplore; then7candidates with unverified warning. KRmealvegan0/47/6. No human comprehension tested."
+    },
+    {
+      "id": "U06",
+      "status": "PASS",
+      "observation": "Added noseafood resets exploration consent tostrict. Exacttaro term changedTWexcluded51→52 andunknown7→6; removalrestored51/7; resetrestored58candidates."
+    },
+    {
+      "id": "U07",
+      "status": "PASS_BEHAVIOR_ONLY",
+      "observation": "Halal option saysCheckindividually andunsupportedautomaticassessment; strict0verified/0excluded/58unknown. Understanding is pending human observation."
+    },
+    {
+      "id": "U08",
+      "status": "PASS",
+      "observation": "SavedPhatkaphrao1; reloadretainedEN/TW/fullscope/saved1/recent1; unsavereturned0. Existing5190saved0/recent8 untouched."
+    },
+    {
+      "id": "U09",
+      "status": "PASS_RESPONSIVE_EMULATION_ONLY",
+      "observation": "390and320CSSviewports:pageWidth=viewport. 320options/fooddialogs bounds19..301,scrollWidth=clientWidth280. Escapeclosedoptionsdialog andreturnedfocustoall-options-button. Actualphonesnot tested; viewportoverridecleared."
+    },
+    {
+      "id": "U10",
+      "status": "FIXED_AND_RETESTED",
+      "observation": "Found countrychange retainedpriorcityTaipei. FixedmapCity clearingonlyonchangedcountry. SameTWreselectionretainedTaipei; switchingTW→KRclearedcityandBibimbapquerycontainednoTaipei. Consolewarn/errorcaptures empty."
+    }
+  ],
+  "confirmedBugsFixed": 1,
+  "codeChanges": [
+    {
+      "path": "mvp/food-roulette/src/app.js",
+      "before": "f8cc754f3f014b5dd37733782c7483044af4a5ef1496ac980a22185af3bf8804",
+      "after": "0a8d7d8eb7ac572630594d6b9409c11312b12bfd1ffef6da6fbe9bc0b935dea5"
+    }
+  ],
+  "unchangedBaselineFiles": 19,
+  "allFoodDataAndDietaryEngineUnchanged": true,
+  "externalLimit": "OneGoogleMapsdesktopwebhandoffobserved; noactualphone,locationpermission,reservation,menuavailabilityorvenueaudit",
+  "browserInterruption": "Oneautomaticoriginreviewtimeout; retriedonceassupportedandaccessrecovered. No control bypass. Waitingtimeisnotappperformance.",
+  "automationNotes": [
+    "AXtogglebuttonsappearedascheckboxes; wrongPlaywrightrolecausedtwotimeouts, correctedusingobservedDOMbuttonsemantics. Notanappbug.",
+    "Nativepane screenshots croppedemulatedviewport; finalproofcapturedviaauthorizedCDP usingactualviewportpageoffset. Noimageediting."
+  ],
+  "scopeLimits": [
+    "Originalaudit38snapshots/references/reports preserved; app.js UI changedafterthatdatedfreeze, so do not claim35currentappinputsremainbyte-identical.",
+    "No dietary re-adjudication, no data expansion, no human testing completed, no external recruitment, no remote deployment/commit/push."
+  ]
+}

@@ -1,0 +1,205 @@
+"""Manual semantic decisions after direct source reads; no regex fact splitting."""
+import json, hashlib
+from pathlib import Path
+from collections import Counter
+P=Path(__file__).parent
+DATE='2026-11-05'
+snap=json.loads((P/'current-inventory-snapshot.json').read_text())
+original={f['id']:f for f in snap['foods']}
+part=json.loads((P/'expression_review_a_partition.json').read_text())
+assigned=part['cases']; byfood={}
+for c in assigned: byfood.setdefault(c['foodId'],[]).append(c)
+spec={}
+def R(fid,kind,parts,note,section='Lead / composition paragraph',i=0,urls=None,presence=None,required=False,co=False):
+ c=byfood[fid][i]; assert c['assertionId'] not in spec
+ spec[c['assertionId']]=dict(kind=kind,parts=parts,note=note,section=section,urls=urls or [c['sourceUrls'][0]],presence=presence,required=required,co=co)
+
+R('WP5_ASX_001','and','Chinese herbs=중국 약초·허브;spices=향신료','싱가포르 박쿠테 조항은 허브와 향신료를 함께 설명하며 구체 종 목록은 없다. Teochew는 후추 맛의 맑은 국물이라고 구분한다.','Chinese-originated dishes / Bak kut teh')
+R('WP5_ASX_028','and','white flour=흰 정제가루(곡종 미상);water=물','현대 만두피가 흰 가루와 물 반죽임을 직접 설명한다. 가루의 곡종·모든 변형은 이 표현만으로 더 특정하지 않는다.','Preparation')
+R('WP5_AS_015','keep','','sweet and sour는 소스의 명칭·맛 표현이며 서로 다른 두 재료가 아니다. 소스의 세부 구성은 별도 정의 대상으로 남긴다.','Preparation')
+R('WP5_EUX_004','or','lamb=어린 양고기;mutton=다 자란 양고기','전통형의 양고기 연령 대안이다. 본문에 소고기·새끼 염소 변형도 있어 이 두 항목을 모든 스튜에 필수인 완전목록으로 보지 않는다.')
+R('WP5_OTX_001','and','beef stock=소고기 육수;chicken stock=닭고기 육수','sauce brune 변형에서 두 육수를 함께 사용한다. 다른 그레이비와 채식 그레이비도 있어 푸틴 전체의 필수 두 재료로 일반화하지 않는다.','Recipe / brown gravy',presence='variant_only')
+R('WP5_OTX_006','or','steak=스테이크;lomito-style pork=로미토식 돼지고기','본문은 churrasco식 스테이크 또는 lomito식 돼지고기를 샌드위치 속으로 명시한다.',required=True)
+R('WP5_OTX_011','examples','chicken=닭고기;beef=소고기;pork=돼지고기;fish=생선','카사도의 단백질은 선택이며 닭·소·돼지·생선 등을 예시한다. 하나만 또는 반드시 있어야 한다는 완전목록을 만들지 않는다.',presence='optional')
+R('WP5_OTX_013','keep','','Cuba 절의 viandas라는 전분성 뿌리·덩이줄기 범주다. 서로 배타적인 두 재료도 구체 식물 목록도 아니므로 범주 표현을 유지한다.','Preparation / Cuba')
+R('WP5_OTX_015','or','ground pork=다진 돼지고기;ground beef=다진 소고기','도미니카 chimi의 고기를 다진 돼지고기 또는 소고기로 명시한다.',required=True)
+R('WP5_OTX_020','or','beef=소고기;chicken=닭고기','본문에서 소고기 또는 닭고기로 만들 수 있다고 명시한다. 도시에서 소고기가 더 흔하다는 설명이 필수 축종을 뜻하지 않는다.')
+R('WP5_OTX_028','or','goat=염소고기;sheep=양고기','음식 절은 보통 염소 또는 양이라고 한다. 다른 절의 다양한 고기 예시가 있어 이 둘이 모든 nyama choma의 필수 완전목록은 아니다.','Cuisine')
+R('WP5_OTX_031','or','beef=소고기;lamb=어린 양고기','Thiébou yapp 조항은 보통 소고기 또는 양고기로 조리한다고 명시한다.','Dishes / Thiébou yapp')
+R('WP5_OTX_032','or','lemon juice=레몬즙;lime juice=라임즙','yassa ganaar 표준 조리 설명의 감귤즙 대안이다. 변형 존재가 명시되어 해당 표준 조리형 범위로 한정한다.','Ingredients',required=True)
+R('WP5_OTX_037','or','pita=피타;laffa=라파','빵의 대안으로 피타 또는 라파가 직접 명시되어 있으며 전통 라파와 흔한 피타를 구별한다.',required=True)
+R('WP5_OTX_039','examples','chicken=닭고기;goat=염소고기;lamb=어린 양고기;camel=낙타고기;beef=소고기;fish=생선;shrimp=새우','Kabsa 재료절의 보통 쓰는 고기·해산물 예시를 각각 분리한다. 여러 변형에 걸친 목록이며 조합 전체가 필수이거나 배타적이라고 단정하지 않는다.','Ingredients',presence='variant_only')
+R('WP5_OTX_040','or','lamb=어린 양고기;camel=낙타고기;goat=염소고기;chicken=닭고기','Technique 절의 보통 사용하는 축종 대안이다. Zarb·Egypt 변형에는 다른 축종도 있어 전 음식의 완전목록은 아니다.','Technique')
+R('WP5_OTX_044','or','corned beef=콘비프;mutton=다 자란 양고기;fish=생선','lovo 설명에서 palusami에 이 셋 중 고기를 넣을 수 있다고 명시한다. 고기 없는 형태를 막지 않도록 선택 상태를 유지한다.','Lovo / palusami',presence='optional')
+R('WP5_OT_007','or','seasoned flour=양념한 가루;batter=튀김옷 반죽','서던 프라이드치킨의 코팅이 양념가루 또는 반죽으로 설명된다. 반죽의 달걀·우유 함유를 여기서 단정하지 않는다.',required=True)
+R('WP6_EU_002','or','fresh onion=생양파;pickled onion=절인 양파','양파라는 동일 식재료의 생것·절임 조리 형태 대안이며 절임액의 세부 성분은 확인하지 않았다.',required=True)
+R('WP6_OT_004','or','lard=돼지기름;vegetable fats and oils=식물성 유지','쌀과 콩 항목은 라드 또는 요즘 더 흔한 식물성 유지로 조리한다고 명시한다. 기존 변형 상태를 유지한다.','Typical dishes / Rice and beans',presence='variant_only')
+R('WP7_AS_015','or','lamb=어린 양고기;mutton=다 자란 양고기','지역음식 Hokkaido 항목은 lamb, 연결된 Jingisukan 본문은 mutton을 명시한다. 두 연령의 양고기를 조리형 대안으로 보존하되 완전목록으로 보지 않는다.','Hokkaido / Jingisukan lead',urls=['https://en.wikipedia.org/wiki/Japanese_regional_cuisine','https://en.wikipedia.org/wiki/Jingisukan'])
+R('WP7_AS_024','or','duck=오리고기;chicken=닭고기','Kanazawa Jibu-ni 항목은 전분을 입힌 오리 또는 닭 조각을 명시한다.','Chūbu / Jibu-ni')
+R('WP7_AS_053','or','mutton=다 자란 양고기;chicken=닭고기','polo 문단은 양 또는 닭을 먼저 볶고 채소·쌀을 넣는다고 설명한다.','Polo')
+R('WP7_AS_065','or','beef=소고기;pork=돼지고기;chicken=닭고기;shrimp=새우;seafood=해산물(종류 미상)','Kuaitiao rat na 조항의 구체 고기와 해산물 대안이다. 새우는 해산물 범주와 겹치므로 상호배타적 분류로 쓰지 않는다.','Individual dishes / Kuaitiao rat na')
+R('WP7_AS_072','or','chicken=닭고기;egg=달걀','Solo의 nasi liwet에 곁들이는 닭 또는 달걀이다. 밥 자체의 필수 성분으로 승격하지 않는다.','Central Java / Surakarta')
+R('WP7_AS_089','or','oxtail=소꼬리;ox tripe=소의 위','kare-kare 설명은 소꼬리 또는 소의 위를 주요 재료라고 한다. 기존 typical 표현의 대안 관계를 분리한다.','Main dishes / Kare-kare')
+R('WP7_AS_119','or','pork=돼지고기;chicken=닭고기','Mizoram 절의 Sawhchiar는 쌀에 돼지 또는 닭을 넣는다고 명시한다.','Mizoram')
+R('WP7_AS_120','or','fermented soya beans=발효 대두;fermented pork fat=발효 돼지기름','Mizoram의 bai는 bekang 또는 sa-um을 쓰며 후자는 단순 라드가 아니라 발효 돼지기름으로 설명된다.','Mizoram')
+R('WP7_AS_146','or','beef tenderloin=소 안심;lamb sirloin=양 등심','소 안심·양 등심 외 드물게 닭가슴살도 본문에 있으므로 이 두 후보는 비완전 대안목록이다.')
+R('WP7_AS_153','or','chicken=닭고기;other meat=다른 고기(축종 미상)','Jareesh 조항의 닭 또는 다른 고기라는 열린 대안이다. 미상의 고기를 특정 축종으로 확정하지 않는다.','Dishes / Jareesh')
+R('WP7_AS_162','or','pulse saaru=콩류 사루;meat saaru=고기 사루','식사에 곁들이는 사루는 콩류·고기·채소 형태가 설명된다. 이는 라기 무데 자체에 고기가 필수라는 뜻이 아니다.','Preparation / Eaten with')
+R('WP7_AS_185','or','lamb=어린 양고기;beef=소고기','본문에서 양 파오모와 소 파오모를 구별한다. 두 고기가 동시에 필요한 것은 아니다.')
+R('WP7_AS_190','or','goat meat=염소고기;mutton=다 자란 양고기;beef=소고기','도입부가 염소·양·소 스튜 대안을 명시한다. 문서 다른 부분의 lamb 등까지 배제하는 완전목록은 아니다.')
+R('WP7_AS_191','or','beef=소고기;water buffalo meat=물소고기','정보상자와 본문은 소 또는 물소의 고기·내장을 구분한다. 여기서는 원래 고기 진술의 축종 대안만 분리한다.')
+R('WP7_AS_192','or','beef=소고기;buffalo meat=물소고기','Sop saudara의 소 또는 물소 고기 대안이 직접 명시된다.')
+R('WP7_AS_193','or','pork=돼지고기;beef=소고기','Se’i의 흔한 축종이며 사슴 등 다른 고기도 명시되어 있다. 둘의 비완전 대안목록으로 유지한다.')
+R('WP7_AS_202','or','beef=소고기;cow trotters=소족','Bogor 절의 고기 또는 소족 대안이다. 다른 지역 soto의 조리형으로 확대하지 않는다.','Variants / Bogor')
+R('WP7_AS_205','or','beef=소고기;chicken=닭고기;pork=돼지고기;goat=염소고기','본문은 네 축종을 칼데레타 변형으로 명시한다. 서로 다른 조리형을 한 냄비 필수 재료로 합치지 않는다.')
+R('WP7_AS_208','or','chicken=닭고기;pork=돼지고기','닭 또는 돼지가 일반적이며 해산물 변형도 본문에 있다. 두 항목이 모든 아프리타다의 필수 완전목록은 아니다.')
+R('WP7_AS_211','or','pork=돼지고기;chicken=닭고기','Preparation의 보통 돼지·때로 닭이라는 살코기 대안이다. 별도로 쓰는 돼지간의 유무는 이 그룹이 대신하지 않는다.','Preparation')
+R('WP7_AS_213','and','sliced meat=얇게 썬 고기(축종 미상);chopped vegetables=썬 채소(종류 미상)','pancit bihon guisado 조항은 다양한 고기와 채소를 함께 쓰는 것으로 설명한다. 구체 축종·채소는 해당 조항만으로 미확정.','Types / Pancit bihon guisado')
+R('WP7_AS_215','and','pork=돼지고기;beef=소고기;blood-seasoned broth=피로 양념한 국물','본문은 돼지와 소고기를 함께 명시하고 국물에 돼지 또는 소의 피를 넣는다고 한다. 피의 축종 대안은 여기서 하나의 일반 혈액국물로 보존하며 둘 다 필수라고 하지 않는다.')
+R('WP7_AS_216','examples','pork=돼지고기;chicken=닭고기;mutton=다 자란 양고기;lamb=어린 양고기;seafood=해산물(종류 미상)','태국식 테이블 그릴의 고기·해산물 예시다. 여러 고기를 함께 조리할 수 있어 배타적 OR나 필수목록을 만들지 않는다.','Preparation and serving',presence='variant_only')
+R('WP7_AS_217','or','chicken=닭고기;pork=돼지고기','전통 chim chum의 닭 또는 돼지 대안이다. 본문이 추가 인용 필요 표시를 갖는다는 한계를 유지한다.')
+R('WP7_AS_218','or','meat=고기(축종 미상);seafood=해산물(종류 미상)','고기·해산물 대신 두부·채소 대체도 명시되어 있으므로 육류 두 범주가 모든 조리형의 필수목록이 아니다.','Ingredients')
+R('WP8_GLOBAL_002','examples','onion=양파;garlic=마늘','미국 토핑의 양파와 마리나라 변형의 마늘을 각각 직접 확인했다. 동시 사용을 배제하는 두 갈래 OR가 아니다.','Italian varieties / US toppings',presence='variant_only')
+R('WP9_AS_004','keep','','soup 또는 broth는 면을 찍는 국물이라는 같은 구성의 설명이다. 별개의 두 필수 재료로 쪼개지 않고 축종은 미확인으로 남긴다.')
+R('WP9_AS_008','and','ginger=생강;garlic=마늘','정보상자에 생강·마늘 페이스트가 명시되어 같은 페이스트의 두 구성으로 분리한다.','Infobox')
+R('WP9_AS_011','or','pork broth=돼지고기 육수;chicken broth=닭고기 육수;beef broth=소고기 육수','조리 설명의 세 육수 대안이다. 이전 variant_only를 유지하고 하나를 국가 선택만으로 확정하지 않는다.',presence='variant_only')
+R('WP9_AS_012','or','pork=돼지고기;Lao sausage=라오 소시지','바게트 속의 돼지고기 또는 라오 소시지 대안. 소시지의 세부 성분은 추정하지 않는다.',presence='variant_only')
+R('WP9_AS_012','or','shallots=샬롯;onion=양파','샌드위치 채소의 샬롯 또는 양파 대안이다.',i=1,presence='variant_only')
+R('WP9_AS_013','or','lamb=어린 양고기;chicken=닭고기','Emirati Cuisine 절은 보통 닭 또는 양으로 명시한다. 아르메니아 등 모든 하리사 변형으로 확대하지 않는다.','Emirati Cuisine',presence='variant_only')
+R('WP9_AS_014','keep','','빵을 적시는 국물·스튜라는 요리 구성·질감 대안이다. 별개의 직접 식재료로 기계분리하면 세부 성분을 아는 것처럼 보여 기존 표현을 유지한다.')
+R('WP9_AS_016','or','boneless chicken=뼈 없는 닭고기;keema=다진 고기(축종 미상)','파키스탄 noodles 항목은 and/or라고 한다. 닭 또는 키마 또는 둘 다 가능하며, 키마 축종은 특정하지 않는다.','Dishes / Noodles',presence='variant_only',co=True)
+R('WP9_AS_017','or','lemon=레몬;lime=라임','Chicken with Lime의 소스는 lemon and/or lime이므로 하나 이상 또는 둘 다 가능하다.','Dishes / Chicken with Lime',presence='variant_only',co=True)
+R('WP9_AS_018','or','chicken=닭고기;prawns=큰새우','해당 메뉴 제목의 닭 또는 새우 대안을 분리하며 red sauce와 별도 연결한다.','Dishes / Sweet and Sour Chicken or Prawns',presence='variant_only')
+R('WP9_AS_018','keep','','red sweet and sour sauce는 붉은 새콤달콤 소스 한 종류의 명칭이다. sweet와 sour를 식재료로 나누지 않는다.','Dishes / Sweet and Sour Chicken or Prawns',i=1)
+R('WP9_EU_007','or','boiled potatoes=삶은 감자;mashed potatoes=으깬 감자','Fish 절에서 튀긴 발트 청어에 흔히 곁들이는 감자 조리 형태 두 가지를 명시한다. 밑반찬의 버터·우유는 추정하지 않는다.','Fish')
+R('WP9_OT_007','keep','','이 문서에서는 chimichurri와 pico de gallo를 같은 드레싱의 대체 명칭으로 쓴다. 아르헨티나 chimichurri와 동치인 재료 규칙을 만들지 않는다.','Ingredientes')
+R('WP_D010','or','pork fillet=돼지 안심;pork loin=돼지 등심','돈가스의 두 돼지고기 부위 대안이다. 둘을 동시에 쓰는 필수 재료로 보지 않는다.','Preparation and serving',required=True)
+R('WP_D014','and','fermented broad beans=발효 잠두;chili=고추','마파두부 문서가 사용한 두반장을 잠두·고추 페이스트로 직접 설명한다. 이 조리의 두반장 구성으로만 연결하며 다른 모든 두반장 정의로 확대하지 않는다.')
+R('WP_D015','and','wheat flour=밀가루;grain flour=곡물가루(종류 미상)','도입부의 반죽에서 두 가루 범주가 함께 나오지만 지역별 반죽이 다르므로 그 도입부 조리형에 한정한다.','Lead / Regional variations',presence='typical')
+R('WP_D016','and','black sesame=검은깨;sugar=설탕','Sweet fillings의 검은깨 속은 설탕을 혼합한 한 변형이다. 다른 속에도 검은깨가 필수라는 뜻은 아니다.','Sweet fillings',presence='variant_only')
+R('WP_D016','and','peanuts=땅콩;sugar=설탕','Sweet fillings의 으깬 땅콩 속은 설탕과 혼합한 별도 변형이다.','Sweet fillings',i=1,presence='variant_only')
+R('WP_D020','or','tapioca flour=타피오카 가루;cornstarch=옥수수 전분','Hokkien형의 고구마가루 반죽에 타피오카가루 및/또는 옥수수전분이 쓰인다. 기존 starch 표현의 가루 명칭을 원문에 맞추고 혼합 가능성을 보존한다.','Regional variations / Hokkien and Teochew',presence='variant_only',co=True)
+R('WP_D028','examples','shrimp=새우;pork=돼지고기;chicken=닭고기;seafood=해산물(종류 미상)','똠얌의 여러 육류·해산물 조리형 예시다. 혼합 해산물도 있어 슬래시를 배타적 선택으로 바꾸지 않는다.','Preparation / Variations',presence='variant_only')
+R('WP_D032','or','oil=기름(종류 미상);margarine=마가린','나시고렝의 볶음 유지 대안을 명시한다. 기름 축종·식물종은 특정하지 않는다.')
+R('WP_D032','examples','egg=달걀;chicken=닭고기;prawns=큰새우;vegetables=채소(종류 미상)','본문은 함께 더하거나 곁들이는 재료 예시로 열거한다. 모두 필수 또는 하나만 선택하는 OR가 아니다.',i=1,presence='optional')
+R('WP_D036','or','pandan extract=판단잎 추출물;suji leaf extract=수지잎 추출물','초록색과 향을 내는 두 잎 추출물 대안을 직접 명시한다.')
+R('WP_D039','examples','chicken=닭고기;prawns=큰새우;fish=생선','락사의 토핑 예시이며 모든 종류에 하나씩 반드시 넣는 완전목록이 아니다.',presence='optional')
+R('WP_D039','or','tamarind=타마린드;asam gelugur=아삼 글루구르','신맛 국물의 산미 재료 예시다. 코코넛 국물 등 다른 락사 형태까지 필수로 묶지 않는다.',i=1,presence='variant_only')
+R('WP_D042','examples','sambar=삼바르;chutney=처트니','먹는 법 절은 삼바르와 처트니를 함께 곁들이기도 한다. 배타적 선택이 아닌 선택 곁들임으로 분리한다.','Serving',presence='optional')
+R('WP_D044','or','mustard seeds=겨자씨;cumin seeds=쿠민씨','찐 조각에 볶은 겨자씨 또는 쿠민씨로 양념한다고 명시한다.','Preparation')
+R('WP_D045','keep','','khoa와 khoya는 여기서 같은 농축 유고형물의 이름이다. 두 별개 우유 재료 또는 OR 대안으로 만들지 않는다.')
+R('WP_D045','examples','almonds=아몬드;cashews=캐슈넛','본문은 자주 올리는 말린 견과의 예시이며 아몬드·캐슈 모두 또는 어느 쪽도 가능한 토핑이다. 하나만 필수인 OR가 아니다.',i=1,presence='optional')
+R('WP_D049','or','dried whole chilies=통 말린 고추;chili powder=고춧가루','폴삼볼의 고추 형태 대안이다. 분말의 다른 첨가 성분은 알 수 없다.',required=True)
+R('WP_D052','or','mozzarella=모차렐라;caciocavallo=카초카발로','가장 흔한 ragù/sugo 속의 치즈 대안이다. 모든 아란치니에 같은 치즈를 요구하지 않는다.')
+R('WP_D057','or','goose=거위고기;duck=오리고기','Toulouse형에서 오리 또는 거위를 더한다고 설명한다. 카술레 전체의 필수 고기가 아니다.','Regional variants',presence='variant_only')
+R('WP_D057','examples','lamb=어린 양고기;mutton=다 자란 양고기','일반 고기 목록과 지역 조리형에서 어린 양·성체 양이 나타나지만 다른 고기와 섞는 조합도 허용한다. 두 연령을 배타적으로 강제하지 않는다.','Regional variants',i=1,presence='variant_only')
+R('WP_D059','or','flour=가루(곡종 미상);almond flour=아몬드 가루','정보상자는 대안으로 제시하지만 Preparation은 아몬드가루 추가도 설명한다. 둘의 동시 사용도 허용하는 비완전 대안으로 보존한다.','Infobox / Preparation',co=True)
+R('WP_D062','or','pancetta=판체타;bacon=베이컨','Ingredients 절에서 판체타 또는 베이컨을 명시한다. 두 가지 모두 필수라는 뜻이 아니다.','Ingredients',required=True)
+R('WP_D064','or','Portuguese cabbage=포르투갈 양배추;other leafy greens=다른 잎채소(종류 미상)','기본 couve-galega의 대체로 케일·겨자잎 등을 제시한다. 특정 종류를 모든 조리형에 확정하지 않는다.',required=True)
+R('WP_D069','or','red wine=적포도주;vinegar=식초','양념액은 적포도주·식초·둘의 조합으로 명시된다. 배타적 OR가 아니라 동시 사용 가능한 대안이다.','Regional variations',co=True)
+R('WP_D070','or','sour cream=사워크림;creme fraiche=크렘 프레슈','선택 곁들임의 유제품 대안이며 다른 소스도 열거되어 있다. 이것을 필수로 하지 않는다.',presence='optional')
+R('WP_D072','unresolved','','현재 Savory spinach pie의 재료절에서 시금치와 치즈·양파류는 직접 확인되지만 spinach or leafy greens라는 일반 대안 전체는 확인되지 않았다. 대체 잎채소 종류·조리형을 추정해서 추가하지 않는다.','Ingredients')
+R('WP_D072','or','feta=페타 치즈;other white salted cheese=다른 흰 소금 치즈','재료절은 다른 흰 치즈를 페타와 혼합하거나 페타 대신 쓸 수 있다고 한다. 따라서 혼합도 허용한다.','Ingredients',i=1,co=True)
+R('WP_D072','or','onion=양파;scallions=파','전통 속의 양파 또는 파 대안이 명시된다. 기존 optional 상태를 유지한다.','Ingredients',i=2,presence='optional')
+R('WP_D074','or','barley rusk=보리 러스크;dried bread=말린 빵','정보상자에 빵 또는 보리 러스크를 명시하지만 본문에서는 paximadi라는 빵 형태로 구체화한다. 서로 겹치는 빵 범주이며 배타적 식이 분류가 아니다.','Infobox / Description',required=True)
+R('WP_D074','or','feta=페타 치즈;mizithra=미지트라 치즈','치즈 토핑의 페타 또는 미지트라 대안이다. 예시 목록으로 모든 치즈 종류를 빠짐없이 열거했다고 보지 않는다.','Description',i=1,required=True)
+R('WP_D075','or','rice=쌀;orzo=오르조 파스타;pastina=파스티나; tapioca=타피오카','국물에 익히는 전분 재료를 쌀·오르조·파스티나·타피오카로 명시한다. 기존 pasta 범주를 직접 명명된 두 형태로 구분한다.','Soup')
+R('WP_D077','keep','','fruit와 berry는 겹치는 과일 범주다. 단맛 속의 포괄 표현으로 유지하며 둘을 배타적인 별개 재료로 만들지 않는다.','Lead / Poland')
+R('WP_D078','or','soured rye flour=발효 호밀가루;soured oats=발효 귀리','Poland 절에 호밀과 귀리 변형이 명시되지만 다른 곡물도 있으므로 이 두 항목만 모든 수프의 필수 완전목록으로 하지 않는다.','Poland')
+R('WP_D078','examples','sausage=소시지;bacon=베이컨;pork ribs=돼지갈비','고기는 일부 변형의 예시이며 여러 부위·가공육을 함께 쓰는 것까지 배제하지 않는다.','Poland',i=1,presence='variant_only')
+R('WP_D079','or','milk=우유;sour cream=사워크림','반죽 조리 설명의 우유 또는 사워크림 대안이다.','Preparation',required=True)
+R('WP_D079','or','walnut paste=호두 페이스트;chestnut paste=밤 페이스트','양귀비씨 속을 대체하는 호두 또는 밤 페이스트 변형이다. 양귀비씨 속에도 두 재료가 필수라고 보지 않는다.','Lead',i=1,presence='variant_only')
+R('WP_D080','or','beetroot=비트;beet sour=발효 비트즙','정보상자의 비트·발효 비트즙은 재료 형태의 대안이나 실제로 함께 쓸 수도 있다. 신맛의 근원을 반드시 둘 중 하나로만 제한하지 않는다.','Infobox / Beet sour',co=True)
+R('WP_D080','or','meat stock=고기 육수;bone stock=뼈 육수','본문은 고기·뼈 또는 둘 모두로 육수를 낸다고 한다. 채식·생선 육수 변형도 있으므로 필수 완전목록이 아니다.','Ingredients and preparation',i=1,co=True)
+R('WP_D081','unresolved','','Kutia 원문을 sugar·honey 위치로 두 번 열었으나 모두 timeout이었다. 기존 honey or sugar를 새 원문 확인 완료로 세지 않는다.','Unavailable: timeout')
+R('WP_D085','examples','ground black pepper=간 후추;ground red pepper=간 붉은 고추','도입부는 향신료 예시로 후추와 붉은 고추를 든다. 두 재료를 분리하되 모든 메네멘에서 둘 다 필수라고 주장하지 않는다.',presence='typical')
+R('WP_D086','or','beef=소고기;lamb=어린 양고기','가장 흔한 다진 고기의 축종 대안이다.')
+R('WP_D086','and','vegetables=채소(종류 미상);herbs=허브(종류 미상)','도입부는 채소와 허브를 함께 쓰고 이후 예시를 든다. 포괄 범주만 분리하며 모든 예시를 필수 성분으로 확대하지 않는다.',i=1)
+R('WP_D086','examples','chili pepper=고추;paprika=파프리카 가루','라흐마준의 향신료 예시로 두 항목이 명시된다. 모든 조리형에 둘 다 필수라고 하지 않는다.',i=2,presence='typical')
+R('WP_D087','or','butter=버터;margarine=마가린;palm oil=팜유;semneh=셈네','페이스트리를 가열하는 유지 대안이다. 유지의 공급원이나 마가린 세부 성분을 이 문장만으로 단정하지 않는다.','Preparation')
+R('WP_D087','or','rose water=장미수;orange blossom water=오렌지꽃수','시럽 향의 두 대안이며 기존 optional을 보존한다.','Preparation',i=1,presence='optional')
+R('WP_D088','or','tomato paste=토마토 페이스트;tomato sauce=토마토 소스','거의 항상 사용한다고 설명된 토마토 재료의 형태 대안이다.')
+R('WP_D088','keep','','본문의 meat especially pastirma는 상위 고기 범주와 그 예시다. 고기와 파스티르마를 독립된 배타적 두 갈래로 만들지 않는다.',i=1)
+R('WP_D090','or','beef=소고기;pork=돼지고기;lamb=어린 양고기','원형 khevsuruli의 고기 문구는 혼합을 명시한다. 세 축종을 하나씩만 강제하지 않고 혼합 가능한 변형으로 분리한다.','Ingredients',presence='variant_only',co=True)
+R('WP_D090','and','parsley=파슬리;coriander=고수','도시형 kalakuri에 쓰는 허브 두 가지를 분리한다. 고산 원형을 포함한 모든 힌칼리에 필수라고 하지 않는다.','Ingredients',i=1,presence='variant_only')
+R('WP_D090','or','mushrooms=버섯;potatoes=감자;cheese=치즈','고기 대신 사용할 수 있는 세 속 대안이다. 고기 속에 항상 함께 넣는 재료가 아니다.','Ingredients',i=2,presence='variant_only')
+R('WP_D090','or','warm water=따뜻한 물;broth=육수(재료 미상)','고기 속을 촉촉하게 하는 물 또는 육수 대안이다. 육수 축종은 미확인이다.','Consumption',i=3,presence='optional')
+R('WP_D092','keep','','ground walnuts와 walnut sauce는 호두의 구성·가공 형태 관계다. 본문은 호두 소스를 공통 성분으로 설명하므로 서로 독립적인 배타적 재료로 쪼개지 않는다.')
+R('WP_D092','examples','cabbage=양배추;eggplant=가지;spinach=시금치;beans=콩(종류 미상);beets=비트','본문의 채소 목록과 식당의 시금치·비트·흰콩 형태를 대조했다. 조리형 예시이며 모든 채소를 한 음식에 필수로 합치지 않는다.','Lead / common variations',i=1,presence='variant_only')
+R('WP_D094','or','rice=쌀;bulgur=불구르','쌀 형태와 불구르 대체형이 명시되며 팔레스타인·남부 레바논의 범위도 설명된다.','Infobox / Variations',required=True)
+R('WP_D094','examples','cumin=쿠민;coriander=고수;mint=민트','쓸 수 있는 양념으로 제시되어 있으며 서로 동시 사용을 금지하는 문장이 아니다. 선택 예시로 나눈다.','Variations',i=1,presence='optional')
+R('WP_D098','or','pomegranate juice=석류즙;pomegranate paste=석류 페이스트','정보상자의 석류즙과 Description의 페이스트는 같은 과일의 조리 형태다. 둘을 반드시 서로 배타적이라고 보지 않는다.','Infobox / Description',co=True)
+R('WP_D098','or','chunks of lamb=양고기 조각;ground meat balls=다진 고기 완자(축종 미상)','본문은 양고기 조각 또는 다진 고기 완자 사용을 설명한다. 다진 고기가 양고기와 겹칠 수 있고 닭·오리 변형도 있다.','Description',i=1,presence='variant_only')
+R('WP_D102','and','flour=가루(곡종 미상);water=물','모로코형 tadouira 농후제의 가루와 물을 분리한다. 다른 지역 harira의 모든 농후제는 아니다.','Preparation / Moroccan base recipe')
+R('WP_D102','or','rice=쌀;broken vermicelli=부순 버미첼리','모로코 기본 레시피에 명시된 쌀 또는 면 대안이다. 지역별 변형이 명시되어 전세계 모든 harira에 강제하지 않는다.','Preparation / Moroccan base recipe',i=1,required=True)
+R('WP_D102','or','beef=소고기;lamb=어린 양고기;chicken=닭고기','모로코 기본 레시피의 소량 고기 대안이다. 특정 기관·음식점의 실제 고기 사용은 이 목록으로 알 수 없다.','Preparation / Moroccan base recipe',i=2,required=True)
+R('WP_D103','or','bouillon cubes=부용 큐브;stock=육수(재료 미상)','Ingredients 절의 선택 육수 재료 대안이다. 부용과 액상 육수가 같은 성분이라고 추정하지 않는다.','Ingredients and preparation',presence='optional')
+R('WP_D103','examples','chicken=닭고기;turkey=칠면조고기;beef=소고기;lamb=어린 양고기;fish=생선','쌀과 조리하거나 곁들이는 단백질 예시다. 하나만 또는 반드시 들어가는 필수집합으로 만들지 않는다.','Ingredients and preparation',i=1,presence='optional')
+R('WP_D105','or','powdered chickpeas=병아리콩 가루;broad bean meal=잠두 가루','주재료의 병아리콩 또는 잠두 가루 대안을 명시한다. 다른 지역 콩류 형태도 있어 비완전목록으로 보존한다.')
+R('WP_D1060','examples','chicken=닭고기;turkey=칠면조고기','Alternative versions에서는 추가 가능한 고기를 예시한다. 배타적 대안 또는 필수가 아니므로 선택 성분으로 분리한다.','Alternative versions',presence='optional')
+R('WP_D1084','or','pig spine=돼지 등뼈;pig neck bones=돼지 목뼈','같은 동물의 뼈 부위 대안이다. 부위가 겹칠 수 있어 독립 축종이나 절대 배타적인 식재료로 보지 않는다.',required=True)
+R('WP_D1085','or','beef broth=소고기 육수;chicken broth=닭고기 육수','설명된 체에 거른 미꾸라지 살의 조리형에서 소 또는 닭 육수를 명시한다. 모든 지역 추어탕에 동일한 육수라고 일반화하지 않는다.','Preparation',required=True)
+R('WP_D1088','or','pork shoulder=돼지 어깨살;pork belly=돼지 삼겹살;pork hand=돼지 앞다리 부위','정보상자는 돼지의 세 부위를 대안으로 명시하고 본문은 삼겹살이 보통이라고 설명한다. 부위 혼합 가능성·완전목록은 확정하지 않는다.','Infobox / Lead',required=True)
+R('WP_D109','and','sweet peppers=단맛 고추;hot peppers=매운 고추','fried zaalouk라는 특정 조리 설명의 두 고추를 분리한다. 이 레시피의 필수이고 모든 zaalouk의 필수라는 주장은 하지 않는다.','Ingredients for fried zaalouk',presence='variant_only')
+R('WP_D1092','or','yamaimo=일본마;y nagaimo=중국마','Production은 일본마 또는 중국마 및 혼합을 허용한다. 두 이름을 같은 종의 동의어로 합치지 않는다.','Production',required=True,co=True)
+R('WP_D1098','or','Japanese vegetables=일본 채소(종류 미상);fruit=과일(종류 미상);anko bean paste=앙코 팥소','오야키의 속 종류 대안이다. 일반 채소·과일 범주에 특정 알레르기 성분을 임의 연결하지 않는다.',required=True)
+R('WP_D110','or','meat=고기(축종 미상);seafood=해산물(종류 미상)','일반적인 짭짤한 파스티야의 고기·해산물 형태를 구분한다. 본문에 우유 디저트형도 있어 이 그룹을 모든 pastilla의 필수 완전목록으로 보지 않는다.')
+R('WP_D1100','or','mung bean starch=녹두 전분;pea starch=완두 전분;potato starch=감자 전분','일반형은 녹두전분이고 완두·감자전분 대체가 가능하다고 명시한다. 역사적 다른 식물 재료도 있어 전체 변형의 완전목록은 아니다.')
+R('WP_D1107','or','soy sauce=간장;hoisin sauce=호이신 소스;sesame paste=참깨 페이스트','흔히 끼얹는 소스 세 가지가 or로 열거된다. 동시에 곁들이거나 다른 소스를 쓰는 모든 가능성을 배제하지 않는다.')
+R('WP_D111','or','semolina=세몰리나;flour=가루(곡종 미상)','본문의 세몰리나 또는 가루라는 반죽 대안이다. flour를 자동으로 밀·글루텐 확정 성분으로 바꾸지 않는다.',required=True)
+
+# Obvious transcription cleanups are kept explicit, not fuzzy ingredient mappings.
+for s in spec.values(): s['parts']=s['parts'].replace('; tapioca=', ';tapioca=').replace('y nagaimo=', 'nagaimo=')
+assert set(spec)=={c['assertionId'] for c in assigned}, ({c['assertionId'] for c in assigned}-set(spec))
+sources=[]; reviewed=[]; cases=[]
+for fid in part['foodIds']:
+ f=original[fid]; additions=[]; groups=[]; fsource=[]; uncertainties=[]
+ for c in byfood[fid]:
+  s=spec[c['assertionId']]; prefix='R41_EXPR_A_'+c['assertionId']; sid=prefix+'_SRC'
+  read=s['kind']!='unresolved' or fid!='WP_D081'
+  src=dict(id=sid,url=s['urls'][0],status='read' if read else 'unavailable',readDate=DATE,section=s['section'],paraphraseKo=s['note'],readScope='대상 표현의 실제 해당 문단 직접 판독' if read else '두 번 timeout; 검색 스니펫을 근거로 채택하지 않음')
+  sources.append(src); sourceids=[sid]
+  for n,u in enumerate(s['urls'][1:],2):
+   extra={**src,'id':sid+str(n),'url':u};sources.append(extra);sourceids.append(extra['id'])
+  fsource.extend(sourceids)
+  case=dict(foodId=fid,assertionId=c['assertionId'],originalRaw=c['raw'],originalPresence=c['presence'],originalSourceUrls=c['sourceUrls'],reviewedSourceUrls=s['urls'],sourceRead=read,sourceConfirmed=s['kind']!='unresolved',decision='unresolved' if s['kind']=='unresolved' else 'supported_no_change' if s['kind']=='keep' else 'split',interpretation=s['kind'],evidenceKo=s['note'],section=s['section'],readDate=DATE,sourceIds=sourceids,newAssertionIds=[],existingAssertionIds=[],replacementEffect='display_only',recipeCompleteness='not_established')
+  if s['kind'] in ['keep','unresolved']:
+   if s['kind']=='unresolved': uncertainties.append(s['note'])
+   cases.append(case);continue
+  components=[x.split('=',1) for x in s['parts'].split(';')]
+  gid=prefix+'_OR' if s['kind']=='or' else None
+  members=[]
+  for n,(en,ko) in enumerate(components,1):
+   presence=s['presence'] or ('variant_only' if s['kind']=='or' else c['presence'])
+   # Deduplicate only exact source names with matching presence; existing IDs stay original.
+   match=next((a for a in f['ingredients']+additions if a['raw'].casefold()==en.casefold() and a['presence']==presence),None)
+   if match:
+    aid=match['id'];case['existingAssertionIds'].append(aid)
+    if match in additions:
+     match['replacesAssertionIds']=list(dict.fromkeys(match.get('replacesAssertionIds',[])+[c['assertionId']]))
+     match['evidenceKo']+=' / '+s['note'] if s['note'] not in match['evidenceKo'] else ''
+   else:
+    aid=prefix+f'_I{n:02}'
+    a=dict(id=aid,termId=None,nameKo=ko,nameEn=en,raw=en,language='en',presence=presence,role='component',sourceUrls=s['urls'],sourceIds=sourceids,status='source_reviewed',evidenceKo=s['note'],replacesAssertionIds=[c['assertionId']],originalPresence=c['presence'],recipeScope=s['section'],form=s['section'])
+    if gid:a.update(choiceGroupId=gid,choiceOperator='OR')
+    additions.append(a);case['newAssertionIds'].append(aid)
+   members.append(aid)
+  if gid:
+   groups.append(dict(id=gid,operator='OR',required=s['required'],exhaustive=False,allowsCoOccurrence=True if s['co'] else None,assertionIds=members,sourceIds=sourceids,scopeNoteKo=s['note'],originalAssertionIds=[c['assertionId']]))
+   case['alternativeGroupId']=gid
+  # Correct semantics represented by existing individual assertions needs no duplicate additions.
+  if not case['newAssertionIds']:
+   case['decision']='supported_no_change';case['evidenceKo']+=' 동일 원문 이름·존재상태의 개별 진술이 이미 있어 중복 추가하지 않았다.'
+  cases.append(case)
+ reviewed.append(dict(foodId=fid,compositionId=f['compositionId'],reviewStatus='partial' if additions or groups or any(x['sourceRead'] for x in cases if x['foodId']==fid) else 'unresolved',scopeNoteKo='묶인 표현의 의미를 해당 Wikipedia 문단과 대조한 표시층 검수. 전체 음식 조리법 또는 식이 안전성의 재검수가 아니다.',sourceIds=list(dict.fromkeys(fsource)),assertions=additions,alternativeGroups=groups,uncertainties=uncertainties+['모든 지역·식당의 조리법과 재료 부재는 확정하지 않음. OR는 명시된 대안일 뿐 완전목록이 아님.'],recipeCompleteness='not_established',dietaryEffect='none'))
+counts=Counter(c['decision'] for c in cases)
+meta=dict(partitionFoods=len(reviewed),partitionAssertions=len(cases),dispositions=dict(counts),sourceReadCases=sum(c['sourceRead'] for c in cases),sourceConfirmedCases=sum(c['sourceConfirmed'] for c in cases),directlyReadUniqueUrls=len({s['url'] for s in sources if s['status']=='read'}),unavailableUniqueUrls=len({s['url'] for s in sources if s['status']=='unavailable'}),newAssertions=sum(len(f['assertions']) for f in reviewed),alternativeGroups=sum(len(f['alternativeGroups']) for f in reviewed),requiredAlternativeGroups=sum(g['required'] for f in reviewed for g in f['alternativeGroups']),allRecipesComplete=0)
+data=dict(schemaVersion=1,reviewedAt=DATE,meta=meta,sources=sources,foods=reviewed)
+(P/'expression_review_a.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+(P/'expression_review_a_cases.json').write_text(json.dumps(dict(schemaVersion=1,reviewedAt=DATE,meta=meta,partitionRule='Lexicographically sorted 214 unique food IDs; first107 ending WP_D111',cases=cases),ensure_ascii=False,indent=2)+'\n')
+assert len(cases)==133 and len(reviewed)==107
+ids=[a['id'] for f in reviewed for a in f['assertions']];assert len(ids)==len(set(ids))
+allowed={a['id'] for f in original.values() for a in f['ingredients']}|set(ids)
+assert all(a in allowed for f in reviewed for g in f['alternativeGroups'] for a in g['assertionIds'])
+assert all(set(a['replacesAssertionIds'])<={c['assertionId'] for c in assigned} for f in reviewed for a in f['assertions'])
+print(json.dumps(meta,ensure_ascii=False,indent=2))

@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-21",
+  "purpose": "새 재개 후 에모 도코누 요리책의 공개 열람 경로와 담포흐타크의 명명 배합·상충 출처 추가 추적",
+  "policy": "2026-11-21-expanded-source-policy.json",
+  "scope": {
+    "foodIds": [
+      "WP_D1288",
+      "WP_D1251"
+    ],
+    "otherFoodsNewlyReviewed": 0
+  },
+  "sources": [
+    {
+      "foodId": "WP_D1288",
+      "url": "https://agris.fao.org/search/en/providers/122535/records/65ddffab6eef00c2ce9f1974",
+      "publisher": "FAO AGRIS; 서지 제공 National Agricultural Library",
+      "status": "공개 서지 원문 직접 확인",
+      "readRange": "18–63행 제목·1969년·Alice Dede·발행처·자료 유형·서지 제공 기관",
+      "finding": "Ghanaian favourite dishes의 저자·1969년 판본·Anowuo Educational Publications 발행 정보만 확인했다. 레시피 본문은 제공되지 않으며 1995년판 Emo Dokon16쪽의 재료나 쪽수에 대한 근거가 아니다. 서지 제목 링크도 조리법 본문을 확보하지 못했다.",
+      "runtimeAdopted": false
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://www.bloomsbury.com/in/new-persian-cooking-9780857719553/",
+      "publisher": "Bloomsbury / I.B. Tauris",
+      "authors": [
+        "Jila Dana-Haeri",
+        "Shahrzad Ghorashian",
+        "Jason Lowe"
+      ],
+      "status": "출판사 공개 목차·서지 직접 확인; 목표 레시피 본문 미열람",
+      "readRange": "503–506행 제목·저자; 622–638행 Rice dishes 목차; 656–694행 판본·접근 안내",
+      "finding": "New Persian Cooking의 Rice dishes 목차에 Dampokhtak을 broad beans와 dill을 넣은 쌀 요리로 명명한다. 이는 다른 전문 책의 특정 조리형 단서이며 재료표·조리절을 읽은 것은 아니다. 기존 잠두형과의 범위, 리마콩형 및 페르시아어 정보상자의 다짐육·감자 설명을 해소하지 못했다. 목차에 등장하는 딜을 현재 실행 재료로 추가하지 않았다.",
+      "runtimeAdopted": false
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://books.google.com/books/about/New_Persian_Cooking.html?id=yg-MDwAAQBAJ",
+      "publisher": "Google Books의 Bloomsbury 제공 도서 정보",
+      "status": "공개 도서 소개·서지·목차·저자 소개 직접 확인; 목표 조리법 미열람",
+      "readRange": "서지 ISBN9780857719553·2011·240쪽, 저자 소개, Rice124쪽 장 목차, 미리보기 링크",
+      "access": "웹 도구 cache miss 뒤 동일 공개 URL 일반 HTML 열람; EUC-KR 디코딩",
+      "publicHtmlSha256": "a0f2bc2c2d9f94d4ee179d235852a2aa272c5f300505eaec1336113c4046407b",
+      "finding": "목표 전문 책과 저자 귀속을 대조했다. 장의 시작 쪽수124를 Dampokhtak의 실제 조리법 쪽수로 쓰지 않는다. 책 전체의 공통 단어 목록을 목표 요리의 재료로 전용하지 않는다. 동일 책의 출판사 페이지와 독립 레시피2개로 세지 않는다.",
+      "runtimeAdopted": false
+    }
+  ],
+  "failedAccess": [
+    {
+      "url": "https://doi.org/10.5040/9780755698370",
+      "linkedFrom": "Bloomsbury 출판사 도서 페이지의 Bloomsbury Collections 링크",
+      "status": "웹 도구 cache miss / not accessible",
+      "finding": "기관 도서관 접근 안내가 있지만 이 경로로 조리법을 읽지 못했다. 권한이 필요한 본문을 우회하지 않음."
+    },
+    {
+      "url": "https://books.google.com/books?id=yg-MDwAAQBAJ&q=dampokhtak&hl=en",
+      "status": "공개 도서 검색·미리보기 일반 접속에서 HTTP429",
+      "finding": "요청 제한 응답 뒤 추가 접근이나 우회하지 않음. 목표 레시피 원문 확인으로 세지 않는다."
+    },
+    {
+      "url": "https://books.google.com/books?id=yg-MDwAAQBAJ&jscmd=SearchWithinVolume2&q=dampokhtak&hl=en",
+      "status": "웹 도구 not accessible",
+      "finding": "검색 결과 본문 확보 없음. 내부검색이 성공했다고 기록하지 않음."
+    }
+  ],
+  "searchOnlyAndRepeatedLeads": [
+    {
+      "foodId": "WP_D1288",
+      "url": "https://collections.si.edu/search/results.htm?q=%22Cooking%2C+Ghanaian%22",
+      "status": "검색 결과 서지 단서만 확인",
+      "finding": "Smithsonian의 1969년104쪽 판본 소장 정보 단서. 목표 조리법의 디지털 본문은 확보하지 못함."
+    },
+    {
+      "foodId": "WP_D1288",
+      "url": "https://listserv.linguistlist.org/pipermail/ads-l/2004-January/035751.html",
+      "status": "이전에 확인한 목차가 검색에 재등장",
+      "finding": "1995년판16쪽 Emo Dokon 표기를 재발견했지만 새 원문 레시피 열람이 아니다. 다른 판본의 쪽수로 전파하지 않는다."
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://www.cookingandcooking.com/recipe.php?recname=dami-e-baghali-or-turmeric-rice-and-lima-beans",
+      "status": "기존 검토 개인 요리 블로그가 검색에 재등장",
+      "finding": "리마콩형의 기존 단서다. 이번 전문 책·전문 매체 허용을 개인 블로그 전체 허용으로 해석하지 않았으며 새 채택 없음."
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://dokumen.pub/new-persian-cooking-a-fresh-approach-to-the-classic-cuisine-of-iran-9781848855861-9780755698370-9780857719553.html",
+      "status": "검색 결과 사본 단서만 확인; 본문 열람·채택 없음",
+      "finding": "발행자 허가 재수록 또는 적법 공개 경로를 확인하지 못했다. 이 사본을 공식 미리보기의 대체 원문으로 쓰지 않았으며 검색 결과의 쪽수·재료를 실행에 반영하지 않았다."
+    }
+  ],
+  "result": {
+    "newCompletedReviews": 0,
+    "newIngredientAssertions": 0,
+    "newOptionChanges": 0,
+    "recordedScopeReviewsClosed": 2235,
+    "partialReviews": 9,
+    "remainingToStart": 0,
+    "fullCandidateValidationRerun": false,
+    "application": "review copy unchanged; live app unchanged",
+    "dietaryReliabilityGate": "failed; unchanged"
+  },
+  "blockerAudit": {
+    "freshAuditAfterUserResume": true,
+    "precedingBlockedRecord": "2026-11-21-resumed-impasse-audit.json",
+    "historicalBlockedTurnCountCarriedForward": false,
+    "consecutiveResumedGoalTurnsWithoutResolution": 1,
+    "sameCondition": "남은9개의 허용 상세 배합 또는 명명/구성 충돌 해소 원문 부족",
+    "status": "active; fresh resumed audit first turn; goal not marked complete or blocked",
+    "authorizationIsNotTheBlocker": true,
+    "next": "책 본문의 합법 공개 재수록 또는 명명 조리형을 직접 설명하는 새 자료가 필요하다. 반복 서지와 실패 경로를 새 배합이나 완료로 누적하지 않는다."
+  },
+  "integrity": {
+    "reviewInputHashesChecked": 186,
+    "liveInputHashesChecked": 56,
+    "artifactsPreserved": {
+      "validation.json": "09df161c0f12496f719bde0e37e885e3b472f2383a7539f7400c57971abbb04a",
+      "food-register.json": "82bb9d4998adc3c659678f851765b0a659a8f0ca674b70cdbcb7630595f65f58",
+      "verified-foods.md": "4e1630aa3dc2982668b40f70c11b58bd451fa10735c806c4707e7cea0a6609df"
+    },
+    "reviewedDecisions": 16054,
+    "newBlocks": 7301,
+    "priorFullCandidateChecks": 684540,
+    "newFullCandidateChecks": 0
+  },
+  "externalContactOrPurchase": false,
+  "remoteDeployCommitPush": false
+}

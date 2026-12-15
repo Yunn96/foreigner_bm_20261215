@@ -1,0 +1,28 @@
+{
+  "inputFrozenReferences": {
+    "a": {
+      "filename": "audit_a_reference.json",
+      "sha256": "dec9c0dcb9c7596016e36adbf5386a022405fc7f3a9bd97a873cd6415142cccd",
+      "registeredAt": "2026-11-03T14:27:24.239636+00:00",
+      "authorization": "Explicit reader/parent freeze notification before registration"
+    },
+    "b": {
+      "filename": "audit_b_reference.json",
+      "sha256": "0b8e783c54b45cf1d7f66c2f18413b2c81238794e2e2999490db14b4ed447aee",
+      "registeredAt": "2026-11-03T14:27:23.694274+00:00",
+      "authorization": "Explicit reader/parent freeze notification before registration"
+    },
+    "c": {
+      "filename": "audit_c_reference.json",
+      "sha256": "717a0593b94466b4d42f08fdb9fc4a9bff9558ed05282a5b9db775a1f3364ec1",
+      "registeredAt": "2026-11-03T14:32:01.331226+00:00",
+      "authorization": "Explicit reader/parent freeze notification before registration"
+    }
+  },
+  "outputSha256": {
+    "comparison_preliminary.json": "348d8a4246b4f45a0c3ca90a859c9a469e09909f9e9dd5691f3a934b78d610c0",
+    "review_queue.json": "b6f0f9c0807e27c0e4adbf057d4463ce05f8bf1566c1d2d89c106d49acf1d460",
+    "metrics.md": "5df5e5a74c9d44c046349a697aea39b5ff3d2cf6ff4665963d4d2d6d80e42a74",
+    "compare_audit.py": "7440debc05895875793e9319c52473fe3b8cbfaba5720927f9af89f7166923f0"
+  }
+}

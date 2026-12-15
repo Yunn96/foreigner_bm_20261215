@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1e2326">
+  <meta name="description" content="Discover a new bite on your travels. Pick a country, explore dietary preferences, and spin your way to a local food discovery.">
+  <title>음식 탐색 · BiteTrip</title>
+  <link rel="icon" type="image/svg+xml" href="./public/favicon.svg">
+  <link rel="stylesheet" href="./src/styles.css">
+  <link rel="stylesheet" href="./src/night.css">
+  <script type="module" src="./src/night-ui.js"></script>
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body class="night" data-page="explore">
+  <a class="sr-only skip-link" href="#explore">본문으로 건너뛰기 / Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="BiteTrip home">BiteTrip</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="nav-link" href="./" data-i18n="navSpin">오늘의 한 입</a>
+      <a class="nav-link active" aria-current="page" href="./explore.html" data-i18n="navExplore">음식 탐색</a>
+      <a class="nav-link" href="./saved.html"><span data-i18n="navSaved">저장한 음식</span> <span id="saved-count" class="bookmark-count">0</span></a>
+      <a class="nav-link" id="nav-recent" href="./recent.html" data-night="recentNav">최근 추첨</a>
+    </nav>
+    <button id="language-toggle" class="language-switch" type="button" aria-label="Switch to English"><span id="language-label">KO / EN</span></button>
+  </header>
+  <main id="app" class="page-shell" aria-busy="true">
+    <div id="loading" class="loading-state"><span class="loading-dot" aria-hidden="true"></span><span data-i18n="loading">여행의 메뉴를 펼치고 있어요…</span></div>
+    <section id="load-error" class="error-state" hidden role="alert"><h2 data-i18n="loadError">음식 목록을 불러오지 못했어요.</h2><p data-i18n="loadErrorCopy">연결을 확인하고 다시 시도해 주세요.</p><button id="retry" class="button button-primary" data-i18n="retry">다시 불러오기</button></section>
+    <div id="app-content" hidden>
+      <section id="explore" class="explore-section menu-page" tabindex="-1" aria-labelledby="explore-heading">
+        <div id="browse-content">
+          <div class="section-header">
+            <div>
+              <h1 id="explore-heading"></h1>
+              <button type="button" class="text-button" id="country-button" data-night="changeCountry" aria-haspopup="dialog">나라 변경</button>
+            </div>
+            <label class="search-field"><span aria-hidden="true">⌕</span><span class="sr-only" data-i18n="foodSearch">음식 이름 검색</span><input id="food-search" type="search" data-placeholder="foodSearch" placeholder="음식 이름 검색" autocomplete="off"></label>
+          </div>
+          <p id="browse-summary" class="browse-summary"></p>
+          <div id="food-list" class="food-grid"></div>
+          <button id="show-more" class="button button-secondary show-more" hidden data-i18n="showMore">음식 더 보기</button>
+          <section class="data-note"><span class="data-note-icon" aria-hidden="true">ⓘ</span><div><strong data-i18n="dataTitle">궁금한 음식부터, 확인은 꼼꼼하게.</strong><p id="catalog-size" class="catalog-size"></p><p id="data-description"></p></div><a href="https://www.wikipedia.org/" target="_blank" rel="noopener noreferrer">Wikipedia ↗</a></section>
+        </div>
+        <article id="shared-food" class="shared-food" hidden></article>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><span class="footer-brand">BiteTrip</span><p data-i18n="footer">Travel far. Eat curious.</p><div>Wikipedia contributors · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a><span class="footer-detail" data-i18n="attribution">자료 요약·번역·구조화 / 음식별 원문 링크 제공</span></div><span class="mvp-label">BiteTrip 1.0 · 데이터 기준 2026-12-02 · <a href="./privacy.html">개인정보 처리방침 / Privacy</a> · <a href="./support.html">지원 / Support</a></span></footer>
+  <dialog id="country-dialog" class="modal" aria-labelledby="country-dialog-heading"><div class="modal-header"><div><h2 id="country-dialog-heading" data-i18n="chooseCountry">어느 나라로 떠나볼까요?</h2></div><button class="modal-close" data-close aria-label="닫기 / Close">×</button></div><div class="modal-body"><label class="modal-search"><span aria-hidden="true">⌕</span><input id="country-search" type="search" data-placeholder="countrySearch" placeholder="나라 이름 검색" aria-label="나라 이름 검색 / Search countries" autocomplete="off"></label><div id="country-list" class="country-grid"></div></div></dialog>
+  <dialog id="food-dialog" class="modal food-modal" aria-labelledby="food-dialog-heading"><div class="modal-header"><p class="eyebrow" data-i18n="foodDetail">한 입 더 알아보기</p><button class="modal-close" data-close aria-label="닫기 / Close">×</button></div><div id="food-dialog-body" class="modal-body"></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

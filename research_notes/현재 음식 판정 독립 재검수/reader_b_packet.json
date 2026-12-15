@@ -1,0 +1,356 @@
+{
+  "auditId": "food-audit42-2026-11-10-v1",
+  "packet": "b",
+  "createdAt": "2026-11-10T14:01:29.452Z",
+  "options": [
+    {
+      "optionId": "E001",
+      "definitionEn": "Exclude animal body ingredients, eggs, dairy and honey. The complete composition remains unverified.",
+      "definitionKo": "동물 몸에서 나온 재료·달걀·유제품·꿀을 제외합니다. 원료가 모두 확인됐다는 뜻은 아닙니다."
+    },
+    {
+      "optionId": "E002",
+      "definitionEn": "Exclude animal flesh and slaughter-derived ingredients. Eggs and dairy are outside this ingredient exclusion.",
+      "definitionKo": "동물의 살·도축 유래 재료를 제외합니다. 달걀·유제품은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "optionId": "E003",
+      "definitionEn": "Exclude animal flesh, slaughter-derived ingredients and eggs. Dairy is outside this ingredient exclusion.",
+      "definitionKo": "동물의 살·도축 유래 재료와 달걀을 제외합니다. 유제품은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "optionId": "E004",
+      "definitionEn": "Exclude animal flesh, slaughter-derived ingredients and dairy. Eggs are outside this ingredient exclusion.",
+      "definitionKo": "동물의 살·도축 유래 재료와 유제품을 제외합니다. 달걀은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "optionId": "E005",
+      "definitionEn": "Exclude land-animal flesh and body ingredients. Personal permissions for seafood, eggs and dairy remain unset.",
+      "definitionKo": "육상 동물의 고기·몸에서 나온 재료를 제외합니다. 해산물·달걀·유제품 등의 개인 허용 범위는 미설정입니다."
+    },
+    {
+      "optionId": "P001",
+      "definitionEn": "Exclude pork and explicit pig body ingredients, including offal, bones, fat and stock. This is not halal assessment.",
+      "definitionKo": "돼지고기·돼지 내장·뼈·지방·육수처럼 돼지 몸에서 나온 재료를 제외합니다. 할랄 판정은 아닙니다."
+    },
+    {
+      "optionId": "P002",
+      "definitionEn": "Exclude beef and explicit cattle body ingredients, including offal, bones, fat and stock. Milk is outside this exclusion.",
+      "definitionKo": "소고기·소 내장·뼈·지방·육수처럼 소 몸에서 나온 재료를 제외합니다. 우유는 이 조건에 포함하지 않습니다."
+    },
+    {
+      "optionId": "P003",
+      "definitionEn": "Exclude fish, crustacean and mollusc ingredients. Seaweed is outside this exclusion. Allergy suitability is not assessed.",
+      "definitionKo": "어류·갑각류·연체동물에서 나온 재료를 제외합니다. 해조류는 제외하지 않으며 알레르기 적합 판정은 아닙니다."
+    },
+    {
+      "optionId": "P008",
+      "definitionEn": "Exclude explicitly named garlic, onion, scallion, leek, shallot and chive parts. Unspecified seasonings and flavoured oils remain unknown.",
+      "definitionKo": "마늘·양파·파·리크·샬롯·차이브의 명시된 부분을 제외합니다. 복합 조미료·향미유 내부는 미확인입니다."
+    }
+  ],
+  "instructionsFile": "protocol_blind.md",
+  "outputSchema": "reference_schema.json",
+  "cases": [
+    {
+      "caseId": "R42_WP_D036",
+      "foodId": "WP_D036",
+      "nameEn": "Klepon",
+      "nameKo": "클레폰",
+      "localNames": [
+        {
+          "text": "Klepon / Onde-onde / Buah Melaka",
+          "language": "id"
+        },
+        {
+          "text": "Klepon / Onde-onde / Buah Melaka",
+          "language": "ms"
+        }
+      ],
+      "country": "MY",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Klepon"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP_D1011",
+      "foodId": "WP_D1011",
+      "nameEn": "Papadzules",
+      "nameKo": "파파드술레스",
+      "localNames": [],
+      "country": "MX",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Papadzules"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP_D1079",
+      "foodId": "WP_D1079",
+      "nameEn": "Kānga waru",
+      "nameKo": "캉아 와루",
+      "localNames": [
+        {
+          "text": "Kānga waru",
+          "language": "und"
+        }
+      ],
+      "country": "NZ",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/K%C4%81nga_waru"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP_D1220",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "nameKo": "쿨리시 우크라이나 기장형",
+      "localNames": [
+        {
+          "text": "Куліш",
+          "language": "uk"
+        }
+      ],
+      "country": "UA",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%96%D1%88_(%D1%81%D1%82%D1%80%D0%B0%D0%B2%D0%B0)"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP_D145",
+      "foodId": "WP_D145",
+      "nameEn": "Lamington",
+      "nameKo": "래밍턴",
+      "localNames": [],
+      "country": "AU",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Lamington"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP_D389",
+      "foodId": "WP_D389",
+      "nameEn": "Gözleme",
+      "nameKo": "괴즐레메",
+      "localNames": [],
+      "country": "TR",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/G%C3%B6zleme"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP_D461",
+      "foodId": "WP_D461",
+      "nameEn": "Tihlo",
+      "nameKo": "티흘로",
+      "localNames": [],
+      "country": "ET",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tihlo"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP_D516",
+      "foodId": "WP_D516",
+      "nameEn": "Sosatie",
+      "nameKo": "소사티",
+      "localNames": [],
+      "country": "ZA",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sosatie"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP_D622",
+      "foodId": "WP_D622",
+      "nameEn": "Afghan biscuit",
+      "nameKo": "아프간 비스킷",
+      "localNames": [],
+      "country": "NZ",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Afghan_(biscuit)"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP_D771",
+      "foodId": "WP_D771",
+      "nameEn": "Pommes Anna",
+      "nameKo": "폼 안나",
+      "localNames": [],
+      "country": "FR",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pommes_Anna"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP5_ASX_024",
+      "foodId": "WP5_ASX_024",
+      "nameEn": "Ohn no khao swe",
+      "nameKo": "오노카우스웨",
+      "localNames": [],
+      "country": "MM",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Burmese_cuisine"
+      ],
+      "assignmentRole": "overlap_quality_check"
+    },
+    {
+      "caseId": "R42_WP5_EU_003",
+      "foodId": "WP5_EU_003",
+      "nameEn": "Pasta al pomodoro",
+      "nameKo": "파스타 알 포모도로",
+      "localNames": [
+        {
+          "text": "Pasta al pomodoro",
+          "language": "it"
+        }
+      ],
+      "country": "IT",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pasta_al_pomodoro"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP5_EUX_025",
+      "foodId": "WP5_EUX_025",
+      "nameEn": "Șaormă (Romanian shawarma association)",
+      "nameKo": "샤오르마(루마니아 샤와르마)",
+      "localNames": [
+        {
+          "text": "Șaormă",
+          "language": "ro"
+        }
+      ],
+      "country": "RO",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Shawarma",
+        "https://en.wikipedia.org/wiki/Romanian_cuisine"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP6_OT_006",
+      "foodId": "WP6_OT_006",
+      "nameEn": "Saudi Bukhari rice",
+      "nameKo": "사우디 부카리 라이스",
+      "localNames": [],
+      "country": "SA",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Saudi_Arabian_cuisine"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP7_AS_005",
+      "foodId": "WP7_AS_005",
+      "nameEn": "Maeun-tang",
+      "nameKo": "매운탕",
+      "localNames": [],
+      "country": "KR",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Maeun-tang"
+      ],
+      "assignmentRole": "overlap_quality_check"
+    },
+    {
+      "caseId": "R42_WP7_EU_018",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "nameKo": "Waterzooi",
+      "localNames": [
+        {
+          "text": "Waterzooi",
+          "language": "und"
+        }
+      ],
+      "country": "BE",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Belgian_cuisine"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP7_EU_146",
+      "foodId": "WP7_EU_146",
+      "nameEn": "Paprikás krumpli",
+      "nameKo": "Paprikás krumpli",
+      "localNames": [
+        {
+          "text": "Paprikás krumpli",
+          "language": "und"
+        }
+      ],
+      "country": "HU",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Hungarian_cuisine"
+      ],
+      "assignmentRole": "overlap_quality_check"
+    },
+    {
+      "caseId": "R42_WP7_OT_021",
+      "foodId": "WP7_OT_021",
+      "nameEn": "Ndizi nyama",
+      "nameKo": "은디지 냐마",
+      "localNames": [],
+      "country": "TZ",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Culture_of_Tanzania"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP7_OT_099",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "nameKo": "Dwida",
+      "localNames": [],
+      "country": "DZ",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+      ],
+      "assignmentRole": "primary"
+    },
+    {
+      "caseId": "R42_WP9_AS_012",
+      "foodId": "WP9_AS_012",
+      "nameEn": "Khao jee pâté",
+      "nameKo": "카오찌 파테 샌드위치",
+      "localNames": [],
+      "country": "LA",
+      "namedScope": "Exact named dish and any geographic/form qualifier in its name. Country is a context, not a recipe selection. Keep optional, typical, regional and alternative forms separate. If the title does not identify the described form, mark scope unresolved.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Khao_jee_p%C3%A2t%C3%A9"
+      ],
+      "assignmentRole": "primary"
+    }
+  ]
+}

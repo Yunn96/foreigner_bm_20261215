@@ -1,0 +1,87 @@
+{
+  "auditId": "food-audit42-2026-11-10-v1",
+  "reader": "b",
+  "recordType": "post-freeze source-scope clarification; not reference replacement",
+  "createdAt": "2026-11-10",
+  "sourceMethod": "Only the already-read source passages and reader B's own frozen reference were consulted. No new source collection, app output, comparison, previous audit or other-reader reference was opened.",
+  "frozenReferenceSha256": "71eaf56b03c6874333d76557afa874fc3e49f3ba99ac18f7d29ff5bdfaf996fc",
+  "cases": [
+    {
+      "caseId": "R42_WP7_OT_099",
+      "foodId": "WP7_OT_099",
+      "packetName": "Dwida",
+      "sources": [
+        {
+          "sourceId": "B20",
+          "url": "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne",
+          "revisionId": "240791953",
+          "section": "Spécialités culinaires → Les pâtes alimentaires",
+          "previouslyReadLines": "391–404; Dwida-specific paragraphs 401–402"
+        },
+        {
+          "sourceId": "B37",
+          "url": "https://fr.wikipedia.org/wiki/Kadid",
+          "revisionId": "212743923",
+          "section": "Kaddid lead and Technique de préparation",
+          "previouslyReadLines": "123–140"
+        }
+      ],
+      "sourceIdentity": "Dwida 자체는 vermicelli와 비슷한 가는 파스타의 명칭이다. 원문은 같은 단락에서 Jijel의 전통 조리와 Annaba의 우유 수프를 따로 기술한다.",
+      "conditionalScopes": [
+        {
+          "scope": "source-described Jijel preparation",
+          "sourceComposition": "닭고기·kadid·병아리콩·사프란·계피가 이 지역 조리 설명에 명시됨.",
+          "requiredWithinThisNamedForm": "닭고기는 단순 optional garnish가 아니다. 이 조리형으로 정확히 범위를 정하면 닭고기만으로 E001–E005 충돌이 지지된다. Kadid는 별도의 말린 고기이며 E001–E004 근거가 된다.",
+          "limits": "Kadid의 usually mutton은 종의 전칭 명제가 아니다. P001/P002/P003을 확정하거나 부재로 만들지 못한다. 닭고기의 E005 근거와 kadid의 종 공백을 혼합하지 않는다."
+        },
+        {
+          "scope": "source-described Annaba soup",
+          "sourceComposition": "농축 우유 바탕에 소금·후추를 넣는 수프이고 생치즈는 때때로 추가한다고 명시됨.",
+          "requiredWithinThisNamedForm": "이 우유 수프 조리형에서는 우유가 E001/E004의 직접 구성 근거다. 선택 치즈를 기다릴 필요가 없다. 치즈는 해당 조리형에서도 optional이다.",
+          "limits": "이 설명만으로 육류·달걀·그 밖의 성분 부재를 판정하지 않는다. lait concentré라는 원어에서 가당 여부를 추정하지 않는다."
+        }
+      ],
+      "unqualifiedPacketInterpretation": "Algeria라는 국가와 Dwida라는 무수식 이름은 두 지역형 중 하나를 선택하지 않는다. 원문은 이 둘이 가능한 모든 조리의 완결 OR라고 선언하지 않는다. 따라서 두 예시 모두 동물 재료가 있다는 이유만으로 모든 Dwida의 E001/E004를 필수로 합산하지 않았다.",
+      "eggScope": "절 도입부의 전통 파스타에 삶은 달걀을 더한다는 일반 관습은 Dwida-specific 재료 문장이 아니다. 원문 표현은 강하지만 적용 범위가 넓고 Annaba 세부 설명과도 범위 긴장이 있어, 무수식 Dwida의 필수 달걀로 승격하지 않았다.",
+      "frozenReferenceMeaning": "d2/d4/d5의 variant 표시는 무수식 Dwida에 대한 지위다. 명명된 Jijel형의 닭고기나 Annaba형의 우유가 그 조리 안에서 단순 선택이라는 뜻이 아니다.",
+      "remainingScopeQuestion": "판정 대상이 파스타 자체인지, 특정 지역의 완성 요리인지, 모든 지역 조리의 상위 이름인지 아직 하나로 정해지지 않았다. 동결 참조는 상위 무수식 이름을 보수적으로 다루었다.",
+      "referenceEdited": false
+    },
+    {
+      "caseId": "R42_WP5_EUX_025",
+      "foodId": "WP5_EUX_025",
+      "packetName": "Șaormă (Romanian shawarma association)",
+      "sources": [
+        {
+          "sourceId": "B13",
+          "url": "https://en.wikipedia.org/wiki/Shawarma",
+          "revisionId": "1384437009",
+          "section": "Lead; Preparation; Regional varieties → Middle East",
+          "previouslyReadLines": "197–203; 216–226"
+        },
+        {
+          "sourceId": "B14",
+          "url": "https://en.wikipedia.org/wiki/Romanian_cuisine",
+          "revisionId": "1379461840",
+          "section": "List of dishes → Meat → Shawarma entry",
+          "previouslyReadLines": "250–257, exact row 252"
+        }
+      ],
+      "sourceIdentity": "Romanian 행은 Shawarma의 현지 이름 șaormă와 현지 이용을 연결한다. 루마니아의 한 배합·육류 종·소스 조성을 제공하지 않는다.",
+      "definingMeatVsSpecies": "Shawarma lead의 회전구이 정의와 Preparation은 육류를 요리의 중심 구성으로 기술한다. 따라서 원문이 설명한 일반적인 육류 shawarma를 정확한 대상으로 삼으면 meat는 단순 optional 예시가 아니며 E001–E004의 필수 근거가 된다. lamb/mutton이 전통적이라는 말은 그 종만 필수라는 뜻이 아니다. 나열된 닭·칠면조·소·송아지 등은 육류 종류의 대안이다.",
+      "landAnimalAndCattle": "명시적으로 나열된 육류 조리 가지들은 각각 육상 동물이다. 그 명명 가지의 E005 근거는 있다. beef/veal은 P002 근거가 되는 일부 가지일 뿐 다른 육류 가지까지 소로 합산하지 못한다. generic meat 단어만을 육상 동물로 자동 치환하는 논리와는 다르다.",
+      "ordinaryVsUniversal": "읽은 lead에는 falafel도 대안으로 나타나며, 육류 중심 정의/Preparation과 범위 긴장이 있다. 동결 참조는 무수식 shawarma의 가능한 변형 전체를 포괄하는 읽기를 취해 E001–E005를 possible로 두었다. 이것은 일반적인 육류 shawarma에서 고기가 단순 선택 재료라는 주장이 아니다. 모든 변형의 전칭 판정과 원문이 설명한 일반 육류형 판정은 분리해야 한다.",
+      "falafelLimit": "Falafel 대안이 있다는 문장은 falafel형의 완전 원료가 확인되었다거나 아홉 조건을 모두 통과한다는 근거가 아니다. 이번에 falafel 정의나 루마니아의 falafel형 이용을 새로 조사하지 않았다.",
+      "ancillaryIngredients": [
+        "flatbread라는 말만으로 달걀·우유·버터·동물 지방을 채우지 못한다.",
+        "generic sauce/condiments라는 말만으로 egg/dairy/fish sauce/garlic을 추정하지 못한다.",
+        "fries만으로 동물성 튀김기름을 추정하지 못한다.",
+        "salad 또는 chopped vegetables만으로 onion/garlic이나 드레싱 성분을 추정하지 못한다.",
+        "읽은 Middle East 절이 명시한 garlic sauce는 그 명명 지역형의 P008 근거이며, toum의 egg-white OR starch는 그 소스의 선택 가지다. 루마니아 행이 이를 채택했다고 직접 말하지 않는다."
+      ],
+      "frozenReferenceMeaning": "sh1은 상위 이름 아래 육류 대안을 한 레코드로 묶었다. 육류형 내부의 필수 meat와 상위 이름의 변형 지위를 구별해서 읽어야 한다. sh3/sh4는 global source의 Middle Eastern 조건부 근거이며 특정 Romanian recipe 확인으로 읽으면 안 된다.",
+      "remainingScopeQuestion": "대상이 일반 육류 shawarma인지, falafel까지 포괄한 상위 이름인지, 루마니아에서 명명된 특정 배합인지가 미해결이다. 이 설명은 조건부 판정 논리를 명확히 할 뿐 동결 참조의 상태를 소급 교체하지 않는다.",
+      "referenceEdited": false
+    }
+  ]
+}

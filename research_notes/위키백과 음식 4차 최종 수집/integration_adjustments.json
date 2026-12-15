@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-30",
+  "adjustments": [
+    {
+      "decision": "append_global_ids_without_baseline_renumbering",
+      "starting_maxima_discovered": {
+        "food": 1083,
+        "composition": 1083,
+        "source": 1135,
+        "evidence": 1197,
+        "relationship": 74,
+        "queue": 264
+      },
+      "new_food_range": [
+        "WP_D1084",
+        "WP_D1363"
+      ],
+      "new_raw_foods": 280,
+      "admitted_after_integration": 280
+    },
+    {
+      "decision": "canonical_URL_reuse_is_source_dedup_only",
+      "note": "Same cuisine/list article may support separately named compositions. No food or source observation is dropped because its URL was already registered. Prior source records retain historical status; consult new dated observations."
+    },
+    {
+      "decision": "new_missing_finding_IDs_assigned",
+      "count": 293,
+      "note": "Explicit JSON pointers in id_crosswalk.json identify each originally unnumbered regional finding."
+    },
+    {
+      "decision": "stable_old_term_IDs_and_language_qualified_new_raw_labels",
+      "note": "English exact case/whitespace label grouping reuses old IDs; ko/id/pt/uk/es labels receive language::raw keys. Editorial English labels are pending translation relations, not approved synonyms."
+    },
+    {
+      "decision": "old_audit_gate_applied_only_in_new_effective_matrix",
+      "old_FALSE_retained": 2458,
+      "old_FALSE_to_UNKNOWN": 122,
+      "note": "91 insufficient + 31 not reassessed remain distinct. Old foods, original findings and original matrix remain unchanged in their source files."
+    },
+    {
+      "decision": "regional_method_denominators_preserved",
+      "note": "Europe 124 candidates/131 candidate paths/47 source observations; Other 127 candidates/26 queue paths/58 source observations. They are not added as one attempt count."
+    },
+    {
+      "decision": "final_wave_closed",
+      "note": "No automatic fifth collection. Parent/variant relationships and remaining research gaps do not approve independent roulette tickets."
+    },
+    {
+      "decision": "historical_queue_and_other_local_reference_resolution",
+      "resolved_occurrences": 26,
+      "mapping_file": "historical_reference_resolutions.json",
+      "note": "Old records remain exact; each original local reference is resolved at its JSON pointer through the inherited crosswalk, without erasing access failures."
+    }
+  ]
+}

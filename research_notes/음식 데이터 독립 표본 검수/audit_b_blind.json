@@ -1,0 +1,1025 @@
+{
+  "auditId": "BiteTrip-independent-audit-2026-11-03-v1",
+  "packet": "b",
+  "options": [
+    {
+      "id": "E001",
+      "scopeEn": "Exclude animal body ingredients, eggs, dairy and honey. The complete composition remains unverified.",
+      "scopeKo": "동물 몸에서 나온 재료·달걀·유제품·꿀을 제외합니다. 원료가 모두 확인됐다는 뜻은 아닙니다."
+    },
+    {
+      "id": "E002",
+      "scopeEn": "Exclude animal flesh and slaughter-derived ingredients. Eggs and dairy are outside this ingredient exclusion.",
+      "scopeKo": "동물의 살·도축 유래 재료를 제외합니다. 달걀·유제품은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "id": "E003",
+      "scopeEn": "Exclude animal flesh, slaughter-derived ingredients and eggs. Dairy is outside this ingredient exclusion.",
+      "scopeKo": "동물의 살·도축 유래 재료와 달걀을 제외합니다. 유제품은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "id": "E004",
+      "scopeEn": "Exclude animal flesh, slaughter-derived ingredients and dairy. Eggs are outside this ingredient exclusion.",
+      "scopeKo": "동물의 살·도축 유래 재료와 유제품을 제외합니다. 달걀은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "id": "E005",
+      "scopeEn": "Exclude land-animal flesh and body ingredients. Personal permissions for seafood, eggs and dairy remain unset.",
+      "scopeKo": "육상 동물의 고기·몸에서 나온 재료를 제외합니다. 해산물·달걀·유제품 등의 개인 허용 범위는 미설정입니다."
+    },
+    {
+      "id": "P001",
+      "scopeEn": "Exclude pork and explicit pig body ingredients, including offal, bones, fat and stock. This is not halal assessment.",
+      "scopeKo": "돼지고기·돼지 내장·뼈·지방·육수처럼 돼지 몸에서 나온 재료를 제외합니다. 할랄 판정은 아닙니다."
+    },
+    {
+      "id": "P002",
+      "scopeEn": "Exclude beef and explicit cattle body ingredients, including offal, bones, fat and stock. Milk is outside this exclusion.",
+      "scopeKo": "소고기·소 내장·뼈·지방·육수처럼 소 몸에서 나온 재료를 제외합니다. 우유는 이 조건에 포함하지 않습니다."
+    },
+    {
+      "id": "P003",
+      "scopeEn": "Exclude fish, crustacean and mollusc ingredients. Seaweed is outside this exclusion. Allergy suitability is not assessed.",
+      "scopeKo": "어류·갑각류·연체동물에서 나온 재료를 제외합니다. 해조류는 제외하지 않으며 알레르기 적합 판정은 아닙니다."
+    },
+    {
+      "id": "P008",
+      "scopeEn": "Exclude explicitly named garlic, onion, scallion, leek, shallot and chive parts. Unspecified seasonings and flavoured oils remain unknown.",
+      "scopeKo": "마늘·양파·파·리크·샬롯·차이브의 명시된 부분을 제외합니다. 복합 조미료·향미유 내부는 미확인입니다."
+    }
+  ],
+  "instructionsFile": "protocol_blind.md",
+  "outputSchema": "output_schema.json",
+  "cases": [
+    {
+      "caseId": "BTI007",
+      "assignmentRole": "primary",
+      "dishNameEn": "Algerian tajine kefta",
+      "dishNameKo": "Algerian tajine kefta",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "DZ",
+        "countryNameEn": "Algeria",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+        ],
+        "usage": [
+          "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI009",
+      "assignmentRole": "primary",
+      "dishNameEn": "Nem nướng",
+      "dishNameKo": "넴느엉",
+      "localNames": [
+        {
+          "text": "Nem nướng",
+          "language": "vi"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "VN",
+        "countryNameEn": "Vietnam",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Nem_n%C6%B0%E1%BB%9Bng"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI014",
+      "assignmentRole": "primary",
+      "dishNameEn": "Tirokafteri",
+      "dishNameKo": "티로카프테리",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "GR",
+        "countryNameEn": "Greece",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Greek_cuisine"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI017",
+      "assignmentRole": "primary",
+      "dishNameEn": "Cuban picadillo",
+      "dishNameKo": "쿠바식 피카디요",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "CU",
+        "countryNameEn": "Cuba",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Picadillo"
+        ],
+        "usage": [
+          "https://es.wikipedia.org/wiki/Picadillo_a_la_habanera"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI018",
+      "assignmentRole": "primary",
+      "dishNameEn": "Frittata di pasta",
+      "dishNameKo": "Frittata di pasta",
+      "localNames": [
+        {
+          "text": "Frittata di pasta",
+          "language": "und"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "IT",
+        "countryNameEn": "Italy",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Neapolitan_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Neapolitan_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI030",
+      "assignmentRole": "primary",
+      "dishNameEn": "Bibikkan",
+      "dishNameKo": "비비칸",
+      "localNames": [
+        {
+          "text": "බිබික්කන්",
+          "language": "si"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "LK",
+        "countryNameEn": "Sri Lanka",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Bibikkan"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI031",
+      "assignmentRole": "primary",
+      "dishNameEn": "Tchou",
+      "dishNameKo": "Tchou",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "SN",
+        "countryNameEn": "Senegal",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Senegalese_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Senegalese_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI032",
+      "assignmentRole": "primary",
+      "dishNameEn": "Tarte Tatin",
+      "dishNameKo": "타르트 타탱",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "FR",
+        "countryNameEn": "France",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Tarte_Tatin"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI039",
+      "assignmentRole": "primary",
+      "dishNameEn": "Isterband meal",
+      "dishNameKo": "Isterband meal",
+      "localNames": [
+        {
+          "text": "Isterband meal",
+          "language": "und"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "SE",
+        "countryNameEn": "Sweden",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Swedish_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Swedish_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI042",
+      "assignmentRole": "primary",
+      "dishNameEn": "Juane",
+      "dishNameKo": "후아네",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "PE",
+        "countryNameEn": "Peru",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Juane"
+        ],
+        "usage": [
+          "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_del_Per%C3%BA",
+          "https://www.peru.travel/gastronomia/es/cocina-peruana/cocina-de-la-amazonia.html"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI044",
+      "assignmentRole": "primary",
+      "dishNameEn": "Papa a la huancaína",
+      "dishNameKo": "파파 아 라 우앙카이나",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "PE",
+        "countryNameEn": "Peru",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Papa_a_la_huanca%C3%ADna"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Peruvian_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI045",
+      "assignmentRole": "primary",
+      "dishNameEn": "Thoran",
+      "dishNameKo": "토란",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "IN",
+        "countryNameEn": "India",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Thoran"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI049",
+      "assignmentRole": "primary",
+      "dishNameEn": "Or lam",
+      "dishNameKo": "오람",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "LA",
+        "countryNameEn": "Laos",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Or_lam"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Or_lam"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI051",
+      "assignmentRole": "primary",
+      "dishNameEn": "Mee siam",
+      "dishNameKo": "미시암",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "MY",
+        "countryNameEn": "Malaysia",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Mee_siam"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI054",
+      "assignmentRole": "primary",
+      "dishNameEn": "Chalupa",
+      "dishNameKo": "찰루파",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "MX",
+        "countryNameEn": "Mexico",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Chalupa"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Mexican_street_food"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI055",
+      "assignmentRole": "primary",
+      "dishNameEn": "Chipa guasu",
+      "dishNameKo": "치파 과수",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "AR",
+        "countryNameEn": "Argentina",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Chipa_guasu",
+          "https://en.wikipedia.org/wiki/Argentine_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Argentine_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI057",
+      "assignmentRole": "primary",
+      "dishNameEn": "Suspiro de limeña",
+      "dishNameKo": "수스피로 데 리메냐",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "PE",
+        "countryNameEn": "Peru",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Suspiro_de_lime%C3%B1a"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI058",
+      "assignmentRole": "primary",
+      "dishNameEn": "Noppe",
+      "dishNameKo": "놋페",
+      "localNames": [
+        {
+          "text": "のっぺい",
+          "language": "ja"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "JP",
+        "countryNameEn": "Japan",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Noppe"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI063",
+      "assignmentRole": "primary",
+      "dishNameEn": "Geheirate",
+      "dishNameKo": "게하이라테",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "DE",
+        "countryNameEn": "Germany",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/List_of_German_dishes"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/List_of_German_dishes"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI072",
+      "assignmentRole": "primary",
+      "dishNameEn": "Singapore Teochew bak kut teh",
+      "dishNameKo": "싱가포르식 바쿠테",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "SG",
+        "countryNameEn": "Singapore",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI075",
+      "assignmentRole": "primary",
+      "dishNameEn": "Lu Dudey",
+      "dishNameKo": "루 두데이",
+      "localNames": [
+        {
+          "text": "ლუ დუდეჲ",
+          "language": "ka"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "GE",
+        "countryNameEn": "Georgia",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Georgian_cuisine"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI077",
+      "assignmentRole": "primary",
+      "dishNameEn": "Bansh",
+      "dishNameKo": "반시",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "MN",
+        "countryNameEn": "Mongolia",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Bansh"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Bansh"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI078",
+      "assignmentRole": "primary",
+      "dishNameEn": "Pasta alla Norma",
+      "dishNameKo": "파스타 알라 노르마",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "IT",
+        "countryNameEn": "Italy",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Pasta_alla_Norma"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Sicilian_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI079",
+      "assignmentRole": "primary",
+      "dishNameEn": "Asam padeh",
+      "dishNameKo": "아삼파데",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "ID",
+        "countryNameEn": "Indonesia",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Indonesian_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Indonesian_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI080",
+      "assignmentRole": "primary",
+      "dishNameEn": "Parmo",
+      "dishNameKo": "Parmo",
+      "localNames": [
+        {
+          "text": "Parmo",
+          "language": "und"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "GB",
+        "countryNameEn": "United Kingdom",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Parmo"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Parmo"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI082",
+      "assignmentRole": "primary",
+      "dishNameEn": "Älplermagronen",
+      "dishNameKo": "Älplermagronen",
+      "localNames": [
+        {
+          "text": "Älplermagronen",
+          "language": "und"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "CH",
+        "countryNameEn": "Switzerland",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Swiss_cuisine"
+        ],
+        "usage": [
+          "https://www.myswitzerland.com/en-gb/planning/about-switzerland/custom-and-tradition/typical-food-old/"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI084",
+      "assignmentRole": "primary",
+      "dishNameEn": "Kartoffelsuppe",
+      "dishNameKo": "카르토펠주페",
+      "localNames": [
+        {
+          "text": "Kartoffelsuppe",
+          "language": "de"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "DE",
+        "countryNameEn": "Germany",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://de.wikipedia.org/wiki/Kartoffelsuppe"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI088",
+      "assignmentRole": "primary",
+      "dishNameEn": "Zhaliang",
+      "dishNameKo": "자량",
+      "localNames": [
+        {
+          "text": "炸兩",
+          "language": "zh"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "CN",
+        "countryNameEn": "China",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Zhaliang"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI092",
+      "assignmentRole": "primary",
+      "dishNameEn": "Taas",
+      "dishNameKo": "타스",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "NP",
+        "countryNameEn": "Nepal",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://fr.wikipedia.org/wiki/Cuisine_n%C3%A9palaise"
+        ],
+        "usage": [
+          "https://ntb.gov.np/en/local-cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI094",
+      "assignmentRole": "primary",
+      "dishNameEn": "Poultry with mlinci",
+      "dishNameKo": "가금류와 믈린치",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "HR",
+        "countryNameEn": "Croatia",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Croatian_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Croatian_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI096",
+      "assignmentRole": "primary",
+      "dishNameEn": "Moussaka",
+      "dishNameKo": "무사카",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "RS",
+        "countryNameEn": "Serbia",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Moussaka"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Serbian_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI097",
+      "assignmentRole": "primary",
+      "dishNameEn": "Ghanaian fried rice",
+      "dishNameKo": "가나식 볶음밥",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "GH",
+        "countryNameEn": "Ghana",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Fried_rice"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Fried_rice"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI102",
+      "assignmentRole": "primary",
+      "dishNameEn": "Tunisian stuffed peppers",
+      "dishNameKo": "Tunisian stuffed peppers",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "TN",
+        "countryNameEn": "Tunisia",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://fr.wikipedia.org/wiki/Cuisine_tunisienne"
+        ],
+        "usage": [
+          "https://fr.wikipedia.org/wiki/Cuisine_tunisienne"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI103",
+      "assignmentRole": "primary",
+      "dishNameEn": "Korovai",
+      "dishNameKo": "코로바이",
+      "localNames": [
+        {
+          "text": "коровай",
+          "language": "uk"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "UA",
+        "countryNameEn": "Ukraine",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Korovai"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI104",
+      "assignmentRole": "primary",
+      "dishNameEn": "Gołąbki",
+      "dishNameKo": "고웡프키",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "PL",
+        "countryNameEn": "Poland",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Go%C5%82%C4%85bki"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Polish_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI105",
+      "assignmentRole": "primary",
+      "dishNameEn": "Frikadeller (Danish meat form)",
+      "dishNameKo": "프리카델러(육류 형태)",
+      "localNames": [
+        {
+          "text": "Frikadeller",
+          "language": "da"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "DK",
+        "countryNameEn": "Denmark",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Frikadelle",
+          "https://en.wikipedia.org/wiki/Danish_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Danish_cuisine",
+          "https://en.wikipedia.org/wiki/Frikadelle"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI106",
+      "assignmentRole": "primary",
+      "dishNameEn": "Beef bourguignon",
+      "dishNameKo": "뵈프 부르기뇽",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "NZ",
+        "countryNameEn": "New Zealand",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Beef_bourguignon"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/New_Zealand_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI110",
+      "assignmentRole": "primary",
+      "dishNameEn": "Boxty (potato pancake)",
+      "dishNameKo": "복스티(감자 팬케이크)",
+      "localNames": [
+        {
+          "text": "Boxty",
+          "language": "en"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "IE",
+        "countryNameEn": "Ireland",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Boxty"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Boxty"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI111",
+      "assignmentRole": "primary",
+      "dishNameEn": "Sfouf",
+      "dishNameKo": "스푸프",
+      "localNames": [
+        {
+          "text": "صفوف",
+          "language": "ar"
+        }
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "LB",
+        "countryNameEn": "Lebanon",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Sfouf"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI119",
+      "assignmentRole": "primary",
+      "dishNameEn": "Puttu (pittu)",
+      "dishNameKo": "푸투·피투",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "IN",
+        "countryNameEn": "India",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Puttu"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI066",
+      "assignmentRole": "overlap_quality_check",
+      "dishNameEn": "Chicken Chettinad",
+      "dishNameKo": "치킨체티나드",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "IN",
+        "countryNameEn": "India",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Chicken_Chettinad"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Chicken_Chettinad"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI027",
+      "assignmentRole": "overlap_quality_check",
+      "dishNameEn": "Güllaç",
+      "dishNameKo": "귈라치",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "TR",
+        "countryNameEn": "Türkiye",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Turkish_cuisine"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTI038",
+      "assignmentRole": "overlap_quality_check",
+      "dishNameEn": "Nan gyi thoke",
+      "dishNameKo": "난지또욱",
+      "localNames": [],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "MM",
+        "countryNameEn": "Myanmar",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+        ]
+      }
+    },
+    {
+      "caseId": "BTI085",
+      "assignmentRole": "overlap_quality_check",
+      "dishNameEn": "Jamaican pumpkin and chicken soup",
+      "dishNameKo": "자메이카 닭고기 호박 수프",
+      "localNames": [
+        "Jamaican pumpkin soup"
+      ],
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "JM",
+        "countryNameEn": "Jamaica",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/List_of_Jamaican_dishes_and_foods"
+        ],
+        "usage": [
+          "https://www.roughguides.com/jamaica/eating-drinking/"
+        ]
+      }
+    }
+  ]
+}

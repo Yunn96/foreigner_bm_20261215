@@ -1,0 +1,3594 @@
+{
+  "schemaVersion": 1,
+  "completedAt": "2026-11-04T15:26:20.878Z",
+  "detailSHA256": "3ccbc7ab20ae15a0099dc07ce21f7f9d0ccabce21a7f4e4f9b3c4e112682bfd3",
+  "historicalInputHashChecks": [
+    {
+      "path": "mvp/food-roulette/public/data/catalog.json",
+      "expected": "63e1a2ed194a7c6f88143a370bad67ec48738f1aa32e1344a2c7836f1a29801c",
+      "actual": "63e1a2ed194a7c6f88143a370bad67ec48738f1aa32e1344a2c7836f1a29801c"
+    },
+    {
+      "path": "mvp/food-roulette/public/data/meal-scope-country.json",
+      "expected": "0e162c795d483b4a110cec1f255c805edbaf304f899a3e7d90a1043f181dec5f",
+      "actual": "0e162c795d483b4a110cec1f255c805edbaf304f899a3e7d90a1043f181dec5f"
+    },
+    {
+      "path": "mvp/food-roulette/public/data/dining-scope-census.json",
+      "expected": "e547cf180a109c8b57a45e46907dea45b05b05d2fc6886dd4e0c32379987e3fd",
+      "actual": "e547cf180a109c8b57a45e46907dea45b05b05d2fc6886dd4e0c32379987e3fd"
+    },
+    {
+      "path": "mvp/food-roulette/public/data/dietary-corrections.json",
+      "expected": "27b8c39a3691d95502cabc198ef3b6d0ea085f48683811ebbc18c2b08d92a14a",
+      "actual": "27b8c39a3691d95502cabc198ef3b6d0ea085f48683811ebbc18c2b08d92a14a"
+    },
+    {
+      "path": "mvp/food-roulette/public/data/ingredient-guards.json",
+      "expected": "cbad53dc5b2269205db38079c35aeeb192251bb764d3e1c64d644d40651b4c15",
+      "actual": "cbad53dc5b2269205db38079c35aeeb192251bb764d3e1c64d644d40651b4c15"
+    }
+  ],
+  "runtimeStatus": "available",
+  "rejectedFoods": 0,
+  "rejectedAssertions": 0,
+  "foods": 2244,
+  "countries": 83,
+  "historicalAssertions": 9770,
+  "historicalDisplayActive": 9514,
+  "historicalSuperseded": 256,
+  "newDirectAssertions": 1189,
+  "newDirectInactive": 0,
+  "allActiveAssertions": 10703,
+  "allStoredAssertions": 10959,
+  "newTerms": 353,
+  "foodsWithNoActiveIngredients": [
+    "WP_D967",
+    "WP9_OT_008",
+    "WP9_OT_014"
+  ],
+  "compoundDefinitions": 48,
+  "compoundLinkedAssertions": 1017,
+  "compoundLinkedActiveAssertions": 1017,
+  "optionAssessmentCount": 20196,
+  "priorFailOrHoldAssessmentsPreserved": 8518,
+  "beforeCounts": {
+    "false": 5395,
+    "heldUnknown": 3123,
+    "exposedUnknown": 11678
+  },
+  "afterCounts": {
+    "false": 5395,
+    "heldUnknown": 3357,
+    "exposedUnknown": 11444
+  },
+  "newUnknownHolds": 234,
+  "newUnknownHoldFoods": 51,
+  "newlyWithheldDiscoverablePairs": 234,
+  "alreadyUndiscoverableChangedPairs": 0,
+  "noNewFalseOrTrue": true,
+  "originalIngredientArraysUnchanged": true,
+  "unfilteredCountryPoolsUnchanged": 166,
+  "exactDirectRowChecks": 1189,
+  "institutionalDirectRows": 4,
+  "institutionalDirectLinksChecked": 4,
+  "institutionalOptionHoldPairs": 10,
+  "institutionalFoods": [
+    {
+      "foodId": "WP7_EU_194",
+      "nameEn": "Iakhni",
+      "assertionCount": 3
+    },
+    {
+      "foodId": "WP7_EU_288",
+      "nameEn": "Kontosouvli",
+      "assertionCount": 1
+    }
+  ],
+  "nestedOrGroups": 15,
+  "compoundDefinitionPropagation": "none",
+  "newUnknownHoldDetails": [
+    {
+      "foodId": "WP_D018",
+      "nameEn": "Liangpi",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D018_I014"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Liangpi",
+        "https://en.wikipedia.org/wiki/Garlic"
+      ]
+    },
+    {
+      "foodId": "WP_D110",
+      "nameEn": "Pastilla",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP_C110_I002_I02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pastilla",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D142",
+      "nameEn": "Jambalaya",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_B_WP_D142_01_02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jambalaya",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D221",
+      "nameEn": "Pad see ew",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_B_WP_D221_01_01",
+        "R41_EXPR_B_WP_D221_01_02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pad_see_ew",
+        "https://en.wikipedia.org/wiki/Meat",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D221",
+      "nameEn": "Pad see ew",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_B_WP_D221_01_01",
+        "R41_EXPR_B_WP_D221_01_02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pad_see_ew",
+        "https://en.wikipedia.org/wiki/Meat",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D221",
+      "nameEn": "Pad see ew",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_B_WP_D221_01_02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pad_see_ew",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D228",
+      "nameEn": "Thai fried rice",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_B_WP_D228_01_01"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Thai_fried_rice",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP_D381",
+      "nameEn": "Dushenina",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_B_WP_D381_01_01",
+        "R41_EXPR_B_WP_D381_02_02"
+      ],
+      "evidenceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0",
+        "https://en.wikipedia.org/wiki/Meat",
+        "https://en.wikipedia.org/wiki/Stock_(food)"
+      ]
+    },
+    {
+      "foodId": "WP_D381",
+      "nameEn": "Dushenina",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_B_WP_D381_01_01",
+        "R41_EXPR_B_WP_D381_02_02"
+      ],
+      "evidenceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%94%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0",
+        "https://en.wikipedia.org/wiki/Meat",
+        "https://en.wikipedia.org/wiki/Stock_(food)"
+      ]
+    },
+    {
+      "foodId": "WP_D531",
+      "nameEn": "Taco",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D531_I003",
+        "R41_WP_D531_I004",
+        "R41_WP_D531_I005",
+        "R41_WP_D531_I006",
+        "R41_WP_D531_I009",
+        "R41_WP_D531_I012"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Taco",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Seafood",
+        "https://en.wikipedia.org/wiki/Cheese",
+        "https://en.wikipedia.org/wiki/Sour_cream"
+      ]
+    },
+    {
+      "foodId": "WP_D531",
+      "nameEn": "Taco",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D531_I003",
+        "R41_WP_D531_I004",
+        "R41_WP_D531_I005",
+        "R41_WP_D531_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Taco",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D531",
+      "nameEn": "Taco",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D531_I003",
+        "R41_WP_D531_I004",
+        "R41_WP_D531_I005",
+        "R41_WP_D531_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Taco",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D531",
+      "nameEn": "Taco",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D531_I003",
+        "R41_WP_D531_I004",
+        "R41_WP_D531_I005",
+        "R41_WP_D531_I006",
+        "R41_WP_D531_I009",
+        "R41_WP_D531_I012"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Taco",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Seafood",
+        "https://en.wikipedia.org/wiki/Cheese",
+        "https://en.wikipedia.org/wiki/Sour_cream"
+      ]
+    },
+    {
+      "foodId": "WP_D531",
+      "nameEn": "Taco",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D531_I003",
+        "R41_WP_D531_I004",
+        "R41_WP_D531_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Taco",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP_D531",
+      "nameEn": "Taco",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D531_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Taco",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP_D531",
+      "nameEn": "Taco",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D531_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Taco",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP_D531",
+      "nameEn": "Taco",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D531_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Taco",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D531",
+      "nameEn": "Taco",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D531_I015"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Taco",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP_D539",
+      "nameEn": "Tlacoyo",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D539_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Tlacoyo",
+        "https://en.wikipedia.org/wiki/Cheese"
+      ]
+    },
+    {
+      "foodId": "WP_D539",
+      "nameEn": "Tlacoyo",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D539_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Tlacoyo",
+        "https://en.wikipedia.org/wiki/Cheese"
+      ]
+    },
+    {
+      "foodId": "WP_D560",
+      "nameEn": "Ají de gallina",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D560_I001",
+        "R41_WP_D560_I007",
+        "R41_WP_D560_I009",
+        "R41_WP_D560_I011",
+        "R41_WP_D560_I017",
+        "R41_WP_D560_I018"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Milk",
+        "https://en.wikipedia.org/wiki/Cheese",
+        "https://en.wikipedia.org/wiki/Parmesan",
+        "https://en.wikipedia.org/wiki/Egg_as_food",
+        "https://en.wikipedia.org/wiki/Poultry"
+      ]
+    },
+    {
+      "foodId": "WP_D560",
+      "nameEn": "Ají de gallina",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D560_I001",
+        "R41_WP_D560_I018"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Poultry"
+      ]
+    },
+    {
+      "foodId": "WP_D560",
+      "nameEn": "Ají de gallina",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D560_I001",
+        "R41_WP_D560_I017",
+        "R41_WP_D560_I018"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Egg_as_food",
+        "https://en.wikipedia.org/wiki/Poultry"
+      ]
+    },
+    {
+      "foodId": "WP_D560",
+      "nameEn": "Ají de gallina",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D560_I001",
+        "R41_WP_D560_I007",
+        "R41_WP_D560_I009",
+        "R41_WP_D560_I011",
+        "R41_WP_D560_I018"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Milk",
+        "https://en.wikipedia.org/wiki/Cheese",
+        "https://en.wikipedia.org/wiki/Parmesan",
+        "https://en.wikipedia.org/wiki/Poultry"
+      ]
+    },
+    {
+      "foodId": "WP_D560",
+      "nameEn": "Ají de gallina",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D560_I001",
+        "R41_WP_D560_I018"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Poultry"
+      ]
+    },
+    {
+      "foodId": "WP_D560",
+      "nameEn": "Ají de gallina",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D560_I002",
+        "R41_WP_D560_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina",
+        "https://en.wikipedia.org/wiki/Onion",
+        "https://en.wikipedia.org/wiki/Garlic"
+      ]
+    },
+    {
+      "foodId": "WP_D579",
+      "nameEn": "Sándwich de miga",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D579_I004",
+        "R41_WP_D579_I005",
+        "R41_WP_D579_I006",
+        "R41_WP_D579_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga",
+        "https://en.wikipedia.org/wiki/Ham",
+        "https://en.wikipedia.org/wiki/Egg_as_food",
+        "https://en.wikipedia.org/wiki/Cheese",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D579",
+      "nameEn": "Sándwich de miga",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D579_I004",
+        "R41_WP_D579_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga",
+        "https://en.wikipedia.org/wiki/Ham",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D579",
+      "nameEn": "Sándwich de miga",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D579_I004",
+        "R41_WP_D579_I005",
+        "R41_WP_D579_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga",
+        "https://en.wikipedia.org/wiki/Ham",
+        "https://en.wikipedia.org/wiki/Egg_as_food",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D579",
+      "nameEn": "Sándwich de miga",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D579_I004",
+        "R41_WP_D579_I006",
+        "R41_WP_D579_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga",
+        "https://en.wikipedia.org/wiki/Ham",
+        "https://en.wikipedia.org/wiki/Cheese",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP_D579",
+      "nameEn": "Sándwich de miga",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D579_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga",
+        "https://en.wikipedia.org/wiki/Ham"
+      ]
+    },
+    {
+      "foodId": "WP_D579",
+      "nameEn": "Sándwich de miga",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D579_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga",
+        "https://en.wikipedia.org/wiki/Ham"
+      ]
+    },
+    {
+      "foodId": "WP_D579",
+      "nameEn": "Sándwich de miga",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP_D579_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP5_OTX_011",
+      "nameEn": "Casado",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP5_OTX_I0067_I01",
+        "R41_EXPR_A_WP5_OTX_I0067_I02",
+        "R41_EXPR_A_WP5_OTX_I0067_I03"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Casado",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP5_OTX_011",
+      "nameEn": "Casado",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP5_OTX_I0067_I03"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Casado",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP5_OTX_011",
+      "nameEn": "Casado",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP5_OTX_I0067_I02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Casado",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP5_OTX_039",
+      "nameEn": "Kabsa / machboos",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP5_OTX_I0189_I01",
+        "R41_EXPR_A_WP5_OTX_I0189_I02",
+        "R41_EXPR_A_WP5_OTX_I0189_I03",
+        "R41_EXPR_A_WP5_OTX_I0189_I05"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kabsa",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Goat_meat",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP5_OTX_039",
+      "nameEn": "Kabsa / machboos",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP5_OTX_I0189_I05"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kabsa",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP5_OTX_039",
+      "nameEn": "Kabsa / machboos",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP5_OTX_I0189_I06",
+        "R41_EXPR_A_WP5_OTX_I0189_I07"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kabsa",
+        "https://en.wikipedia.org/wiki/Fish_as_food",
+        "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_065",
+      "nameEn": "Rat na",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C065_I002_I01",
+        "R41_EXPR_A_WP7_AS_C065_I002_I02",
+        "R41_EXPR_A_WP7_AS_C065_I002_I03",
+        "R41_EXPR_A_WP7_AS_C065_I002_I04",
+        "R41_EXPR_A_WP7_AS_C065_I002_I05"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Thai_cuisine",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_065",
+      "nameEn": "Rat na",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C065_I002_I01",
+        "R41_EXPR_A_WP7_AS_C065_I002_I02",
+        "R41_EXPR_A_WP7_AS_C065_I002_I03",
+        "R41_EXPR_A_WP7_AS_C065_I002_I04",
+        "R41_EXPR_A_WP7_AS_C065_I002_I05"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Thai_cuisine",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_065",
+      "nameEn": "Rat na",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C065_I002_I01",
+        "R41_EXPR_A_WP7_AS_C065_I002_I02",
+        "R41_EXPR_A_WP7_AS_C065_I002_I03",
+        "R41_EXPR_A_WP7_AS_C065_I002_I04",
+        "R41_EXPR_A_WP7_AS_C065_I002_I05"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Thai_cuisine",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_065",
+      "nameEn": "Rat na",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C065_I002_I01",
+        "R41_EXPR_A_WP7_AS_C065_I002_I02",
+        "R41_EXPR_A_WP7_AS_C065_I002_I03",
+        "R41_EXPR_A_WP7_AS_C065_I002_I04",
+        "R41_EXPR_A_WP7_AS_C065_I002_I05"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Thai_cuisine",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_065",
+      "nameEn": "Rat na",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C065_I002_I01",
+        "R41_EXPR_A_WP7_AS_C065_I002_I02",
+        "R41_EXPR_A_WP7_AS_C065_I002_I03"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Thai_cuisine",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_065",
+      "nameEn": "Rat na",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C065_I002_I02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Thai_cuisine",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_065",
+      "nameEn": "Rat na",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C065_I002_I01"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Thai_cuisine",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_065",
+      "nameEn": "Rat na",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C065_I002_I04",
+        "R41_EXPR_A_WP7_AS_C065_I002_I05"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Thai_cuisine",
+        "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_215",
+      "nameEn": "Boat noodles",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C215_I003_I01",
+        "R41_EXPR_A_WP7_AS_C215_I003_I02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Boat_noodles",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_215",
+      "nameEn": "Boat noodles",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C215_I003_I01",
+        "R41_EXPR_A_WP7_AS_C215_I003_I02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Boat_noodles",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_215",
+      "nameEn": "Boat noodles",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C215_I003_I01",
+        "R41_EXPR_A_WP7_AS_C215_I003_I02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Boat_noodles",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_215",
+      "nameEn": "Boat noodles",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C215_I003_I01",
+        "R41_EXPR_A_WP7_AS_C215_I003_I02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Boat_noodles",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_215",
+      "nameEn": "Boat noodles",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C215_I003_I01",
+        "R41_EXPR_A_WP7_AS_C215_I003_I02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Boat_noodles",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_215",
+      "nameEn": "Boat noodles",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C215_I003_I01"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Boat_noodles",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_215",
+      "nameEn": "Boat noodles",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C215_I003_I02"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Boat_noodles",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_AS_216",
+      "nameEn": "Mu kratha",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_EXPR_A_WP7_AS_C216_I002_I05"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Mu_kratha",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_017",
+      "nameEn": "Coddle",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_017_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Coddle",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_018_I001",
+        "R41_WP7_EU_018_I002",
+        "R41_WP7_EU_018_I004",
+        "R41_WP7_EU_018_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Waterzooi",
+        "https://en.wikipedia.org/wiki/Egg_as_food",
+        "https://en.wikipedia.org/wiki/Cream",
+        "https://en.wikipedia.org/wiki/Fish_as_food",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_018_I004",
+        "R41_WP7_EU_018_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Waterzooi",
+        "https://en.wikipedia.org/wiki/Fish_as_food",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_018_I001",
+        "R41_WP7_EU_018_I004",
+        "R41_WP7_EU_018_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Waterzooi",
+        "https://en.wikipedia.org/wiki/Egg_as_food",
+        "https://en.wikipedia.org/wiki/Fish_as_food",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_018_I002",
+        "R41_WP7_EU_018_I004",
+        "R41_WP7_EU_018_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Waterzooi",
+        "https://en.wikipedia.org/wiki/Cream",
+        "https://en.wikipedia.org/wiki/Fish_as_food",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_018_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Waterzooi",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_018_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Waterzooi",
+        "https://en.wikipedia.org/wiki/Fish_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_018_I007",
+        "R41_WP7_EU_018_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Waterzooi",
+        "https://en.wikipedia.org/wiki/Onion",
+        "https://en.wikipedia.org/wiki/Leek"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_022",
+      "nameEn": "Cjarsons",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_022_I015",
+        "R41_WP7_EU_022_I016",
+        "R41_WP7_EU_022_I017"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Cjarsons",
+        "https://en.wikipedia.org/wiki/Egg_as_food",
+        "https://en.wikipedia.org/wiki/Milk",
+        "https://en.wikipedia.org/wiki/Butter"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_022",
+      "nameEn": "Cjarsons",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_022_I015"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Cjarsons",
+        "https://en.wikipedia.org/wiki/Egg_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_022",
+      "nameEn": "Cjarsons",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_022_I016",
+        "R41_WP7_EU_022_I017"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Cjarsons",
+        "https://en.wikipedia.org/wiki/Milk",
+        "https://en.wikipedia.org/wiki/Butter"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_022",
+      "nameEn": "Cjarsons",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_022_I008"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Cjarsons",
+        "https://en.wikipedia.org/wiki/Chives"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_053",
+      "nameEn": "Cannelloni",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_053_I003",
+        "R41_WP7_EU_053_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Cannelloni",
+        "https://en.wikipedia.org/wiki/Egg_as_food",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_053",
+      "nameEn": "Cannelloni",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_053_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Cannelloni",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_053",
+      "nameEn": "Cannelloni",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_053_I003",
+        "R41_WP7_EU_053_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Cannelloni",
+        "https://en.wikipedia.org/wiki/Egg_as_food",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_053",
+      "nameEn": "Cannelloni",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_053_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Cannelloni",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_053",
+      "nameEn": "Cannelloni",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_053_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Cannelloni",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_053",
+      "nameEn": "Cannelloni",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_053_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Cannelloni",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_082",
+      "nameEn": "Weißwurst",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_082_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Weisswurst",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_082",
+      "nameEn": "Weißwurst",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_082_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Weisswurst",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_082",
+      "nameEn": "Weißwurst",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_082_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Weisswurst",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_082",
+      "nameEn": "Weißwurst",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_082_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Weisswurst",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_082",
+      "nameEn": "Weißwurst",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_082_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Weisswurst",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_082",
+      "nameEn": "Weißwurst",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_082_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Weisswurst",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_082",
+      "nameEn": "Weißwurst",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_082_I007"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Weisswurst",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_086",
+      "nameEn": "Potjevleesch",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_086_I001",
+        "R41_WP7_EU_086_I002",
+        "R41_WP7_EU_086_I003",
+        "R41_WP7_EU_086_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Potjevleesch",
+        "https://en.wikipedia.org/wiki/Veal",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Rabbit"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_086",
+      "nameEn": "Potjevleesch",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_086_I001",
+        "R41_WP7_EU_086_I002",
+        "R41_WP7_EU_086_I003",
+        "R41_WP7_EU_086_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Potjevleesch",
+        "https://en.wikipedia.org/wiki/Veal",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Rabbit"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_086",
+      "nameEn": "Potjevleesch",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_086_I001",
+        "R41_WP7_EU_086_I002",
+        "R41_WP7_EU_086_I003",
+        "R41_WP7_EU_086_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Potjevleesch",
+        "https://en.wikipedia.org/wiki/Veal",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Rabbit"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_086",
+      "nameEn": "Potjevleesch",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_086_I001",
+        "R41_WP7_EU_086_I002",
+        "R41_WP7_EU_086_I003",
+        "R41_WP7_EU_086_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Potjevleesch",
+        "https://en.wikipedia.org/wiki/Veal",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Rabbit"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_086",
+      "nameEn": "Potjevleesch",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_086_I001",
+        "R41_WP7_EU_086_I002",
+        "R41_WP7_EU_086_I003",
+        "R41_WP7_EU_086_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Potjevleesch",
+        "https://en.wikipedia.org/wiki/Veal",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Rabbit"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_086",
+      "nameEn": "Potjevleesch",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_086_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Potjevleesch",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_086",
+      "nameEn": "Potjevleesch",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_086_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Potjevleesch",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_086",
+      "nameEn": "Potjevleesch",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_086_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Potjevleesch",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_127",
+      "nameEn": "Kebabpizza",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_127_I002",
+        "R41_WP7_EU_127_I003",
+        "R41_WP7_EU_127_I009",
+        "R41_WP7_EU_127_I010"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kebab_pizza",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Yogurt",
+        "https://en.wikipedia.org/wiki/Sour_cream"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_127",
+      "nameEn": "Kebabpizza",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_127_I002",
+        "R41_WP7_EU_127_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kebab_pizza",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_127",
+      "nameEn": "Kebabpizza",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_127_I002",
+        "R41_WP7_EU_127_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kebab_pizza",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_127",
+      "nameEn": "Kebabpizza",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_127_I002",
+        "R41_WP7_EU_127_I003",
+        "R41_WP7_EU_127_I009",
+        "R41_WP7_EU_127_I010"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kebab_pizza",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Yogurt",
+        "https://en.wikipedia.org/wiki/Sour_cream"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_127",
+      "nameEn": "Kebabpizza",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_127_I002",
+        "R41_WP7_EU_127_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kebab_pizza",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_127",
+      "nameEn": "Kebabpizza",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_127_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kebab_pizza",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_127",
+      "nameEn": "Kebabpizza",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_127_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kebab_pizza",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_147",
+      "nameEn": "Főzelék",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_147_I017",
+        "R41_WP7_EU_147_I028"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/F%C5%91zel%C3%A9k",
+        "https://en.wikipedia.org/wiki/Sour_cream",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_147",
+      "nameEn": "Főzelék",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_147_I028"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/F%C5%91zel%C3%A9k",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_147",
+      "nameEn": "Főzelék",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_147_I028"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/F%C5%91zel%C3%A9k",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_147",
+      "nameEn": "Főzelék",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_147_I017",
+        "R41_WP7_EU_147_I028"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/F%C5%91zel%C3%A9k",
+        "https://en.wikipedia.org/wiki/Sour_cream",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_147",
+      "nameEn": "Főzelék",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_147_I028"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/F%C5%91zel%C3%A9k",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_147",
+      "nameEn": "Főzelék",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_147_I028"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/F%C5%91zel%C3%A9k",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_147",
+      "nameEn": "Főzelék",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_147_I018",
+        "R41_WP7_EU_147_I024"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/F%C5%91zel%C3%A9k",
+        "https://en.wikipedia.org/wiki/Onion",
+        "https://en.wikipedia.org/wiki/Garlic"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_160",
+      "nameEn": "Babi pangang speciaal",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_160_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Babi_panggang",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_160",
+      "nameEn": "Babi pangang speciaal",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_160_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Babi_panggang",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_160",
+      "nameEn": "Babi pangang speciaal",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_160_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Babi_panggang",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_160",
+      "nameEn": "Babi pangang speciaal",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_160_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Babi_panggang",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_160",
+      "nameEn": "Babi pangang speciaal",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_160_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Babi_panggang",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_160",
+      "nameEn": "Babi pangang speciaal",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_160_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Babi_panggang",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_162",
+      "nameEn": "Broodje pom",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_162_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pom_(dish)",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_162",
+      "nameEn": "Broodje pom",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_162_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pom_(dish)",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_162",
+      "nameEn": "Broodje pom",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_162_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pom_(dish)",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_162",
+      "nameEn": "Broodje pom",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_162_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pom_(dish)",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_162",
+      "nameEn": "Broodje pom",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_162_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pom_(dish)",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_163",
+      "nameEn": "Zrazy",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_163_I001",
+        "R41_WP7_EU_163_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Zrazy",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Egg_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_163",
+      "nameEn": "Zrazy",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_163_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Zrazy",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_163",
+      "nameEn": "Zrazy",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_163_I001",
+        "R41_WP7_EU_163_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Zrazy",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Egg_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_163",
+      "nameEn": "Zrazy",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_163_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Zrazy",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_163",
+      "nameEn": "Zrazy",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_163_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Zrazy",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_163",
+      "nameEn": "Zrazy",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_163_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Zrazy",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_168",
+      "nameEn": "Chebureki",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_168_I008",
+        "R41_WP7_EU_168_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Chebureki",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_168",
+      "nameEn": "Chebureki",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_168_I008",
+        "R41_WP7_EU_168_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Chebureki",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_168",
+      "nameEn": "Chebureki",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_168_I008",
+        "R41_WP7_EU_168_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Chebureki",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_168",
+      "nameEn": "Chebureki",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_168_I008",
+        "R41_WP7_EU_168_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Chebureki",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_168",
+      "nameEn": "Chebureki",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_168_I008",
+        "R41_WP7_EU_168_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Chebureki",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_168",
+      "nameEn": "Chebureki",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_168_I008"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Chebureki",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_168",
+      "nameEn": "Chebureki",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_168_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Chebureki",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_169",
+      "nameEn": "Lancashire hotpot",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_169_I001",
+        "R41_WP7_EU_169_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Lancashire_hotpot",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_169",
+      "nameEn": "Lancashire hotpot",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_169_I001",
+        "R41_WP7_EU_169_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Lancashire_hotpot",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_169",
+      "nameEn": "Lancashire hotpot",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_169_I001",
+        "R41_WP7_EU_169_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Lancashire_hotpot",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_169",
+      "nameEn": "Lancashire hotpot",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_169_I001",
+        "R41_WP7_EU_169_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Lancashire_hotpot",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_169",
+      "nameEn": "Lancashire hotpot",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_169_I001",
+        "R41_WP7_EU_169_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Lancashire_hotpot",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_169",
+      "nameEn": "Lancashire hotpot",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_169_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Lancashire_hotpot",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_170",
+      "nameEn": "Steak and kidney pudding",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_170_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Steak_and_kidney_pudding",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_170",
+      "nameEn": "Steak and kidney pudding",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_170_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Steak_and_kidney_pudding",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_170",
+      "nameEn": "Steak and kidney pudding",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_170_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Steak_and_kidney_pudding",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_170",
+      "nameEn": "Steak and kidney pudding",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_170_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Steak_and_kidney_pudding",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_170",
+      "nameEn": "Steak and kidney pudding",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_170_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Steak_and_kidney_pudding",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_170",
+      "nameEn": "Steak and kidney pudding",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_170_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Steak_and_kidney_pudding",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_171",
+      "nameEn": "Cornish pasty",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_171_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pasty",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_171",
+      "nameEn": "Cornish pasty",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_171_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pasty",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_171",
+      "nameEn": "Cornish pasty",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_171_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pasty",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_171",
+      "nameEn": "Cornish pasty",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_171_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pasty",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_171",
+      "nameEn": "Cornish pasty",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_171_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pasty",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_171",
+      "nameEn": "Cornish pasty",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_171_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pasty",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_171",
+      "nameEn": "Cornish pasty",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_171_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Pasty",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_172",
+      "nameEn": "Faggots and peas",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_172_I001",
+        "R41_WP7_EU_172_I007",
+        "R41_WP7_EU_172_I008"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Faggot_(food)",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Offal",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_172",
+      "nameEn": "Faggots and peas",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_172_I001",
+        "R41_WP7_EU_172_I007",
+        "R41_WP7_EU_172_I008"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Faggot_(food)",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Offal",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_172",
+      "nameEn": "Faggots and peas",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_172_I001",
+        "R41_WP7_EU_172_I007",
+        "R41_WP7_EU_172_I008"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Faggot_(food)",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Offal",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_172",
+      "nameEn": "Faggots and peas",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_172_I001",
+        "R41_WP7_EU_172_I007",
+        "R41_WP7_EU_172_I008"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Faggot_(food)",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Offal",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_172",
+      "nameEn": "Faggots and peas",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_172_I001",
+        "R41_WP7_EU_172_I007",
+        "R41_WP7_EU_172_I008"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Faggot_(food)",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Offal",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_172",
+      "nameEn": "Faggots and peas",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_172_I001",
+        "R41_WP7_EU_172_I008"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Faggot_(food)",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Offal",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_172",
+      "nameEn": "Faggots and peas",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_172_I007"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Faggot_(food)",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_172",
+      "nameEn": "Faggots and peas",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_172_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Faggot_(food)",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_174",
+      "nameEn": "Korma",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_174_I001",
+        "R41_WP7_EU_174_I003",
+        "R41_WP7_EU_174_I007",
+        "R41_WP7_EU_174_I008",
+        "R41_WP7_EU_174_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Korma",
+        "https://en.wikipedia.org/wiki/Meat",
+        "https://en.wikipedia.org/wiki/Yogurt",
+        "https://en.wikipedia.org/wiki/Ghee",
+        "https://en.wikipedia.org/wiki/Butter",
+        "https://en.wikipedia.org/wiki/Cream"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_174",
+      "nameEn": "Korma",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_174_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Korma",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_174",
+      "nameEn": "Korma",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_174_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Korma",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_174",
+      "nameEn": "Korma",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_174_I001",
+        "R41_WP7_EU_174_I003",
+        "R41_WP7_EU_174_I007",
+        "R41_WP7_EU_174_I008",
+        "R41_WP7_EU_174_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Korma",
+        "https://en.wikipedia.org/wiki/Meat",
+        "https://en.wikipedia.org/wiki/Yogurt",
+        "https://en.wikipedia.org/wiki/Ghee",
+        "https://en.wikipedia.org/wiki/Butter",
+        "https://en.wikipedia.org/wiki/Cream"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_175",
+      "nameEn": "Jalfrezi",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_175_I001",
+        "R41_WP7_EU_175_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jalfrezi",
+        "https://en.wikipedia.org/wiki/Meat",
+        "https://en.wikipedia.org/wiki/Fish_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_175",
+      "nameEn": "Jalfrezi",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_175_I001",
+        "R41_WP7_EU_175_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jalfrezi",
+        "https://en.wikipedia.org/wiki/Meat",
+        "https://en.wikipedia.org/wiki/Fish_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_175",
+      "nameEn": "Jalfrezi",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_175_I001",
+        "R41_WP7_EU_175_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jalfrezi",
+        "https://en.wikipedia.org/wiki/Meat",
+        "https://en.wikipedia.org/wiki/Fish_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_175",
+      "nameEn": "Jalfrezi",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_175_I001",
+        "R41_WP7_EU_175_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jalfrezi",
+        "https://en.wikipedia.org/wiki/Meat",
+        "https://en.wikipedia.org/wiki/Fish_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_175",
+      "nameEn": "Jalfrezi",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_175_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jalfrezi",
+        "https://en.wikipedia.org/wiki/Fish_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_176",
+      "nameEn": "Madras curry",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_176_I001",
+        "R41_WP7_EU_176_I015"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Madras_curry",
+        "https://en.wikipedia.org/wiki/Onion",
+        "https://en.wikipedia.org/wiki/Garlic"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_177",
+      "nameEn": "Balti",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_177_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Balti_(food)",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_177",
+      "nameEn": "Balti",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_177_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Balti_(food)",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_177",
+      "nameEn": "Balti",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_177_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Balti_(food)",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_177",
+      "nameEn": "Balti",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_177_I006"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Balti_(food)",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_177",
+      "nameEn": "Balti",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_177_I002",
+        "R41_WP7_EU_177_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Balti_(food)",
+        "https://en.wikipedia.org/wiki/Garlic",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_178",
+      "nameEn": "Bhuna",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_178_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Bhuna",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_178",
+      "nameEn": "Bhuna",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_178_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Bhuna",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_178",
+      "nameEn": "Bhuna",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_178_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Bhuna",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_178",
+      "nameEn": "Bhuna",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_178_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Bhuna",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_178",
+      "nameEn": "Bhuna",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_178_I001",
+        "R41_WP7_EU_178_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Bhuna",
+        "https://en.wikipedia.org/wiki/Onion",
+        "https://en.wikipedia.org/wiki/Garlic"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_179",
+      "nameEn": "Dopiaza",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_179_I002",
+        "R41_WP7_EU_179_I003",
+        "R41_WP7_EU_179_I005",
+        "R41_WP7_EU_179_I008"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Dopiaza",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food",
+        "https://en.wikipedia.org/wiki/Butter"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_179",
+      "nameEn": "Dopiaza",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_179_I002",
+        "R41_WP7_EU_179_I003",
+        "R41_WP7_EU_179_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Dopiaza",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_179",
+      "nameEn": "Dopiaza",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_179_I002",
+        "R41_WP7_EU_179_I003",
+        "R41_WP7_EU_179_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Dopiaza",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_179",
+      "nameEn": "Dopiaza",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_179_I002",
+        "R41_WP7_EU_179_I003",
+        "R41_WP7_EU_179_I005",
+        "R41_WP7_EU_179_I008"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Dopiaza",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat",
+        "https://en.wikipedia.org/wiki/Chicken_as_food",
+        "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food",
+        "https://en.wikipedia.org/wiki/Butter"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_179",
+      "nameEn": "Dopiaza",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_179_I002",
+        "R41_WP7_EU_179_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Dopiaza",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_179",
+      "nameEn": "Dopiaza",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_179_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Dopiaza",
+        "https://en.wikipedia.org/wiki/Shrimp_and_prawn_as_food"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_179",
+      "nameEn": "Dopiaza",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_179_I001",
+        "R41_WP7_EU_179_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Dopiaza",
+        "https://en.wikipedia.org/wiki/Onion",
+        "https://en.wikipedia.org/wiki/Garlic"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_180",
+      "nameEn": "British vindaloo",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_180_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Vindaloo",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_180",
+      "nameEn": "British vindaloo",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_180_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Vindaloo",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_180",
+      "nameEn": "British vindaloo",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_180_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Vindaloo",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_180",
+      "nameEn": "British vindaloo",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_180_I003"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Vindaloo",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_194",
+      "nameEn": "Iakhni",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_SUPP_WP7_EU_194_I001"
+      ],
+      "evidenceUrls": [
+        "https://www.gobatumi.com/en/news/rogor-gavertot-qobuletshi-plajs-mighma-%E2%80%93-turistuli-gzamkvlevi",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_194",
+      "nameEn": "Iakhni",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_SUPP_WP7_EU_194_I001"
+      ],
+      "evidenceUrls": [
+        "https://www.gobatumi.com/en/news/rogor-gavertot-qobuletshi-plajs-mighma-%E2%80%93-turistuli-gzamkvlevi",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_194",
+      "nameEn": "Iakhni",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_SUPP_WP7_EU_194_I001"
+      ],
+      "evidenceUrls": [
+        "https://www.gobatumi.com/en/news/rogor-gavertot-qobuletshi-plajs-mighma-%E2%80%93-turistuli-gzamkvlevi",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_194",
+      "nameEn": "Iakhni",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_SUPP_WP7_EU_194_I001"
+      ],
+      "evidenceUrls": [
+        "https://www.gobatumi.com/en/news/rogor-gavertot-qobuletshi-plajs-mighma-%E2%80%93-turistuli-gzamkvlevi",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_194",
+      "nameEn": "Iakhni",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_SUPP_WP7_EU_194_I001"
+      ],
+      "evidenceUrls": [
+        "https://www.gobatumi.com/en/news/rogor-gavertot-qobuletshi-plajs-mighma-%E2%80%93-turistuli-gzamkvlevi",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_194",
+      "nameEn": "Iakhni",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_SUPP_WP7_EU_194_I001"
+      ],
+      "evidenceUrls": [
+        "https://www.gobatumi.com/en/news/rogor-gavertot-qobuletshi-plajs-mighma-%E2%80%93-turistuli-gzamkvlevi",
+        "https://en.wikipedia.org/wiki/Veal"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_226",
+      "nameEn": "Montreal smoked meat sandwich",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_226_I007"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Montreal-style_smoked_meat",
+        "https://en.wikipedia.org/wiki/Garlic"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_227",
+      "nameEn": "Montreal hot dog",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_227_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Montreal_hot_dog",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_244",
+      "nameEn": "Welsh rarebit",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_244_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Welsh_rarebit",
+        "https://en.wikipedia.org/wiki/Cheese"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_244",
+      "nameEn": "Welsh rarebit",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_244_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Welsh_rarebit",
+        "https://en.wikipedia.org/wiki/Cheese"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_266",
+      "nameEn": "Paistetut muikut",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_266_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Finnish_cuisine",
+        "https://en.wikipedia.org/wiki/Garlic_sauce"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_267",
+      "nameEn": "Karelian hot pot",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_267_I001",
+        "R41_WP7_EU_267_I002",
+        "R41_WP7_EU_267_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Karelian_hot_pot",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_267",
+      "nameEn": "Karelian hot pot",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_267_I001",
+        "R41_WP7_EU_267_I002",
+        "R41_WP7_EU_267_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Karelian_hot_pot",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_267",
+      "nameEn": "Karelian hot pot",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_267_I001",
+        "R41_WP7_EU_267_I002",
+        "R41_WP7_EU_267_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Karelian_hot_pot",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_267",
+      "nameEn": "Karelian hot pot",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_267_I001",
+        "R41_WP7_EU_267_I002",
+        "R41_WP7_EU_267_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Karelian_hot_pot",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_267",
+      "nameEn": "Karelian hot pot",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_267_I001",
+        "R41_WP7_EU_267_I002",
+        "R41_WP7_EU_267_I004"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Karelian_hot_pot",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Beef",
+        "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+        "https://en.wikipedia.org/wiki/Goat_meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_267",
+      "nameEn": "Karelian hot pot",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_267_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Karelian_hot_pot",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_267",
+      "nameEn": "Karelian hot pot",
+      "optionId": "P002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_267_I002"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Karelian_hot_pot",
+        "https://en.wikipedia.org/wiki/Beef"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_267",
+      "nameEn": "Karelian hot pot",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_267_I010"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Karelian_hot_pot",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_268",
+      "nameEn": "Kalakukko",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_268_I003",
+        "R41_WP7_EU_268_I004",
+        "R41_WP7_EU_268_I005",
+        "R41_WP7_EU_268_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kalakukko",
+        "https://en.wikipedia.org/wiki/Fish_as_food",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Bacon",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_268",
+      "nameEn": "Kalakukko",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_268_I003",
+        "R41_WP7_EU_268_I004",
+        "R41_WP7_EU_268_I005",
+        "R41_WP7_EU_268_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kalakukko",
+        "https://en.wikipedia.org/wiki/Fish_as_food",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Bacon",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_268",
+      "nameEn": "Kalakukko",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_268_I003",
+        "R41_WP7_EU_268_I004",
+        "R41_WP7_EU_268_I005",
+        "R41_WP7_EU_268_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kalakukko",
+        "https://en.wikipedia.org/wiki/Fish_as_food",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Bacon",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_268",
+      "nameEn": "Kalakukko",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_268_I003",
+        "R41_WP7_EU_268_I004",
+        "R41_WP7_EU_268_I005",
+        "R41_WP7_EU_268_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kalakukko",
+        "https://en.wikipedia.org/wiki/Fish_as_food",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Bacon",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_268",
+      "nameEn": "Kalakukko",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_268_I004",
+        "R41_WP7_EU_268_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kalakukko",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_268",
+      "nameEn": "Kalakukko",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_268_I004",
+        "R41_WP7_EU_268_I005"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kalakukko",
+        "https://en.wikipedia.org/wiki/Pork",
+        "https://en.wikipedia.org/wiki/Bacon"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_268",
+      "nameEn": "Kalakukko",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_268_I003",
+        "R41_WP7_EU_268_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Kalakukko",
+        "https://en.wikipedia.org/wiki/Fish_as_food",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_269",
+      "nameEn": "Mustamakkara",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_269_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Mustamakkara",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_269",
+      "nameEn": "Mustamakkara",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_269_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Mustamakkara",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_269",
+      "nameEn": "Mustamakkara",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_269_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Mustamakkara",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_269",
+      "nameEn": "Mustamakkara",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_269_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Mustamakkara",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_269",
+      "nameEn": "Mustamakkara",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_269_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Mustamakkara",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_269",
+      "nameEn": "Mustamakkara",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_269_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Mustamakkara",
+        "https://en.wikipedia.org/wiki/Pork"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_285",
+      "nameEn": "Carne ó caldeiro",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_285_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Galician_cuisine",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_285",
+      "nameEn": "Carne ó caldeiro",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_285_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Galician_cuisine",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_285",
+      "nameEn": "Carne ó caldeiro",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_285_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Galician_cuisine",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_285",
+      "nameEn": "Carne ó caldeiro",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_285_I001"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Galician_cuisine",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_286",
+      "nameEn": "Patsas",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_286_I007",
+        "R41_WP7_EU_286_I008"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Greek_cuisine",
+        "https://en.wikipedia.org/wiki/Garlic",
+        "https://en.wikipedia.org/wiki/Onion"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_288",
+      "nameEn": "Kontosouvli",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_SUPP_WP7_EU_288_I001"
+      ],
+      "evidenceUrls": [
+        "https://www.visitgreece.gr/en/experiences/gastronomy/greek-wines/traditional-wintertime-dishes",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_288",
+      "nameEn": "Kontosouvli",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_SUPP_WP7_EU_288_I001"
+      ],
+      "evidenceUrls": [
+        "https://www.visitgreece.gr/en/experiences/gastronomy/greek-wines/traditional-wintertime-dishes",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_288",
+      "nameEn": "Kontosouvli",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_SUPP_WP7_EU_288_I001"
+      ],
+      "evidenceUrls": [
+        "https://www.visitgreece.gr/en/experiences/gastronomy/greek-wines/traditional-wintertime-dishes",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_288",
+      "nameEn": "Kontosouvli",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_SUPP_WP7_EU_288_I001"
+      ],
+      "evidenceUrls": [
+        "https://www.visitgreece.gr/en/experiences/gastronomy/greek-wines/traditional-wintertime-dishes",
+        "https://en.wikipedia.org/wiki/Meat"
+      ]
+    },
+    {
+      "foodId": "WP7_EU_301",
+      "nameEn": "Callos a la madrileña",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP7_EU_301_I011"
+      ],
+      "evidenceUrls": [
+        "https://es.wikipedia.org/wiki/Callos_a_la_madrile%C3%B1a",
+        "https://es.wikipedia.org/wiki/Allium_sativum",
+        "https://en.wikipedia.org/wiki/Garlic"
+      ]
+    },
+    {
+      "foodId": "WP9_OT_019",
+      "nameEn": "Jamaican pepperpot soup",
+      "optionId": "E001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP9_OT_019_I009",
+        "R41_WP9_OT_019_I010",
+        "R41_WP9_OT_019_I012"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jamaican_pepperpot_soup",
+        "https://en.wikipedia.org/wiki/Ham",
+        "https://en.wikipedia.org/wiki/Seafood",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP9_OT_019",
+      "nameEn": "Jamaican pepperpot soup",
+      "optionId": "E002",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP9_OT_019_I009",
+        "R41_WP9_OT_019_I010",
+        "R41_WP9_OT_019_I012"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jamaican_pepperpot_soup",
+        "https://en.wikipedia.org/wiki/Ham",
+        "https://en.wikipedia.org/wiki/Seafood",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP9_OT_019",
+      "nameEn": "Jamaican pepperpot soup",
+      "optionId": "E003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP9_OT_019_I009",
+        "R41_WP9_OT_019_I010",
+        "R41_WP9_OT_019_I012"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jamaican_pepperpot_soup",
+        "https://en.wikipedia.org/wiki/Ham",
+        "https://en.wikipedia.org/wiki/Seafood",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP9_OT_019",
+      "nameEn": "Jamaican pepperpot soup",
+      "optionId": "E004",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP9_OT_019_I009",
+        "R41_WP9_OT_019_I010",
+        "R41_WP9_OT_019_I012"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jamaican_pepperpot_soup",
+        "https://en.wikipedia.org/wiki/Ham",
+        "https://en.wikipedia.org/wiki/Seafood",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP9_OT_019",
+      "nameEn": "Jamaican pepperpot soup",
+      "optionId": "E005",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP9_OT_019_I009",
+        "R41_WP9_OT_019_I012"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jamaican_pepperpot_soup",
+        "https://en.wikipedia.org/wiki/Ham",
+        "https://en.wikipedia.org/wiki/Chicken_as_food"
+      ]
+    },
+    {
+      "foodId": "WP9_OT_019",
+      "nameEn": "Jamaican pepperpot soup",
+      "optionId": "P001",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP9_OT_019_I009"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jamaican_pepperpot_soup",
+        "https://en.wikipedia.org/wiki/Ham"
+      ]
+    },
+    {
+      "foodId": "WP9_OT_019",
+      "nameEn": "Jamaican pepperpot soup",
+      "optionId": "P003",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP9_OT_019_I010"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jamaican_pepperpot_soup",
+        "https://en.wikipedia.org/wiki/Seafood"
+      ]
+    },
+    {
+      "foodId": "WP9_OT_019",
+      "nameEn": "Jamaican pepperpot soup",
+      "optionId": "P008",
+      "discoverable": true,
+      "ingredientIds": [
+        "R41_WP9_OT_019_I023",
+        "R41_WP9_OT_019_I024",
+        "R41_WP9_OT_019_I028"
+      ],
+      "evidenceUrls": [
+        "https://en.wikipedia.org/wiki/Jamaican_pepperpot_soup",
+        "https://en.wikipedia.org/wiki/Garlic",
+        "https://en.wikipedia.org/wiki/Onion",
+        "https://en.wikipedia.org/wiki/Scallion"
+      ]
+    }
+  ],
+  "limitations": [
+    "Counts describe policy and source-link behavior, not dietary accuracy or complete recipes.",
+    "Exact prior ingredient rules do not cover every language or newly documented raw term. Unmatched items remain UNKNOWN.",
+    "General compound definitions never become confirmed dish ingredients.",
+    "The browser interaction QA was performed by the parent agent separately."
+  ],
+  "wholeTestSuite": {
+    "tests": 109,
+    "passed": 109,
+    "failed": 0,
+    "log": "app_tests_final.log"
+  },
+  "parentBrowserQA": {
+    "port": 5192,
+    "original5190Untouched": true,
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "viewport": "1280x720",
+    "screenshots": [
+      "ingredient-detail-ui.png"
+    ],
+    "consoleWarnings": 0,
+    "consoleErrors": 0,
+    "checks": [
+      "Samgye-tang 7 ingredient rows and poultry alternatives",
+      "Exact whole young chicken exclusion removes Samgye-tang from exploration (KR53 to52)",
+      "Bibimbap gochujang 8 general components without dish inheritance",
+      "Iakhni 3 regional ingredients and GoBatumi links",
+      "Curated Korean scope and two factual uncertainty sentences shown; obsolete research notes hidden"
+    ],
+    "mobile320Observed": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "validatedAt": "2026-11-04T04:37:02.331683+00:00",
+  "tests": {
+    "total": 85,
+    "passed": 85,
+    "failed": 0,
+    "log": "app_tests.log"
+  },
+  "exports": {
+    "stabilizedCorrectionsCheck": true,
+    "ingredientGuardsCheck": true
+  },
+  "browser": {
+    "passed": true,
+    "url": "http://127.0.0.1:5190/#roulette",
+    "checks": [
+      "83 countries and 2244 total food records load",
+      "KR no filters 53 meal candidates/80 total",
+      "E001 strict:0 confirmed,47 excluded/held,6 unknown",
+      "E001 explicit explore:6 candidates, Bibimbap/Doenjang-jjigae/Milmyeon absent",
+      "Peanut ice cream roll detail: possible-conflict hold, exact ice-cream ingredient reason, dish and ingredient Wikipedia links",
+      "Maps link query Peanut ice cream roll inspected; external Maps search not repeated",
+      "Restored KR no filters:53 candidates,0 saved,8 recent items unchanged",
+      "Temporary screenshot viewport restored"
+    ],
+    "screenshots": [
+      "재료 연결 교정 확인.png",
+      "보류 근거 확인.png"
+    ]
+  },
+  "knownDataSignals": [
+    "ui_metadata_review_signals.json: Samgye-tang ingredient omission suspected from app metadata; no source adjudication in this round"
+  ],
+  "testCorrectionNote": "Initial added test mistakenly expected a P001 hold for Torly; frozen adjudication supported P008 instead. Corrected test and added P001 UNKNOWN/non-held negative control. No food data changed to satisfy that test. Before literal-amendment test results retained.",
+  "scope": "Local implementation verification; not food population accuracy, user testing, venue suitability or phone handoff verification"
+}

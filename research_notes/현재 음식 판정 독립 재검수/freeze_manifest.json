@@ -1,0 +1,233 @@
+{
+  "auditId": "food-audit42-2026-11-10-v1",
+  "frozenAt": "2026-11-10T14:01:29.452Z",
+  "liveApp": "mvp/food-roulette",
+  "snapshot": "snapshot_private",
+  "inputs": {
+    "src/app.js": {
+      "sha256": "7482f99748f83dcae0c716e7316320f45c7049fdcc46c06ebc96513caa87ad95",
+      "bytes": 58344
+    },
+    "src/catalog.js": {
+      "sha256": "dea7c4103ec912242807d67dacfa36bd2d66b6719131f55f9bca6dffc76d2d92",
+      "bytes": 9954
+    },
+    "src/corrections.js": {
+      "sha256": "0bf2d8fab9aa3566bba3c88f6d2f1a5ef63c11202c01c4310da753bd7c80f065",
+      "bytes": 7984
+    },
+    "src/engine.js": {
+      "sha256": "fd513f03b143c0478870544f000bbc241868451db48c079a2be49cc84472f4ea",
+      "bytes": 19056
+    },
+    "src/food-art.js": {
+      "sha256": "2497955649c25b71c6fe4dd20210a5ded0c3aaa921cf66c7003a488e8d60d9aa",
+      "bytes": 842
+    },
+    "src/ingredient-detail-view.js": {
+      "sha256": "c179991332444c2e15ca6cc4edd87cfc572276b4572177b3e4cefad408835ba6",
+      "bytes": 9635
+    },
+    "src/ingredient-details.js": {
+      "sha256": "fd2a98bb98ec6c404bbb5d2744dfa18f8327e9201a413c81069ff7b54d345f77",
+      "bytes": 16826
+    },
+    "src/ingredient-guards.js": {
+      "sha256": "49110b6980ee9bbca039fa84e559252fbac14dd22d1e1af393df33ef5033aeeb",
+      "bytes": 8592
+    },
+    "src/policy.js": {
+      "sha256": "cbc5e2ccd884b9cfd524af145056e14d379a00eb6a4d6005c66a3c61d8ffad3e",
+      "bytes": 40712
+    },
+    "src/shuffle.js": {
+      "sha256": "08d6cb7c3692d154e6ec7469842510522c0ea852af21d3548051f34899174e6c",
+      "bytes": 859
+    },
+    "src/sources.js": {
+      "sha256": "53e3e394ff7eaf746e19188474f1bb8b99d6e1246f1b8cd7d561a03550185780",
+      "bytes": 1072
+    },
+    "src/styles.css": {
+      "sha256": "6507be245836a59cd182207227fb904fb259c17b1c7cd2de6c066d760d1b1ccc",
+      "bytes": 47130
+    },
+    "public/data/catalog.json": {
+      "sha256": "63e1a2ed194a7c6f88143a370bad67ec48738f1aa32e1344a2c7836f1a29801c",
+      "bytes": 4417319
+    },
+    "public/data/dietary-corrections.json": {
+      "sha256": "27b8c39a3691d95502cabc198ef3b6d0ea085f48683811ebbc18c2b08d92a14a",
+      "bytes": 1341426
+    },
+    "public/data/dining-scope-census.json": {
+      "sha256": "e547cf180a109c8b57a45e46907dea45b05b05d2fc6886dd4e0c32379987e3fd",
+      "bytes": 1763980
+    },
+    "public/data/dining-scope.json": {
+      "sha256": "e390441912f78319771fd7ed653503f15eb44ad6fd6e36938763f22f50eabb26",
+      "bytes": 219416
+    },
+    "public/data/food-art.json": {
+      "sha256": "ef602c3933bf195901efdc3f0e819c3a136bc9d1ec17e3b4861993f9fc977068",
+      "bytes": 585707
+    },
+    "public/data/ingredient-details.json": {
+      "sha256": "3ccbc7ab20ae15a0099dc07ce21f7f9d0ccabce21a7f4e4f9b3c4e112682bfd3",
+      "bytes": 31399877
+    },
+    "public/data/ingredient-guards.json": {
+      "sha256": "cbad53dc5b2269205db38079c35aeeb192251bb764d3e1c64d644d40651b4c15",
+      "bytes": 56485145
+    },
+    "public/data/meal-scope-country.json": {
+      "sha256": "0e162c795d483b4a110cec1f255c805edbaf304f899a3e7d90a1043f181dec5f",
+      "bytes": 5935648
+    },
+    "public/data/meal-scope-final.json": {
+      "sha256": "9f29d09900512f96bf35181dd9febda6a76a72adeb5457d5d89cfc75039bd33c",
+      "bytes": 2021158
+    },
+    "public/data/meal-scope.json": {
+      "sha256": "ae801cb67c14a41a860b9572c5cb5bc793448147f4ec511ea5ef6e869f66051c",
+      "bytes": 1774663
+    },
+    "tests/census.test.js": {
+      "sha256": "c081bd41e12adca93ce0d8a5e379a205182ee40d3a1778db9b586668f92a3ce1",
+      "bytes": 9740
+    },
+    "tests/corrections.test.js": {
+      "sha256": "9cb11efed2143dbe72c6c205ae9d405da52608c69051f217e5ed7cdef42081b4",
+      "bytes": 6323
+    },
+    "tests/country-meals.test.js": {
+      "sha256": "68f5d0a8182251b5b9280c02e70b74baa83485eba5e4c2ca81e9e1513f585be6",
+      "bytes": 9736
+    },
+    "tests/data-export.test.js": {
+      "sha256": "80ea95226e68f35d31a039eb15e5a18aea630a28d5eeaf097fb1d67d28b68db5",
+      "bytes": 8272
+    },
+    "tests/dining-scope.test.js": {
+      "sha256": "74a84f5bf352f57cc7af80bbeb9e1028cac01ac65ee79d2c7ced23e2b87ce9de",
+      "bytes": 8167
+    },
+    "tests/engine.test.js": {
+      "sha256": "8263c939b11d3b147695369b750869ed7d7cb45337b33af914f7ec5c4e65338e",
+      "bytes": 14655
+    },
+    "tests/fifth-data.test.js": {
+      "sha256": "7b695ee9866e3733695a5264688050cbba3cfc198343569f877d819873f4a742",
+      "bytes": 4849
+    },
+    "tests/final-meals.test.js": {
+      "sha256": "4085259bdaf3f94dd76c6a30dee6166cdd29db4f846d3fe28f6f92df94e31f8a",
+      "bytes": 5138
+    },
+    "tests/followup-corrections.test.js": {
+      "sha256": "4c9a5a82ed03d9bd27f5790f8efba05d91cbb0db63b2750e57d4f234817b0ce6",
+      "bytes": 2396
+    },
+    "tests/food-art.test.js": {
+      "sha256": "5b7221190b62f86bb2cc262a85980df0fe3e58b24dca0ed9c9cad02fca4479fb",
+      "bytes": 1600
+    },
+    "tests/full-pool.test.js": {
+      "sha256": "3636d08f199c50946de313d6902a6db74a63381d4d7cb0c95e67927ae4279db8",
+      "bytes": 2787
+    },
+    "tests/ingredient-details-data.test.js": {
+      "sha256": "77c258e0562d8ffd747d0ca53e6c655f3e5e39490cc12731956de440c99f542c",
+      "bytes": 7517
+    },
+    "tests/ingredient-details-runtime.test.js": {
+      "sha256": "8d3ac6a6f7e9109a3eb8788c357c8247ec53ce17dc2b539c9884d9a3e9332cc2",
+      "bytes": 18460
+    },
+    "tests/ingredient-guards.test.js": {
+      "sha256": "5c3bb1e816ea650d993430341f6da07ab54b191d251b011f99df1b2305d06641",
+      "bytes": 5815
+    },
+    "tests/meal-scope.test.js": {
+      "sha256": "4f93935fffcd515433b026e17e435e78bca6b196622c8a176865b2fd2cac0727",
+      "bytes": 4509
+    },
+    "tests/sources.test.js": {
+      "sha256": "a57c76d3f15b8c5f3ce3edc411b147d49cd588c59f91da6c4b9c6fa89cf07ae2",
+      "bytes": 1456
+    },
+    "tests/stabilized-corrections.test.js": {
+      "sha256": "c1961a0a05dd5767a619f2a8820c88c798ab27b0252949dac4b9a5e612390ed9",
+      "bytes": 3952
+    },
+    "scripts/check-transport.mjs": {
+      "sha256": "103484d1a878114411433a92c1eedbd6509e4d4c26f0442fbe547567f8f4d0f0",
+      "bytes": 4523
+    },
+    "scripts/export-census.py": {
+      "sha256": "1d1a64a0bae0262cfff5aa59a6fce136849bcdb6579981bcbcab29e0412ac737",
+      "bytes": 6109
+    },
+    "scripts/export-corrections.mjs": {
+      "sha256": "70388cdf8786c3f85a7db60260d42aaa3fb954ea958d764d22a7bb2404365646",
+      "bytes": 5013
+    },
+    "scripts/export-country-meals.py": {
+      "sha256": "e1f451161216b5bbfaee1d8747d095fa3cce6e8ffc563d6613404f9e6f0933d8",
+      "bytes": 6404
+    },
+    "scripts/export-data.py": {
+      "sha256": "bde4a9aa3a246644c1d015130576a6a31738570bbf7d173401bcc004ca0bb627",
+      "bytes": 19277
+    },
+    "scripts/export-dining.py": {
+      "sha256": "e54fb472db91107fa1bc5d24edc43aac1140047821f5538964cb8a602d59d613",
+      "bytes": 14407
+    },
+    "scripts/export-everyday.py": {
+      "sha256": "49f2ed112eefd43efd5fc46434054987cc47157de218e8004610d9ce2939ced3",
+      "bytes": 11530
+    },
+    "scripts/export-final-meals.py": {
+      "sha256": "34377ce298aa01f8d8660664b73251586a9bbf9e615d0ad49ff0ea3d5d38eff2",
+      "bytes": 14726
+    },
+    "scripts/export-followup-corrections.mjs": {
+      "sha256": "611e6d1d7d875bc5034f4add91d8bff4e353db36eae101e762828a4aacbc4fa6",
+      "bytes": 5275
+    },
+    "scripts/export-ingredient-details.mjs": {
+      "sha256": "a57ceaf8e16169bd5827e6b968ad536e21891ac56021f33d8dacbb3175ff68db",
+      "bytes": 24084
+    },
+    "scripts/export-ingredient-guards.mjs": {
+      "sha256": "d67e7e265948ef1f384bf764d0a03a65f4884c88eefc62715d7ad257cbd4464f",
+      "bytes": 3185
+    },
+    "scripts/export-stabilized-corrections.mjs": {
+      "sha256": "e64eb0d30ab22f8086d172f73be2d7137bbc1de9c40876fa88671dd0c1ab96f7",
+      "bytes": 5271
+    },
+    "scripts/food-art.mjs": {
+      "sha256": "c5b5ab1d65b2b9c95c86a4b2502984391d0910c97a65d3259eb6e842fdeaa9ab",
+      "bytes": 16109
+    },
+    "scripts/prepare-ingredient-inventory.mjs": {
+      "sha256": "f6a23b128c2b3ab352d211ba56b5931f869abe868ccc96a6066aa3a4b087ab54",
+      "bytes": 2073
+    },
+    "package.json": {
+      "sha256": "edf8737b2f429486c4fa52fe08eb92fd3e1c88d0c09faceec9e025278388667b",
+      "bytes": 1087
+    },
+    "index.html": {
+      "sha256": "0e1ded5e761ff217502fa4d5a9d136fec5a132bdb8ec1d79c792896622f8dfae",
+      "bytes": 14348
+    },
+    "server.mjs": {
+      "sha256": "ff9598effcaebb83c0b912414af63243a8260eb466521804e66888a98333e151",
+      "bytes": 3494
+    }
+  },
+  "policy": "No live app/data edits. Candidate only. Historical files unchanged, records compared temporally."
+}

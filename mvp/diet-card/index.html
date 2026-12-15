@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Korean Diet Card</title>
+  <meta name="description" content="Make a Korean card that tells restaurant staff what you can't eat.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Korean Diet Card</h1>
+    <p>Pick what you can't eat and what you'd like to try. Then show the Korean card to the restaurant staff.</p>
+  </header>
+  <main class="layout">
+    <form id="diet-form" aria-label="Your diet"></form>
+    <section id="card" aria-live="polite" aria-label="Your card"></section>
+  </main>
+  <noscript>This page needs JavaScript.</noscript>
+  <script type="module">
+    import { mount } from './src/main.js';
+    mount({ doc: document, win: window });
+  </script>
+</body>
+</html>

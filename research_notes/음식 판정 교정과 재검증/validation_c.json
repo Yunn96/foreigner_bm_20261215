@@ -1,0 +1,167 @@
+{
+  "valid": true,
+  "assignments": 22,
+  "issues": [
+    {
+      "caseId": "BTH009",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "배정은 문화 연결만 평가하며 일상 식사 주장을 포함하지 않는다."
+    },
+    {
+      "caseId": "BTH011",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "배정은 문화 연결만 평가하며 일상 식사 주장을 포함하지 않는다."
+    },
+    {
+      "caseId": "BTH017",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "배정은 문화 연결만 평가하며 일상 식사 주장을 포함하지 않는다."
+    },
+    {
+      "caseId": "BTH027",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "identity",
+      "status": "unresolved",
+      "basis": "일반 bean soup는 읽었지만 배정된 정확한 이름의 행을 확인하지 못했다."
+    },
+    {
+      "caseId": "BTH027",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "countryAssociation",
+      "status": "unresolved",
+      "basis": "체코의 일반 콩수프 연결은 있으나 배정된 명명 형태의 동일성을 확정하지 못했다."
+    },
+    {
+      "caseId": "BTH027",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "배정은 문화 연결만 평가하며 일상 식사 주장을 포함하지 않는다."
+    },
+    {
+      "caseId": "BTH031",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "배정은 문화 연결만 평가하며 일상 식사 주장을 포함하지 않는다."
+    },
+    {
+      "caseId": "BTH034",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "배정은 문화 연결만 평가하며 일상 식사 주장을 포함하지 않는다."
+    },
+    {
+      "caseId": "BTH036",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "배정은 문화 연결만 평가하며 일상 식사 주장을 포함하지 않는다."
+    },
+    {
+      "caseId": "BTH043",
+      "packet": "c",
+      "kind": "source_not_read",
+      "sourceId": "BTH043-S2",
+      "status": "unavailable",
+      "url": "https://business.visit-oita.jp/topics/detail/e386fa71-cfb2-49f1-899e-bc54441132ba"
+    },
+    {
+      "caseId": "BTH043",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "unresolved",
+      "basis": "원문은 지역 인기를 지지하지만 한 끼 역할은 직접 명료하지 않다. 식사 세트 보충 원문을 읽지 못해 식사 이용 확정을 보류한다."
+    },
+    {
+      "caseId": "BTH054",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "배정은 문화 연결만 평가하며 일상 식사 주장을 포함하지 않는다."
+    },
+    {
+      "caseId": "BTH058",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "배정은 문화 연결만 평가하며 일상 식사 주장을 포함하지 않는다."
+    },
+    {
+      "caseId": "BTH039",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "배정은 문화 연결만 평가하며 일상 식사 주장을 포함하지 않는다."
+    }
+  ],
+  "integrity": {
+    "status": "verified",
+    "checkedCount": 41,
+    "files": [
+      "runtime_after.json",
+      "baseline_private.json",
+      "sample_manifest.json",
+      "audit_a_blind.json",
+      "audit_b_blind.json",
+      "audit_c_blind.json",
+      "freeze_holdout.mjs",
+      "paired_baseline_after.json",
+      "holdout_exclusions.json",
+      "previous_audit_hashes.json",
+      "freeze_request.json",
+      "protocol.md",
+      "protocol_blind.md",
+      "output_schema.json",
+      "compare_holdout.py",
+      "compare_paired.py",
+      "measure_repairs.mjs",
+      "snapshot_private/catalog.json",
+      "mvp/food-roulette/public/data/catalog.json",
+      "snapshot_private/app.js",
+      "mvp/food-roulette/src/app.js",
+      "snapshot_private/catalog.js",
+      "mvp/food-roulette/src/catalog.js",
+      "snapshot_private/corrections.js",
+      "mvp/food-roulette/src/corrections.js",
+      "snapshot_private/engine.js",
+      "mvp/food-roulette/src/engine.js",
+      "snapshot_private/policy.js",
+      "mvp/food-roulette/src/policy.js",
+      "snapshot_private/shuffle.js",
+      "mvp/food-roulette/src/shuffle.js",
+      "snapshot_private/sources.js",
+      "mvp/food-roulette/src/sources.js",
+      "snapshot_private/meal-scope-country.json",
+      "mvp/food-roulette/public/data/meal-scope-country.json",
+      "snapshot_private/dining-scope-census.json",
+      "mvp/food-roulette/public/data/dining-scope-census.json",
+      "snapshot_private/dietary-corrections.json",
+      "mvp/food-roulette/public/data/dietary-corrections.json",
+      "snapshot_private/package.json",
+      "mvp/food-roulette/package.json"
+    ],
+    "frozenAt": "2026-11-03T16:38:29.799Z",
+    "priorAuditUnchangedFiles": 54
+  }
+}

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1e2326">
+  <meta name="description" content="Discover a new bite on your travels. Pick a country, explore dietary preferences, and spin your way to a local food discovery.">
+  <title>오늘의 한 입 · BiteTrip</title>
+  <script src="./src/legacy-navigation.js"></script>
+  <link rel="icon" type="image/svg+xml" href="./public/favicon.svg">
+  <link rel="stylesheet" href="./src/styles.css">
+  <link rel="stylesheet" href="./src/night.css">
+  <script type="module" src="./src/night-ui.js"></script>
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body class="night" data-page="roulette">
+  <a class="sr-only skip-link" href="#roulette">본문으로 건너뛰기 / Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="BiteTrip home">BiteTrip</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="nav-link active" aria-current="page" href="./" data-i18n="navSpin">오늘의 한 입</a>
+      <a class="nav-link" href="./explore.html" data-i18n="navExplore">음식 탐색</a>
+      <a class="nav-link" href="./saved.html"><span data-i18n="navSaved">저장한 음식</span> <span id="saved-count" class="bookmark-count">0</span></a>
+      <a class="nav-link" id="nav-recent" href="./recent.html" data-night="recentNav">최근 추첨</a>
+    </nav>
+    <button id="language-toggle" class="language-switch" type="button" aria-label="Switch to English"><span id="language-label">KO / EN</span></button>
+  </header>
+  <main id="app" class="page-shell" aria-busy="true">
+    <div id="loading" class="loading-state"><span class="loading-dot" aria-hidden="true"></span><span data-i18n="loading">여행의 메뉴를 펼치고 있어요…</span></div>
+    <section id="load-error" class="error-state" hidden role="alert"><h2 data-i18n="loadError">음식 목록을 불러오지 못했어요.</h2><p data-i18n="loadErrorCopy">연결을 확인하고 다시 시도해 주세요.</p><button id="retry" class="button button-primary" data-i18n="retry">다시 불러오기</button></section>
+    <div id="app-content" hidden>
+      <section id="roulette" class="workspace" tabindex="-1" aria-labelledby="roulette-heading">
+        <aside class="filter-card" aria-labelledby="filter-heading">
+          <h2 id="filter-heading" class="sr-only" data-i18n="tripSettings">내 여행의 메뉴</h2>
+          <div class="trip-basics">
+            <div class="country-section">
+              <label class="field-label" id="country-label"><span data-i18n="destination">어느 나라에서 먹을까요?</span></label>
+              <button id="country-button" class="country-trigger" aria-labelledby="country-label country-current" aria-haspopup="dialog" type="button"><span id="country-flag" class="country-flag" aria-hidden="true"></span><span class="country-copy"><strong id="country-current"></strong><small id="country-food-count"></small></span><span class="country-chevron" aria-hidden="true">⌄</span></button>
+            </div>
+            <fieldset id="food-scope-control" class="meal-scope" hidden>
+              <legend data-night="menuScope">어떤 메뉴에서 뽑을까요?</legend>
+              <div class="scope-options">
+                <label><input type="radio" name="food-scope" value="everyday"><span class="scope-name"><span data-i18n="everydayScope">현지인의 한 끼</span><b data-scope-count="everyday"></b></span><small data-night="everydayHint">점심·저녁으로 즐기거나 지역을 대표하는 식사</small></label>
+                <label><input type="radio" name="food-scope" value="all"><span class="scope-name"><span data-i18n="allScope">전체 음식</span><b data-scope-count="all"></b></span><small data-night="allHint">간식·후식·곁들임까지 포함</small></label>
+              </div>
+              <p id="scope-description" class="sr-only"></p>
+              <details class="scope-explanation"><summary data-i18n="scopeDifference">한 끼와 전체의 차이</summary><p data-i18n="scopeDifferenceCopy"></p><dl id="scope-breakdown"></dl><p data-i18n="scopeNotRare"></p><p id="country-review-note" hidden></p></details>
+            </fieldset>
+            <div class="condition-bar">
+              <div id="condition-summary" class="condition-summary" aria-live="polite"></div>
+              <button id="open-conditions" type="button" class="condition-edit" data-night-action="open-sheet" aria-controls="more-filters" aria-expanded="false">식이조건 추가</button>
+            </div>
+          </div>
+          <button type="button" id="filter-toggle" aria-expanded="false" aria-controls="more-filters" hidden></button>
+          <div id="sheet-backdrop" class="sheet-backdrop" data-night-action="close-sheet" aria-hidden="true"></div>
+          <div id="more-filters" class="conditions-panel">
+            <div class="sheet-header"><h2 id="sheet-title" tabindex="-1" data-night="sheetTitle">식이조건과 재료</h2><button type="button" class="modal-close" data-night-action="close-sheet" data-night-label="close" aria-label="닫기">×</button></div>
+            <div class="sheet-body">
+              <div class="filter-section">
+                <div class="section-label"><h3 data-i18n="preferences">식이조건을 더해요</h3><span class="optional-label" data-i18n="optional">선택</span></div>
+                <div id="common-options" class="chip-list"></div>
+                <button id="all-options-button" class="text-button" aria-haspopup="dialog"><span data-i18n="allOptions">식이조건 119개 모두 보기</span><span aria-hidden="true">↗</span></button>
+                <div id="selected-options" class="selected-filters"></div>
+              </div>
+              <div class="filter-section">
+                <div class="section-label"><h3 data-i18n="ingredientsAvoid">피하고 싶은 재료</h3><span class="optional-label" data-i18n="optional">선택</span></div>
+                <button id="ingredients-button" class="ingredient-trigger" aria-haspopup="dialog"><span aria-hidden="true">＋</span><span data-i18n="addIngredient">재료 직접 고르기</span></button>
+                <div id="selected-terms" class="selected-filters"></div>
+              </div>
+              <div id="filter-summary" class="filter-summary"></div>
+              <button id="reset-filters" class="text-button reset-button" hidden data-i18n="resetFilters">조건 초기화</button>
+              <p class="filter-footnote" data-i18n="filterFootnote">나라별 음식 문화 연결을 기준으로 담았어요. 식당별 조리법과 재료는 달라질 수 있어요.</p>
+            </div>
+            <div id="sheet-footer" class="sheet-footer night-bar"></div>
+          </div>
+        </aside>
+        <section class="roulette-panel" aria-labelledby="roulette-heading">
+          <div id="draw-card" class="draw-card">
+            <header class="draw-intro">
+              <div>
+                <p class="draw-kicker" data-night="kicker">오늘의 여행 한 끼</p>
+                <h1 id="roulette-heading" class="draw-title" data-night="title">오늘의 한 입.</h1>
+              </div>
+              <span id="pool-count" class="pool-count"></span>
+            </header>
+            <div id="night-stats" class="night-stats" aria-live="polite"></div>
+            <p id="scope-count" class="sr-only"></p>
+            <div id="shuffle-stage" class="shuffle-stage" aria-hidden="true">
+              <div class="shuffle-ticket"><span id="shuffle-country"></span><span id="shuffle-position">✦</span></div>
+              <div id="shuffle-glyph" class="shuffle-glyph">✦</div>
+              <p class="stage-label" data-night="resultLabel">오늘의 결과</p>
+              <strong id="shuffle-name" class="shuffle-name"></strong>
+              <span id="shuffle-subtitle" class="shuffle-subtitle"></span>
+              <div class="stage-status-slot"><span id="stage-status" class="stage-status" hidden></span></div>
+              <div class="shuffle-progress"><span id="shuffle-progress"></span></div>
+            </div>
+            <p id="draw-caption" class="draw-caption"></p>
+            <button id="spin-button" aria-describedby="spin-note" class="button button-primary spin-button"><span id="spin-label" data-i18n="spin">오늘의 메뉴 뽑기</span><span aria-hidden="true" class="spin-arrow">→</span></button>
+            <p id="spin-note" class="spin-note" aria-live="polite"></p>
+            <div class="draw-followups">
+              <button id="adjust-conditions" type="button" class="button button-secondary" data-night-action="adjust" data-night="adjust" hidden>조건 바꾸기</button>
+              <button id="configure-meal-rule" type="button" class="button button-secondary" hidden>한 끼 기준 고르기</button>
+              <div id="draw-filter-controls" class="draw-filter-controls" hidden>
+                <button id="draw-explore-unknown" type="button" class="button button-secondary" hidden></button>
+                <button id="draw-strict-mode" type="button" class="text-button" hidden data-i18n="strict">확정된 후보만 보기</button>
+              </div>
+            </div>
+          </div>
+          <div id="result" class="result-card" aria-live="polite" aria-atomic="true"></div>
+          <section class="candidate-board" aria-labelledby="candidate-heading">
+            <div class="candidate-header"><div><h3 id="candidate-heading" data-i18n="candidateTitle">전체 후보 목록</h3><p id="candidate-summary"></p></div><button id="expand-candidates" class="text-button" aria-expanded="false" aria-controls="candidate-scroll" data-i18n="expandCandidates">목록 펼치기</button></div>
+            <p id="candidate-repeat" class="candidate-repeat" hidden></p>
+            <div id="candidate-scroll" class="candidate-scroll" role="region" tabindex="0" aria-labelledby="candidate-heading"><ol id="candidate-list" class="candidate-list"></ol></div>
+            <p class="candidate-help" data-i18n="candidateHelp">전체 목록을 스크롤하거나 펼쳐서 볼 수 있어요. 음식명을 누르면 재료와 근거가 열려요.</p>
+            <details class="draw-method"><summary data-i18n="drawMethod">추첨 방식</summary><p data-i18n="similar">음식 계열을 먼저 고른 뒤 그 안의 한 가지를 뽑아요.</p></details>
+          </section>
+        </section>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><span class="footer-brand">BiteTrip</span><p data-i18n="footer">Travel far. Eat curious.</p><div>Wikipedia contributors · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a><span class="footer-detail" data-i18n="attribution">자료 요약·번역·구조화 / 음식별 원문 링크 제공</span></div><span class="mvp-label">BiteTrip 1.0 · 데이터 기준 2026-12-02 · <a href="./privacy.html">개인정보 처리방침 / Privacy</a> · <a href="./support.html">지원 / Support</a></span></footer>
+  <div id="draw-bar" class="draw-bar night-bar" aria-label="Draw"></div>
+  <dialog id="country-dialog" class="modal" aria-labelledby="country-dialog-heading"><div class="modal-header"><div><h2 id="country-dialog-heading" data-i18n="chooseCountry">어느 나라로 떠나볼까요?</h2></div><button class="modal-close" data-close aria-label="닫기 / Close">×</button></div><div class="modal-body"><label class="modal-search"><span aria-hidden="true">⌕</span><input id="country-search" type="search" data-placeholder="countrySearch" placeholder="나라 이름 검색" aria-label="나라 이름 검색 / Search countries" autocomplete="off"></label><div id="country-list" class="country-grid"></div></div></dialog>
+  <dialog id="options-dialog" class="modal" aria-labelledby="options-dialog-heading"><div class="modal-header"><div><h2 id="options-dialog-heading" data-i18n="chooseOptions">내 식이조건 고르기</h2></div><button class="modal-close" data-close aria-label="닫기 / Close">×</button></div><div class="modal-body"><p class="notice notice-muted" data-i18n="optionsNotice">여러 조건을 함께 적용해요. ‘일부 제외 가능’은 확인된 충돌만 거르며, ‘개별 확인 필요’ 조건은 아직 자동 판정하지 못해요. 어느 조건도 적합을 보장하지 않아요.</p><label class="modal-search"><span aria-hidden="true">⌕</span><input id="option-search" type="search" data-placeholder="optionSearch" placeholder="비건, 알레르기, 종교, 저염식…" aria-label="식이조건 검색 / Search dietary options" autocomplete="off"></label><div id="option-tabs" class="option-tabs" role="group" aria-label="Dietary categories"></div><div id="options-list"></div></div><div class="dialog-footer"><span id="option-selection-count"></span><button class="button button-primary button-small" data-close data-i18n="done">선택 완료</button></div></dialog>
+  <dialog id="terms-dialog" class="modal" aria-labelledby="terms-dialog-heading"><div class="modal-header"><div><h2 id="terms-dialog-heading" data-i18n="ingredientsAvoid">피하고 싶은 재료</h2></div><button class="modal-close" data-close aria-label="닫기 / Close">×</button></div><div class="modal-body"><p class="notice notice-muted" data-i18n="termsNotice">고른 재료명과 정확히 연결된 기록만 제외해요. 비슷한 이름·다른 언어·소스 속 성분까지 자동으로 묶지 않으며, 알레르기 판정을 대신하지 않아요.</p><label class="modal-search"><span aria-hidden="true">⌕</span><input id="term-search" type="search" data-placeholder="termSearch" placeholder="소고기, 달걀, garlic…" aria-label="재료 검색 / Search ingredients" autocomplete="off"></label><p id="terms-count" class="local-note"></p><div id="terms-list"></div></div><div class="dialog-footer"><span id="term-selection-count"></span><button class="button button-primary button-small" data-close data-i18n="done">선택 완료</button></div></dialog>
+  <dialog id="food-dialog" class="modal food-modal" aria-labelledby="food-dialog-heading"><div class="modal-header"><p class="eyebrow" data-i18n="foodDetail">한 입 더 알아보기</p><button class="modal-close" data-close aria-label="닫기 / Close">×</button></div><div id="food-dialog-body" class="modal-body"></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

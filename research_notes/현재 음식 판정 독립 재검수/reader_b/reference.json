@@ -1,0 +1,4955 @@
+{
+  "auditId": "food-audit42-2026-11-10-v1",
+  "reader": "b",
+  "completedAt": "2026-11-10T14:16:16.825876+00:00",
+  "method": "Independent AI source reading, blinded to app/current/previous audit/other readers. Initial queued cases only; no new sample.",
+  "negativeEvidencePolicy": "no_documented_conflict means no named conflict in partial read material, never ingredient absence/safety/TRUE.",
+  "cases": [
+    {
+      "caseId": "R42_WP_D036",
+      "foodId": "WP_D036",
+      "assignmentRole": "primary",
+      "nameEn": "Klepon",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "전통 기본형과 현대 변형을 분리. Malaysia라는 문맥으로 변형을 제거하거나 강제 선택하지 않음.",
+        "namedVariants": [
+          "traditional",
+          "cheese",
+          "salted egg",
+          "bolognese"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B01",
+          "title": "Klepon",
+          "url": "https://en.wikipedia.org/wiki/Klepon",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Traditional preparation; Contemporary variations",
+          "readScope": "145–149, 248–257; footer",
+          "paraphrase": "전통형은 찹쌀가루·팜슈가·코코넛이다. 현대 변형에 치즈, 소금에 절인 노른자, bolognese 등이 명시된다. 전통형과 변형을 구별한다.",
+          "revisionId": "1366007660",
+          "visibleLastEdited": "2026-07-25T18:55Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B26",
+          "title": "Bolognese sauce",
+          "url": "https://en.wikipedia.org/wiki/Bolognese_sauce",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead and infobox",
+          "readScope": "158–162; footer",
+          "paraphrase": "육류 소스이며 소고기·송아지·돼지·pancetta 대안, 양파·셀러리·당근, 토마토·와인·우유가 제시된다. 소고기와 흔한 돼지고기 조합을 본문에서 기술한다.",
+          "revisionId": "1376494437",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "k1",
+          "raw": "glutinous rice flour; palm sugar; grated coconut",
+          "presence": "core",
+          "sourceIds": [
+            "B01"
+          ],
+          "scope": "traditional Klepon",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "k2",
+          "raw": "cheese / cheddar",
+          "presence": "variant",
+          "sourceIds": [
+            "B01"
+          ],
+          "scope": "modern filling or coating",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "명명된 유제품 변형."
+        },
+        {
+          "id": "k3",
+          "raw": "salted egg yolk",
+          "presence": "variant",
+          "sourceIds": [
+            "B01"
+          ],
+          "scope": "modern filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E003"
+          ],
+          "mappingRationale": "명명된 달걀 변형."
+        },
+        {
+          "id": "k4",
+          "raw": "bolognese",
+          "presence": "variant",
+          "sourceIds": [
+            "B01"
+          ],
+          "scope": "modern filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "k5",
+          "raw": "beef; pork; milk; onion",
+          "presence": "variant",
+          "sourceIds": [
+            "B01",
+            "B26"
+          ],
+          "scope": "definition of optional bolognese filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P001",
+            "P002",
+            "P008"
+          ],
+          "mappingRationale": "beef→E001–E005/P002; pork→E001–E005/P001; milk→E001/E004; onion→P008. 선택 정의만 연결.",
+          "parentIngredientId": "k4",
+          "definitionSourceIds": [
+            "B26"
+          ]
+        },
+        {
+          "id": "k6",
+          "raw": "pandan or suji; tapioca; sweet potato; yam; chocolate; bean paste",
+          "presence": "variant",
+          "sourceIds": [
+            "B01"
+          ],
+          "scope": "colour/base/filling alternatives",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "k2",
+            "k3",
+            "k5"
+          ],
+          "sourceIds": [
+            "B01",
+            "B26"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E002",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "k5"
+          ],
+          "sourceIds": [
+            "B01",
+            "B26"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E003",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "k3",
+            "k5"
+          ],
+          "sourceIds": [
+            "B01",
+            "B26"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E004",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "k2",
+            "k5"
+          ],
+          "sourceIds": [
+            "B01",
+            "B26"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E005",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "k5"
+          ],
+          "sourceIds": [
+            "B01",
+            "B26"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "k5"
+          ],
+          "sourceIds": [
+            "B01",
+            "B26"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "k5"
+          ],
+          "sourceIds": [
+            "B01",
+            "B26"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B01",
+            "B26"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "k5"
+          ],
+          "sourceIds": [
+            "B01",
+            "B26"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "Bolognese의 실제 채택 형태·초콜릿 등 복합물 내부는 미확정.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP_D1011",
+      "foodId": "WP_D1011",
+      "assignmentRole": "primary",
+      "nameEn": "Papadzules",
+      "scopeResolution": {
+        "status": "resolved",
+        "description": "현대 Papadzules의 명명된 기본 조리 설명.",
+        "namedVariants": []
+      },
+      "sources": [
+        {
+          "sourceId": "B02",
+          "title": "Papadzules",
+          "url": "https://en.wikipedia.org/wiki/Papadzules",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Preparation",
+          "readScope": "115; 130–135; history context 124–129; footer",
+          "paraphrase": "옥수수 토르티야 안에 삶은 달걀을 넣고 호박씨 소스와 토마토·고추 소스를 쓴다. 씨 소스는 epazote 국물과 섞고 씨에서 얻은 기름을 마무리에 쓴다.",
+          "revisionId": "1318970275",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "p1",
+          "raw": "hard-boiled eggs",
+          "presence": "core",
+          "sourceIds": [
+            "B02"
+          ],
+          "scope": "Papadzules filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E003"
+          ],
+          "mappingRationale": "명시적 달걀 충전."
+        },
+        {
+          "id": "p2",
+          "raw": "corn tortillas; pumpkin seeds; epazote broth; tomato; chilli; pumpkin-seed oil",
+          "presence": "core",
+          "sourceIds": [
+            "B02"
+          ],
+          "scope": "described preparation",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "p1"
+          ],
+          "sourceIds": [
+            "B02"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B02"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "p1"
+          ],
+          "sourceIds": [
+            "B02"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E004",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B02"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "E005",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B02"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B02"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B02"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B02"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B02"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "epazote broth를 육류 육수로 추정하지 않음. 소스의 미기재 부재료는 미확인.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP_D1079",
+      "foodId": "WP_D1079",
+      "assignmentRole": "primary",
+      "nameEn": "Kānga waru",
+      "scopeResolution": {
+        "status": "resolved",
+        "description": "Kānga waru preparation의 재료를 사용.",
+        "namedVariants": []
+      },
+      "sources": [
+        {
+          "sourceId": "B03",
+          "title": "Kānga waru",
+          "url": "https://en.wikipedia.org/wiki/K%C4%81nga_waru",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Preparation",
+          "readScope": "111–122; footer",
+          "paraphrase": "갈거나 가루 낸 옥수수에 밀가루, 설탕, 버터, 우유, 간 고구마를 섞어 싸서 찐다.",
+          "revisionId": "1304524572",
+          "visibleLastEdited": "2025-08-06T14:58Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "w1",
+          "raw": "butter; milk",
+          "presence": "core",
+          "sourceIds": [
+            "B03"
+          ],
+          "scope": "Preparation dough",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "버터·우유 직접 명시."
+        },
+        {
+          "id": "w2",
+          "raw": "corn / cornmeal; flour; sugar; kūmara",
+          "presence": "core",
+          "sourceIds": [
+            "B03"
+          ],
+          "scope": "Preparation dough",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "w1"
+          ],
+          "sourceIds": [
+            "B03"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B03"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "E003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B03"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "w1"
+          ],
+          "sourceIds": [
+            "B03"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B03"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B03"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B03"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B03"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B03"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "다른 조리형 또는 대체 우유에 대한 전수 근거는 없다.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP_D1220",
+      "foodId": "WP_D1220",
+      "assignmentRole": "primary",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "우크라이나 기장형을 판독. 벨라루스 밀가루형 제외. 원문 сало의 종은 필수로 고정되지 않음.",
+        "namedVariants": [
+          "milk",
+          "whey",
+          "buttermilk",
+          "fish addition"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B04",
+          "title": "Куліш (страва)",
+          "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%96%D1%88_(%D1%81%D1%82%D1%80%D0%B0%D0%B2%D0%B0)",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead Ukrainian definition; Історична довідка",
+          "readScope": "117–133; footer",
+          "paraphrase": "우크라이나형은 고기 국물 또는 물의 기장 요리에 сало·양파·마늘을 더한다. 역사 설명에는 생선·고기 추가 및 우유·유청·버터밀크 지역형이 있다. 벨라루스 밀가루형은 별개다.",
+          "revisionId": "44697712",
+          "visibleLastEdited": "2025-02-24T12:03Z",
+          "publisher": "Wikipedia contributors",
+          "language": "uk",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B36",
+          "title": "Сало",
+          "url": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BB%D0%BE",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead exact linked definition",
+          "readScope": "160–163; footer",
+          "paraphrase": "동물 피하지방, 가장 흔히 돼지 것으로 정의한다. 녹인 소·양 지방의 별도 명칭도 설명하지만 Kulish에 그 형태를 넣는다는 진술은 아니다.",
+          "revisionId": "47162132",
+          "visibleLastEdited": "2026-01-04T14:25Z",
+          "publisher": "Wikipedia contributors",
+          "language": "uk",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B25",
+          "title": "Salo (food)",
+          "url": "https://en.wikipedia.org/wiki/Salo_(food)",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead terminology",
+          "readScope": "159–161; footer",
+          "paraphrase": "영어 문서는 돼지 피하지방을 염장한 식품으로 좁게 설명한다. 우크라이나 연결 정의와 범위가 달라 Kulish의 필수 돼지 판정에는 사용하지 않았다.",
+          "revisionId": "1379107669",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "정의어 범위 비교용; exact Ukrainian raw term을 이 영어 제품 정의로 치환하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "u1",
+          "raw": "пшоно (millet)",
+          "presence": "core",
+          "sourceIds": [
+            "B04"
+          ],
+          "scope": "Ukrainian millet form",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "u2",
+          "raw": "сало",
+          "presence": "core",
+          "sourceIds": [
+            "B04",
+            "B36"
+          ],
+          "scope": "fat mixed into Ukrainian millet form",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004"
+          ],
+          "mappingRationale": "연결된 우크라이나 정의에서 동물 피하지방."
+        },
+        {
+          "id": "u3",
+          "raw": "pig fat, usually",
+          "presence": "typical",
+          "sourceIds": [
+            "B04",
+            "B36"
+          ],
+          "scope": "source-linked salo definition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P001"
+          ],
+          "mappingRationale": "найчастіше는 보통이며 돼지 필수 아님.",
+          "parentIngredientId": "u2",
+          "definitionSourceIds": [
+            "B36"
+          ]
+        },
+        {
+          "id": "u4",
+          "raw": "цибуля; часник (onion; garlic)",
+          "presence": "core",
+          "sourceIds": [
+            "B04"
+          ],
+          "scope": "Ukrainian millet form",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "직접 양파·마늘."
+        },
+        {
+          "id": "u5",
+          "raw": "meat broth",
+          "presence": "optional",
+          "sourceIds": [
+            "B04"
+          ],
+          "scope": "broth OR water",
+          "choiceGroup": {
+            "id": "u-liquid",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "meat-broth"
+          },
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004"
+          ],
+          "mappingRationale": "고기 국물 가지; 물 대안 있음."
+        },
+        {
+          "id": "u6",
+          "raw": "water",
+          "presence": "optional",
+          "sourceIds": [
+            "B04"
+          ],
+          "scope": "broth OR water",
+          "choiceGroup": {
+            "id": "u-liquid",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "water"
+          },
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "u7",
+          "raw": "fish",
+          "presence": "variant",
+          "sourceIds": [
+            "B04"
+          ],
+          "scope": "historical addition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "P003"
+          ],
+          "mappingRationale": "생선 추가형."
+        },
+        {
+          "id": "u8",
+          "raw": "milk; whey; buttermilk",
+          "presence": "variant",
+          "sourceIds": [
+            "B04"
+          ],
+          "scope": "right-bank Polissia millet forms",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "지역 유제품형."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "u2",
+            "u3",
+            "u5",
+            "u7",
+            "u8"
+          ],
+          "sourceIds": [
+            "B04",
+            "B36"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "u2",
+            "u3",
+            "u5",
+            "u7"
+          ],
+          "sourceIds": [
+            "B04",
+            "B36"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "u2",
+            "u3",
+            "u5",
+            "u7"
+          ],
+          "sourceIds": [
+            "B04",
+            "B36"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "u2",
+            "u3",
+            "u5",
+            "u7",
+            "u8"
+          ],
+          "sourceIds": [
+            "B04",
+            "B36"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "u3"
+          ],
+          "sourceIds": [
+            "B04",
+            "B36"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "u3"
+          ],
+          "sourceIds": [
+            "B04",
+            "B36"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "u2",
+            "u5"
+          ],
+          "sourceIds": [
+            "B04",
+            "B36"
+          ],
+          "rationale": "сало와 일반 고기 국물의 종 미상. 정의의 rendered cattle tallow 설명은 이 조리형 채택 근거가 아님."
+        },
+        {
+          "optionId": "P003",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "u7"
+          ],
+          "sourceIds": [
+            "B04"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "u4"
+          ],
+          "sourceIds": [
+            "B04"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        }
+      ],
+      "uncertainties": [
+        "영어 Salo (food)의 돼지 염장식품 정의를 우크라이나어의 더 넓은 지방 단어에 강제하지 않았다.",
+        "일반 고기 국물·지방의 소 유래 여부는 미확인.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP_D145",
+      "foodId": "WP_D145",
+      "assignmentRole": "primary",
+      "nameEn": "Lamington",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "두 명명 케이크 바탕의 완결 OR를 연결 정의로 분해. 버터·크림은 모든 가지의 필수가 아님.",
+        "namedVariants": [
+          "butter-cake base",
+          "sponge-cake base",
+          "cream or jam sandwich"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B05",
+          "title": "Lamington",
+          "url": "https://en.wikipedia.org/wiki/Lamington",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Origins context",
+          "readScope": "140–155; footer",
+          "paraphrase": "버터케이크 또는 스펀지케이크를 초콜릿 소스·코코넛으로 덮는다. 크림 또는 딸기잼을 끼운 흔한 변형도 있다.",
+          "revisionId": "1381936815",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "25 October 2026 accepted revision 표시; 원료 분해는 별도 정의로 연결."
+        },
+        {
+          "sourceId": "B23",
+          "title": "Butter cake",
+          "url": "https://en.wikipedia.org/wiki/Butter_cake",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead and infobox",
+          "readScope": "124–126; footer",
+          "paraphrase": "버터가 주요 재료이며 기본 구성으로 버터·설탕·달걀·밀가루·팽창제를 명시한다.",
+          "revisionId": "1346417496",
+          "visibleLastEdited": "2026-03-31T18:39Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B24",
+          "title": "Sponge cake",
+          "url": "https://en.wikipedia.org/wiki/Sponge_cake",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead",
+          "readScope": "171–178; footer",
+          "paraphrase": "달걀흰자·밀가루·설탕으로 만든다고 정의한다. 노른자는 대부분에 있으나 없는 종류도 있고 버터는 일부 종류다.",
+          "revisionId": "1384419117",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "l1",
+          "raw": "butter cake",
+          "presence": "core",
+          "sourceIds": [
+            "B05"
+          ],
+          "scope": "cake base",
+          "choiceGroup": {
+            "id": "l-base",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "butter-cake"
+          },
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "l2",
+          "raw": "sponge cake",
+          "presence": "core",
+          "sourceIds": [
+            "B05"
+          ],
+          "scope": "cake base",
+          "choiceGroup": {
+            "id": "l-base",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "sponge-cake"
+          },
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "l3",
+          "raw": "eggs",
+          "presence": "core",
+          "sourceIds": [
+            "B05",
+            "B23"
+          ],
+          "scope": "butter-cake defining composition",
+          "choiceGroup": {
+            "id": "l-base-eggs",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "butter-cake"
+          },
+          "excludedOptionIds": [
+            "E001",
+            "E003"
+          ],
+          "mappingRationale": "정의에 basic ingredients로 명시.",
+          "parentIngredientId": "l1",
+          "definitionSourceIds": [
+            "B23"
+          ]
+        },
+        {
+          "id": "l4",
+          "raw": "egg whites",
+          "presence": "core",
+          "sourceIds": [
+            "B05",
+            "B24"
+          ],
+          "scope": "sponge-cake defining composition",
+          "choiceGroup": {
+            "id": "l-base-eggs",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "sponge-cake"
+          },
+          "excludedOptionIds": [
+            "E001",
+            "E003"
+          ],
+          "mappingRationale": "정의 made with의 흰자. 노른자만 선택적.",
+          "parentIngredientId": "l2",
+          "definitionSourceIds": [
+            "B24"
+          ]
+        },
+        {
+          "id": "l5",
+          "raw": "butter",
+          "presence": "variant",
+          "sourceIds": [
+            "B05",
+            "B23"
+          ],
+          "scope": "butter-cake branch",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "버터케이크 가지에만 필수.",
+          "parentIngredientId": "l1",
+          "definitionSourceIds": [
+            "B23"
+          ]
+        },
+        {
+          "id": "l6",
+          "raw": "cream",
+          "presence": "variant",
+          "sourceIds": [
+            "B05"
+          ],
+          "scope": "common sandwich filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "잼 대안도 있음."
+        },
+        {
+          "id": "l7",
+          "raw": "chocolate sauce; desiccated coconut",
+          "presence": "core",
+          "sourceIds": [
+            "B05"
+          ],
+          "scope": "coating",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "l8",
+          "raw": "strawberry jam",
+          "presence": "variant",
+          "sourceIds": [
+            "B05"
+          ],
+          "scope": "sandwich filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "l3",
+            "l4",
+            "l5",
+            "l6"
+          ],
+          "sourceIds": [
+            "B05",
+            "B23",
+            "B24"
+          ],
+          "rationale": "필수 cake base의 명시적 두 가지 모두 직접 읽은 정의에서 달걀을 기본/정의 재료로 명시. OR 전체에 해당."
+        },
+        {
+          "optionId": "E002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B05",
+            "B23",
+            "B24"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "l3",
+            "l4"
+          ],
+          "sourceIds": [
+            "B05",
+            "B23",
+            "B24"
+          ],
+          "rationale": "필수 cake base의 명시적 두 가지 모두 직접 읽은 정의에서 달걀을 기본/정의 재료로 명시. OR 전체에 해당."
+        },
+        {
+          "optionId": "E004",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "l5",
+            "l6"
+          ],
+          "sourceIds": [
+            "B05",
+            "B23"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E005",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B05",
+            "B23",
+            "B24"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B05",
+            "B23",
+            "B24"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B05",
+            "B23",
+            "B24"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B05",
+            "B23",
+            "B24"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B05",
+            "B23",
+            "B24"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "케이크의 명명 정의 범위에서 달걀을 판단하며 임의 개량·대체 레시피의 모든 존재를 부정하지 않는다. 초콜릿 소스 내부 미확인.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP_D389",
+      "foodId": "WP_D389",
+      "assignmentRole": "primary",
+      "nameEn": "Gözleme",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "종류를 지정하지 않은 stuffed turnover. 충전물 목록은 비완결 선택 목록.",
+        "namedVariants": [
+          "meat",
+          "seafood",
+          "cheese",
+          "vegetable",
+          "egg"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B06",
+          "title": "Gözleme",
+          "url": "https://en.wikipedia.org/wiki/G%C3%B6zleme",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead filling and dough paragraphs",
+          "readScope": "133–140; footer",
+          "paraphrase": "반죽은 보통 밀가루·물·소금이며 버터 또는 기름을 바른다. 충전물은 쇠고기·양고기·해산물·sujuk·pastirma·여러 채소·치즈·달걀 등으로 다양하다. 나열은 모두 동시 필수가 아니다.",
+          "revisionId": "1362554560",
+          "visibleLastEdited": "2026-07-04T19:12Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B34",
+          "title": "Sujuk",
+          "url": "https://en.wikipedia.org/wiki/Sujuk",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead and infobox",
+          "readScope": "155–159; footer",
+          "paraphrase": "분쇄 고기·동물 지방이 주성분이며 보통 소 또는 양이라고 한다. garlic도 재료표에 있다.",
+          "revisionId": "1376323411",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B35",
+          "title": "Pastirma",
+          "url": "https://en.wikipedia.org/wiki/Pastirma",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Preparation and usage",
+          "readScope": "160–161; footer",
+          "paraphrase": "건조육에 garlic 등을 넣은 향신료 페이스트를 입힌다. 소고기가 흔하지만 낙타·양·염소·물소도 지역별로 쓴다.",
+          "revisionId": "1365369518",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "g1",
+          "raw": "flour; salt; water",
+          "presence": "typical",
+          "sourceIds": [
+            "B06"
+          ],
+          "scope": "usually unleavened dough",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "g2",
+          "raw": "butter",
+          "presence": "optional",
+          "sourceIds": [
+            "B06"
+          ],
+          "scope": "brushing: butter OR oil",
+          "choiceGroup": {
+            "id": "g-fat",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "butter"
+          },
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "oil 대안 존재."
+        },
+        {
+          "id": "g3",
+          "raw": "oil",
+          "presence": "optional",
+          "sourceIds": [
+            "B06"
+          ],
+          "scope": "brushing",
+          "choiceGroup": {
+            "id": "g-fat",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "oil"
+          },
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "g4",
+          "raw": "minced beef; lamb",
+          "presence": "variant",
+          "sourceIds": [
+            "B06"
+          ],
+          "scope": "filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P002"
+          ],
+          "mappingRationale": "둘 다 E001–E005; beef만 P002. 여러 충전물 중 선택."
+        },
+        {
+          "id": "g5",
+          "raw": "fresh or smoked seafood",
+          "presence": "variant",
+          "sourceIds": [
+            "B06"
+          ],
+          "scope": "filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "P003"
+          ],
+          "mappingRationale": "해산물 충전물 대안."
+        },
+        {
+          "id": "g6",
+          "raw": "leek; onion; scallion; shallot; garlic",
+          "presence": "variant",
+          "sourceIds": [
+            "B06"
+          ],
+          "scope": "vegetable filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "명명 채소 대안."
+        },
+        {
+          "id": "g7",
+          "raw": "cheeses",
+          "presence": "variant",
+          "sourceIds": [
+            "B06"
+          ],
+          "scope": "filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "유제품 충전."
+        },
+        {
+          "id": "g8",
+          "raw": "eggs",
+          "presence": "variant",
+          "sourceIds": [
+            "B06"
+          ],
+          "scope": "filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E003"
+          ],
+          "mappingRationale": "달걀 충전."
+        },
+        {
+          "id": "g9",
+          "raw": "sujuk",
+          "presence": "variant",
+          "sourceIds": [
+            "B06"
+          ],
+          "scope": "filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "g10",
+          "raw": "usual beef/lamb; garlic",
+          "presence": "variant",
+          "sourceIds": [
+            "B06",
+            "B34"
+          ],
+          "scope": "sujuk definition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P002",
+            "P008"
+          ],
+          "mappingRationale": "beef/lamb→E001–E005; beef→P002; garlic→P008. 정의의 보통 성분.",
+          "parentIngredientId": "g9",
+          "definitionSourceIds": [
+            "B34"
+          ]
+        },
+        {
+          "id": "g11",
+          "raw": "pastirma",
+          "presence": "variant",
+          "sourceIds": [
+            "B06"
+          ],
+          "scope": "filling",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "g12",
+          "raw": "usual beef; garlic coating",
+          "presence": "variant",
+          "sourceIds": [
+            "B06",
+            "B35"
+          ],
+          "scope": "pastirma definition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P002",
+            "P008"
+          ],
+          "mappingRationale": "beef→E001–E005/P002; garlic→P008. 선택 충전물.",
+          "parentIngredientId": "g11",
+          "definitionSourceIds": [
+            "B35"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "g2",
+            "g4",
+            "g5",
+            "g7",
+            "g8",
+            "g10",
+            "g12"
+          ],
+          "sourceIds": [
+            "B06",
+            "B34",
+            "B35"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E002",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "g4",
+            "g5",
+            "g10",
+            "g12"
+          ],
+          "sourceIds": [
+            "B06",
+            "B34",
+            "B35"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E003",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "g4",
+            "g5",
+            "g8",
+            "g10",
+            "g12"
+          ],
+          "sourceIds": [
+            "B06",
+            "B34",
+            "B35"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E004",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "g2",
+            "g4",
+            "g5",
+            "g7",
+            "g10",
+            "g12"
+          ],
+          "sourceIds": [
+            "B06",
+            "B34",
+            "B35"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E005",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "g4",
+            "g10",
+            "g12"
+          ],
+          "sourceIds": [
+            "B06",
+            "B34",
+            "B35"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B06",
+            "B34",
+            "B35"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "g4",
+            "g10",
+            "g12"
+          ],
+          "sourceIds": [
+            "B06",
+            "B34",
+            "B35"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "g5"
+          ],
+          "sourceIds": [
+            "B06"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "g6",
+            "g10",
+            "g12"
+          ],
+          "sourceIds": [
+            "B06",
+            "B34",
+            "B35"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "복합 치즈·소시지의 모든 성분이나 돼지 부재는 확인하지 못했다.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP_D461",
+      "foodId": "WP_D461",
+      "assignmentRole": "primary",
+      "nameEn": "Tihlo",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "본문 고기 소스를 포함한 Tihlo를 대상. 보리 공만 따로 판독하지 않음.",
+        "namedVariants": [
+          "covered presentation",
+          "shared dipping stew"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B07",
+          "title": "Tihlo",
+          "url": "https://en.wikipedia.org/wiki/Tihlo",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Overview",
+          "readScope": "112–123; footer",
+          "paraphrase": "보리 반죽 공과 고기·berbere 소스로 설명한다. 조리 설명에서는 매운 고기 스튜가 담긴 그릇 주변에 공을 두고 찍어 먹는다. tsebhi가 재료표에 있다.",
+          "revisionId": "1352913834",
+          "visibleLastEdited": "2026-05-07T00:45Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "짧은 문서이며 footer에 failed verification 분류. 사진의 요구르트는 일반 구성으로 사용하지 않음."
+        },
+        {
+          "sourceId": "B31",
+          "title": "Berbere",
+          "url": "https://en.wikipedia.org/wiki/Berbere",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead",
+          "readScope": "137; footer",
+          "paraphrase": "보통 포함하는 향신료 중 garlic이 있다. 보통이라는 정의를 필수로 바꾸지 않는다.",
+          "revisionId": "1319867158",
+          "visibleLastEdited": "2025-11-01T10:41Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B32",
+          "title": "Wat (food)",
+          "url": "https://en.wikipedia.org/wiki/Wat_(food)",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Overview; Doro wat context",
+          "readScope": "131–147; variant context 153–160; footer",
+          "paraphrase": "Tsebhi 동의 명칭이며 닭·소·양·채소·양념 버터 등을 쓸 수 있다. 일반 조리 설명은 양파부터 시작한다. Tihlo 속 스튜의 정확한 종류는 따로 확정하지 않는다.",
+          "revisionId": "1382449001",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "t1",
+          "raw": "barley dough",
+          "presence": "core",
+          "sourceIds": [
+            "B07"
+          ],
+          "scope": "balls",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "t2",
+          "raw": "meat sauce / spicy meat stew",
+          "presence": "core",
+          "sourceIds": [
+            "B07"
+          ],
+          "scope": "composed dish; covered or shared dipping bowl",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004"
+          ],
+          "mappingRationale": "직접 명명된 고기. 일반 meat를 특정 종으로 변환하지 않음."
+        },
+        {
+          "id": "t3",
+          "raw": "berbere",
+          "presence": "core",
+          "sourceIds": [
+            "B07"
+          ],
+          "scope": "sauce",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "t4",
+          "raw": "garlic",
+          "presence": "typical",
+          "sourceIds": [
+            "B07",
+            "B31"
+          ],
+          "scope": "berbere definition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "보통 포함 성분.",
+          "parentIngredientId": "t3",
+          "definitionSourceIds": [
+            "B31"
+          ]
+        },
+        {
+          "id": "t5",
+          "raw": "tsebhi",
+          "presence": "core",
+          "sourceIds": [
+            "B07"
+          ],
+          "scope": "sauce/stew named in ingredient box",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "t6",
+          "raw": "chicken; beef; lamb; clarified butter; onion",
+          "presence": "variant",
+          "sourceIds": [
+            "B07",
+            "B32"
+          ],
+          "scope": "tsebhi definition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P002",
+            "P008"
+          ],
+          "mappingRationale": "세 육류→E001–E005; beef→P002; butter→E001/E004; onion→P008. 스튜형 미선택.",
+          "parentIngredientId": "t5",
+          "definitionSourceIds": [
+            "B32"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "t2",
+            "t6"
+          ],
+          "sourceIds": [
+            "B07",
+            "B32"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "t2",
+            "t6"
+          ],
+          "sourceIds": [
+            "B07",
+            "B32"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "t2",
+            "t6"
+          ],
+          "sourceIds": [
+            "B07",
+            "B32"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "t2",
+            "t6"
+          ],
+          "sourceIds": [
+            "B07",
+            "B32"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "t6"
+          ],
+          "sourceIds": [
+            "B07",
+            "B32"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "t2",
+            "t5"
+          ],
+          "sourceIds": [
+            "B07"
+          ],
+          "rationale": "직접 meat의 종을 모름; 읽은 tsebhi 예시도 돼지 채택·부재를 해결하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "t6"
+          ],
+          "sourceIds": [
+            "B07",
+            "B32"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "t2",
+            "t5"
+          ],
+          "sourceIds": [
+            "B07"
+          ],
+          "rationale": "직접 meat의 종을 모름. 일반 용어만으로 해산물 성분 여부 확정 불가."
+        },
+        {
+          "optionId": "P008",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "t4",
+            "t6"
+          ],
+          "sourceIds": [
+            "B07",
+            "B31",
+            "B32"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "고기 종 미상. Tsebhi의 예시는 가능한 원료이며 Tihlo의 필수 종이 아니다. 사진 캡션 요구르트는 적용하지 않음.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP_D516",
+      "foodId": "WP_D516",
+      "assignmentRole": "primary",
+      "nameEn": "Sosatie",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "generic Sosatie. 일반 meat와 usually lamb 및 여러 예시를 구별.",
+        "namedVariants": [
+          "lamb",
+          "beef",
+          "chicken"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B08",
+          "title": "Sosatie",
+          "url": "https://en.wikipedia.org/wiki/Sosatie",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Preparation",
+          "readScope": "125–134; footer",
+          "paraphrase": "고기 꼬치이며 보통 양고기다. 조리법이 다양하고 쇠고기·닭고기도 예시다. 양파·마늘·칠리·커리잎·타마린드 양념과 꼬치 사이 양파 등을 설명한다.",
+          "revisionId": "1373642512",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "s1",
+          "raw": "meat",
+          "presence": "core",
+          "sourceIds": [
+            "B08"
+          ],
+          "scope": "skewered cubed meat",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004"
+          ],
+          "mappingRationale": "직접 generic meat 필수."
+        },
+        {
+          "id": "s2",
+          "raw": "lamb / mutton",
+          "presence": "typical",
+          "sourceIds": [
+            "B08"
+          ],
+          "scope": "usual meat",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005"
+          ],
+          "mappingRationale": "usually 양고기."
+        },
+        {
+          "id": "s3",
+          "raw": "beef; chicken",
+          "presence": "variant",
+          "sourceIds": [
+            "B08"
+          ],
+          "scope": "recipe examples",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P002"
+          ],
+          "mappingRationale": "둘 다 E001–E005; beef만 P002. 변동 조리법의 예시."
+        },
+        {
+          "id": "s4",
+          "raw": "onions; garlic",
+          "presence": "typical",
+          "sourceIds": [
+            "B08"
+          ],
+          "scope": "described marinade; onions also skewered",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "조리법 다양성 문맥의 양념 설명."
+        },
+        {
+          "id": "s5",
+          "raw": "chillies; curry leaves; tamarind; dried apricots; peppers; prunes",
+          "presence": "typical",
+          "sourceIds": [
+            "B08"
+          ],
+          "scope": "marinade/skewer examples",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "sourceIds": [
+            "B08"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "sourceIds": [
+            "B08"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "sourceIds": [
+            "B08"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "sourceIds": [
+            "B08"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "s2",
+            "s3"
+          ],
+          "sourceIds": [
+            "B08"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "s1"
+          ],
+          "sourceIds": [
+            "B08"
+          ],
+          "rationale": "필수 generic meat의 종이 미상이며 돼지 언급 없음."
+        },
+        {
+          "optionId": "P002",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "s3"
+          ],
+          "sourceIds": [
+            "B08"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "s1"
+          ],
+          "sourceIds": [
+            "B08"
+          ],
+          "rationale": "generic meat에 대한 모든 기원 미확정; 육상 예시만으로 부재 판단 불가."
+        },
+        {
+          "optionId": "P008",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "s4"
+          ],
+          "sourceIds": [
+            "B08"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "열거한 육류가 모든 가능한 종을 완결했다는 문구 없음.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP_D622",
+      "foodId": "WP_D622",
+      "assignmentRole": "primary",
+      "nameEn": "Afghan biscuit",
+      "scopeResolution": {
+        "status": "resolved",
+        "description": "뉴질랜드 Afghan biscuit 명명 범위.",
+        "namedVariants": []
+      },
+      "sources": [
+        {
+          "sourceId": "B09",
+          "title": "Afghan (biscuit)",
+          "url": "https://en.wikipedia.org/wiki/Afghan_(biscuit)",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Infobox; Lead",
+          "readScope": "121–125; footer",
+          "paraphrase": "밀가루·버터·콘플레이크·설탕·코코아로 만든 비스킷 위에 초콜릿 아이싱과 호두를 얹는다. 버터 비율이 높다고 설명한다.",
+          "revisionId": "1369762646",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "a1",
+          "raw": "butter",
+          "presence": "core",
+          "sourceIds": [
+            "B09"
+          ],
+          "scope": "biscuit dough",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "직접 기본 버터."
+        },
+        {
+          "id": "a2",
+          "raw": "flour; cornflakes; sugar; cocoa; chocolate icing; walnut",
+          "presence": "core",
+          "sourceIds": [
+            "B09"
+          ],
+          "scope": "biscuit and topping",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "a1"
+          ],
+          "sourceIds": [
+            "B09"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B09"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "E003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B09"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "a1"
+          ],
+          "sourceIds": [
+            "B09"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B09"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B09"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B09"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B09"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B09"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "콘플레이크·아이싱 내부 성분은 완전히 읽지 않았고 달걀 부재도 확정하지 않는다.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP_D771",
+      "foodId": "WP_D771",
+      "assignmentRole": "primary",
+      "nameEn": "Pommes Anna",
+      "scopeResolution": {
+        "status": "resolved",
+        "description": "기본 Pommes Anna와 추가 변형을 구분.",
+        "namedVariants": [
+          "cheese",
+          "artichoke/truffle/mushroom"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B10",
+          "title": "Pommes Anna",
+          "url": "https://en.wikipedia.org/wiki/Pommes_Anna",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Ingredients",
+          "readScope": "122–129; footer",
+          "paraphrase": "얇은 감자를 많은 녹인 버터로 굽는다. 기본 설명은 감자·버터이며 소금·후추로 간한다. 치즈·버섯 등을 넣는 변형을 별도 언급한다.",
+          "revisionId": "1377292815",
+          "visibleLastEdited": "2026-09-28T19:08Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "an1",
+          "raw": "butter / clarified butter",
+          "presence": "core",
+          "sourceIds": [
+            "B10"
+          ],
+          "scope": "potato layers",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "직접 버터 기본."
+        },
+        {
+          "id": "an2",
+          "raw": "potatoes; salt; pepper",
+          "presence": "core",
+          "sourceIds": [
+            "B10"
+          ],
+          "scope": "base preparation",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "an3",
+          "raw": "cheese",
+          "presence": "variant",
+          "sourceIds": [
+            "B10"
+          ],
+          "scope": "variant addition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "변형 치즈."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "an1",
+            "an3"
+          ],
+          "sourceIds": [
+            "B10"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B10"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "E003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B10"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "an1",
+            "an3"
+          ],
+          "sourceIds": [
+            "B10"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B10"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B10"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B10"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B10"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B10"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP5_ASX_024",
+      "foodId": "WP5_ASX_024",
+      "assignmentRole": "overlap_quality_check",
+      "nameEn": "Ohn no khao swe",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "일반 닭 코코넛 수프와 토핑 포함 설명. 별도 shwe taung dry-noodle 요리는 본체에 강제하지 않음.",
+        "namedVariants": [
+          "evaporated-milk variant"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B11",
+          "title": "Burmese cuisine",
+          "url": "https://en.wikipedia.org/wiki/Burmese_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Dishes and ingredients → Noodles, Ohn-no khauk swè entry",
+          "readScope": "270–276 including exact row 271; footer",
+          "paraphrase": "해당 항목은 코코넛밀크 국물의 커리 닭고기와 밀면으로 Ohn-no khauk swè를 설명한다. 이웃 음식 재료는 옮기지 않았다.",
+          "revisionId": "1373809717",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B22",
+          "title": "Ohn no khao swè",
+          "url": "https://en.wikipedia.org/wiki/Ohn_no_khao_sw%C3%A8",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Infobox; Lead preparation and variations",
+          "readScope": "119–139; footer",
+          "paraphrase": "닭·코코넛밀크 국물·밀면·병아리콩가루에 삶은 달걀·생양파 등을 더하고 fish sauce를 뿌린다고 기술한다. 일부형은 코코넛밀크를 evaporated milk로 바꾼다.",
+          "revisionId": "1376045000",
+          "visibleLastEdited": "2026-09-21T18:11Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "본문에 suspected AI-generated text 경고가 있음. 변형 대체물은 무가당 농축유(evaporated milk)이며 sweetened condensed milk로 판독하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "o1",
+          "raw": "chicken",
+          "presence": "core",
+          "sourceIds": [
+            "B11",
+            "B22"
+          ],
+          "scope": "curried chicken in broth",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005"
+          ],
+          "mappingRationale": "두 음식 문서에서 직접 닭 명시."
+        },
+        {
+          "id": "o2",
+          "raw": "wheat noodles; coconut milk; gram flour",
+          "presence": "core",
+          "sourceIds": [
+            "B11",
+            "B22"
+          ],
+          "scope": "soup",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "o3",
+          "raw": "egg noodles; hard-boiled eggs",
+          "presence": "core",
+          "sourceIds": [
+            "B22"
+          ],
+          "scope": "noodles and added toppings",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E003"
+          ],
+          "mappingRationale": "직접 본문/재료표의 달걀."
+        },
+        {
+          "id": "o4",
+          "raw": "sliced raw onions",
+          "presence": "core",
+          "sourceIds": [
+            "B22"
+          ],
+          "scope": "added to bowl, not separate side",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "are added로 기술; optional 단어 없음."
+        },
+        {
+          "id": "o5",
+          "raw": "fish sauce",
+          "presence": "core",
+          "sourceIds": [
+            "B22"
+          ],
+          "scope": "drizzled into bowl",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "P003"
+          ],
+          "mappingRationale": "본문 직접 fish sauce 마무리."
+        },
+        {
+          "id": "o6",
+          "raw": "evaporated milk",
+          "presence": "variant",
+          "sourceIds": [
+            "B22"
+          ],
+          "scope": "some versions replace coconut milk",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "일부 조리형 대체 유제품."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "o1",
+            "o3",
+            "o5",
+            "o6"
+          ],
+          "sourceIds": [
+            "B11",
+            "B22"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "o1",
+            "o5"
+          ],
+          "sourceIds": [
+            "B11",
+            "B22"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "o1",
+            "o3",
+            "o5"
+          ],
+          "sourceIds": [
+            "B11",
+            "B22"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "o1",
+            "o5",
+            "o6"
+          ],
+          "sourceIds": [
+            "B11",
+            "B22"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "o1"
+          ],
+          "sourceIds": [
+            "B11",
+            "B22"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "P001",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B11",
+            "B22"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B11",
+            "B22"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "o5"
+          ],
+          "sourceIds": [
+            "B22"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "P008",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "o4"
+          ],
+          "sourceIds": [
+            "B22"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        }
+      ],
+      "uncertainties": [
+        "B22 문서에 AI 생성 의심 경고. 추가 토핑·fish sauce 진술의 외부 인용 원출처는 별도 대조하지 못함.",
+        "본문이 단정 서술한 토핑을 구조상 포함으로 판독했으나 실제 모든 조리형 필수 여부는 별도 한계.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP5_EU_003",
+      "foodId": "WP5_EU_003",
+      "assignmentRole": "primary",
+      "nameEn": "Pasta al pomodoro",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "일반 이름의 파스타와 typical sauce. 특정 면 종류 미지정.",
+        "namedVariants": [
+          "water dough",
+          "egg dough"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B12",
+          "title": "Pasta al pomodoro",
+          "url": "https://en.wikipedia.org/wiki/Pasta_al_pomodoro",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead and infobox",
+          "readScope": "120–124; footer",
+          "paraphrase": "토마토·올리브유·마늘·바질·소금을 보통 사용하는 파스타로 설명한다. typical이라는 한정을 유지한다.",
+          "revisionId": "1294795435",
+          "visibleLastEdited": "2025-06-09T21:01Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B27",
+          "title": "Pasta",
+          "url": "https://en.wikipedia.org/wiki/Pasta",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Categories context",
+          "readScope": "246–256; search returned Italian category text 490–494 not used for universal recipe; footer",
+          "paraphrase": "보통 밀가루 반죽을 물 또는 달걀로 섞는 음식으로 정의한다. 특정 파스타가 달걀형인지 물형인지는 이 일반 정의만으로 정하지 못한다.",
+          "revisionId": "1376158579",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "pa1",
+          "raw": "pasta",
+          "presence": "core",
+          "sourceIds": [
+            "B12"
+          ],
+          "scope": "dish base",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "pa2",
+          "raw": "eggs",
+          "presence": "optional",
+          "sourceIds": [
+            "B12",
+            "B27"
+          ],
+          "scope": "generic pasta dough: water OR eggs",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E003"
+          ],
+          "mappingRationale": "보통 정의의 달걀 가지; 실제 사용 면의 종류 미확인.",
+          "parentIngredientId": "pa1",
+          "definitionSourceIds": [
+            "B27"
+          ]
+        },
+        {
+          "id": "pa3",
+          "raw": "garlic",
+          "presence": "typical",
+          "sourceIds": [
+            "B12"
+          ],
+          "scope": "typically prepared sauce",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "typically 한정 보존."
+        },
+        {
+          "id": "pa4",
+          "raw": "tomato; olive oil; basil; salt",
+          "presence": "typical",
+          "sourceIds": [
+            "B12"
+          ],
+          "scope": "sauce",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "pa2"
+          ],
+          "sourceIds": [
+            "B12",
+            "B27"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B12",
+            "B27"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "E003",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "pa2"
+          ],
+          "sourceIds": [
+            "B12",
+            "B27"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E004",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B12",
+            "B27"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "E005",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B12",
+            "B27"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B12",
+            "B27"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B12",
+            "B27"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B12",
+            "B27"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "pa3"
+          ],
+          "sourceIds": [
+            "B12"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "파스타 정의의 선택 대안을 달걀 필수로 합산하지 않았다. 치즈는 이 음식 원문에 명시되지 않았다.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP5_EUX_025",
+      "foodId": "WP5_EUX_025",
+      "assignmentRole": "primary",
+      "nameEn": "Șaormă (Romanian shawarma association)",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "Romanian 문서는 이름·현지 연결만 확인. 성분은 global Shawarma 범위이며 특정 Romanian recipe를 식별하지 못함.",
+        "namedVariants": [
+          "meat alternatives",
+          "falafel alternative",
+          "Middle Eastern sauce styles"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B13",
+          "title": "Shawarma",
+          "url": "https://en.wikipedia.org/wiki/Shawarma",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Preparation; Regional varieties → Middle East",
+          "readScope": "197–203, 216–226; footer",
+          "paraphrase": "고기 회전구이로 정의하지만 lead 대안에는 falafel도 적혀 있다. 양·닭·칠면조·소·송아지 대안과 지역별 마늘 소스를 설명한다. 루마니아만의 구성은 제시하지 않는다.",
+          "revisionId": "1384437009",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "lead의 falafel 대안과 육류 중심 Preparation 사이 범위 긴장; 모든 대안을 육류로 합산하지 않음."
+        },
+        {
+          "sourceId": "B14",
+          "title": "Romanian cuisine",
+          "url": "https://en.wikipedia.org/wiki/Romanian_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "List of dishes → Meat, Shawarma entry",
+          "readScope": "250–257, exact row 252; footer",
+          "paraphrase": "Shawarma를 현지에서 șaormă로 부르며 인기 길거리 음식이라고 연결한다. 루마니아 특유의 재료 목록은 해당 행에 없다.",
+          "revisionId": "1379461840",
+          "visibleLastEdited": "2026-10-10T03:40Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "sh1",
+          "raw": "lamb; mutton; chicken; turkey; beef; veal",
+          "presence": "variant",
+          "sourceIds": [
+            "B13"
+          ],
+          "scope": "global shawarma meat alternatives",
+          "choiceGroup": {
+            "id": "sh-protein",
+            "required": true,
+            "exhaustive": false,
+            "branchId": "meats"
+          },
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P002"
+          ],
+          "mappingRationale": "명시적 육류 대안. falafel도 있어 전체 필수 아님."
+        },
+        {
+          "id": "sh2",
+          "raw": "falafel",
+          "presence": "variant",
+          "sourceIds": [
+            "B13"
+          ],
+          "scope": "lead alternative",
+          "choiceGroup": {
+            "id": "sh-protein",
+            "required": true,
+            "exhaustive": false,
+            "branchId": "falafel"
+          },
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "sh3",
+          "raw": "garlic sauce / garlic",
+          "presence": "variant",
+          "sourceIds": [
+            "B13"
+          ],
+          "scope": "Middle Eastern styles, not established Romanian formula",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "지역별 소스의 가능성만."
+        },
+        {
+          "id": "sh4",
+          "raw": "egg white",
+          "presence": "optional",
+          "sourceIds": [
+            "B13"
+          ],
+          "scope": "toum in Middle Eastern chicken style",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E003"
+          ],
+          "mappingRationale": "starch 대안 존재."
+        },
+        {
+          "id": "sh5",
+          "raw": "flatbread; chopped vegetables; condiments",
+          "presence": "typical",
+          "sourceIds": [
+            "B13"
+          ],
+          "scope": "sandwich/wrap",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "sh1",
+            "sh4"
+          ],
+          "sourceIds": [
+            "B13"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E002",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "sh1"
+          ],
+          "sourceIds": [
+            "B13"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E003",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "sh1",
+            "sh4"
+          ],
+          "sourceIds": [
+            "B13"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E004",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "sh1"
+          ],
+          "sourceIds": [
+            "B13"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E005",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "sh1"
+          ],
+          "sourceIds": [
+            "B13"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B13",
+            "B14"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "sh1"
+          ],
+          "sourceIds": [
+            "B13"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B13",
+            "B14"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "sh3"
+          ],
+          "sourceIds": [
+            "B13"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "lead의 falafel와 고기 중심 Preparation이 공존하므로 육류 필수 전체 합산 안 함.",
+        "지역 마늘 소스를 Romanian 필수로 이식하지 않음. 기타 소스·빵 내부 미확인.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP6_OT_006",
+      "foodId": "WP6_OT_006",
+      "assignmentRole": "primary",
+      "nameEn": "Saudi Bukhari rice",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "Saudi Bukhari rice 행은 식별했지만 meat의 종은 명시하지 않음.",
+        "namedVariants": []
+      },
+      "sources": [
+        {
+          "sourceId": "B15",
+          "title": "Saudi Arabian cuisine",
+          "url": "https://en.wikipedia.org/wiki/Saudi_Arabian_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Traditional cuisine → Foods and dishes, Bukhari rice row",
+          "readScope": "169 plus neighbouring table context; footer",
+          "paraphrase": "일반 meat를 ghee 또는 clarified butter에 볶고 병아리콩·잘게 썬 양파·토마토즙·후추·커민·당근·쌀을 넣는다. 고기의 종은 그 행에 없다.",
+          "revisionId": "1349678308",
+          "visibleLastEdited": "2026-04-18T12:13Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "b1",
+          "raw": "meat",
+          "presence": "core",
+          "sourceIds": [
+            "B15"
+          ],
+          "scope": "Saudi Bukhari rice",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004"
+          ],
+          "mappingRationale": "직접 meat; 종은 명시 안 됨."
+        },
+        {
+          "id": "b2",
+          "raw": "ghee / clarified butter",
+          "presence": "core",
+          "sourceIds": [
+            "B15"
+          ],
+          "scope": "frying fat",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "두 표현 모두 유제품 버터."
+        },
+        {
+          "id": "b3",
+          "raw": "finely chopped onions",
+          "presence": "core",
+          "sourceIds": [
+            "B15"
+          ],
+          "scope": "kushnah addition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "직접 양파 명명."
+        },
+        {
+          "id": "b4",
+          "raw": "ground chickpeas; tomato juice; pepper; cumin; carrot; rice",
+          "presence": "core",
+          "sourceIds": [
+            "B15"
+          ],
+          "scope": "row preparation",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "b1",
+            "b2"
+          ],
+          "sourceIds": [
+            "B15"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "b1"
+          ],
+          "sourceIds": [
+            "B15"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "b1"
+          ],
+          "sourceIds": [
+            "B15"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "b1",
+            "b2"
+          ],
+          "sourceIds": [
+            "B15"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "b1"
+          ],
+          "sourceIds": [
+            "B15"
+          ],
+          "rationale": "직접 generic meat의 기원이 미해결. 이 행만으로 해당 종/육상 여부를 정할 수 없음."
+        },
+        {
+          "optionId": "P001",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "b1"
+          ],
+          "sourceIds": [
+            "B15"
+          ],
+          "rationale": "직접 generic meat의 기원이 미해결. 이 행만으로 해당 종/육상 여부를 정할 수 없음."
+        },
+        {
+          "optionId": "P002",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "b1"
+          ],
+          "sourceIds": [
+            "B15"
+          ],
+          "rationale": "직접 generic meat의 기원이 미해결. 이 행만으로 해당 종/육상 여부를 정할 수 없음."
+        },
+        {
+          "optionId": "P003",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "b1"
+          ],
+          "sourceIds": [
+            "B15"
+          ],
+          "rationale": "직접 generic meat의 기원이 미해결. 이 행만으로 해당 종/육상 여부를 정할 수 없음."
+        },
+        {
+          "optionId": "P008",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "b3"
+          ],
+          "sourceIds": [
+            "B15"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        }
+      ],
+      "uncertainties": [
+        "다른 사우디 음식의 chicken·종 정보를 전이하지 않음.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP7_AS_005",
+      "foodId": "WP7_AS_005",
+      "assignmentRole": "overlap_quality_check",
+      "nameEn": "Maeun-tang",
+      "scopeResolution": {
+        "status": "resolved",
+        "description": "생선 중심 매운탕. 물고기 종류와 추가 조개류 대안은 분리.",
+        "namedVariants": []
+      },
+      "sources": [
+        {
+          "sourceId": "B16",
+          "title": "Maeun-tang",
+          "url": "https://en.wikipedia.org/wiki/Maeun-tang",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead, preparation paragraphs; infobox",
+          "readScope": "121–135; footer",
+          "paraphrase": "생선이 주재료이고 양파·마늘을 넣고 다시 마늘 등으로 간한다. 게·조개·굴은 추가 가능이다. 재료표의 일반 meat는 종이 없다.",
+          "revisionId": "1295434938",
+          "visibleLastEdited": "2025-06-13T18:52Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "문서에 추가 인용 필요 경고가 있음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "m1",
+          "raw": "fresh or saltwater fish",
+          "presence": "core",
+          "sourceIds": [
+            "B16"
+          ],
+          "scope": "main soup ingredient",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "P003"
+          ],
+          "mappingRationale": "생선 직접 필수."
+        },
+        {
+          "id": "m2",
+          "raw": "onion; garlic",
+          "presence": "core",
+          "sourceIds": [
+            "B16"
+          ],
+          "scope": "added vegetables and seasoning",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "직접 기본 추가·양념."
+        },
+        {
+          "id": "m3",
+          "raw": "crabs; clams; oysters",
+          "presence": "optional",
+          "sourceIds": [
+            "B16"
+          ],
+          "scope": "additional shellfish",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "P003"
+          ],
+          "mappingRationale": "can also be added."
+        },
+        {
+          "id": "m4",
+          "raw": "meat",
+          "presence": "typical",
+          "sourceIds": [
+            "B16"
+          ],
+          "scope": "infobox generally used, species unspecified",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004"
+          ],
+          "mappingRationale": "종 미상; 생선 이외 육상 고기로 간주하지 않음."
+        },
+        {
+          "id": "m5",
+          "raw": "gochujang; chilli; radish; greens; soy sauce",
+          "presence": "core",
+          "sourceIds": [
+            "B16"
+          ],
+          "scope": "described soup",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "m6",
+          "raw": "zucchini; tofu",
+          "presence": "optional",
+          "sourceIds": [
+            "B16"
+          ],
+          "scope": "sometimes added",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "m1",
+            "m3",
+            "m4"
+          ],
+          "sourceIds": [
+            "B16"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "m1",
+            "m3",
+            "m4"
+          ],
+          "sourceIds": [
+            "B16"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "m1",
+            "m3",
+            "m4"
+          ],
+          "sourceIds": [
+            "B16"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "m1",
+            "m3",
+            "m4"
+          ],
+          "sourceIds": [
+            "B16"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "m4"
+          ],
+          "sourceIds": [
+            "B16"
+          ],
+          "rationale": "generally used meat 표기는 종을 밝히지 않으며 육상/특정 포유류로 옮길 수 없음."
+        },
+        {
+          "optionId": "P001",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "m4"
+          ],
+          "sourceIds": [
+            "B16"
+          ],
+          "rationale": "generally used meat 표기는 종을 밝히지 않으며 육상/특정 포유류로 옮길 수 없음."
+        },
+        {
+          "optionId": "P002",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "m4"
+          ],
+          "sourceIds": [
+            "B16"
+          ],
+          "rationale": "generally used meat 표기는 종을 밝히지 않으며 육상/특정 포유류로 옮길 수 없음."
+        },
+        {
+          "optionId": "P003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "m1",
+            "m3"
+          ],
+          "sourceIds": [
+            "B16"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "P008",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "m2"
+          ],
+          "sourceIds": [
+            "B16"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        }
+      ],
+      "uncertainties": [
+        "일반 meat 표기의 육상/돼지/소 여부와 고추장·간장 내부는 미확인.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP7_EU_018",
+      "foodId": "WP7_EU_018",
+      "assignmentRole": "primary",
+      "nameEn": "Waterzooi",
+      "scopeResolution": {
+        "status": "resolved",
+        "description": "Waterzooi 전체 이름에 fish/chicken 완결 OR가 명시됨.",
+        "namedVariants": [
+          "fish / Viszooitje",
+          "chicken / Kippenwaterzooi"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B17",
+          "title": "Belgian cuisine",
+          "url": "https://en.wikipedia.org/wiki/Belgian_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Savoury dishes → Waterzooi",
+          "readScope": "239–245, exact row 243; footer",
+          "paraphrase": "Waterzooi를 닭 또는 생선, 채소, 크림, 달걀의 수프로 설명한다.",
+          "revisionId": "1383384959",
+          "visibleLastEdited": "2026-11-02T11:57Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B28",
+          "title": "Waterzooi",
+          "url": "https://en.wikipedia.org/wiki/Waterzooi",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Varieties; Fish; Meat",
+          "readScope": "134–153; footer",
+          "paraphrase": "모든 버전의 국물 바탕에 노른자·크림을 쓴다고 설명한다. 닭 또는 생선을 넣고 양파·리크 등이 있다. 닭은 생선의 대안이며 나머지 재료는 같다고 한다.",
+          "revisionId": "1352191927",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "z1",
+          "raw": "fish",
+          "presence": "core",
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "scope": "protein alternative",
+          "choiceGroup": {
+            "id": "z-protein",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "fish"
+          },
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "P003"
+          ],
+          "mappingRationale": "필수 OR 생선 가지."
+        },
+        {
+          "id": "z2",
+          "raw": "chicken",
+          "presence": "core",
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "scope": "protein alternative",
+          "choiceGroup": {
+            "id": "z-protein",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "chicken"
+          },
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005"
+          ],
+          "mappingRationale": "필수 OR 닭 가지."
+        },
+        {
+          "id": "z3",
+          "raw": "egg yolks",
+          "presence": "core",
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "scope": "all versions soup base",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E003"
+          ],
+          "mappingRationale": "all versions 명시."
+        },
+        {
+          "id": "z4",
+          "raw": "cream",
+          "presence": "core",
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "scope": "all versions soup base",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "all versions 명시."
+        },
+        {
+          "id": "z5",
+          "raw": "onions; leeks",
+          "presence": "core",
+          "sourceIds": [
+            "B28"
+          ],
+          "scope": "vegetables in stew",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "직접 채소 목록; 닭 대안도 나머지 같음."
+        },
+        {
+          "id": "z6",
+          "raw": "vegetable broth; carrots; celery; potatoes; herbs",
+          "presence": "core",
+          "sourceIds": [
+            "B28"
+          ],
+          "scope": "soup base and vegetables",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "z1",
+            "z2",
+            "z3",
+            "z4"
+          ],
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "z1",
+            "z2"
+          ],
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "rationale": "필수 fish OR chicken의 모든 가지가 동물 살 조건에 해당. E005/P003은 각각 일부 가지만 해당."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "z1",
+            "z2",
+            "z3"
+          ],
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "z1",
+            "z2",
+            "z4"
+          ],
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "z2"
+          ],
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "z1"
+          ],
+          "sourceIds": [
+            "B17",
+            "B28"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "z5"
+          ],
+          "sourceIds": [
+            "B28"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        }
+      ],
+      "uncertainties": [
+        "물고기별 종류는 서로 대안이며 닭·생선을 함께 필수로 보지 않음.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP7_EU_146",
+      "foodId": "WP7_EU_146",
+      "assignmentRole": "overlap_quality_check",
+      "nameEn": "Paprikás krumpli",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "Paprikás krumpli의 sausage stew 설명. 소시지 세부 품종은 지정하지 않음.",
+        "namedVariants": [
+          "spicy kolbász",
+          "mild kolbász",
+          "partial virsli replacement"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B18",
+          "title": "Hungarian cuisine",
+          "url": "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Typical Hungarian dishes → Main courses → Paprikás krumpli",
+          "readScope": "295–300; footer",
+          "paraphrase": "감자·붉은 고춧가루·맵거나 순한 kolbász의 스튜다. 어린이용으로 virsli가 때때로 기존 소시지를 일부 대체한다.",
+          "revisionId": "1381171011",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "주변 다른 감자 요리 재료는 가져오지 않음."
+        },
+        {
+          "sourceId": "B29",
+          "title": "Hungarian sausages",
+          "url": "https://en.wikipedia.org/wiki/Hungarian_sausages",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; preparation; Kolbász",
+          "readScope": "119–139; footer",
+          "paraphrase": "고기를 다져 소시지를 만들며 원료 예시에 돼지·소·말·멧돼지·양과 기타 재료가 있다. garlic 추가는 조건부 설명도 있고 kolbász 정의에는 마늘 양념이 있다. 종별 조합이 여러 개다.",
+          "revisionId": "1356113698",
+          "visibleLastEdited": "2026-05-25T20:50Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "추가 인용 필요 경고. may contain 및 if garlic 한정을 보존."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "pk1",
+          "raw": "potatoes; ground red pepper",
+          "presence": "core",
+          "sourceIds": [
+            "B18"
+          ],
+          "scope": "stew",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "pk2",
+          "raw": "kolbász (spicy or mild sausage)",
+          "presence": "core",
+          "sourceIds": [
+            "B18"
+          ],
+          "scope": "sausage in stew",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "pk3",
+          "raw": "meat in kolbász",
+          "presence": "core",
+          "sourceIds": [
+            "B18",
+            "B29"
+          ],
+          "scope": "defined sausage preparation",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004"
+          ],
+          "mappingRationale": "정의 조리 본문 meat와 smoked sausage 정체성.",
+          "parentIngredientId": "pk2",
+          "definitionSourceIds": [
+            "B29"
+          ]
+        },
+        {
+          "id": "pk4",
+          "raw": "pork; beef; horse; boar; lamb; garlic",
+          "presence": "typical",
+          "sourceIds": [
+            "B18",
+            "B29"
+          ],
+          "scope": "possible kolbász composition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P001",
+            "P002",
+            "P008"
+          ],
+          "mappingRationale": "명명 육류→E001–E005; pork→P001; beef→P002; garlic→P008. may contain/if garlic 보존.",
+          "parentIngredientId": "pk2",
+          "definitionSourceIds": [
+            "B29"
+          ]
+        },
+        {
+          "id": "pk5",
+          "raw": "frankfurter / virsli",
+          "presence": "optional",
+          "sourceIds": [
+            "B18"
+          ],
+          "scope": "sometimes partly replaces kolbász",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "pk3",
+            "pk4"
+          ],
+          "sourceIds": [
+            "B18",
+            "B29"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "pk3",
+            "pk4"
+          ],
+          "sourceIds": [
+            "B18",
+            "B29"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "pk3",
+            "pk4"
+          ],
+          "sourceIds": [
+            "B18",
+            "B29"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "pk3",
+            "pk4"
+          ],
+          "sourceIds": [
+            "B18",
+            "B29"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "pk4"
+          ],
+          "sourceIds": [
+            "B18",
+            "B29"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "pk4"
+          ],
+          "sourceIds": [
+            "B18",
+            "B29"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "pk4"
+          ],
+          "sourceIds": [
+            "B18",
+            "B29"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B18",
+            "B29"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "pk4"
+          ],
+          "sourceIds": [
+            "B18",
+            "B29"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "같은 표의 Rakott krumpli 달걀·bacon·양파를 옮기지 않음. 세부 소시지 배합 미확정.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP7_OT_021",
+      "foodId": "WP7_OT_021",
+      "assignmentRole": "primary",
+      "nameEn": "Ndizi nyama",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "문서 내 정확한 ndizi-nyama 구절은 확인. 요리법·종은 매우 부분적.",
+        "namedVariants": []
+      },
+      "sources": [
+        {
+          "sourceId": "B19",
+          "title": "Culture of Tanzania",
+          "url": "https://en.wikipedia.org/wiki/Culture_of_Tanzania",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Cuisine",
+          "readScope": "272–279, exact dish clause 274; footer",
+          "paraphrase": "ndizi-nyama는 plantains with meat로만 설명한다. 주변 mishkaki의 beef를 이 음식의 종으로 옮기지 않았다.",
+          "revisionId": "1360644248",
+          "visibleLastEdited": "2026-06-22T19:11Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "n1",
+          "raw": "plantains",
+          "presence": "core",
+          "sourceIds": [
+            "B19"
+          ],
+          "scope": "ndizi-nyama",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "n2",
+          "raw": "meat",
+          "presence": "core",
+          "sourceIds": [
+            "B19"
+          ],
+          "scope": "ndizi-nyama",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004"
+          ],
+          "mappingRationale": "직접 일반 meat만 확인."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "n2"
+          ],
+          "sourceIds": [
+            "B19"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "n2"
+          ],
+          "sourceIds": [
+            "B19"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "n2"
+          ],
+          "sourceIds": [
+            "B19"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "n2"
+          ],
+          "sourceIds": [
+            "B19"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "n2"
+          ],
+          "sourceIds": [
+            "B19"
+          ],
+          "rationale": "이 음식의 직접 meat 종/기원이 미해결이며 문서에 추가 구성 없음."
+        },
+        {
+          "optionId": "P001",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "n2"
+          ],
+          "sourceIds": [
+            "B19"
+          ],
+          "rationale": "이 음식의 직접 meat 종/기원이 미해결이며 문서에 추가 구성 없음."
+        },
+        {
+          "optionId": "P002",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "n2"
+          ],
+          "sourceIds": [
+            "B19"
+          ],
+          "rationale": "이 음식의 직접 meat 종/기원이 미해결이며 문서에 추가 구성 없음."
+        },
+        {
+          "optionId": "P003",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "n2"
+          ],
+          "sourceIds": [
+            "B19"
+          ],
+          "rationale": "이 음식의 직접 meat 종/기원이 미해결이며 문서에 추가 구성 없음."
+        },
+        {
+          "optionId": "P008",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B19"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "주변 grilled beef는 다른 음식이며 이 음식의 cattle 근거가 아님. 양념·지방·액체도 미기재.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP7_OT_099",
+      "foodId": "WP7_OT_099",
+      "assignmentRole": "primary",
+      "nameEn": "Dwida",
+      "scopeResolution": {
+        "status": "partial",
+        "description": "Dwida는 파스타명이며 Jijel·Annaba 조리형을 구별. Algeria 국가는 둘 중 하나를 선택하지 않음.",
+        "namedVariants": [
+          "Jijel chicken/kadid",
+          "Annaba milk soup"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B20",
+          "title": "Cuisine algérienne",
+          "url": "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Spécialités culinaires → Les pâtes alimentaires",
+          "readScope": "391–404, exact Dwida paragraphs 401–402; footer",
+          "paraphrase": "Dwida는 가는 파스타다. Jijel형은 닭·kadid·병아리콩·사프란·계피를, Annaba형은 소금·후추 넣은 농축 우유 수프와 때때로 생치즈를 기술한다. 절 도입부는 전통 파스타에 삶은 달걀을 더하는 관습을 언급한다.",
+          "revisionId": "240791953",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "fr",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B33",
+          "title": "Qadid attempted English page",
+          "url": "https://en.wikipedia.org/wiki/Qadid",
+          "status": "unavailable",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "No content",
+          "readScope": "open attempt; tool reported cache miss",
+          "paraphrase": "영어 경로는 cache miss로 본문을 읽지 못했다.",
+          "revisionId": null,
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "차단 우회 없음. 음식 원문의 공개 프랑스어 링크로 이동."
+        },
+        {
+          "sourceId": "B37",
+          "title": "Kaddid",
+          "url": "https://fr.wikipedia.org/wiki/Kadid",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead; Technique de préparation",
+          "readScope": "123–140; Consommation context 161–166; footer",
+          "paraphrase": "소금에 절여 말린 고기이며 일반적으로 양고기라고 한다. Dwida의 kadid 원료가 반드시 양인지는 미확정이다.",
+          "revisionId": "212743923",
+          "visibleLastEdited": null,
+          "publisher": "Wikipedia contributors",
+          "language": "fr",
+          "sourceQualityNote": "도구는 1.7 years ago crawl 표시. 현재 조회한 공개 본문 버전이 최신이라고 독립 확인하지 못함."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "d1",
+          "raw": "dwida fine pasta",
+          "presence": "core",
+          "sourceIds": [
+            "B20"
+          ],
+          "scope": "generic pasta/dish name",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "d2",
+          "raw": "chicken",
+          "presence": "variant",
+          "sourceIds": [
+            "B20"
+          ],
+          "scope": "Jijel preparation",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005"
+          ],
+          "mappingRationale": "명명된 지역 조리형에 한정."
+        },
+        {
+          "id": "d3",
+          "raw": "kadid",
+          "presence": "variant",
+          "sourceIds": [
+            "B20"
+          ],
+          "scope": "Jijel preparation",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "d4",
+          "raw": "dried meat; usually mutton",
+          "presence": "variant",
+          "sourceIds": [
+            "B20",
+            "B37"
+          ],
+          "scope": "kadid definition in Jijel form",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005"
+          ],
+          "mappingRationale": "정의에서 usually mutton, 필수 종 아님.",
+          "parentIngredientId": "d3",
+          "definitionSourceIds": [
+            "B37"
+          ]
+        },
+        {
+          "id": "d5",
+          "raw": "concentrated milk",
+          "presence": "variant",
+          "sourceIds": [
+            "B20"
+          ],
+          "scope": "Annaba soup",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "다른 지역 조리형의 유제품."
+        },
+        {
+          "id": "d6",
+          "raw": "fresh cheese",
+          "presence": "optional",
+          "sourceIds": [
+            "B20"
+          ],
+          "scope": "Annaba soup sometimes addition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E004"
+          ],
+          "mappingRationale": "parfois의 선택 추가."
+        },
+        {
+          "id": "d7",
+          "raw": "hard-boiled eggs",
+          "presence": "typical",
+          "sourceIds": [
+            "B20"
+          ],
+          "scope": "section-wide traditional pasta custom, not Dwida-specific",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E003"
+          ],
+          "mappingRationale": "범용 관습 설명을 특정 Dwida 필수로 승격하지 않음."
+        },
+        {
+          "id": "d8",
+          "raw": "chickpeas; saffron; cinnamon",
+          "presence": "variant",
+          "sourceIds": [
+            "B20"
+          ],
+          "scope": "Jijel preparation",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "d2",
+            "d4",
+            "d5",
+            "d6",
+            "d7"
+          ],
+          "sourceIds": [
+            "B20",
+            "B37"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E002",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "d2",
+            "d4"
+          ],
+          "sourceIds": [
+            "B20",
+            "B37"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E003",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "d2",
+            "d4",
+            "d7"
+          ],
+          "sourceIds": [
+            "B20",
+            "B37"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E004",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "d2",
+            "d4",
+            "d5",
+            "d6"
+          ],
+          "sourceIds": [
+            "B20",
+            "B37"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "E005",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "d2",
+            "d4"
+          ],
+          "sourceIds": [
+            "B20",
+            "B37"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P001",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "d3",
+            "d4"
+          ],
+          "sourceIds": [
+            "B20",
+            "B37"
+          ],
+          "rationale": "Jijel kadid의 실제 종은 미확정. 일반 meat/usually mutton으로 이 종 여부를 확정하지 않음."
+        },
+        {
+          "optionId": "P002",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "d3",
+            "d4"
+          ],
+          "sourceIds": [
+            "B20",
+            "B37"
+          ],
+          "rationale": "Jijel kadid의 실제 종은 미확정. 일반 meat/usually mutton으로 이 종 여부를 확정하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "unassessed",
+          "evidenceIngredientIds": [
+            "d3",
+            "d4"
+          ],
+          "sourceIds": [
+            "B20",
+            "B37"
+          ],
+          "rationale": "Jijel kadid의 실제 종은 미확정. 일반 meat/usually mutton으로 이 종 여부를 확정하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B20",
+            "B37"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        }
+      ],
+      "uncertainties": [
+        "두 지역형은 완결 전체 레시피 OR로 선언되지 않았으므로 E001도 전체 필수로 합산하지 않음.",
+        "파스타 반죽 내부·kadid 정확한 종 미확인. Qadid 영어 cache miss, 원문 연결 프랑스어는 읽음.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    },
+    {
+      "caseId": "R42_WP9_AS_012",
+      "foodId": "WP9_AS_012",
+      "assignmentRole": "primary",
+      "nameEn": "Khao jee pâté",
+      "scopeResolution": {
+        "status": "resolved",
+        "description": "Lao baguette sandwich. 달걀 코팅 sticky-rice Khao jee는 다른 음식으로 제외.",
+        "namedVariants": [
+          "pork or sausage filling",
+          "optional Jeow bong"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "B21",
+          "title": "Khao jee pâté",
+          "url": "https://en.wikipedia.org/wiki/Khao_jee_p%C3%A2t%C3%A9",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead preparation; identity distinction",
+          "readScope": "112–115; footer",
+          "paraphrase": "바게트에 돼지간 파테를 바르고 돼지고기 또는 라오 소시지, 채소, 샬롯 또는 양파를 넣는다. jeow bong 또는 칠리소스는 때때로 넣는다. 달걀 코팅 찹쌀 Khao jee는 별개다.",
+          "revisionId": "1290980811",
+          "visibleLastEdited": "2025-05-18T09:32Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        },
+        {
+          "sourceId": "B30",
+          "title": "Jeow bong",
+          "url": "https://en.wikipedia.org/wiki/Jeow_bong",
+          "status": "read",
+          "accessedAt": "2026-11-10T14:07:38Z",
+          "accessTimePrecision": "session completion timestamp; reads occurred 2026-11-10T14:02:00Z–14:07:38Z",
+          "section": "Lead and infobox",
+          "readScope": "121–124; footer",
+          "paraphrase": "마늘·fish sauce를 넣는 칠리 소스이며 물소 또는 돼지 껍질을 특징 재료로 설명한다.",
+          "revisionId": "1295472932",
+          "visibleLastEdited": "2025-06-14T00:31Z",
+          "publisher": "Wikipedia contributors",
+          "language": "en",
+          "sourceQualityNote": "Wikipedia 직접 본문. 연결된 인용 원출처는 별도 검증하지 않음."
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "j1",
+          "raw": "pork liver pâté",
+          "presence": "core",
+          "sourceIds": [
+            "B21"
+          ],
+          "scope": "spread",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P001"
+          ],
+          "mappingRationale": "직접 돼지간 파테; 다른 충전 대안과 독립된 기본."
+        },
+        {
+          "id": "j2",
+          "raw": "pork",
+          "presence": "optional",
+          "sourceIds": [
+            "B21"
+          ],
+          "scope": "pork OR Lao sausage stuffing",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P001"
+          ],
+          "mappingRationale": "돼지고기 가지."
+        },
+        {
+          "id": "j3",
+          "raw": "Lao sausage",
+          "presence": "optional",
+          "sourceIds": [
+            "B21"
+          ],
+          "scope": "pork OR Lao sausage stuffing",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "j4",
+          "raw": "shallots",
+          "presence": "core",
+          "sourceIds": [
+            "B21"
+          ],
+          "scope": "aromatic alternative",
+          "choiceGroup": {
+            "id": "j-allium",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "shallot"
+          },
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "필수 OR 가지."
+        },
+        {
+          "id": "j5",
+          "raw": "onion",
+          "presence": "core",
+          "sourceIds": [
+            "B21"
+          ],
+          "scope": "aromatic alternative",
+          "choiceGroup": {
+            "id": "j-allium",
+            "required": true,
+            "exhaustive": true,
+            "branchId": "onion"
+          },
+          "excludedOptionIds": [
+            "P008"
+          ],
+          "mappingRationale": "필수 OR 가지."
+        },
+        {
+          "id": "j6",
+          "raw": "Jeow bong",
+          "presence": "optional",
+          "sourceIds": [
+            "B21"
+          ],
+          "scope": "sometimes sauce",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        },
+        {
+          "id": "j7",
+          "raw": "fish sauce; garlic",
+          "presence": "optional",
+          "sourceIds": [
+            "B21",
+            "B30"
+          ],
+          "scope": "Jeow bong definition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "P003",
+            "P008"
+          ],
+          "mappingRationale": "fish sauce→E001–E004/P003; garlic→P008. 선택 소스의 성분.",
+          "parentIngredientId": "j6",
+          "definitionSourceIds": [
+            "B30"
+          ]
+        },
+        {
+          "id": "j8",
+          "raw": "water buffalo or pork skin",
+          "presence": "optional",
+          "sourceIds": [
+            "B21",
+            "B30"
+          ],
+          "scope": "Jeow bong definition",
+          "choiceGroup": null,
+          "excludedOptionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P001"
+          ],
+          "mappingRationale": "물소를 cattle P002로 바꾸지 않음.",
+          "parentIngredientId": "j6",
+          "definitionSourceIds": [
+            "B30"
+          ]
+        },
+        {
+          "id": "j9",
+          "raw": "baguette; papaya; carrot; cucumber; cilantro",
+          "presence": "core",
+          "sourceIds": [
+            "B21"
+          ],
+          "scope": "sandwich",
+          "choiceGroup": null,
+          "excludedOptionIds": [],
+          "mappingRationale": "열람 범위의 명명 재료; 해당 9개 제외항목에 직접 대응하지 않음."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "j1",
+            "j2",
+            "j7",
+            "j8"
+          ],
+          "sourceIds": [
+            "B21",
+            "B30"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E002",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "j1",
+            "j2",
+            "j7",
+            "j8"
+          ],
+          "sourceIds": [
+            "B21",
+            "B30"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E003",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "j1",
+            "j2",
+            "j7",
+            "j8"
+          ],
+          "sourceIds": [
+            "B21",
+            "B30"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E004",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "j1",
+            "j2",
+            "j7",
+            "j8"
+          ],
+          "sourceIds": [
+            "B21",
+            "B30"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "E005",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "j1",
+            "j2",
+            "j8"
+          ],
+          "sourceIds": [
+            "B21",
+            "B30"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "P001",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "j1",
+            "j2",
+            "j8"
+          ],
+          "sourceIds": [
+            "B21",
+            "B30"
+          ],
+          "rationale": "필수 직접 구성/정의에 해당 제외재료가 명시됨."
+        },
+        {
+          "optionId": "P002",
+          "status": "no_documented_conflict",
+          "evidenceIngredientIds": [],
+          "sourceIds": [
+            "B21",
+            "B30"
+          ],
+          "rationale": "읽은 구간에서 이 제외재료를 확인하지 못함. 부재·적합·TRUE를 뜻하지 않음."
+        },
+        {
+          "optionId": "P003",
+          "status": "possible_conflict",
+          "evidenceIngredientIds": [
+            "j7"
+          ],
+          "sourceIds": [
+            "B21",
+            "B30"
+          ],
+          "rationale": "일부 변형·보통 구성·대안 또는 정의 하위성분에 해당함; 필수로 확대하지 않음."
+        },
+        {
+          "optionId": "P008",
+          "status": "definite_conflict",
+          "evidenceIngredientIds": [
+            "j4",
+            "j5",
+            "j7"
+          ],
+          "sourceIds": [
+            "B21",
+            "B30"
+          ],
+          "rationale": "직접 shallot OR onion의 두 가지 모두 P008에 포함되어 필수 완결 OR 충돌."
+        }
+      ],
+      "uncertainties": [
+        "파테·바게트·소시지의 모든 하위 성분 미확인. 물소와 cattle 범위를 자동 동일시하지 않음.",
+        "읽은 설명은 실제 업소의 완전 레시피·모든 성분의 부재를 입증하지 않는다."
+      ]
+    }
+  ]
+}

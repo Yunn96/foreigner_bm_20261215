@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-21",
+  "purpose": "Riz 후속 반영 이후 남은 출처 충돌의 원어 대조와 직접 접근 결과",
+  "baseline": "2026-11-21-riz-followup.json",
+  "newlyClosed": 0,
+  "recordedScopeChecked": 2228,
+  "partial": 16,
+  "runtimeChanged": false,
+  "readings": [
+    {
+      "foodId": "WP_D785",
+      "url": "https://gobatumi.com/ka/news/ucnobi-tradiciulikerdzebi-acharuli",
+      "publisher": "Department of Tourism and Resorts of Ajara Autonomous Republic",
+      "status": "directly_read",
+      "scope": "2020-09-15 본문82–87 Malakhto 절",
+      "finding": "조지아어 명명형은 어린/풋콩을 삶아 호두·향신료·미숙포도즙을 섞고 차갑게 내며 뜨거운 므차디와 곁들인다고 설명한다. 바로 뒤 Iakhni의 송아지고기를 이 음식에 전파하지 않는다.",
+      "limit": "기존 콩/호두/포도즙 계열을 지지하나 향신료 종류와 국가관광청 치즈형의 관계는 설명하지 않는다."
+    },
+    {
+      "foodId": "WP_D785",
+      "url": "https://gobatumi.com/ka/top-facts/meckhre",
+      "publisher": "Department of Tourism and Resorts of Ajara Autonomous Republic",
+      "status": "directly_read",
+      "scope": "2018-01-05 본문101–103 Malakhto 절; Borano96–98과 분리",
+      "finding": "원어 말라흐토를 풋콩·호두·향신료·미숙포도즙으로 명명. 치즈/정제버터는 별도 Borano 문단이다.",
+      "limit": "원어를 읽어도 국가관광청의 다른 설명과 충돌은 남는다. 이 문장 하나로 모든 변형의 유제품 부재를 확정하지 않는다."
+    },
+    {
+      "foodId": "WP_D785",
+      "url": "https://gobatumi.com/ka/about-the-department",
+      "publisher": "Department of Tourism and Resorts of Ajara Autonomous Republic",
+      "status": "directly_read",
+      "scope": "77–100 기관 지위·산하기관 소개",
+      "finding": "지역 관광 발전을 담당하는 국가기관임을 원어 소개에서 확인했다.",
+      "limit": "기관 확인은 개별 재료 진술의 무오류 인증이 아니다."
+    },
+    {
+      "foodId": "WP_D785",
+      "url": "https://georgia.travel/ajarian-dishes",
+      "publisher": "Georgian National Tourism Administration",
+      "status": "directly_read",
+      "scope": "Famous Ajarian dishes, Malakhto 및 바로 뒤 Borano 문단; 웹 timeout 뒤 동일 공개URL 정상curl",
+      "finding": "Malakhto를 버터·치즈로 설명하고 Borano도 인접해서 같은 주요 재료로 설명한다.",
+      "limit": "중복/오기 가능성은 검수 가설이다. 국가관광청의 정정이나 정확한 지역형 근거 없이 오기로 확정하지 않는다.",
+      "downloadSha256": "aeeafa4920b58edd43d02ede3befae3c0a10ecd56e3abfa8be7306308d8d9567"
+    },
+    {
+      "foodId": "WP_D785",
+      "url": "https://georgia.travel/ka/აჭარული-სამზარეულო",
+      "publisher": "Georgian National Tourism Administration",
+      "status": "directly_read",
+      "scope": "250 Malakhto·251 Borano",
+      "finding": "조지아어 원문에도 버터·치즈 설명이 있다. 영문 번역만의 오류라고 단정할 수 없다.",
+      "limit": "콩형과 치즈 설명을 한 배합으로 합치지 않고 source_identity_conflict 부분 검수를 유지한다."
+    },
+    {
+      "foodId": "WP7_OT_073",
+      "url": "https://atlas.inpi.gob.mx/choles-etnografia-2/",
+      "publisher": "Instituto Nacional de los Pueblos Indígenas (INPI)",
+      "status": "directly_read",
+      "scope": "Gastronomía의 Chispola 괄호 설명; 웹 timeout 뒤 동일URL 정상curl",
+      "finding": "Ch’oles의 지역 음식 Chispola를 쇠고기·병아리콩·양배추로 설명한다. 기존 IPN 진술을 지지한다.",
+      "limit": "Shispola/Shishpolá/Sispolá와의 동의명 연결이나 추가 양파/고추 배합은 직접 설명하지 않는다. 새 재료·판정을 만들지 않는다.",
+      "downloadSha256": "41dcf134e3ab5cd1f492eae1f996232d21d2c300299fbedcc8a08b8096d747fa"
+    },
+    {
+      "foodId": "WP7_OT_073",
+      "url": "https://www.cultura.gob.mx/turismocultural/guias/guia5_2.php",
+      "publisher": "Secretaría de Cultura México",
+      "status": "direct_open_failed",
+      "scope": "직접열기404",
+      "finding": "검색 결과에는 Chispolá 쇠고기·병아리콩·양배추가 있으나 본문을 읽지 못했다.",
+      "limit": "확인 출처나 추가 재료 근거로 세지 않는다."
+    },
+    {
+      "foodId": "WP_D795",
+      "url": "https://dspace.nplg.gov.ge/handle/1234/484028",
+      "publisher": "National Parliamentary Library of Georgia repository; book publisher Tbilisi Innovation",
+      "status": "directly_read",
+      "scope": "도서 메타데이터4–18",
+      "finding": "2009년 ქართველთა კვების კულტურა, 저자 Demur Bakhtadze/Paata Koghuashvili·ISBN9789941911941·민간 발행처/국립도서관 소장을 확인했다.",
+      "limit": "소장처가 국립도서관이라는 사실을 정부/조리기관 저술로 대체하지 않는다. 고르딜라 실제 조리 페이지는 읽지 못했다."
+    },
+    {
+      "foodId": "WP_D795",
+      "url": "https://dspace.nplg.gov.ge/bitstream/1234/484028/1/Qartvelta_Kvebis_Kultura_2009.pdf",
+      "publisher": "동일 도서 PDF",
+      "status": "direct_open_failed",
+      "scope": "웹timeout, 정상 다운로드410",
+      "finding": "검색에는 인쇄71쪽의 삶은 곡물제품 분류가 있으나 PDF 본문을 직접 열지 못했다.",
+      "limit": "본문·표지 시각 확인 또는 레시피 확인으로 세지 않는다. 410경로 추가 재시도 없음."
+    },
+    {
+      "foodId": "WP5_ASX_036",
+      "url": "https://www.youtube.com/watch?v=qyCMt0h3odo",
+      "publisher": "현재 영상 저자 확인 불가; NAVTTC 외부 예시 링크",
+      "status": "direct_open_failed",
+      "scope": "직접열기실패",
+      "finding": "기존 NAVTTC 교재의 외부 예시 영상 링크를 시도했으나 내용을 읽지 못했다.",
+      "limit": "기관 교재의 링크만으로 외부 영상의 재료표를 확인했다고 세지 않는다."
+    }
+  ],
+  "validation": {
+    "reviewInputsChecked": 181,
+    "liveInputsChecked": 56,
+    "allInputHashesMatch": true,
+    "validationSha256": "b39d409d86ea7533d5c7b1dee30386174d9df1ece67efebc13c9316230362c08",
+    "foodRegisterSha256": "a45022a60d70c27881e41a6648f5946d3706bd70553e2482499bd492e319222c",
+    "buildRerun": false
+  },
+  "nextActions": {
+    "WP_D785": "공식 원어에도 있는 명칭 충돌을 정정/명명 조리형 근거로 해결해야 한다. 단순 영문 오역으로 종료하지 않는다.",
+    "WP7_OT_073": "쇠고기/병아리콩/양배추형 Chispola와 이름이 유사한 기관 조리표의 지역·동의명 대응 필요.",
+    "WP_D795": "공동 발간 도서의 실제 명명 레시피 또는 다른 허용 기관의 원료 설명 필요. 메타데이터로 끝내지 않는다.",
+    "WP5_ASX_036": "직접 읽을 수 있는 명명 배합과 발행자/교육자 검증 필요."
+  },
+  "limitations": [
+    "기록 조리형 검수율99.29%는 정확도 수치가 아니다. 전체 목표는 미완료이며 식이 신뢰도 미달 유지.",
+    "일반 전문 요리책/취재 매체 허용 질문은 미응답. 새 포괄 허용을 추정하지 않는다.",
+    "이미 검증한 Riz 보강 외에는 이번 출처 추적을 재료 추가·새 추첨 시험으로 세지 않는다."
+  ]
+}

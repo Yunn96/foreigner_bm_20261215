@@ -1,0 +1,197 @@
+{
+  "date": "2026-11-21",
+  "scope": "말라흐토의 개별 Wikipedia 명명 배합 및 국립대학 디아스포라 기록 추가 대조",
+  "foodId": "WP_D785",
+  "beforeStatus": "partial_source_review",
+  "afterStatus": "partial_source_review",
+  "runtimeAddedAssertions": [
+    {
+      "raw": "green beans Russian named form",
+      "presence": "variant_only",
+      "sourceKey": "ge2MalakhtoRu",
+      "scopeNote": "정보상자12·도입18"
+    },
+    {
+      "raw": "garlic Russian named form",
+      "presence": "variant_only",
+      "sourceKey": "ge2MalakhtoRu",
+      "scopeNote": "조리23"
+    },
+    {
+      "raw": "coriander Russian named form",
+      "presence": "variant_only",
+      "sourceKey": "ge2MalakhtoRu",
+      "scopeNote": "조리23"
+    },
+    {
+      "raw": "basil Russian named form",
+      "presence": "variant_only",
+      "sourceKey": "ge2MalakhtoRu",
+      "scopeNote": "조리23"
+    },
+    {
+      "raw": "water preparation Russian named form",
+      "presence": "variant_only",
+      "sourceKey": "ge2MalakhtoRu",
+      "scopeNote": "조리23"
+    },
+    {
+      "raw": "mchadi serving Russian named form",
+      "presence": "variant_only",
+      "sourceKey": "ge2MalakhtoRu",
+      "scopeNote": "제공24"
+    }
+  ],
+  "runtimeAddedDecisions": [
+    {
+      "option": "P008",
+      "before": "unknown",
+      "after": "hold",
+      "witness": "garlic Russian named form"
+    }
+  ],
+  "candidateOptionResults": {
+    "E001": "unknown",
+    "E002": "unknown",
+    "E003": "unknown",
+    "E004": "unknown",
+    "E005": "unknown",
+    "P001": "unknown",
+    "P002": "unknown",
+    "P003": "unknown",
+    "P008": "hold"
+  },
+  "candidatePools": {
+    "GE": {
+      "everyday": {
+        "strict": [],
+        "explore": [
+          "E001",
+          "E002",
+          "E003",
+          "E004",
+          "E005",
+          "P001",
+          "P002",
+          "P003"
+        ]
+      },
+      "all": {
+        "strict": [],
+        "explore": [
+          "E001",
+          "E002",
+          "E003",
+          "E004",
+          "E005",
+          "P001",
+          "P002",
+          "P003"
+        ]
+      }
+    }
+  },
+  "openIssue": "Wikipedia Adjara193 및 Ajara 관광휴양부109는 콩·견과·미숙포도즙이다. 새 러시아어 개별 문서는 조지아어 მალახტო를 직접 병기하고 콩꼬투리·마늘·고수·바질·물 및 므차디 제공형을 설명해 6개 가능 진술과 파류 가능성 보류를 보강했다. 기존 호두·포도즙은 중복 생성하지 않았다. 러시아어의 녹색 콩은 녹두(Vigna radiata)로 번역하지 않으며 기존 kidney bean을 일괄 대체하지 않는다. 국가관광청 ajarian-dishes254는 버터·치즈로 설명하여 바로 다음 Borano행과 유사하다. 오기인지 별도 조리형인지 확인 전에는 유제품을 사실로 추가하지 않는다. 새 국립대학 논문의 튀르키예 디아스포라 배합은 별도 후속 자료로 보존했고 이 지역형에 합치지 않았다. 기관 명칭 충돌·원료 형태 범위가 남아 부분 검수를 유지한다. 므차디의 전성분이나 달걀/유제품 부재는 확정하지 않는다.",
+  "readings": [
+    {
+      "foodId": "WP_D785",
+      "url": "https://ru.wikipedia.org/wiki/Малахто",
+      "publisher": "Wikipedia contributors",
+      "status": "directly_read",
+      "scope": "이름8·정보상자12–18·조리23–24; oldid142371412",
+      "finding": "조지아어 이름을 직접 병기한 콩꼬투리·호두·마늘·고수·바질·미숙포도즙형 및 물/므차디 곁들임. 6개 가능 재료를 보완하고 파류 조건을 보류.",
+      "limit": "국가관광청의 치즈 설명 충돌은 해결하지 못함. 책 각주 자체를 직접 확인했다고 세지 않음."
+    },
+    {
+      "foodId": "WP_D785",
+      "url": "https://journals.atsu.edu.ge/index.php/Kartvelology/article/download/258/316/530",
+      "publisher": "Akaki Tsereteli State University / Kartvelian Heritage; Mzia Khakhutaishvili, Nana Tsetskhladze (Batumi Shota Rustaveli State University)",
+      "status": "directly_read_and_visually_checked",
+      "scope": "PDF1–2 초록/소속·PDF4–6 연구범위/조리절. 인쇄300–301/PDF5–6 시각 대조. DOI10.52340/PUTK.2025.29.25",
+      "finding": "튀르키예 Kobuleti 출신 공동체의 조리법을 말라흐토 이름으로 명시. Ordu2013 인용형의 콩·헤이즐넛·파류·마키도·마늘을 별도 범위로 분리.",
+      "limit": "특정 디아스포라형이며 현재 Adjara형에 전파하지 않음. 인접 달걀/소고기/지방 문단을 합치지 않음. 방언 허브명은 동정 미확정.",
+      "sha256": "923041a656d4bb91b3da879268cc692d1db80ef47cbc4f8a758137b5e4988e44"
+    },
+    {
+      "foodId": "WP_D785",
+      "url": "https://journals.atsu.edu.ge/index.php/Kartvelology/aboutus",
+      "publisher": "Akaki Tsereteli State University / Kartvelology Research Center",
+      "status": "directly_read",
+      "scope": "23–30·61–66",
+      "finding": "국립대학 소속 연구센터의 학술지 발행과 언어·민속·디아스포라 연구 범위를 직접 확인.",
+      "limit": "기관성 확인은 개별 배합의 전국 공통성·완전성을 뜻하지 않음."
+    },
+    {
+      "foodId": "WP_D785",
+      "url": "https://ghss.ug.edu.ge/storage/themes/March2026/UgGqhrvLwBVHjj487ma7.pdf",
+      "publisher": "University of Georgia 공개 파일; 표지 Tbilisi Institute of Asia and Africa",
+      "status": "directly_read_partial",
+      "scope": "PDF1–2 표지/목차 시각 대조 및 PDF54 조리 문단 텍스트. 총112쪽 중 해당 구간만 읽음.",
+      "finding": "Georgians in Turkey 수록 말라흐토의 콩·허브·견과 조리 언급.",
+      "limit": "저작물 발행기관의 당시 공공기관성·정확한 현지형 대응을 아직 확인하지 않아 실행 근거로 사용하지 않음.",
+      "sha256": "a40dbc7bcc59828de3db04b375426af708530f4991f87a9a67c005f1ca250147"
+    },
+    {
+      "foodId": "WP_D785",
+      "url": "https://bsu.edu.ge/text_files/ge_file_9528_4.pdf",
+      "publisher": "Batumi Shota Rustaveli State University",
+      "status": "requested_document_unavailable",
+      "scope": "공식 URL 직접 열기 및 이전 로컬 파일 형식 확인",
+      "finding": "PDF 대신 홈페이지 HTML 반환. 검색 문구의 말라흐토 설명을 원문 검수로 세지 않음."
+    }
+  ],
+  "unmappedForms": [
+    {
+      "sourceUrl": "https://journals.atsu.edu.ge/index.php/Kartvelology/article/download/258/316/530",
+      "locator": "인쇄300/PDF5·웹207–210; 마늘 방언 풀이 인쇄301/PDF6·웹235",
+      "name": "말라흐토/მოლახტო, Ordu2013 현장 인용형",
+      "ingredients": [
+        {
+          "original": "ლობიო",
+          "meaningKo": "콩(종류 미확정)"
+        },
+        {
+          "original": "თხილი",
+          "meaningKo": "헤이즐넛"
+        },
+        {
+          "original": "პრასა",
+          "meaningKo": "리크류"
+        },
+        {
+          "original": "მაკიდო",
+          "meaningKo": "마키도(허브명, 종 동정 미확정)"
+        },
+        {
+          "original": "სურუნჯი",
+          "meaningKo": "마늘(같은 논문에서 풀이)"
+        }
+      ],
+      "runtimeAdopted": false,
+      "limit": "현재 Adjara형과 정확한 배합 범위를 연결하기 전 별도 기록. 다른 명명 발화의 허브/산미를 하나의 레시피로 합치지 않음."
+    }
+  ],
+  "buildValidation": {
+    "recordedScopeReviewsClosed": 2227,
+    "partialReviews": 17,
+    "remainingToStart": 0,
+    "reviewedDecisions": 16030,
+    "newBlocks": 7279,
+    "poolChecksIncludingCombinations": 683676,
+    "inScopeChecksIncludingCombinations": 559062,
+    "optionPairs": 20196,
+    "previousBlockedPreserved": 8817,
+    "noFilterComparisons": 166,
+    "liveInputHashesChecked": 56
+  },
+  "integrity": {
+    "reviewInputsChecked": 180,
+    "allMatch": true,
+    "changedPriorInputs": [
+      "readings/catalog-georgia-regional.mjs"
+    ],
+    "newInputs": [],
+    "priorInputsUnchanged": 179
+  },
+  "scopeCompletionUnchanged": true
+}

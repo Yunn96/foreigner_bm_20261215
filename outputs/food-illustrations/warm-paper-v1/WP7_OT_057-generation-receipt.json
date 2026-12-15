@@ -1,0 +1,15 @@
+{
+  "id": "WP7_OT_057",
+  "basePromptSha256": "246c56d5d10708b75a0487bcc9fb240d27acba627caf6a4915708cb8a1b2bdea",
+  "sourceUrls": [
+    "https://en.wikipedia.org/wiki/Brazilian_cuisine",
+    "https://pt.wikipedia.org/wiki/Canjiquinha"
+  ],
+  "scope": "Representative visual morphology based on existing source-linked partial facts and directly read descriptions; no ingredient-data correction or claim of recipe completeness or dietary suitability.",
+  "prompt": "Use case: stylized-concept. Create ONE standalone food illustration for BiteTrip. Style reference only: attached warm-paper board. Use soft gouache brushwork, fine paper grain inside objects, warm ivory ceramics where appropriate, natural appetizing colors, friendly rounded shapes and refined editorial clarity. Do not copy its four-panel layout or unrelated foods. No text, flags, logos, hands, faces, utensils or decorative ingredients. Single whole food/serving centered in a square canvas, 15 percent clear padding, transparent background with no paper rectangle or circle. Three-quarter overhead view; characteristic silhouette and preparation must read at 96px. No photograph, heavy outlines or shiny 3D. Do not make different foods into the same generic bowl. The art is one representative preparation, not proof of ingredients, absence, completeness or dietary suitability.\nSubject identity: Canjiquinha mineira (Canjiquinha mineira). Local names: . Cultural context: BR. Food categories: main.\nDepict the recognizable traditional serving shape of this specifically named food. Choose ONE coherent representative preparation. Preserve its distinct texture, silhouette, cooking method and serving form. Do not turn bread/pastry/grilled food into a soup bowl. Keep accompaniments minimal.\nExisting partial ingredient evidence for context (do not place every ingredient visibly; optional and regional alternatives are NOT all simultaneously present): {\"core\":[\"corn\",\"pork ribs\",\"lettuce\",\"pepper\"]}.\nUse the documented central ingredients as context. Do not invent ingredient absence or dietary labels. Where versions vary, choose one visually coherent form rather than combining all versions.\nOnly create this ONE food image; no collage. Reproduce the warm-paper reference art direction, not any unrelated dish in it.\nVisual form clarification for this one representative illustration: Coarsely cracked corn cooked with pork ribs: thick yellow porridge with visible grain and bone-in ribs. Omit disputed leafy accompaniment.",
+  "referenced_image_paths": [
+    "/Users/jeongyun_shin/foreigner_bm/outputs/food-illustration-styles/retro-refinement/b-warm-print.png"
+  ],
+  "transparent_background": true,
+  "sourceDiscrepancy": "English cuisine summary calls the greens lettuce, while the Portuguese Canjiquinha article describes shredded collard greens as accompaniment. Illustration omits leafy side; ingredient data unchanged."
+}

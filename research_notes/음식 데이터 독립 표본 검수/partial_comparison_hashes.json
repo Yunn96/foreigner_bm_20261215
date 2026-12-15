@@ -1,0 +1,22 @@
+{
+  "inputFrozenReferences": {
+    "a": {
+      "filename": "audit_a_reference.json",
+      "sha256": "dec9c0dcb9c7596016e36adbf5386a022405fc7f3a9bd97a873cd6415142cccd",
+      "registeredAt": "2026-11-03T14:27:24.239636+00:00",
+      "authorization": "Explicit reader/parent freeze notification before registration"
+    },
+    "b": {
+      "filename": "audit_b_reference.json",
+      "sha256": "0b8e783c54b45cf1d7f66c2f18413b2c81238794e2e2999490db14b4ed447aee",
+      "registeredAt": "2026-11-03T14:27:23.694274+00:00",
+      "authorization": "Explicit reader/parent freeze notification before registration"
+    }
+  },
+  "outputSha256": {
+    "partial_comparison_preliminary.json": "7c6dea71b88dd8747994f261db72ef4296a86504450ab148e02f3e47e826daff",
+    "partial_review_queue.json": "2eefdc284b0c63cd9a0240388a5b09b86b27bc3635524bd3ca736894111910fe",
+    "partial_metrics.md": "f823b51ce94302f743e9f4d4ed966635165e6164ec73854066f527ef5a4dd06f",
+    "compare_audit.py": "fb4e658bc8b700313165b8059c00f6cdb46b2b5f10afc6a1fa8dd934435c0400"
+  }
+}

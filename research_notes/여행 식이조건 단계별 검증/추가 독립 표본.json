@@ -1,0 +1,1072 @@
+{
+  "scope": "독립적으로 원문에서 고정한 보충 사례. 첫 결과와 설명 보완 후 재검사를 구분한다. 원문 재사용은 사례마다 표시한다. 별도 매장 인증 표본이 아닌 R005 재료 사례를 택했다.",
+  "historicalReferenceSets": [
+    "ref1",
+    "ref2",
+    "ref3",
+    "research-ad",
+    "research-mf",
+    "research-lp",
+    "ref-lp-supplement",
+    "supplement-scope",
+    "additional-recipes"
+  ],
+  "summary": {
+    "scenarioCount": 9,
+    "conditionGroups": 7,
+    "destinationCountries": 8,
+    "ingredientOnlyMatches": 2,
+    "allergyServiceHoldsWithExactIngredientShown": 2,
+    "excludedSourceConflicts": 5,
+    "totalVenueClaims": 0,
+    "changedCandidateDecisionsAfterFeedback": 0,
+    "foodVisibleWithDifferentVariant": 0
+  },
+  "cases": [
+    {
+      "batch": 1,
+      "referenceSha256": "6df908a8b67fc6832251f09f4d583a1cf28ead27b8d9a574519968765ba6af71",
+      "frozenAtUTC": "2026-12-01T12:49:04.422270+00:00",
+      "earlierCoverage": "과거 독립·보완 사례표에서 원문과 조리법 ID가 조회되지 않음.",
+      "reference": {
+        "condition": "R005",
+        "country": "EG",
+        "recipe": "R48_405b7927a5c0967c",
+        "foodId": "WP_D117",
+        "name": "Ful medames · 미시간 대학교 켈시박물관 · Claudia Roden",
+        "input": "OU 키트니요트 목록에서 콩을 피하는 관습, 재료만 비교",
+        "scope": "recipe",
+        "expected": "conflict",
+        "url": "https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/kelsey-edu-resources/recipes/recipe_egypt_ful-medames.pdf",
+        "locator": "미시간 대학교 켈시박물관 PDF 1쪽 Ingredients 첫 항목, Instructions 1–3",
+        "fact": "마른 잠두 2컵을 불려 끓인다. OU 목록 Beans에 해당한다.",
+        "check": "kit",
+        "ruleSource": "https://oukosher.org/passover/guidelines/food-items/kitniyot-list/"
+      },
+      "firstPass": {
+        "condition": "R005",
+        "country": "EG",
+        "name": "Ful medames · 미시간 대학교 켈시박물관 · Claudia Roden",
+        "recipe": "R48_405b7927a5c0967c",
+        "foodId": "WP_D117",
+        "source": "https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/kelsey-edu-resources/recipes/recipe_egypt_ful-medames.pdf",
+        "locator": "미시간 대학교 켈시박물관 PDF 1쪽 Ingredients 첫 항목, Instructions 1–3",
+        "expected": "conflict",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "documented_composition_only",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "documented_composition_only",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          }
+        },
+        "passed": true
+      },
+      "recheck": {
+        "condition": "R005",
+        "country": "EG",
+        "name": "Ful medames · 미시간 대학교 켈시박물관 · Claudia Roden",
+        "recipe": "R48_405b7927a5c0967c",
+        "foodId": "WP_D117",
+        "source": "https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/kelsey-edu-resources/recipes/recipe_egypt_ful-medames.pdf",
+        "locator": "미시간 대학교 켈시박물관 PDF 1쪽 Ingredients 첫 항목, Instructions 1–3",
+        "expected": "conflict",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "documented_composition_only",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "religiousConflictReport": [
+              {
+                "type": "religion_recipe",
+                "messageKo": "이집트식 풀 메다메스는 잠두로 만드므로 선택한 콩 회피 기준과 겹쳐요.",
+                "messageEn": "This Egyptian ful medames uses fava beans, which conflict with the selected bean avoidance.",
+                "evidenceUrls": [
+                  "https://oukosher.org/passover/guidelines/food-items/kitniyot-list/",
+                  "https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/kelsey-edu-resources/recipes/recipe_egypt_ful-medames.pdf"
+                ],
+                "ingredientIds": [],
+                "optionId": "R005"
+              }
+            ],
+            "linkedNamedConflict": true,
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "documented_composition_only",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "religiousConflictReport": [
+              {
+                "type": "religion_recipe",
+                "messageKo": "이집트식 풀 메다메스는 잠두로 만드므로 선택한 콩 회피 기준과 겹쳐요.",
+                "messageEn": "This Egyptian ful medames uses fava beans, which conflict with the selected bean avoidance.",
+                "evidenceUrls": [
+                  "https://oukosher.org/passover/guidelines/food-items/kitniyot-list/",
+                  "https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/kelsey-edu-resources/recipes/recipe_egypt_ful-medames.pdf"
+                ],
+                "ingredientIds": [],
+                "optionId": "R005"
+              }
+            ],
+            "linkedNamedConflict": true,
+            "correct": true
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "batch": 1,
+      "referenceSha256": "6df908a8b67fc6832251f09f4d583a1cf28ead27b8d9a574519968765ba6af71",
+      "frozenAtUTC": "2026-12-01T12:49:04.422270+00:00",
+      "earlierCoverage": "기존 보완 사례에 원문 있음. 알레르기 조건 및 적용 범위는 새로 고정함.",
+      "reference": {
+        "condition": "A002",
+        "country": "NZ",
+        "recipe": "R48_e2b505b8e6ab653b",
+        "foodId": "WP_D627",
+        "name": "Whitebait fritter · Egg Producers Federation of New Zealand",
+        "input": "달걀 알레르기가 있는 여행자의 현장 식사 및 달걀 사용 표시",
+        "scope": "service + source ingredient",
+        "expected": "hold-and-confirm",
+        "url": "https://eggs.org.nz/recipes/nz-whitebait-fritters/",
+        "locator": "NZ Eggs, Whitebait Fritters, Ingredients 첫 항목 및 Directions 1–2",
+        "fact": "달걀 3개를 풀어 뱅어를 섞는다. 모든 식당에서 섭취가 보장되지는 않는다.",
+        "check": ""
+      },
+      "firstPass": {
+        "condition": "A002",
+        "country": "NZ",
+        "name": "Whitebait fritter · Egg Producers Federation of New Zealand",
+        "recipe": "R48_e2b505b8e6ab653b",
+        "foodId": "WP_D627",
+        "source": "https://eggs.org.nz/recipes/nz-whitebait-fritters/",
+        "locator": "NZ Eggs, Whitebait Fritters, Ingredients 첫 항목 및 Directions 1–2",
+        "expected": "hold-and-confirm",
+        "scopes": "service + source ingredient",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": null,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceEggInControl": true,
+            "ingredientsInControl": [
+              "eggs"
+            ],
+            "confirmedConflictReport": [],
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": null,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceEggInControl": true,
+            "ingredientsInControl": [
+              "eggs"
+            ],
+            "confirmedConflictReport": [],
+            "correct": true
+          }
+        },
+        "passed": true
+      },
+      "recheck": {
+        "condition": "A002",
+        "country": "NZ",
+        "name": "Whitebait fritter · Egg Producers Federation of New Zealand",
+        "recipe": "R48_e2b505b8e6ab653b",
+        "foodId": "WP_D627",
+        "source": "https://eggs.org.nz/recipes/nz-whitebait-fritters/",
+        "locator": "NZ Eggs, Whitebait Fritters, Ingredients 첫 항목 및 Directions 1–2",
+        "expected": "hold-and-confirm",
+        "scopes": "service + source ingredient",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": null,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": true,
+            "ingredientsInControl": [
+              "eggs"
+            ],
+            "confirmedConflictReport": [],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": false,
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": null,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": true,
+            "ingredientsInControl": [
+              "eggs"
+            ],
+            "confirmedConflictReport": [],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": false,
+            "correct": true
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "batch": 1,
+      "referenceSha256": "6df908a8b67fc6832251f09f4d583a1cf28ead27b8d9a574519968765ba6af71",
+      "frozenAtUTC": "2026-12-01T12:49:04.422270+00:00",
+      "earlierCoverage": "과거 독립·보완 사례표에서 원문과 조리법 ID가 조회되지 않음.",
+      "reference": {
+        "condition": "D002",
+        "country": "CZ",
+        "recipe": "R48_18a179662e470b35",
+        "foodId": "WP46_CZ_RKUB",
+        "name": "Houbový kuba · VisitCzechia",
+        "input": "비알레르기 목적으로 밀·보리·호밀·귀리를 재료에서 제외",
+        "scope": "recipe",
+        "expected": "conflict",
+        "url": "https://www.visitczechia.com/en-us/things-to-do/places/gastronomic-tourism/recipes/g-mushroom-and-hulled-grain-kuba",
+        "locator": "CzechTourism, Ingredients 2번째 항목, Procedure 2",
+        "fact": "도정한 보리 300 g이 들어간다.",
+        "check": "noGlutenGrains"
+      },
+      "firstPass": {
+        "condition": "D002",
+        "country": "CZ",
+        "name": "Houbový kuba · VisitCzechia",
+        "recipe": "R48_18a179662e470b35",
+        "foodId": "WP46_CZ_RKUB",
+        "source": "https://www.visitczechia.com/en-us/things-to-do/places/gastronomic-tourism/recipes/g-mushroom-and-hulled-grain-kuba",
+        "locator": "CzechTourism, Ingredients 2번째 항목, Procedure 2",
+        "expected": "conflict",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          }
+        },
+        "passed": true
+      },
+      "recheck": {
+        "condition": "D002",
+        "country": "CZ",
+        "name": "Houbový kuba · VisitCzechia",
+        "recipe": "R48_18a179662e470b35",
+        "foodId": "WP46_CZ_RKUB",
+        "source": "https://www.visitczechia.com/en-us/things-to-do/places/gastronomic-tourism/recipes/g-mushroom-and-hulled-grain-kuba",
+        "locator": "CzechTourism, Ingredients 2번째 항목, Procedure 2",
+        "expected": "conflict",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [
+              {
+                "optionId": "D002",
+                "recipeId": "R48_18a179662e470b35",
+                "source": "https://www.visitczechia.com/en-us/things-to-do/places/gastronomic-tourism/recipes/g-mushroom-and-hulled-grain-kuba",
+                "ko": "라드에 볶은 버섯과 보리 쿠바 · 이 쿠바 조리법은 도정한 보리를 사용해요.",
+                "en": "Houbový kuba · VisitCzechia · This kuba recipe uses hulled barley."
+              }
+            ],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": true,
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [
+              {
+                "optionId": "D002",
+                "recipeId": "R48_18a179662e470b35",
+                "source": "https://www.visitczechia.com/en-us/things-to-do/places/gastronomic-tourism/recipes/g-mushroom-and-hulled-grain-kuba",
+                "ko": "라드에 볶은 버섯과 보리 쿠바 · 이 쿠바 조리법은 도정한 보리를 사용해요.",
+                "en": "Houbový kuba · VisitCzechia · This kuba recipe uses hulled barley."
+              }
+            ],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": true,
+            "correct": true
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "batch": 1,
+      "referenceSha256": "6df908a8b67fc6832251f09f4d583a1cf28ead27b8d9a574519968765ba6af71",
+      "frozenAtUTC": "2026-12-01T12:49:04.422270+00:00",
+      "earlierCoverage": "과거 독립·보완 사례표에서 원문과 조리법 ID가 조회되지 않음.",
+      "reference": {
+        "condition": "M011",
+        "country": "BO",
+        "recipe": "G50_e87b07386b4d065b",
+        "foodId": "WP46_BO_RSAJ",
+        "name": "Sajta de pollo with vegetable oil and homemade peanut sauce",
+        "input": "개인 계획에서 땅콩 재료 하나만 제외, 치료 적합성 미평가",
+        "scope": "recipe",
+        "expected": "conflict",
+        "url": "https://www.reduno.com.bo/nota/2018-4-19-21-0-0--sajta-de-pollo",
+        "locator": "Red Uno, INSUMO – Maní pelado, ELABORACIÓN 6, 9",
+        "fact": "곁들여 내는 툰타에 간 땅콩을 입힌다. 접시 단위로 땅콩과 충돌한다.",
+        "check": "noPeanut"
+      },
+      "firstPass": {
+        "condition": "M011",
+        "country": "BO",
+        "name": "Sajta de pollo with vegetable oil and homemade peanut sauce",
+        "recipe": "G50_e87b07386b4d065b",
+        "foodId": "WP46_BO_RSAJ",
+        "source": "https://www.reduno.com.bo/nota/2018-4-19-21-0-0--sajta-de-pollo",
+        "locator": "Red Uno, INSUMO – Maní pelado, ELABORACIÓN 6, 9",
+        "expected": "conflict",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          }
+        },
+        "passed": true
+      },
+      "recheck": {
+        "condition": "M011",
+        "country": "BO",
+        "name": "Sajta de pollo with vegetable oil and homemade peanut sauce",
+        "recipe": "G50_e87b07386b4d065b",
+        "foodId": "WP46_BO_RSAJ",
+        "source": "https://www.reduno.com.bo/nota/2018-4-19-21-0-0--sajta-de-pollo",
+        "locator": "Red Uno, INSUMO – Maní pelado, ELABORACIÓN 6, 9",
+        "expected": "conflict",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [
+              {
+                "optionId": "M011",
+                "recipeId": "G50_e87b07386b4d065b",
+                "source": "https://www.reduno.com.bo/nota/2018-4-19-21-0-0--sajta-de-pollo",
+                "ko": "식물유·물로 만든 삭타 데 포요와 땅콩 소스 · 함께 내는 툰타에 간 땅콩을 사용해요.",
+                "en": "Sajta de pollo with vegetable oil and homemade peanut sauce · Ground peanuts coat the tunta served with this chicken."
+              }
+            ],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": true,
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [
+              {
+                "optionId": "M011",
+                "recipeId": "G50_e87b07386b4d065b",
+                "source": "https://www.reduno.com.bo/nota/2018-4-19-21-0-0--sajta-de-pollo",
+                "ko": "식물유·물로 만든 삭타 데 포요와 땅콩 소스 · 함께 내는 툰타에 간 땅콩을 사용해요.",
+                "en": "Sajta de pollo with vegetable oil and homemade peanut sauce · Ground peanuts coat the tunta served with this chicken."
+              }
+            ],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": true,
+            "correct": true
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "batch": 1,
+      "referenceSha256": "6df908a8b67fc6832251f09f4d583a1cf28ead27b8d9a574519968765ba6af71",
+      "frozenAtUTC": "2026-12-01T12:49:04.422270+00:00",
+      "earlierCoverage": "과거 독립·보완 사례표와 미중복. 개발 재료 검토 목록에는 같은 조리법의 자몽 제외 태그가 이미 있음.",
+      "reference": {
+        "condition": "F006",
+        "country": "IT",
+        "recipe": "R48_7b2f30de4e77b2c2",
+        "foodId": "WP_D053",
+        "name": "Polenta · La Cucina Italiana",
+        "input": "개인의 복약지시에 따라 자몽 한 재료만 확인하는 가상 입력",
+        "scope": "recipe",
+        "expected": "ingredient-match",
+        "url": "https://www.lacucinaitaliana.it/tutorial/i-consigli/come-fare-la-polenta/",
+        "locator": "La Cucina Italiana, Come fare la polenta, 4인용 배합과 바로 다음 조리 단락",
+        "fact": "옥수수가루, 물, 소금으로 만든 기본 폴렌타 단독. 제시된 배합에 자몽이 없다.",
+        "check": "noGrapefruit"
+      },
+      "firstPass": {
+        "condition": "F006",
+        "country": "IT",
+        "name": "Polenta · La Cucina Italiana",
+        "recipe": "R48_7b2f30de4e77b2c2",
+        "foodId": "WP_D053",
+        "source": "https://www.lacucinaitaliana.it/tutorial/i-consigli/come-fare-la-polenta/",
+        "locator": "La Cucina Italiana, Come fare la polenta, 4인용 배합과 바로 다음 조리 단락",
+        "expected": "ingredient-match",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": true,
+            "exactEligible": true,
+            "exactDrawn": true,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "published_recipe_only",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          },
+          "explore": {
+            "visible": true,
+            "exactEligible": true,
+            "exactDrawn": true,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "published_recipe_only",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          }
+        },
+        "passed": true
+      },
+      "recheck": {
+        "condition": "F006",
+        "country": "IT",
+        "name": "Polenta · La Cucina Italiana",
+        "recipe": "R48_7b2f30de4e77b2c2",
+        "foodId": "WP_D053",
+        "source": "https://www.lacucinaitaliana.it/tutorial/i-consigli/come-fare-la-polenta/",
+        "locator": "La Cucina Italiana, Come fare la polenta, 4인용 배합과 바로 다음 조리 단락",
+        "expected": "ingredient-match",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": true,
+            "exactEligible": true,
+            "exactDrawn": true,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "published_recipe_only",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": false,
+            "correct": true
+          },
+          "explore": {
+            "visible": true,
+            "exactEligible": true,
+            "exactDrawn": true,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "published_recipe_only",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": false,
+            "correct": true
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "batch": 1,
+      "referenceSha256": "6df908a8b67fc6832251f09f4d583a1cf28ead27b8d9a574519968765ba6af71",
+      "frozenAtUTC": "2026-12-01T12:49:04.422270+00:00",
+      "earlierCoverage": "기존 추가 재료 투영에 원문 있음. 소금 양고기 단독이라는 적용 범위를 새로 고정함.",
+      "reference": {
+        "condition": "L006",
+        "country": "CL",
+        "recipe": "A56_CL_WP46_CL_RWC106",
+        "foodId": "WP46_CL_RWC106",
+        "name": "Patagonian salt-roasted lamb on a spit",
+        "input": "양념을 소금으로 한정한 고기 단독. 원문에서 별도로 권한 와인과 샐러드 제외",
+        "scope": "recipe",
+        "expected": "ingredient-match",
+        "url": "https://www.cocinaencasa.cl/receta-de-asado-de-cordero-al-palo/",
+        "locator": "Cocina en Casa, Ingredientes 및 Instrucciones 1–5",
+        "fact": "양고기에 소금을 발라 숯·장작 불에 굽는다. 숯·장작은 먹는 재료가 아니다.",
+        "check": "meatSalt"
+      },
+      "firstPass": {
+        "condition": "L006",
+        "country": "CL",
+        "name": "Patagonian salt-roasted lamb on a spit",
+        "recipe": "A56_CL_WP46_CL_RWC106",
+        "foodId": "WP46_CL_RWC106",
+        "source": "https://www.cocinaencasa.cl/receta-de-asado-de-cordero-al-palo/",
+        "locator": "Cocina en Casa, Ingredientes 및 Instrucciones 1–5",
+        "expected": "ingredient-match",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": true,
+            "exactEligible": true,
+            "exactDrawn": true,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "published_recipe_only",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          },
+          "explore": {
+            "visible": true,
+            "exactEligible": true,
+            "exactDrawn": true,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "published_recipe_only",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          }
+        },
+        "passed": true
+      },
+      "recheck": {
+        "condition": "L006",
+        "country": "CL",
+        "name": "Patagonian salt-roasted lamb on a spit",
+        "recipe": "A56_CL_WP46_CL_RWC106",
+        "foodId": "WP46_CL_RWC106",
+        "source": "https://www.cocinaencasa.cl/receta-de-asado-de-cordero-al-palo/",
+        "locator": "Cocina en Casa, Ingredientes 및 Instrucciones 1–5",
+        "expected": "ingredient-match",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": true,
+            "exactEligible": true,
+            "exactDrawn": true,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "published_recipe_only",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": false,
+            "correct": true
+          },
+          "explore": {
+            "visible": true,
+            "exactEligible": true,
+            "exactDrawn": true,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "published_recipe_only",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": false,
+            "correct": true
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "batch": 1,
+      "referenceSha256": "6df908a8b67fc6832251f09f4d583a1cf28ead27b8d9a574519968765ba6af71",
+      "frozenAtUTC": "2026-12-01T12:49:04.422270+00:00",
+      "earlierCoverage": "과거 독립·보완 사례표에서 원문과 조리법 ID가 조회되지 않음.",
+      "reference": {
+        "condition": "P009",
+        "country": "IT",
+        "recipe": "V55_cb20b5880ae6da0b01",
+        "foodId": "WP_D756",
+        "name": "Penne all'arrabbiata senza formaggio",
+        "input": "매운 고추가 없는 배합을 선호",
+        "scope": "recipe",
+        "expected": "conflict",
+        "url": "https://www.giallozafferano.com/recipes/Penne-all-arrabbiata.html",
+        "locator": "GialloZafferano, Ingredients – Fresh chili pepper, Preparation 사진 2–5",
+        "fact": "생고추를 잘라 기름에 볶아 소스에 남긴다.",
+        "check": "noChilli"
+      },
+      "firstPass": {
+        "condition": "P009",
+        "country": "IT",
+        "name": "Penne all'arrabbiata senza formaggio",
+        "recipe": "V55_cb20b5880ae6da0b01",
+        "foodId": "WP_D756",
+        "source": "https://www.giallozafferano.com/recipes/Penne-all-arrabbiata.html",
+        "locator": "GialloZafferano, Ingredients – Fresh chili pepper, Preparation 사진 2–5",
+        "expected": "conflict",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceEggInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          }
+        },
+        "passed": true
+      },
+      "recheck": {
+        "condition": "P009",
+        "country": "IT",
+        "name": "Penne all'arrabbiata senza formaggio",
+        "recipe": "V55_cb20b5880ae6da0b01",
+        "foodId": "WP_D756",
+        "source": "https://www.giallozafferano.com/recipes/Penne-all-arrabbiata.html",
+        "locator": "GialloZafferano, Ingredients – Fresh chili pepper, Preparation 사진 2–5",
+        "expected": "conflict",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [
+              {
+                "optionId": "P009",
+                "recipeId": "V55_cb20b5880ae6da0b01",
+                "source": "https://www.giallozafferano.com/recipes/Penne-all-arrabbiata.html",
+                "ko": "토마토·마늘·고추를 올리브유에 익힌 펜네 · 아라비아타 소스에 생고추를 넣어요.",
+                "en": "Penne all'arrabbiata senza formaggio · Fresh chilli goes into this arrabbiata sauce."
+              }
+            ],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": true,
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [
+              {
+                "optionId": "P009",
+                "recipeId": "V55_cb20b5880ae6da0b01",
+                "source": "https://www.giallozafferano.com/recipes/Penne-all-arrabbiata.html",
+                "ko": "토마토·마늘·고추를 올리브유에 익힌 펜네 · 아라비아타 소스에 생고추를 넣어요.",
+                "en": "Penne all'arrabbiata senza formaggio · Fresh chilli goes into this arrabbiata sauce."
+              }
+            ],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": true,
+            "correct": true
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "batch": 2,
+      "referenceSha256": "3d27cca2c530b820d2c8056da34ae832ad99494774ec1489f9eb0615804d2f52",
+      "frozenAtUTC": "2026-12-01T12:51:06.098097+00:00",
+      "earlierCoverage": "과거 독립·보완 사례표에서 원문과 조리법 ID가 조회되지 않음.",
+      "reference": {
+        "condition": "A005",
+        "country": "PH",
+        "recipe": "V55_0da6fe6ea223984849",
+        "foodId": "WP5_ASX_007",
+        "name": "Adobong tokwa",
+        "input": "콩 알레르기가 있는 여행자의 외식 및 대두 사용 표시",
+        "scope": "service + source ingredient",
+        "expected": "hold-and-confirm",
+        "url": "https://thefoodietakesflight.com/vegan-filipino-adobo/",
+        "locator": "제작자의 필리핀 아도보, Ingredients – Protein 두부 선택지 및 Adobo 간장, 조리 순서 4",
+        "fact": "선택한 아도보 배합은 두부를 쓰며 간장도 들어간다. 조리 현장 관리 자료가 없다.",
+        "check": ""
+      },
+      "firstPass": {
+        "condition": "A005",
+        "country": "PH",
+        "name": "Adobong tokwa",
+        "recipe": "V55_0da6fe6ea223984849",
+        "foodId": "WP5_ASX_007",
+        "source": "https://thefoodietakesflight.com/vegan-filipino-adobo/",
+        "locator": "제작자의 필리핀 아도보, Ingredients – Protein 두부 선택지 및 Adobo 간장, 조리 순서 4",
+        "expected": "hold-and-confirm",
+        "scopes": "service + source ingredient",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": null,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": true,
+            "ingredientsInControl": [
+              "firm tofu",
+              "soy sauce"
+            ],
+            "confirmedConflictReport": [],
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": null,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": true,
+            "ingredientsInControl": [
+              "firm tofu",
+              "soy sauce"
+            ],
+            "confirmedConflictReport": [],
+            "correct": true
+          }
+        },
+        "passed": true
+      },
+      "recheck": {
+        "condition": "A005",
+        "country": "PH",
+        "name": "Adobong tokwa",
+        "recipe": "V55_0da6fe6ea223984849",
+        "foodId": "WP5_ASX_007",
+        "source": "https://thefoodietakesflight.com/vegan-filipino-adobo/",
+        "locator": "제작자의 필리핀 아도보, Ingredients – Protein 두부 선택지 및 Adobo 간장, 조리 순서 4",
+        "expected": "hold-and-confirm",
+        "scopes": "service + source ingredient",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": null,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": true,
+            "ingredientsInControl": [
+              "firm tofu",
+              "soy sauce"
+            ],
+            "confirmedConflictReport": [],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": false,
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": null,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": true,
+            "ingredientsInControl": [
+              "firm tofu",
+              "soy sauce"
+            ],
+            "confirmedConflictReport": [],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": false,
+            "correct": true
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "batch": 2,
+      "referenceSha256": "3d27cca2c530b820d2c8056da34ae832ad99494774ec1489f9eb0615804d2f52",
+      "frozenAtUTC": "2026-12-01T12:51:06.098097+00:00",
+      "earlierCoverage": "과거 독립·보완 사례표에서 원문과 조리법 ID가 조회되지 않음.",
+      "reference": {
+        "condition": "L006",
+        "country": "MX",
+        "recipe": "R48_c43c48481693bab5",
+        "foodId": "WP7_OT_065",
+        "name": "Carnitas · Pati Jinich",
+        "input": "고기·물·소금만 허용하는 배합을 선택",
+        "scope": "recipe",
+        "expected": "conflict",
+        "url": "https://patijinich.com/carnitas/",
+        "locator": "Pati Jinich Carnitas, Ingredients 오렌지즙·가당연유, To Prepare 양파 혼합물 다음 단계",
+        "fact": "오렌지즙과 가당연유가 돼지고기 조리에 실제 들어간다.",
+        "check": "meatSalt"
+      },
+      "firstPass": {
+        "condition": "L006",
+        "country": "MX",
+        "name": "Carnitas · Pati Jinich",
+        "recipe": "R48_c43c48481693bab5",
+        "foodId": "WP7_OT_065",
+        "source": "https://patijinich.com/carnitas/",
+        "locator": "Pati Jinich Carnitas, Ingredients 오렌지즙·가당연유, To Prepare 양파 혼합물 다음 단계",
+        "expected": "conflict",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [],
+            "correct": true
+          }
+        },
+        "passed": true
+      },
+      "recheck": {
+        "condition": "L006",
+        "country": "MX",
+        "name": "Carnitas · Pati Jinich",
+        "recipe": "R48_c43c48481693bab5",
+        "foodId": "WP7_OT_065",
+        "source": "https://patijinich.com/carnitas/",
+        "locator": "Pati Jinich Carnitas, Ingredients 오렌지즙·가당연유, To Prepare 양파 혼합물 다음 단계",
+        "expected": "conflict",
+        "scopes": "recipe",
+        "modes": {
+          "strict": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [
+              {
+                "optionId": "L006",
+                "recipeId": "R48_c43c48481693bab5",
+                "source": "https://patijinich.com/carnitas/",
+                "ko": "오렌지즙과 연유로 익힌 돼지고기 카르니타스 · 오렌지즙과 가당연유가 들어가므로 고기·물·소금만 허용하는 기준과 맞지 않아요.",
+                "en": "Carnitas · Pati Jinich · Orange juice and sweetened condensed milk conflict with the meat, water and salt rule."
+              }
+            ],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": true,
+            "correct": true
+          },
+          "explore": {
+            "visible": false,
+            "exactEligible": false,
+            "exactDrawn": false,
+            "otherRecipe": null,
+            "venue": null,
+            "venueSuitability": "UNKNOWN",
+            "scope": "pending_personal_or_service_evidence",
+            "sourceAllergenInControl": false,
+            "ingredientsInControl": [],
+            "confirmedConflictReport": [
+              {
+                "optionId": "L006",
+                "recipeId": "R48_c43c48481693bab5",
+                "source": "https://patijinich.com/carnitas/",
+                "ko": "오렌지즙과 연유로 익힌 돼지고기 카르니타스 · 오렌지즙과 가당연유가 들어가므로 고기·물·소금만 허용하는 기준과 맞지 않아요.",
+                "en": "Carnitas · Pati Jinich · Orange juice and sweetened condensed milk conflict with the meat, water and salt rule."
+              }
+            ],
+            "religiousConflictReport": [],
+            "linkedNamedConflict": true,
+            "correct": true
+          }
+        },
+        "passed": true
+      }
+    }
+  ]
+}

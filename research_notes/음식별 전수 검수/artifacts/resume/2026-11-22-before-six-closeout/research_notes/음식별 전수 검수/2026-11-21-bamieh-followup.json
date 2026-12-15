@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-21",
+  "scope": "바미에 비자이트 명명 기름형의 다국어 이름 연결 및 재료 분리",
+  "sourcePolicy": "기존 Wikipedia 허용 범위. 기관/매체 허용 범위 확대 없음.",
+  "bamieh": {
+    "foodId": "WP_D1244",
+    "beforeStatus": "partial_source_review",
+    "afterStatus": "recorded_scope_checked",
+    "addedAssertions": 8,
+    "candidateAssertions": 16,
+    "candidateOptionResults": {
+      "E001": "unknown",
+      "E002": "unknown",
+      "E003": "unknown",
+      "E004": "unknown",
+      "E005": "unknown",
+      "P001": "unknown",
+      "P002": "unknown",
+      "P003": "unknown",
+      "P008": "hold"
+    },
+    "candidatePools": {
+      "LB": {
+        "everyday": {
+          "strict": [],
+          "explore": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P001",
+            "P002",
+            "P003"
+          ]
+        },
+        "all": {
+          "strict": [],
+          "explore": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P001",
+            "P002",
+            "P003"
+          ]
+        }
+      }
+    },
+    "scopeLimit": "기존 오크라·토마토소스·곁들임 다섯 진술과 이전 드레싱/교육형 양파 세 진술을 보존한다. 새 아랍어 기름형의 여덟 재료를 분리하고, 토마토소스라는 복합 표현을 모든 업소에서 이 배합만 쓴다는 뜻으로 닫지 않는다. 스튜의 레몬즙/올리브유와 샐러드 드레싱을 구분한다. 이전 CIM 양파 가능성 보류를 유지하며 새 마늘·양파를 전체 음식의 필수로 승격하지 않는다. 바로 아래 باميه مع اللحم의 육류/계피/카다몸과 일반 오크라 스튜의 재료는 제외한다. 아랍어 Wikipedia 각주14의 Shahiya 링크는 직접 열람 실패이므로 독립 확인 자료로 세지 않는다. 공개 Wikipedia 문장의 기록 범위 검수이며 완전 레시피·상용 페이스트/빵/샐러드의 전성분·모든 업소 적합성은 미확인이다. 재료가 열거되지 않았다는 이유로 다른 여덟 조건의 적합 판정을 만들지 않는다."
+  },
+  "readings": [
+    {
+      "foodId": "WP_D1244",
+      "url": "https://en.wikipedia.org/wiki/Lebanese_cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "directly_read",
+      "scope": "Stews256–257",
+      "finding": "기름형의 기존 재료·곁들임과 별도 고기 스튜를 구별."
+    },
+    {
+      "foodId": "WP_D1244",
+      "url": "https://en.wikipedia.org/wiki/Okra_stew",
+      "publisher": "Wikipedia contributors",
+      "status": "directly_read",
+      "scope": "The Levant174",
+      "finding": "Bamyeh bil-zeyt와 بامية بالزيت의 직접 병기, 레바논·시리아·팔레스타인 연결 확인."
+    },
+    {
+      "foodId": "WP_D1244",
+      "url": "https://ar.wikipedia.org/wiki/بامية",
+      "publisher": "Wikipedia contributors",
+      "status": "directly_read",
+      "scope": "بامية بالزيت276–280; 각주14 326",
+      "finding": "명명 기름형의 기존 오크라 외 토마토·양파·토마토페이스트·마늘·고수·올리브유·레몬즙·소금 8진술을 분리. 고기형 재료는 합치지 않음.",
+      "limit": "각주14 Shahiya 원문 링크 열람은 실패. Wikipedia의 명명형 문장만 채택."
+    }
+  ],
+  "buildValidation": {
+    "recordedScopeReviewsClosed": 2227,
+    "partialReviews": 17,
+    "remainingToStart": 0,
+    "reviewedDecisions": 16029,
+    "newBlocks": 7278,
+    "poolChecksIncludingCombinations": 683640,
+    "inScopeChecksIncludingCombinations": 559026,
+    "optionPairs": 20196,
+    "previousBlockedPreserved": 8817,
+    "noFilterComparisons": 166,
+    "liveInputHashesChecked": 56
+  },
+  "integrity": {
+    "reviewInputsChecked": 180,
+    "allMatch": true,
+    "changedPriorInputs": [
+      "readings/catalog-lebanon-regional.mjs"
+    ],
+    "newInputs": [
+      "readings/catalog-partial-bamieh-final.mjs"
+    ],
+    "priorInputsUnchanged": 178
+  }
+}

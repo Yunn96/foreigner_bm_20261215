@@ -1,0 +1,129 @@
+{
+  "createdAt": "2026-11-10T14:36:22.021102+00:00",
+  "candidateAndSampleUnchanged": true,
+  "resultsNotRead": true,
+  "plannedCounts": {
+    "probability": 48,
+    "risk_targeted": 12,
+    "all": 60
+  },
+  "strictCleanCountsBeforeFurtherSourceChecks": {
+    "probability": 45,
+    "risk_targeted": 10,
+    "all": 55
+  },
+  "incidents": [
+    {
+      "incidentId": "INC42_F42_018",
+      "caseId": "F42_018",
+      "foodId": "WP5_ASX_021",
+      "sampleArm": "probability",
+      "reportedBeforeFreshResultsReceived": true,
+      "recordedAt": "2026-11-10T14:36:22.021102+00:00",
+      "reportedBy": "reader_a_before_outcomes",
+      "type": "prior_source_composition_exposure",
+      "reason": "Pork kyay oh composition seen in adjacent Burmese cuisine paragraph during first-round Ohn source read; broad-source passage exposure did not map to distinct dedicated food identity in exclusion script.",
+      "caseExcludedFromStrictCleanSubset": true,
+      "keepOriginalSelectionAndReference": true,
+      "replacement": false,
+      "affectedReadings": [
+        {
+          "reader": "a",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "incidentId": "INC42_F42_024",
+      "caseId": "F42_024",
+      "foodId": "WP5_EU_008",
+      "sampleArm": "risk_targeted",
+      "reportedBeforeFreshResultsReceived": true,
+      "recordedAt": "2026-11-10T14:36:22.021102+00:00",
+      "reportedBy": "reader_a_before_outcomes",
+      "type": "prior_incidental_name_exposure_conservative",
+      "reason": "Bratwurst name encountered in first-round Swiss-cuisine reading. Name-only differs from composition exposure; conservative case exclusion applies to clean analysis including unexposed B primary.",
+      "caseExcludedFromStrictCleanSubset": true,
+      "keepOriginalSelectionAndReference": true,
+      "replacement": false,
+      "affectedReadings": [
+        {
+          "reader": "a",
+          "role": "overlap_quality_check"
+        },
+        {
+          "reader": "b",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "incidentId": "INC42_F42_030",
+      "caseId": "F42_030",
+      "foodId": "WP7_OT_078",
+      "sampleArm": "probability",
+      "reportedBeforeFreshResultsReceived": true,
+      "recordedAt": "2026-11-10T14:36:22.021102+00:00",
+      "reportedBy": "reader_b_before_outcomes",
+      "type": "prior_review_status_in_scope_metadata",
+      "reason": "Verbatim scope disclosed 보류 WP_D920. Initial narrow marker regex missed standalone 보류. Audit instrument leakage, not an app defect.",
+      "caseExcludedFromStrictCleanSubset": true,
+      "keepOriginalSelectionAndReference": true,
+      "replacement": false,
+      "affectedReadings": [
+        {
+          "reader": "b",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "incidentId": "INC42_F42_014",
+      "caseId": "F42_014",
+      "foodId": "WP9_OT_010",
+      "sampleArm": "probability",
+      "reportedBeforeFreshResultsReceived": true,
+      "recordedAt": "2026-11-10T14:36:22.021102+00:00",
+      "reportedBy": "integrator_scope_rescan_before_outcomes",
+      "type": "prior_ingredient_classification_in_scope_metadata",
+      "reason": "Scope specifies meat/egg/dairy not core in every form. This reveals prior presence-classification judgment; strictly clean subset excludes it.",
+      "caseExcludedFromStrictCleanSubset": true,
+      "keepOriginalSelectionAndReference": true,
+      "replacement": false,
+      "affectedReadings": [
+        {
+          "reader": "b",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "incidentId": "INC42_F42_051",
+      "caseId": "F42_051",
+      "foodId": "WP9_OT_015",
+      "sampleArm": "risk_targeted",
+      "reportedBeforeFreshResultsReceived": true,
+      "recordedAt": "2026-11-10T14:36:22.021102+00:00",
+      "reportedBy": "integrator_scope_rescan_before_outcomes",
+      "type": "prior_ingredient_classification_in_scope_metadata",
+      "reason": "Scope specifies meat/onion/garlic not fixed core for every form. This reveals prior presence-classification judgment; strictly clean subset excludes it.",
+      "caseExcludedFromStrictCleanSubset": true,
+      "keepOriginalSelectionAndReference": true,
+      "replacement": false,
+      "affectedReadings": [
+        {
+          "reader": "b",
+          "role": "primary"
+        }
+      ]
+    }
+  ],
+  "nonExclusionDisclosures": [
+    {
+      "caseId": "F42_032",
+      "type": "prior_food_ID_identity_boundary",
+      "reason": "Scope identifies distinct combination dish versus two earlier food IDs but provides no prior predicate/ingredient-presence verdict. Retained with explicit identity-boundary disclosure, not fully uninformed reader."
+    }
+  ],
+  "interpretation": "All60 selected cases and full-arm outcomes must be reported. Clean55 is a post-selection reduced descriptive subset, not a new probability sample with unchanged inclusion probabilities. Do not reroll or claim all60 clean."
+}

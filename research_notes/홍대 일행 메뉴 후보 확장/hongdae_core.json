@@ -1,0 +1,145 @@
+{
+  "schema": "research-candidate-draft-1",
+  "checked_at": "2026-10-18",
+  "timezone": "Asia/Seoul",
+  "verification_scope": "Public-page text checked, not a restaurant confirmation or field visit.",
+  "restaurant_confirmed_at": null,
+  "sources": [
+    {"id":"CORE-S01","url":"https://www.diningcode.com/profile.php?rid=G4hWALKHDcZc","type":"menu_platform","status":"확인","menu_updated_at":null},
+    {"id":"CORE-S02","url":"https://www.happycow.net/reviews/chicken-in-the-kitchen-seoul-415925","type":"listing_and_firsthand_reviews","status":"확인","listing_updated_at":"2024-07-14","relevant_review_dates":["2024-06-28","2024-08-22","2026-07-14","2026-10-07"]},
+    {"id":"CORE-S03","url":"https://eatinkorea.kr/restaurants/chicken-in-the-kitchen","type":"third_party_guide","status":"확인","menu_updated_at":null},
+    {"id":"CORE-S04","url":"https://www.diningcode.com/profile.php?rid=ssGSbbAz2Bfn","type":"menu_platform_and_firsthand_reviews","status":"확인","menu_updated_at":null,"meat_topping_review_date":"2024-12-15"},
+    {"id":"CORE-S05","url":"https://www.happycow.net/reviews/bibili-seoul-364073","type":"listing_and_firsthand_reviews","status":"확인","listing_updated_at":"2023-09-26","relevant_review_dates":["2025-10-27","2025-11-08","2026-09-19"]},
+    {"id":"CORE-S06","url":"https://likemonohandmade.tistory.com/125","type":"firsthand_blog","status":"확인","published_at":"2026-03-11"},
+    {"id":"CORE-S07","url":"https://www.happycow.net/reviews/hahoe-village-hongdae-seoul-431814","type":"listing_and_firsthand_reviews","status":"확인","listing_updated_at":"2025-03-04","relevant_review_dates":["2025-01-11","2025-03-04","2025-10-23"],"business_style_reply_date":"2025-10-25","reply_account_ownership_verified":false},
+    {"id":"CORE-S08","url":"https://www.corner.inc/place/p7qQ77RiUGVS","type":"third_party_curated_guide","status":"확인","used_as_meat_menu_confirmation":false},
+    {"id":"CORE-S09","url":"https://findby.co.kr/details/04055-114403113015-st-652bec8a4e0223ae18fdc964","type":"address_directory","status":"확인","coordinate_scope":"building_not_verified_entrance"}
+  ],
+  "restaurants": [
+    {
+      "id":"CORE-R01",
+      "name":{"ko":"치킨인더키친 홍대","en":"Chicken in the Kitchen — Hongdae"},
+      "decision":"conditional_candidate",
+      "decision_ko":"후보 카드 채택; 당일 판매·소스·가격 확인 필요",
+      "address":{"ko":"서울 마포구 와우산로29길 4-42","en":"4-42 Wausan-ro 29-gil, Mapo-gu, Seoul","source_ids":["CORE-S01","CORE-S02","CORE-S03"],"floor":null,"floor_conflict":"HappyCow 2층 / Eat in Korea 1층"},
+      "coordinates":null,
+      "cuisine":{"ko":"한국식 치킨·분식","en":"Korean fried chicken and street food"},
+      "current_hours":null,
+      "hours_note_ko":"월요일 휴무 여부와 주말 마감이 자료마다 다름. 현재 영업 중 표시 불가.",
+      "source_ids":["CORE-S01","CORE-S02","CORE-S03"],
+      "menus":[
+        {
+          "id":"CORE-M01",
+          "name":{"ko":"위미트 비건 후라이드 치킨","en":"Wemeet vegan fried chicken"},
+          "source_menu_name":"This is Not a Chicken (Vegan)",
+          "dietary_status":"vegan_label_on_menu_platform",
+          "dietary_badge":{"ko":"공개 메뉴에 비건 표시","en":"Listed as vegan"},
+          "selection":{"vegan_person":"candidate_confirm_sauces","meat_seeking_companion":"does_not_meet_meat_preference"},
+          "confirmed_public_claims":[{"claim_ko":"버섯·밀·콩 단백질 기반, 디핑소스3종 포함 설명","source_ids":["CORE-S01"]},{"claim_ko":"비건 치킨을 먹은 2026-10-07 이용 후기","source_ids":["CORE-S02"]}],
+          "current_price_krw":null,
+          "published_prices":[{"amount_krw":16000,"source_id":"CORE-S01"},{"amount_krw":18500,"source_id":"CORE-S03"}],
+          "price_status":"conflicting_published_prices",
+          "contains_as_stated":["wheat","soy"],
+          "unknowns_ko":["오늘 제공하는 비건용 디핑소스 종류·원료","튀김옷과 곁들임 전체 원료","당일 판매·가격·메뉴 양","튀김유·조리도구 분리 여부"],
+          "source_ids":["CORE-S01","CORE-S02","CORE-S03"]
+        },
+        {
+          "id":"CORE-M02",
+          "name":{"ko":"비건 떡볶이","en":"Vegan tteokbokki"},
+          "source_menu_name":"비건떡볶이 Vegan Toppoki",
+          "dietary_status":"vegan_label_on_menu_platform",
+          "dietary_badge":{"ko":"공개 메뉴에 비건 표시","en":"Listed as vegan"},
+          "selection":{"vegan_person":"candidate_confirm_current_components","meat_seeking_companion":"does_not_meet_meat_preference"},
+          "confirmed_public_claims":[{"claim_ko":"떡·튀긴 두부·고추장 소스 설명. 어묵이 적힌 일반 떡볶이와 별도 메뉴","source_ids":["CORE-S01"]},{"claim_ko":"2024-08-22 후기의 비건 어묵 품절 시 비건 스팸 대체 경험","source_ids":["CORE-S02"]}],
+          "current_price_krw":null,
+          "published_prices":[{"amount_krw":6000,"source_id":"CORE-S01"}],
+          "price_status":"published_not_currently_confirmed",
+          "unknowns_ko":["현재 두부·비건 어묵 등 구성","고추장 소스와 육수의 전체 원료","당일 판매·가격"],
+          "source_ids":["CORE-S01","CORE-S02"]
+        },
+        {
+          "id":"CORE-M03",
+          "name":{"ko":"범프오브치킨","en":"Bump of Chicken — fried chicken"},
+          "source_menu_name":"범프오브치킨 Fried Chicken",
+          "dietary_status":"contains_chicken",
+          "dietary_badge":{"ko":"닭고기 메뉴","en":"Contains chicken"},
+          "selection":{"vegan_person":"exclude","meat_seeking_companion":"candidate"},
+          "confirmed_public_claims":[{"claim_ko":"일반 후라이드 치킨 메뉴로 설명","source_ids":["CORE-S01","CORE-S03"]}],
+          "current_price_krw":null,
+          "published_prices":[{"amount_krw":25000,"source_id":"CORE-S01"},{"amount_krw":26000,"source_id":"CORE-S03"}],
+          "price_status":"conflicting_published_prices",
+          "unknowns_ko":["현재 가격·양·판매 상태"],
+          "source_ids":["CORE-S01","CORE-S03"]
+        }
+      ],
+      "display_copy":{"ko":"비건 치킨과 일반 치킨을 같은 식당에서 고를 후보입니다. 비건용 소스와 현재 가격을 확인하세요.","en":"Vegan and regular fried chicken options at the same restaurant. Confirm the vegan sauces and current prices."},
+      "staff_question_draft":{"ko":"위미트 비건 치킨과 비건 떡볶이를 오늘 주문할 수 있나요? 비건용 소스와 곁들임을 구분해 주세요. 소스·튀김옷에 달걀, 유제품, 꿀, 생선·해산물 원료가 없는지 확인 부탁드립니다. 동행은 범프오브치킨을 먹으려고 합니다. 각 메뉴 가격과 양은 어떻게 되나요?","en":"Are the Wemeet vegan chicken and vegan tteokbokki available today? Please identify the vegan sauces and sides. Do the coating and sauces contain egg, dairy, honey, fish or seafood ingredients? My companion would like Bump of Chicken. What are the current prices and portion sizes?"}
+    },
+    {
+      "id":"CORE-R02",
+      "name":{"ko":"비비리2","en":"Bibili — Hongdae branch"},
+      "decision":"needs_staff_confirmation",
+      "decision_ko":"확인 후 선택 후보; 완성 비건 메뉴가 아닌 셀프 구성",
+      "address":{"ko":"서울 마포구 와우산로23길 48 지하1층","en":"B1, 48 Wausan-ro 23-gil, Mapo-gu, Seoul","source_ids":["CORE-S04","CORE-S05","CORE-S06"]},
+      "coordinates":null,
+      "cuisine":{"ko":"한식·비빔밥","en":"Korean bibimbap"},
+      "current_hours":null,
+      "published_hours":"11:30–20:30",
+      "source_ids":["CORE-S04","CORE-S05","CORE-S06"],
+      "menus":[
+        {
+          "id":"CORE-M04",
+          "name":{"ko":"무제한 비빔밥 — 비건 재료 확인 후 직접 구성","en":"Build-your-own bibimbap — confirm vegan ingredients"},
+          "source_menu_name":"무제한 비빔밥",
+          "is_custom_selection_draft":true,
+          "dietary_status":"conditional_ingredient_selection",
+          "dietary_badge":{"ko":"직원 확인 후 재료 선택","en":"Confirm ingredients with staff"},
+          "selection":{"vegan_person":"not_confirmed_until_components_checked","meat_seeking_companion":"does_not_meet_meat_preference_without_topping"},
+          "confirmed_public_claims":[{"claim_ko":"2026-09-19 후기에서 직원에게 비건 재료를 물어 골랐다고 보고","source_ids":["CORE-S05"]}],
+          "current_price_krw":null,
+          "published_prices":[{"amount_krw":9000,"unit":"per_person_buffet","source_id":"CORE-S04"},{"amount_krw":9000,"unit":"per_person_buffet","source_id":"CORE-S06","as_of":"2026-03"}],
+          "price_status":"published_not_currently_confirmed",
+          "unknowns_ko":["나물 양념과 각 소스의 동물성 재료","당일 국·김치 조성: 국에 대한 후기 상충","집게·조리도구 분리","현재 가격·판매"],
+          "source_ids":["CORE-S04","CORE-S05","CORE-S06"]
+        },
+        {
+          "id":"CORE-M05",
+          "name":{"ko":"무제한 비빔밥 — 고기 토핑 선택","en":"Build-your-own bibimbap with meat topping"},
+          "source_menu_name":"무제한 비빔밥",
+          "is_custom_selection_draft":true,
+          "dietary_status":"meat_topping_reported",
+          "dietary_badge":{"ko":"고기 토핑 이용 후기","en":"Meat topping reported"},
+          "selection":{"vegan_person":"exclude_meat_topping","meat_seeking_companion":"confirm_today_availability"},
+          "confirmed_public_claims":[{"claim_ko":"2024-12-15 직접 후기의 고기 리필 언급","source_ids":["CORE-S04"]},{"claim_ko":"2026-03-11 글의 고기·달걀 토핑 설명·사진 캡션","source_ids":["CORE-S06"]}],
+          "meat_species":null,
+          "current_price_krw":null,
+          "published_prices":[{"amount_krw":9000,"unit":"per_person_buffet","source_id":"CORE-S04"}],
+          "price_status":"base_buffet_price_not_separate_named_meat_dish",
+          "unknowns_ko":["고기 종류와 당일 제공 여부","현재 가격"],
+          "source_ids":["CORE-S04","CORE-S06"]
+        }
+      ],
+      "display_copy":{"ko":"직원이 확인한 나물·소스로 골라 담는 후보입니다. 국과 김치는 별도로 확인하세요. 동행용 고기 토핑은 당일 제공 여부를 물어보세요.","en":"Build a bowl using vegetables and sauces confirmed by staff. Check soup and kimchi separately, and ask whether meat toppings are available today."},
+      "staff_question_draft":{"ko":"저는 육류, 생선·해산물, 달걀, 유제품, 꿀을 먹지 않습니다. 오늘 나물·고추장·강된장 중 액젓이나 동물성 육수가 없는 것은 무엇인가요? 국과 김치도 따로 알려 주세요. 동행이 먹을 고기 토핑은 오늘 있나요?","en":"I do not eat meat, fish, seafood, eggs, dairy or honey. Which vegetables and sauces are free from fish sauce and animal stock today? Please also identify the soup and kimchi. Is a meat topping available for my companion?"}
+    },
+    {
+      "id":"CORE-R03",
+      "name":{"ko":"하회마을 — 어울마당로122-1","en":"Hahoe Village — 122-1 Eoulmadang-ro"},
+      "decision":"hold",
+      "decision_ko":"구체적 육류 메뉴·현재 메뉴판 근거 부족으로 보류",
+      "address":{"ko":"서울 마포구 어울마당로 122-1 지하","en":"Basement, 122-1 Eoulmadang-ro, Mapo-gu, Seoul","source_ids":["CORE-S07","CORE-S09"]},
+      "coordinates":{"latitude":37.5554369,"longitude":126.923928,"source_id":"CORE-S09","scope":"building_not_verified_entrance"},
+      "cuisine":{"ko":"이번 확보 메뉴: 한국식 중식·만두","en":"Reviewed candidates: Korean-Chinese noodles and dumplings"},
+      "current_hours":null,
+      "source_ids":["CORE-S07","CORE-S08","CORE-S09"],
+      "menus":[
+        {"id":"CORE-M06","name":{"ko":"비건 짜장면","en":"Vegan jajangmyeon"},"dietary_status":"review_reported_vegan_order","current_price_krw":null,"published_prices":[],"source_ids":["CORE-S07"],"unknowns_ko":["현재 메뉴판 명칭·가격·판매","일반 짜장면과 배식 구분","김치·반찬의 동물성 재료"]},
+        {"id":"CORE-M07","name":{"ko":"비건 만두","en":"Vegan dumplings"},"dietary_status":"review_reported_vegan_order","current_price_krw":null,"published_prices":[],"source_ids":["CORE-S07"],"unknowns_ko":["현재 메뉴판 명칭·가격·판매","속재료·만두피·소스의 전체 원료"]}
+      ],
+      "validated_meat_menu":null,
+      "unverified_meat_leads":[{"name_en":"beef bibimbap","source_id":"CORE-S08"},{"name_en":"pork short ribs stew","source_id":"CORE-S08"}],
+      "display_copy":{"ko":"비건 메뉴 주문 후기는 있지만, 동행의 구체적 고기 메뉴와 현재 가격을 확인하지 못했습니다.","en":"Reviews report vegan orders, but a specific meat dish for your companion and current prices remain unconfirmed."},
+      "staff_question_draft":{"ko":"비건 짜장면과 비건 만두를 현재 판매하나요? 일반 짜장면과 구분해서 알려 주세요. 김치·반찬 중 액젓이나 동물성 재료가 없는 것은 무엇인가요? 동행이 주문할 실제 고기가 들어간 메뉴도 알려 주세요.","en":"Do you currently serve vegan jajangmyeon and vegan dumplings? Please identify them separately from regular versions. Which sides are free from animal ingredients, including fish sauce? Which dishes contain meat for my companion?"}
+    }
+  ]
+}

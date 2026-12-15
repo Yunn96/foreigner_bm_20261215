@@ -1,0 +1,140 @@
+{
+  "dataset_id": "hongdae-expansion-yeonnam-2026-10-18",
+  "recorded_on": "2026-10-18",
+  "status": "research_candidates_not_confirmed_vegan_recommendations",
+  "actual_dining_tested": false,
+  "venues": [
+    {
+      "id": "yeonnam-there-19-yeonhui-ro-1-gil",
+      "name_ko": "연남그곳",
+      "name_en": "Yeonnam There",
+      "address_ko": "서울 마포구 연희로1길 19",
+      "coordinates": null,
+      "cuisine_scope": "korean",
+      "decision": "conditional_candidate",
+      "live_open_status": null,
+      "restaurant_confirmed_on": null,
+      "source_ids": ["YN-S1", "YN-S2"],
+      "menus": [
+        {
+          "id": "YN01-A",
+          "name_ko": "비빔밥",
+          "name_en": "Bibimbap",
+          "english_name_type": "researcher_translation",
+          "provider_dietary_label_directly_read": null,
+          "fit_A": "review_reported_adjustable_confirmation_required",
+          "evidence_ko": "2026-08-30 이용자는 메뉴에 비건 표시가 있었으나 달걀이 별도로 제공됐다고 보고함. 연구자가 공식 메뉴판을 직접 본 것은 아님.",
+          "source_ids": ["YN-S1"],
+          "published_price_observations_krw": [],
+          "confirmed_current_price_krw": null,
+          "modification_availability": null,
+          "unknowns_ko": ["현재 정확한 주문명", "달걀 없이 제공 가능 여부", "소스·국·반찬의 동물성 원료", "당일 판매", "현재 가격"],
+          "ui_badge_ko": "비건 조정 문의",
+          "ui_note_ko": "달걀 별도 제공 후기가 있어요. 소스와 반찬도 함께 확인하세요.",
+          "ui_note_en": "A diner reported an egg served on the side. Ask about the sauce and sides too."
+        },
+        {
+          "id": "YN01-B",
+          "name_ko": "제육정식",
+          "name_en": "Spicy pork meal set",
+          "english_name_type": "researcher_translation",
+          "fit_A": "excluded_meat_and_egg",
+          "fit_B": "meat_preference_candidate",
+          "evidence_ko": "구조화 메뉴에 제육정식과 제육볶음·잡채·계란말이·나물 반찬 설명",
+          "source_ids": ["YN-S2"],
+          "published_price_observations_krw": [{"source_id": "YN-S2", "amount": 13000}],
+          "confirmed_current_price_krw": null,
+          "unknowns_ko": ["당일 판매", "현장 가격", "반찬 변경"]
+        }
+      ],
+      "pair": {"A": "YN01-A", "B": "YN01-B", "status": "confirmation_required", "total_price_krw": null},
+      "staff_question_draft_ko": "저는 고기·생선·해산물·달걀·유제품·꿀을 먹지 않습니다. 비빔밥을 달걀 없이, 소스·국·반찬까지 동물성 재료 없이 주문할 수 있나요? 동행은 제육정식을 먹으려고 합니다. 오늘 두 메뉴를 주문할 수 있고 가격은 각각 얼마인가요?"
+    },
+    {
+      "id": "jincheongyujeom-27-donggyo-ro-46-gil",
+      "name_ko": "진청유점",
+      "name_en": "Jincheongyujeom",
+      "address_ko": "서울 마포구 동교로46길 27",
+      "coordinates": null,
+      "cuisine_scope": "korean",
+      "decision": "hold_for_menu_level_dietary_confirmation",
+      "official_menu_url": "https://jincheong-menu.vercel.app/en",
+      "live_open_status": null,
+      "restaurant_confirmed_on": null,
+      "source_ids": ["YN-S3", "YN-S4", "YN-S5", "YN-S6"],
+      "menus": [
+        {
+          "id": "YN02-A1",
+          "name_ko": "들기름막국수",
+          "name_en": "Perilla Oil Makguksu",
+          "english_name_type": "provider_menu",
+          "provider_dietary_label_directly_read": null,
+          "fit_A": "dietary_unconfirmed",
+          "evidence_ko": "업소 연결 메뉴에 메밀면·들기름·간장 드레싱·다시마 식초 설명. 비건 표시나 전체 원료는 미확보.",
+          "source_ids": ["YN-S4", "YN-S5"],
+          "published_price_observations_krw": [{"source_id": "YN-S4", "amount": 11000}, {"source_id": "YN-S5", "amount": 11000}],
+          "confirmed_current_price_krw": null,
+          "modification_availability": null,
+          "unknowns_ko": ["간장 드레싱의 생선·육류 원료", "면의 달걀", "반찬 원료", "비건 변경 주문 가능 여부", "현장 가격·판매"],
+          "ui_badge_ko": "식이 확인 전"
+        },
+        {
+          "id": "YN02-A2",
+          "name_ko": "가을 제철비빔밥",
+          "name_en": "Seasonal Bibimbap (Autumn)",
+          "english_name_type": "provider_menu",
+          "provider_dietary_label_directly_read": null,
+          "fit_A": "dietary_unconfirmed",
+          "evidence_ko": "가을형은 곤드레·된장 설명. 같은 메뉴의 겨울형은 꼬막 포함. 과거 여름형에 소고기 약고추장이라는 방문기 있음.",
+          "source_ids": ["YN-S4", "YN-S5", "YN-S6"],
+          "published_price_observations_krw": [{"source_id": "YN-S4", "amount": 13000}, {"source_id": "YN-S5", "amount": 13000}],
+          "confirmed_current_price_krw": null,
+          "modification_availability": null,
+          "unknowns_ko": ["오늘 된장·양념의 고기·생선 원료", "달걀", "김치·반찬 원료", "현재 계절 구성", "현장 가격·판매"],
+          "ui_badge_ko": "식이 확인 전"
+        },
+        {
+          "id": "YN02-B",
+          "name_ko": "양지곰탕",
+          "name_en": "Beef Brisket Gomtang(Beef Soup)",
+          "english_name_type": "provider_menu",
+          "fit_A": "excluded_beef",
+          "fit_B": "meat_preference_candidate",
+          "evidence_ko": "공식 메뉴에 소고기·소고기 육수·밥 포함 설명",
+          "source_ids": ["YN-S4", "YN-S5"],
+          "published_price_observations_krw": [{"source_id": "YN-S4", "amount": 14000}, {"source_id": "YN-S5", "amount": 14000}],
+          "confirmed_current_price_krw": null,
+          "unknowns_ko": ["현장 가격·판매"]
+        }
+      ],
+      "pair": {"A": "YN02-A1", "B": "YN02-B", "status": "hold_not_a_confirmed_vegan_pair", "total_price_krw": null},
+      "staff_question_draft_ko": "들기름막국수나 오늘의 제철비빔밥을 고기·생선·해산물·달걀·유제품·꿀 없이 주문할 수 있나요? 간장 드레싱이나 된장 양념, 함께 나오는 반찬에도 동물성 재료가 없는지 확인 부탁드립니다. 동행은 양지곰탕을 주문하려고 합니다."
+    }
+  ],
+  "adjacent_or_excluded_venues": [
+    {
+      "name_ko": "리춘시장 연남점",
+      "address_ko": "서울 마포구 동교로 217",
+      "decision": "adjacent_chinese_option_not_counted_as_core_korean",
+      "A_candidate": "마파두부 + 흰밥, 동물성 원료 없이 가능한지 먼저 문의",
+      "B_candidate": "크리스피동파육",
+      "source_ids": ["YN-S7", "YN-S8"],
+      "published_prices_krw": {"mapo_tofu": 12900, "crispy_pork_belly": 25900, "plain_rice": null},
+      "warning_ko": "비건 조정 후기와 기본 메뉴를 구별. 어향가지 기본 설명에는 돼지고기, 계란볶음밥에는 달걀이 명시됨.",
+      "coordinates": null,
+      "restaurant_confirmed_on": null
+    },
+    {"name_ko": "플랜트 연남", "decision": "excluded_actual_meat_preference_not_met", "source_ids": ["YN-S9"]}
+  ],
+  "sources": [
+    {"id": "YN-S1", "url": "https://www.happycow.net/reviews/yeonnam-there-seoul-184736", "verification_status": "확인", "type": "업소 목록·이용자 후기", "checked_on": "2026-10-18", "listing_updated_on": "2025-12-11"},
+    {"id": "YN-S2", "url": "https://www.diningcode.com/profile.php?rid=WYn4ffwcyLOZ", "verification_status": "확인", "type": "음식점 메뉴 목록", "checked_on": "2026-10-18", "menu_updated_on": null},
+    {"id": "YN-S3", "url": "https://linktr.ee/jincheongyujeom", "verification_status": "확인", "type": "업소명 링크 모음", "checked_on": "2026-10-18", "updated_on": null},
+    {"id": "YN-S4", "url": "https://jincheong-menu.vercel.app/en", "verification_status": "확인", "type": "업소 링크에서 연결한 메뉴", "checked_on": "2026-10-18", "menu_updated_on": null},
+    {"id": "YN-S5", "url": "https://www.diningcode.com/profile.php?rid=5yyIviClPAfo", "verification_status": "확인", "type": "음식점 메뉴 목록", "checked_on": "2026-10-18", "menu_updated_on": null},
+    {"id": "YN-S6", "url": "https://rimiracle.tistory.com/entry/%ED%99%8D%EB%8C%80-7", "verification_status": "확인", "type": "과거 국내 방문기 참고", "checked_on": "2026-10-18", "published_on": "2025-08-12"},
+    {"id": "YN-S7", "url": "https://www.happycow.net/reviews/leechoon-sijang-seoul-385955", "verification_status": "확인", "type": "업소 목록·이용자 후기", "checked_on": "2026-10-18", "listing_updated_on": "2024-03-27"},
+    {"id": "YN-S8", "url": "https://www.diningcode.com/profile.php?rid=qwbX31Ci05VG", "verification_status": "확인", "type": "음식점 메뉴 목록", "checked_on": "2026-10-18", "menu_updated_on": null},
+    {"id": "YN-S9", "url": "https://www.shuttledelivery.co.kr/en/restaurant/menu/2002/trees", "verification_status": "확인", "type": "판매 메뉴", "checked_on": "2026-10-18", "menu_updated_on": null}
+  ]
+}

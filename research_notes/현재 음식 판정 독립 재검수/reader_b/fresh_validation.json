@@ -1,0 +1,52 @@
+{
+  "auditId": "food-audit42-fresh-2026-11-10-v1",
+  "reader": "reader_b",
+  "validatedAt": "2026-11-10T14:46:36.693767Z",
+  "passed": true,
+  "errors": [],
+  "caseCount": 33,
+  "decisionCount": 297,
+  "assignmentCounts": {
+    "overlap_quality_check": 3,
+    "primary": 30
+  },
+  "statusCounts": {
+    "definite_conflict": 118,
+    "no_documented_conflict": 75,
+    "unassessed": 18,
+    "possible_conflict": 86
+  },
+  "sourceCounts": {
+    "read": 34,
+    "unavailable": 1
+  },
+  "foodSourceCount": 33,
+  "definitionSourceCount": 2,
+  "caseLevelUnassessed": [
+    {
+      "caseId": "F42_002",
+      "reason": "source_unavailable"
+    },
+    {
+      "caseId": "F42_045",
+      "reason": "source_scope_mismatch"
+    }
+  ],
+  "contaminatedCases": [
+    "F42_030"
+  ],
+  "classificationCueCases": [
+    "F42_014",
+    "F42_016",
+    "F42_035",
+    "F42_051",
+    "F42_057"
+  ],
+  "ownInitialFoodSourceOverlap": [],
+  "initialFrozenFilesUnchanged": {
+    "reference.json": true,
+    "source_ledger.json": true,
+    "notes.md": true
+  },
+  "validationScope": "Completeness, trace integrity and declared OR logic only; not external truth validation or candidate performance."
+}

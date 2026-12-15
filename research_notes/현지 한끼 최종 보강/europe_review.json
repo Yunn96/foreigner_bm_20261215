@@ -1,0 +1,1547 @@
+{
+  "region": "europe_final",
+  "countries": [
+    "IT",
+    "FR",
+    "ES",
+    "PT",
+    "DE",
+    "GR",
+    "PL",
+    "UA",
+    "TR",
+    "GE",
+    "GB",
+    "IE",
+    "BE",
+    "NL",
+    "CH",
+    "AT",
+    "HU",
+    "CZ",
+    "RO",
+    "SE",
+    "NO",
+    "DK",
+    "FI",
+    "HR",
+    "RS",
+    "BA"
+  ],
+  "metadata": {
+    "reviewDate": "2026-11-03",
+    "baseline": "fifth meal-scope.json",
+    "scope": "one bounded targeted round, 26 country lists scanned; not an exhaustive contemporary popularity survey",
+    "unknownIsNotRare": true,
+    "existingFoodIngredientsUnchanged": true,
+    "baselineDietaryRulesUnchanged": true,
+    "newDietaryTRUE": 0,
+    "rawPreserved": true
+  },
+  "sources": [
+    {
+      "id": "EU6_S001",
+      "url": "https://en.wikipedia.org/wiki/Pan_bagnat",
+      "title": "Pan bagnat",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "FR"
+      ]
+    },
+    {
+      "id": "EU6_S002",
+      "url": "https://en.wikipedia.org/wiki/Pot-au-feu",
+      "title": "Pot-au-feu",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "FR"
+      ]
+    },
+    {
+      "id": "EU6_S003",
+      "url": "https://fr.wikipedia.org/wiki/Croque-monsieur",
+      "title": "Croque-monsieur",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "FR"
+      ]
+    },
+    {
+      "id": "EU6_S004",
+      "url": "https://fr.wikipedia.org/wiki/Hachis_parmentier",
+      "title": "Hachis parmentier",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "FR"
+      ]
+    },
+    {
+      "id": "EU6_S005",
+      "url": "https://en.wikipedia.org/wiki/Maultasche",
+      "title": "Maultasche",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "DE"
+      ]
+    },
+    {
+      "id": "EU6_S006",
+      "url": "https://en.wikipedia.org/wiki/K%C3%B6nigsberger_Klopse",
+      "title": "K%C3%B6nigsberger Klopse",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "DE"
+      ]
+    },
+    {
+      "id": "EU6_S007",
+      "url": "https://en.wikipedia.org/wiki/Fischbr%C3%B6tchen",
+      "title": "Fischbr%C3%B6tchen",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "DE"
+      ]
+    },
+    {
+      "id": "EU6_S008",
+      "url": "https://pt.wikipedia.org/wiki/Bacalhau_%C3%A0_Br%C3%A1s",
+      "title": "Bacalhau %C3%A0 Br%C3%A1s",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "PT"
+      ]
+    },
+    {
+      "id": "EU6_S009",
+      "url": "https://es.wikipedia.org/wiki/Salmorejo",
+      "title": "Salmorejo",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "ES"
+      ]
+    },
+    {
+      "id": "EU6_S010",
+      "url": "https://en.wikipedia.org/wiki/Cocido_monta%C3%B1%C3%A9s",
+      "title": "Cocido monta%C3%B1%C3%A9s",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "ES"
+      ]
+    },
+    {
+      "id": "EU6_S011",
+      "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+      "title": "Ukrainian cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "UA"
+      ]
+    },
+    {
+      "id": "EU6_S012",
+      "url": "https://en.wikipedia.org/wiki/Swedish_cuisine",
+      "title": "Swedish cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "SE"
+      ]
+    },
+    {
+      "id": "EU6_S013",
+      "url": "https://en.wikipedia.org/wiki/Korv_Stroganoff",
+      "title": "Korv Stroganoff",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "SE"
+      ]
+    },
+    {
+      "id": "EU6_S014",
+      "url": "https://en.wikipedia.org/wiki/Irish_cuisine",
+      "title": "Irish cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "IE"
+      ]
+    },
+    {
+      "id": "EU6_S015",
+      "url": "https://en.wikipedia.org/wiki/Carbonade_flamande",
+      "title": "Carbonade flamande",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "BE"
+      ]
+    },
+    {
+      "id": "EU6_S016",
+      "url": "https://en.wikipedia.org/wiki/Tartiflette",
+      "title": "Tartiflette",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "FR"
+      ]
+    },
+    {
+      "id": "EU6_S017",
+      "url": "https://en.wikipedia.org/wiki/Chicken_fillet_roll",
+      "title": "Chicken fillet roll",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "IE"
+      ]
+    },
+    {
+      "id": "EU6_S018",
+      "url": "https://en.wikipedia.org/wiki/Ploughman's_lunch",
+      "title": "Ploughman's lunch",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 관련 본문을 직접 열람. 한국어 의역이며 전국 섭취 빈도 조사가 아님.",
+      "countriesConsidered": [
+        "GB"
+      ]
+    },
+    {
+      "id": "EU6_S019",
+      "url": "https://en.wikipedia.org/wiki/Croque_monsieur",
+      "title": "Croque monsieur",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "조리·역사 본문 확인. 현재 외식 보급 근거는 별도 프랑스어 문서를 사용.",
+      "countriesConsidered": [
+        "FR"
+      ]
+    },
+    {
+      "id": "EU6_S020",
+      "url": "https://en.wikipedia.org/wiki/Quiche",
+      "title": "Quiche",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "구성·역사·제공 온도는 확인했으나 현지 반복 점심·저녁 이용의 충분한 근거를 확보하지 못함.",
+      "countriesConsidered": [
+        "FR"
+      ]
+    },
+    {
+      "id": "EU6_S021",
+      "url": "https://fr.wikipedia.org/wiki/Quiche",
+      "title": "Quiche",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "본문의 인기 설명은 미국·영국의 확산을 가리킴. 프랑스 현대 빈도로 전용하지 않음.",
+      "countriesConsidered": [
+        "FR"
+      ]
+    },
+    {
+      "id": "EU6_S022",
+      "url": "https://en.wikipedia.org/wiki/French_cuisine",
+      "title": "French cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "croque 검색의 관련 문단은 아침 식사 변형. 점심 빈도로 전용하지 않음.",
+      "countriesConsidered": [
+        "FR"
+      ]
+    },
+    {
+      "id": "EU6_S023",
+      "url": "https://en.wikipedia.org/wiki/German_cuisine",
+      "title": "German cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "기존 인기 소시지·빵/저녁 맥락 등 확인. 특정 미검증 음식으로 일반화하지 않음.",
+      "countriesConsidered": [
+        "DE"
+      ]
+    },
+    {
+      "id": "EU6_S024",
+      "url": "https://en.wikipedia.org/wiki/Italian_cuisine",
+      "title": "Italian cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "파스타·수프·토스카나·스위스 지역 단락 확인. 일반 범주 빈도를 개별 미검증 요리로 전용하지 않음.",
+      "countriesConsidered": [
+        "IT",
+        "CH"
+      ]
+    },
+    {
+      "id": "EU6_S025",
+      "url": "https://en.wikipedia.org/wiki/Spanish_cuisine",
+      "title": "Spanish cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "칸타브리아 인기 스튜 등 관련 단락 열람. 변경에는 구체 개별 문서 사용.",
+      "countriesConsidered": [
+        "ES"
+      ]
+    },
+    {
+      "id": "EU6_S026",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+      "title": "Portuguese cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "일반 식사·생선·육류 문단 열람. 대구 전반의 보급을 모든 개별 대구 요리로 전용하지 않음.",
+      "countriesConsidered": [
+        "PT"
+      ]
+    },
+    {
+      "id": "EU6_S027",
+      "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+      "title": "Greek cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "인기 패스트푸드와 아침 식사 문맥 열람. 특정 파이를 점심 본식으로 자동 승격하지 않음.",
+      "countriesConsidered": [
+        "GR"
+      ]
+    },
+    {
+      "id": "EU6_S028",
+      "url": "https://en.wikipedia.org/wiki/Sauerbraten",
+      "title": "Sauerbraten",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "국가 대표·해외 독일식 식당 제공 설명은 있으나 현재 독일인의 반복 식사 빈도와 구별.",
+      "countriesConsidered": [
+        "DE"
+      ]
+    },
+    {
+      "id": "EU6_S029",
+      "url": "https://en.wikipedia.org/wiki/Minestrone",
+      "title": "Minestrone",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "구성·현대 조리 문화와 고대 기본 식단 설명 확인. 고대 staple 문구를 현대 빈도로 전용하지 않음.",
+      "countriesConsidered": [
+        "IT"
+      ]
+    },
+    {
+      "id": "EU6_S030",
+      "url": "https://en.wikipedia.org/wiki/Ribollita",
+      "title": "Ribollita",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "농촌 기원·과거 금요일 단식·식사 코스는 확인. 현대 일반 이용의 충분한 근거 없음.",
+      "countriesConsidered": [
+        "IT"
+      ]
+    },
+    {
+      "id": "EU6_S031",
+      "url": "https://en.wikipedia.org/wiki/Fasolada",
+      "title": "Fasolada",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "국민 음식이라는 표현과 구성 확인. 해당 표지만으로 기본 후보를 확대하지 않음.",
+      "countriesConsidered": [
+        "GR"
+      ]
+    },
+    {
+      "id": "EU6_S032",
+      "url": "https://en.wikipedia.org/wiki/Spanakorizo",
+      "title": "Spanakorizo",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "전형적인 농촌 요리·본식 형태 확인. 이번 한정 탐색에서 반복 이용 근거 추가 확보 못함.",
+      "countriesConsidered": [
+        "GR"
+      ]
+    },
+    {
+      "id": "EU6_S033",
+      "url": "https://en.wikipedia.org/wiki/Lobiani",
+      "title": "Lobiani",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "라차식 변형이 가장 인기라는 설명은 있으나 현재 기록의 일반 점심·저녁 이용은 추가 확인 못함.",
+      "countriesConsidered": [
+        "GE"
+      ]
+    },
+    {
+      "id": "EU6_S034",
+      "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+      "title": "Polish cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "전국의 흔한 요리 목록으로 가는 링크 확인. 목적지 목록에는 명절 음식도 섞여 있어 모두 승격하지 않음.",
+      "countriesConsidered": [
+        "PL"
+      ]
+    },
+    {
+      "id": "EU6_S035",
+      "url": "https://en.wikipedia.org/wiki/List_of_Polish_dishes",
+      "title": "List of Polish dishes",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "수프·본식 목록은 열람했으나 단순 수록을 반복 식사 빈도로 간주하지 않음.",
+      "countriesConsidered": [
+        "PL"
+      ]
+    },
+    {
+      "id": "EU6_S036",
+      "url": "https://en.wikipedia.org/wiki/Czech_cuisine",
+      "title": "Czech cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "수프·빵·고기 문단 확인. 기존 vepřo knedlo zelo에 직접 적용할 대중성 근거 부족.",
+      "countriesConsidered": [
+        "CZ"
+      ]
+    },
+    {
+      "id": "EU6_S037",
+      "url": "https://en.wikipedia.org/wiki/Austrian_cuisine",
+      "title": "Austrian cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "인기 비엔나 요리 목록과 식사 시간 확인. 기존 veal Wiener schnitzel의 현대 반복 이용 추가 근거는 보류.",
+      "countriesConsidered": [
+        "AT"
+      ]
+    },
+    {
+      "id": "EU6_S038",
+      "url": "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+      "title": "Wiener schnitzel",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "본문의 인기 변형은 돼지고기형. 기존 송아지고기 구성에 그대로 전용하지 않음.",
+      "countriesConsidered": [
+        "AT"
+      ]
+    },
+    {
+      "id": "EU6_S039",
+      "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+      "title": "Turkish cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "mantı의 보통 본식 제공은 확인. 이 표현을 전체 주민의 섭취 빈도로 확대하지 않음.",
+      "countriesConsidered": [
+        "TR"
+      ]
+    },
+    {
+      "id": "EU6_S040",
+      "url": "https://en.wikipedia.org/wiki/Belgian_cuisine",
+      "title": "Belgian cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "현재 재료·본식 목록 확인. 카르보나드 승격은 개별 문서의 명시 staple·판매 근거 사용.",
+      "countriesConsidered": [
+        "BE"
+      ]
+    },
+    {
+      "id": "EU6_S041",
+      "url": "https://en.wikipedia.org/wiki/British_cuisine",
+      "title": "British cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "빅토리아 시대 산업화 식사 단락 열람. 과거 노동자 인기를 현대 shepherd pie 빈도로 전용하지 않음.",
+      "countriesConsidered": [
+        "GB"
+      ]
+    },
+    {
+      "id": "EU6_S042",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+      "title": "Hungarian cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Jókai 수프가 점심·저녁 자체라는 식사 역할 확인. 널리 소비된다는 별도 근거는 부족.",
+      "countriesConsidered": [
+        "HU"
+      ]
+    },
+    {
+      "id": "EU6_S043",
+      "url": "https://en.wikipedia.org/wiki/Romanian_cuisine",
+      "title": "Romanian cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "sarmale 구성·국가 맥락 확인. 현대 반복 점심·저녁 빈도는 추가 확인 못함.",
+      "countriesConsidered": [
+        "RO"
+      ]
+    },
+    {
+      "id": "EU6_S044",
+      "url": "https://en.wikipedia.org/wiki/Arancini",
+      "title": "Arancini",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "시칠리아의 기본 음식·연중 판매·인기 finger food라는 설명 확인. 현재는 간편식/간식과 한 끼 경계가 불명확하여 기본 승격 보류.",
+      "countriesConsidered": [
+        "IT"
+      ]
+    },
+    {
+      "id": "EU6_S045",
+      "url": "https://pl.wikipedia.org/wiki/Kotlet_mielony",
+      "title": "Kotlet mielony",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "조리·통상 곁들임 문단 확인. 출처 부족 경고가 있고 인기 빈도는 확보하지 못함.",
+      "countriesConsidered": [
+        "PL"
+      ]
+    },
+    {
+      "id": "EU6_S046",
+      "url": "https://pl.wikipedia.org/wiki/Krupnik_(zupa)",
+      "title": "Krupnik (zupa)",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "구성·조리 형태만 확인. 반복 식사 이용 보강 근거 없음.",
+      "countriesConsidered": [
+        "PL"
+      ]
+    },
+    {
+      "id": "EU6_S047",
+      "url": "https://en.wikipedia.org/wiki/Cacio_e_pepe",
+      "title": "Cacio e pepe",
+      "accessed": "2026-11-03",
+      "status": "existence_only",
+      "notesKo": "popular 문자열 검색 결과 없음. 이 호출에서 관련 본문 미확보.",
+      "countriesConsidered": [
+        "IT"
+      ]
+    },
+    {
+      "id": "EU6_S048",
+      "url": "https://en.wikipedia.org/wiki/Krupnik_(soup)",
+      "title": "Krupnik (soup)",
+      "accessed": "2026-11-03",
+      "status": "existence_only",
+      "notesKo": "popular 검색 결과 없음. 개별 본문 독립 확인으로 세지 않음.",
+      "countriesConsidered": [
+        "PL"
+      ]
+    },
+    {
+      "id": "EU6_S049",
+      "url": "https://en.wikipedia.org/wiki/Vep%C5%99o_knedlo_zelo",
+      "title": "Vep%C5%99o knedlo zelo",
+      "accessed": "2026-11-03",
+      "status": "existence_only",
+      "notesKo": "popular 검색 결과 없음. 개별 본문 독립 확인으로 세지 않음.",
+      "countriesConsidered": [
+        "CZ"
+      ]
+    },
+    {
+      "id": "EU6_S050",
+      "url": "https://pl.wikipedia.org/wiki/Krupnik",
+      "title": "Krupnik",
+      "accessed": "2026-11-03",
+      "status": "existence_only",
+      "notesKo": "동음 문서 검색으로 유의미한 음식 본문 미확보.",
+      "countriesConsidered": [
+        "PL"
+      ]
+    },
+    {
+      "id": "EU6_S051",
+      "url": "https://en.wikipedia.org/wiki/Kotlet_mielony",
+      "title": "Kotlet mielony",
+      "accessed": "2026-11-03",
+      "status": "unavailable",
+      "notesKo": "영어 개별 문서 404; 폴란드어 문서로 관련 구성 확인.",
+      "countriesConsidered": [
+        "PL"
+      ]
+    },
+    {
+      "id": "EU6_S052",
+      "url": "https://en.wikipedia.org/wiki/List_of_Polish_cuisine_dishes",
+      "title": "List of Polish cuisine dishes",
+      "accessed": "2026-11-03",
+      "status": "unavailable",
+      "notesKo": "부모 문서의 링크 목적지 캐시 미스. 공개 현행 List_of_Polish_dishes로 관련 목록 확인.",
+      "countriesConsidered": [
+        "PL"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "country": "FR",
+      "foodId": "WP_D759",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "light_meal"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S001",
+          "url": "https://en.wikipedia.org/wiki/Pan_bagnat",
+          "paraphraseKo": "니스 일대에서 인기가 있고 대부분의 제과점·시장에서 판매되는 채소·달걀·생선 샌드위치라고 명시. 지역의 간편 식사 후보로 포함하며 때로 전채로도 제공됨을 보존.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D770",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S002",
+          "url": "https://en.wikipedia.org/wiki/Pot-au-feu",
+          "paraphraseKo": "프랑스 전역에 익숙한 음식이며 국물 뒤 고기·채소를 먹는 두 코스의 식사, 빈부를 가리지 않는 가족 요리로 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "contextual",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D295",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "light_meal"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S003",
+          "url": "https://fr.wikipedia.org/wiki/Croque-monsieur",
+          "paraphraseKo": "프랑스어 본문은 파리 브라스리·비스트로·카페의 전형적 메뉴로 설명하고 본식·패스트푸드로 분류. 일반 외식 메뉴 맥락을 확인했으며 인구 섭취율은 없음.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "contextual",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D764",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S004",
+          "url": "https://fr.wikipedia.org/wiki/Hachis_parmentier",
+          "paraphraseKo": "현재 파리의 여러 브라스리가 감자 퓌레와 다진 소고기 형태를 제공한다고 설명. 가정식 설명도 있으며 식당에서의 보급 범위를 파리로 한정.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "contextual",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D331",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S005",
+          "url": "https://en.wikipedia.org/wiki/Maultasche",
+          "paraphraseKo": "공장제 마울타셴의 전국적 편의식 인기가 커졌고 독일·바덴뷔르템베르크 소비량 추정이 소개됨. 국물 또는 양파와 볶아 제공하는 식사 형태도 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D332",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S006",
+          "url": "https://en.wikipedia.org/wiki/K%C3%B6nigsberger_Klopse",
+          "paraphraseKo": "오늘날 독일에서도 인기 있는 요리이며 통조림으로도 판매된다고 명시. 크림·케이퍼 소스 미트볼의 식사 맥락을 확인.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D1192",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "light_meal"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S007",
+          "url": "https://en.wikipedia.org/wiki/Fischbr%C3%B6tchen",
+          "paraphraseKo": "북부 독일에서 흔히 먹으며 패스트푸드 가판·포장 식당에서 일반적으로 제공되는 생선 샌드위치라고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D065",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S008",
+          "url": "https://pt.wikipedia.org/wiki/Bacalhau_%C3%A0_Br%C3%A1s",
+          "paraphraseKo": "포르투갈어 본문에서 포르투갈에서 많이 소비되는 대표적 인기 대구 요리라고 직접 설명. 유명인의 선호만으로 판정하지 않음.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D302",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "first_course"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S009",
+          "url": "https://es.wikipedia.org/wiki/Salmorejo",
+          "paraphraseKo": "코르도바에서 유래해 보통 식사의 첫 코스로 제공되는 차가운 수프이며 타파스·소스로도 쓰임. 독립 식사나 주요리라는 근거는 이번 열람에서 확보하지 못함.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "첫 코스·타파스·소스 이용은 확인했으나 독립적인 점심·저녁 식사나 주요리 근거가 없어 기본 후보에는 넣지 않음. 식사 구성요소로 분류하며 인기 부족을 뜻하지 않음.",
+      "confidence": "contextual",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1180",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S010",
+          "url": "https://en.wikipedia.org/wiki/Cocido_monta%C3%B1%C3%A9s",
+          "paraphraseKo": "칸타브리아에서 가장 흔히 찾을 수 있는 스튜로, 겨울철 점심에 주로 먹는 본식이라고 명시. 계절·지역 범위를 보존.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D374",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S011",
+          "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+          "paraphraseKo": "현대 지역 음식 단락에서 슬로보다 우크라이나의 인기 두 번째 요리로 메밀 미트볼 hrechanyky를 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D382",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S011",
+          "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+          "paraphraseKo": "체르카시 지역의 인기 현지 음식에 속을 채운 고기말이 kruchenyky를 명시. 전국 빈도를 뜻하지 않음.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D384",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S011",
+          "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+          "paraphraseKo": "폴타바 지역에서 속을 채운 halushky가 널리 퍼져 있다고 명시. 일반 halushky의 지역 이용 근거이며 세부 속 재료를 모든 구성에 덧붙이지 않음.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "contextual",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "SE",
+      "foodId": "WP5_EUX_028",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S012",
+          "url": "https://en.wikipedia.org/wiki/Swedish_cuisine",
+          "paraphraseKo": "스웨덴의 일상 가정식 husmanskost를 정의한 뒤 그 예로 köttbullar를 열거하고, 전통 요리가 현재 일상 식사에서도 중요하다고 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "contextual",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "SE",
+      "foodId": "WP5_EUX_029",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S013",
+          "url": "https://en.wikipedia.org/wiki/Korv_Stroganoff",
+          "paraphraseKo": "학교 급식에서 가정으로 퍼진 뒤 스웨덴 요리의 기본 메뉴가 되었고, 2022년 인기 요리 순위도 소개됨.",
+          "shortQuote": "",
+          "evidenceType": "staple"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "IE",
+      "foodId": "WP_D1071",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S014",
+          "url": "https://en.wikipedia.org/wiki/Irish_cuisine",
+          "paraphraseKo": "피시앤칩스 포장 음식이 인기 있고 아일랜드에서는 보통 chipper라 부른다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "IE",
+      "foodId": "WP5_EUX_004",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S014",
+          "url": "https://en.wikipedia.org/wiki/Irish_cuisine",
+          "paraphraseKo": "전통 메뉴 중 Irish stew가 현대 아일랜드에서 다시 인기를 얻었다고 명시. 단순한 국가 대표 표지만으로 올린 것이 아님.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "BE",
+      "foodId": "WP5_EUX_008",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S015",
+          "url": "https://en.wikipedia.org/wiki/Carbonade_flamande",
+          "paraphraseKo": "벨기에 요리의 기본 메뉴이며 지역·가정별 조리법이 있고 벨기에 식당·감자튀김점에서 널리 판매된다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "staple"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D292",
+      "include": false,
+      "tier": "regional_specialty",
+      "mealRoles": [
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S016",
+          "url": "https://en.wikipedia.org/wiki/Tartiflette",
+          "paraphraseKo": "스키 후 식사로 자주 제공되고 1980년대 스키 리조트 식당 메뉴로 확산했다고 설명. 이번에는 계절·활동 맥락의 메뉴로 보존.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "스키 리조트·스키 후 식사라는 구체 맥락은 확인했지만 주민 일반의 반복 점심·저녁 이용은 확인하지 못함. 희귀 음식이라는 판정이 아님.",
+      "confidence": "contextual",
+      "previousInclude": false,
+      "previousTier": "usage_unverified"
+    },
+    {
+      "country": "IE",
+      "foodId": "WP6_EU_001",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "light_meal"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S017",
+          "url": "https://en.wikipedia.org/wiki/Chicken_fillet_roll",
+          "paraphraseKo": "아일랜드 전역의 편의점·슈퍼마켓·주유소·일반 식당에서 매우 널리 파는 델리 음식이며 점심 또는 간식으로 분류.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "explicit",
+      "previousInclude": null,
+      "previousTier": null
+    },
+    {
+      "country": "GB",
+      "foodId": "WP6_EU_002",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU6_S018",
+          "url": "https://en.wikipedia.org/wiki/Ploughman's_lunch",
+          "paraphraseKo": "영국의 차가운 식사로 보통 점심에 먹고 펍과 특히 연결되어 있다고 설명. 전국 보급의 역사도 확인.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "현대의 대중성·가정식·일반 판매 또는 식사 이용을 출처에서 확인. 지역 범위를 전국 모든 주민의 섭취 빈도로 확대하지 않음. 실제 업소·식이 적합성은 별도 판단.",
+      "confidence": "contextual",
+      "previousInclude": null,
+      "previousTier": null
+    }
+  ],
+  "countryAssociationAdditions": [],
+  "countryAudit": [
+    {
+      "country": "IT",
+      "baselineTotal": 42,
+      "baselineEveryday": 8,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S024",
+        "EU6_S029",
+        "EU6_S030",
+        "EU6_S044"
+      ],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 42,
+      "resultingEveryday": 8,
+      "reasonKo": "관련 원문은 점검했으나 이번 제한된 탐색에서 추가 승격에 충분한 증거를 확보하지 못함. 미검증은 드물다는 뜻이 아님."
+    },
+    {
+      "country": "FR",
+      "baselineTotal": 50,
+      "baselineEveryday": 3,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S001",
+        "EU6_S002",
+        "EU6_S003",
+        "EU6_S004",
+        "EU6_S016",
+        "EU6_S019",
+        "EU6_S020",
+        "EU6_S021",
+        "EU6_S022"
+      ],
+      "changedReviewCount": 5,
+      "promotedExistingCount": 4,
+      "newFoodCount": 0,
+      "resultingTotal": 50,
+      "resultingEveryday": 7,
+      "reasonKo": "새로 확인한 근거에 해당하는 행만 변경. 검토하지 않은 기존 행은 5차 상태 그대로 보존."
+    },
+    {
+      "country": "ES",
+      "baselineTotal": 46,
+      "baselineEveryday": 5,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S009",
+        "EU6_S010",
+        "EU6_S025"
+      ],
+      "changedReviewCount": 2,
+      "promotedExistingCount": 1,
+      "newFoodCount": 0,
+      "resultingTotal": 46,
+      "resultingEveryday": 6,
+      "reasonKo": "새로 확인한 근거에 해당하는 행만 변경. 검토하지 않은 기존 행은 5차 상태 그대로 보존."
+    },
+    {
+      "country": "PT",
+      "baselineTotal": 45,
+      "baselineEveryday": 7,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S008",
+        "EU6_S026"
+      ],
+      "changedReviewCount": 1,
+      "promotedExistingCount": 1,
+      "newFoodCount": 0,
+      "resultingTotal": 45,
+      "resultingEveryday": 8,
+      "reasonKo": "새로 확인한 근거에 해당하는 행만 변경. 검토하지 않은 기존 행은 5차 상태 그대로 보존."
+    },
+    {
+      "country": "DE",
+      "baselineTotal": 47,
+      "baselineEveryday": 4,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S005",
+        "EU6_S006",
+        "EU6_S007",
+        "EU6_S023",
+        "EU6_S028"
+      ],
+      "changedReviewCount": 3,
+      "promotedExistingCount": 3,
+      "newFoodCount": 0,
+      "resultingTotal": 47,
+      "resultingEveryday": 7,
+      "reasonKo": "새로 확인한 근거에 해당하는 행만 변경. 검토하지 않은 기존 행은 5차 상태 그대로 보존."
+    },
+    {
+      "country": "GR",
+      "baselineTotal": 48,
+      "baselineEveryday": 8,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S027",
+        "EU6_S031",
+        "EU6_S032"
+      ],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 48,
+      "resultingEveryday": 8,
+      "reasonKo": "관련 원문은 점검했으나 이번 제한된 탐색에서 추가 승격에 충분한 증거를 확보하지 못함. 미검증은 드물다는 뜻이 아님."
+    },
+    {
+      "country": "PL",
+      "baselineTotal": 42,
+      "baselineEveryday": 11,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S034",
+        "EU6_S035",
+        "EU6_S045",
+        "EU6_S046"
+      ],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 42,
+      "resultingEveryday": 11,
+      "reasonKo": "관련 원문은 점검했으나 이번 제한된 탐색에서 추가 승격에 충분한 증거를 확보하지 못함. 미검증은 드물다는 뜻이 아님."
+    },
+    {
+      "country": "UA",
+      "baselineTotal": 45,
+      "baselineEveryday": 5,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S011"
+      ],
+      "changedReviewCount": 3,
+      "promotedExistingCount": 3,
+      "newFoodCount": 0,
+      "resultingTotal": 45,
+      "resultingEveryday": 8,
+      "reasonKo": "새로 확인한 근거에 해당하는 행만 변경. 검토하지 않은 기존 행은 5차 상태 그대로 보존."
+    },
+    {
+      "country": "TR",
+      "baselineTotal": 46,
+      "baselineEveryday": 11,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S039"
+      ],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 46,
+      "resultingEveryday": 11,
+      "reasonKo": "관련 원문은 점검했으나 이번 제한된 탐색에서 추가 승격에 충분한 증거를 확보하지 못함. 미검증은 드물다는 뜻이 아님."
+    },
+    {
+      "country": "GE",
+      "baselineTotal": 46,
+      "baselineEveryday": 16,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S033"
+      ],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 46,
+      "resultingEveryday": 16,
+      "reasonKo": "관련 원문은 점검했으나 이번 제한된 탐색에서 추가 승격에 충분한 증거를 확보하지 못함. 미검증은 드물다는 뜻이 아님."
+    },
+    {
+      "country": "GB",
+      "baselineTotal": 3,
+      "baselineEveryday": 2,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S018",
+        "EU6_S041"
+      ],
+      "changedReviewCount": 1,
+      "promotedExistingCount": 0,
+      "newFoodCount": 1,
+      "resultingTotal": 4,
+      "resultingEveryday": 3,
+      "reasonKo": "새로 확인한 근거에 해당하는 행만 변경. 검토하지 않은 기존 행은 5차 상태 그대로 보존."
+    },
+    {
+      "country": "IE",
+      "baselineTotal": 4,
+      "baselineEveryday": 1,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S014",
+        "EU6_S017"
+      ],
+      "changedReviewCount": 3,
+      "promotedExistingCount": 2,
+      "newFoodCount": 1,
+      "resultingTotal": 5,
+      "resultingEveryday": 4,
+      "reasonKo": "새로 확인한 근거에 해당하는 행만 변경. 검토하지 않은 기존 행은 5차 상태 그대로 보존."
+    },
+    {
+      "country": "BE",
+      "baselineTotal": 4,
+      "baselineEveryday": 3,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S015",
+        "EU6_S040"
+      ],
+      "changedReviewCount": 1,
+      "promotedExistingCount": 1,
+      "newFoodCount": 0,
+      "resultingTotal": 4,
+      "resultingEveryday": 4,
+      "reasonKo": "새로 확인한 근거에 해당하는 행만 변경. 검토하지 않은 기존 행은 5차 상태 그대로 보존."
+    },
+    {
+      "country": "NL",
+      "baselineTotal": 3,
+      "baselineEveryday": 3,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "not_rechecked_this_round",
+      "readSourceIds": [],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 3,
+      "resultingEveryday": 3,
+      "reasonKo": "기존 5차 국가별 목록·보류 상태만 스캔. 이번 차수에 이 국가의 추가 원문을 열람하지 않았고 변경하지 않음. 표본이 얕다는 공백을 보존."
+    },
+    {
+      "country": "CH",
+      "baselineTotal": 5,
+      "baselineEveryday": 3,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S024"
+      ],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 5,
+      "resultingEveryday": 3,
+      "reasonKo": "관련 원문은 점검했으나 이번 제한된 탐색에서 추가 승격에 충분한 증거를 확보하지 못함. 미검증은 드물다는 뜻이 아님."
+    },
+    {
+      "country": "AT",
+      "baselineTotal": 3,
+      "baselineEveryday": 2,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S037",
+        "EU6_S038"
+      ],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 3,
+      "resultingEveryday": 2,
+      "reasonKo": "관련 원문은 점검했으나 이번 제한된 탐색에서 추가 승격에 충분한 증거를 확보하지 못함. 미검증은 드물다는 뜻이 아님."
+    },
+    {
+      "country": "HU",
+      "baselineTotal": 3,
+      "baselineEveryday": 2,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S042"
+      ],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 3,
+      "resultingEveryday": 2,
+      "reasonKo": "관련 원문은 점검했으나 이번 제한된 탐색에서 추가 승격에 충분한 증거를 확보하지 못함. 미검증은 드물다는 뜻이 아님."
+    },
+    {
+      "country": "CZ",
+      "baselineTotal": 3,
+      "baselineEveryday": 2,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S036"
+      ],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 3,
+      "resultingEveryday": 2,
+      "reasonKo": "관련 원문은 점검했으나 이번 제한된 탐색에서 추가 승격에 충분한 증거를 확보하지 못함. 미검증은 드물다는 뜻이 아님."
+    },
+    {
+      "country": "RO",
+      "baselineTotal": 3,
+      "baselineEveryday": 2,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S043"
+      ],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 3,
+      "resultingEveryday": 2,
+      "reasonKo": "관련 원문은 점검했으나 이번 제한된 탐색에서 추가 승격에 충분한 증거를 확보하지 못함. 미검증은 드물다는 뜻이 아님."
+    },
+    {
+      "country": "SE",
+      "baselineTotal": 3,
+      "baselineEveryday": 1,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "targeted_relevant_text_read",
+      "readSourceIds": [
+        "EU6_S012",
+        "EU6_S013"
+      ],
+      "changedReviewCount": 2,
+      "promotedExistingCount": 2,
+      "newFoodCount": 0,
+      "resultingTotal": 3,
+      "resultingEveryday": 3,
+      "reasonKo": "새로 확인한 근거에 해당하는 행만 변경. 검토하지 않은 기존 행은 5차 상태 그대로 보존."
+    },
+    {
+      "country": "NO",
+      "baselineTotal": 3,
+      "baselineEveryday": 3,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "not_rechecked_this_round",
+      "readSourceIds": [],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 3,
+      "resultingEveryday": 3,
+      "reasonKo": "기존 5차 국가별 목록·보류 상태만 스캔. 이번 차수에 이 국가의 추가 원문을 열람하지 않았고 변경하지 않음. 표본이 얕다는 공백을 보존."
+    },
+    {
+      "country": "DK",
+      "baselineTotal": 3,
+      "baselineEveryday": 3,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "not_rechecked_this_round",
+      "readSourceIds": [],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 3,
+      "resultingEveryday": 3,
+      "reasonKo": "기존 5차 국가별 목록·보류 상태만 스캔. 이번 차수에 이 국가의 추가 원문을 열람하지 않았고 변경하지 않음. 표본이 얕다는 공백을 보존."
+    },
+    {
+      "country": "FI",
+      "baselineTotal": 3,
+      "baselineEveryday": 3,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "not_rechecked_this_round",
+      "readSourceIds": [],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 3,
+      "resultingEveryday": 3,
+      "reasonKo": "기존 5차 국가별 목록·보류 상태만 스캔. 이번 차수에 이 국가의 추가 원문을 열람하지 않았고 변경하지 않음. 표본이 얕다는 공백을 보존."
+    },
+    {
+      "country": "HR",
+      "baselineTotal": 3,
+      "baselineEveryday": 3,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "not_rechecked_this_round",
+      "readSourceIds": [],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 3,
+      "resultingEveryday": 3,
+      "reasonKo": "기존 5차 국가별 목록·보류 상태만 스캔. 이번 차수에 이 국가의 추가 원문을 열람하지 않았고 변경하지 않음. 표본이 얕다는 공백을 보존."
+    },
+    {
+      "country": "RS",
+      "baselineTotal": 3,
+      "baselineEveryday": 2,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "not_rechecked_this_round",
+      "readSourceIds": [],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 3,
+      "resultingEveryday": 2,
+      "reasonKo": "기존 5차 국가별 목록·보류 상태만 스캔. 이번 차수에 이 국가의 추가 원문을 열람하지 않았고 변경하지 않음. 표본이 얕다는 공백을 보존."
+    },
+    {
+      "country": "BA",
+      "baselineTotal": 4,
+      "baselineEveryday": 4,
+      "scanStatus": "existing_country_food_rows_scanned",
+      "articleCheckStatus": "not_rechecked_this_round",
+      "readSourceIds": [],
+      "changedReviewCount": 0,
+      "promotedExistingCount": 0,
+      "newFoodCount": 0,
+      "resultingTotal": 4,
+      "resultingEveryday": 4,
+      "reasonKo": "기존 5차 국가별 목록·보류 상태만 스캔. 이번 차수에 이 국가의 추가 원문을 열람하지 않았고 변경하지 않음. 표본이 얕다는 공백을 보존."
+    }
+  ],
+  "familyRelationships": []
+}

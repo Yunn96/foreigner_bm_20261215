@@ -1,0 +1,620 @@
+{
+  "date": "2026-10-30",
+  "status": "passed",
+  "counts": {
+    "foods": 1083,
+    "country_links": 1345,
+    "ingredient_assertions": 5872,
+    "existing_false_evaluations": 2580,
+    "identity_statuses": {
+      "corrected": 18,
+      "supported": 1034,
+      "unavailable": 20,
+      "unclear": 11
+    },
+    "country_claim_statuses": {
+      "corrected": 3,
+      "supported": 1295,
+      "unavailable": 22,
+      "unclear": 25
+    },
+    "country_relation_classes": {
+      "direct_culinary_association": 1292,
+      "held": 47,
+      "related_variant": 6
+    },
+    "ingredient_statuses": {
+      "corrected": 75,
+      "supported": 5565,
+      "unavailable": 96,
+      "unclear": 133,
+      "unsupported": 3
+    },
+    "derived_food_statuses": {
+      "has_correction_proposals": 66,
+      "has_unresolved_claims": 66,
+      "supported_within_recorded_scope": 931,
+      "unavailable": 20
+    },
+    "false_overlay_decisions": {
+      "downgrade_to_unknown": 91,
+      "not_reassessed": 31,
+      "retain": 2458
+    },
+    "raw_english_labels": 1592,
+    "normalized_term_candidates": 1591,
+    "term_group_conflicts": 66,
+    "translation_link_holds": 23,
+    "choice_groups": 67,
+    "choice_group_member_assertions": 83,
+    "raw_or_expression_without_materialized_group": 126,
+    "source_observations": 927,
+    "distinct_observed_urls": 913,
+    "source_observation_statuses": {
+      "body_read_partial": 904,
+      "response_only_no_semantic_confirmation": 3,
+      "unavailable": 20
+    },
+    "distinct_body_read_urls": 893,
+    "audit_evidence_records": 1074,
+    "country_coverage": {
+      "all_associated_73": {
+        "country_count": 73,
+        "original_links": 1345,
+        "reviewed_links": {
+          "supported_direct": 1292,
+          "related_variant": 6,
+          "unclear": 25,
+          "unsupported": 0,
+          "unavailable": 22
+        },
+        "direct_min": 1,
+        "direct_median": 6,
+        "direct_max": 44
+      },
+      "selected_35": {
+        "country_count": 35,
+        "original_links": 1254,
+        "reviewed_links": {
+          "supported_direct": 1202,
+          "related_variant": 5,
+          "unclear": 25,
+          "unsupported": 0,
+          "unavailable": 22
+        },
+        "direct_min": 23,
+        "direct_median": 35,
+        "direct_max": 44
+      },
+      "incidental_other_38": {
+        "country_count": 38,
+        "original_links": 91,
+        "reviewed_links": {
+          "supported_direct": 90,
+          "related_variant": 1,
+          "unclear": 0,
+          "unsupported": 0,
+          "unavailable": 0
+        },
+        "direct_min": 1,
+        "direct_median": 2.0,
+        "direct_max": 9
+      }
+    }
+  },
+  "regional_partition_counts": {
+    "asia_audit.json": {
+      "food_count": 288,
+      "country_count": 415,
+      "ingredient_count": 1583,
+      "false_count": 536
+    },
+    "europe_audit.json": {
+      "food_count": 394,
+      "country_count": 495,
+      "ingredient_count": 2378,
+      "false_count": 959
+    },
+    "other_regions_audit.json": {
+      "food_count": 401,
+      "country_count": 435,
+      "ingredient_count": 1911,
+      "false_count": 1085
+    }
+  },
+  "stable_input_sha256": {
+    "asia_audit.json": "9cffef62fa5c498989c4fa55aa74bf86d51aca026a951422c5e73a89bda6a855",
+    "europe_audit.json": "c143e1bf4a53b386e0c0a003dfc2cd4367c78329db87e249682f64ff18c805ad",
+    "other_regions_audit.json": "3a663878270f62953f5de24ada2c6a35862a44ec77aa4a60745b07b3b8f3a452",
+    "ingredient_option_design.md": "c0f00571daaf454c22b907598b3dcd94f78a293d5cfdc0c652191eba566ec3a7"
+  },
+  "baseline_integrity_manifest": "baseline_integrity.json",
+  "baseline_preserved_file_count": 56,
+  "immutable_design_sha256": {
+    "research_notes/음식 룰렛 식이 규칙과 데이터/option_catalog.json": "a22e35f1f0037eeb2081827893d690500d14411e4f80e8fcbf7e080fc4ed345b",
+    "research_notes/음식 룰렛 식이 규칙과 데이터/food_data_contract.json": "9ad52886e246d913517c13fe6041f74cc0123b5ac7ac2ad4f0357f8bf237334a"
+  },
+  "reference_profiles_preserved": 248,
+  "option_id_set_preserved": [
+    "A001",
+    "A002",
+    "A003",
+    "A004",
+    "A005",
+    "A006",
+    "A007",
+    "A008",
+    "A009",
+    "A010",
+    "A011",
+    "A012",
+    "A013",
+    "A014",
+    "A015",
+    "A016",
+    "A017",
+    "A018",
+    "A019",
+    "A020",
+    "D001",
+    "D002",
+    "D003",
+    "D004",
+    "D005",
+    "D006",
+    "D007",
+    "D008",
+    "E001",
+    "E002",
+    "E003",
+    "E004",
+    "E005",
+    "E006",
+    "E007",
+    "E008",
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "L001",
+    "L002",
+    "L003",
+    "L004",
+    "L005",
+    "L006",
+    "L007",
+    "L008",
+    "L009",
+    "L010",
+    "L011",
+    "L012",
+    "L013",
+    "L014",
+    "L015",
+    "L016",
+    "L017",
+    "L018",
+    "L019",
+    "L020",
+    "L021",
+    "L022",
+    "M001",
+    "M002",
+    "M003",
+    "M004",
+    "M005",
+    "M006",
+    "M007",
+    "M008",
+    "M009",
+    "M010",
+    "M011",
+    "M012",
+    "M013",
+    "M014",
+    "M015",
+    "M016",
+    "M017",
+    "M018",
+    "M019",
+    "M020",
+    "M021",
+    "P001",
+    "P002",
+    "P003",
+    "P004",
+    "P005",
+    "P006",
+    "P007",
+    "P008",
+    "P009",
+    "P010",
+    "P011",
+    "P012",
+    "P013",
+    "P014",
+    "P015",
+    "P016",
+    "P017",
+    "P018",
+    "R001",
+    "R002",
+    "R003",
+    "R004",
+    "R005",
+    "R006",
+    "R007",
+    "R008",
+    "R009",
+    "R010",
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R015",
+    "R016"
+  ],
+  "checks": {
+    "exact_food_country_ingredient_FALSE_coverage": true,
+    "no_duplicate_ids": true,
+    "all_staging_assertions_mapped_exactly_once": true,
+    "all_evidence_observation_baseline_source_refs_resolve": true,
+    "every_retained_FALSE_has_supported_or_corrected_scoped_core_basis": true,
+    "retained_basis_uses_no_staging_groups": true,
+    "country_derived_relation_distinct_from_claim_status": true,
+    "access_response_distinct_from_semantic_claim_status": true,
+    "original_matrix_and_119_option_catalog_unchanged": true,
+    "reference_profiles_exactly_preserved": true,
+    "generated_markdown_row_counts_match_json": true,
+    "no_new_TRUE_or_production_eligible": true,
+    "baseline56_hashes_unchanged_during_build": true,
+    "stable_inputs_unchanged_during_build": true
+  },
+  "semantic_limit": "Automated checks validate coverage, links, structure, and preservation. Semantic re-review is only what regional source/evidence records describe; inaccessible claims remain held. No independent Wikipedia truth, clinical, venue, cross-contact, certification, quantity, or map testing.",
+  "final_document_validation": {
+    "status": "passed",
+    "documents_checked": 12,
+    "local_link_occurrences_checked": 80,
+    "missing_local_links": 0,
+    "STATUS_scope": "current-state section and new 2026-10-30 handoff; earlier preserved history not revalidated",
+    "report_status_table_matches_JSON": true,
+    "report_changed_country_rows_match_JSON": 17,
+    "all_generated_markdown_rows_match_JSON": true,
+    "all_raw_regional_reviews_and_staging_preserved": true,
+    "term_links_and_choice_members_resolve": true,
+    "checklists_only_in_STATUS_for_checked_documents": true,
+    "baseline56_and_option_contract_hashes_still_match": true,
+    "all_stable_inputs_still_match": true,
+    "no_new_TRUE_or_production_eligibility": true,
+    "checked_local_links": [
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/audit_catalog.json"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/food_audit.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/validation_summary.json"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/asia_audit.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/europe_audit.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/other_regions_audit.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/data_dictionary.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/country_coverage_reviewed.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/country_coverage_reviewed.json"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/country_coverage_reviewed.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/data_dictionary.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/food_ingredient_links.json"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/ingredient_catalog.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/ingredient_catalog.json"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/food_ingredient_links.json"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/ingredient_catalog.json"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/ingredient_option_design.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/food_ingredient_links.json"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/data_dictionary.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/dietary_evaluation_audit.json"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/data_dictionary.md"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/merge_audit.py"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/validation_summary.json"
+      },
+      {
+        "document": "reports/위키백과 음식 정확성 재검토.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/baseline_integrity.json"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../reports/위키백과 음식 정확성 재검토.md"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/food_audit.md"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/audit_catalog.json"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/country_coverage_reviewed.md"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/ingredient_catalog.md"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/ingredient_catalog.json"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/food_ingredient_links.json"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/dietary_evaluation_audit.json"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/ingredient_option_design.md"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/data_dictionary.md"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/validation_summary.json"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/baseline_integrity.json"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../research_notes/위키백과 음식 정확성 재검토/merge_audit.py"
+      },
+      {
+        "document": "research/28_wikipedia_food_accuracy_audit.md",
+        "target": "../STATUS.md"
+      },
+      {
+        "document": "AGENTS.md",
+        "target": "STATUS.md"
+      },
+      {
+        "document": "AGENTS.md",
+        "target": "research/23_food_roulette_data_design.md"
+      },
+      {
+        "document": "AGENTS.md",
+        "target": "research/24_food_roulette_filter_and_data_plan.md"
+      },
+      {
+        "document": "AGENTS.md",
+        "target": "STATUS.md"
+      },
+      {
+        "document": "AGENTS.md",
+        "target": "research/25_wikipedia_world_food_collection.md"
+      },
+      {
+        "document": "AGENTS.md",
+        "target": "research/26_wikipedia_country_food_expansion.md"
+      },
+      {
+        "document": "AGENTS.md",
+        "target": "research/27_wikipedia_third_food_expansion.md"
+      },
+      {
+        "document": "AGENTS.md",
+        "target": "research/28_wikipedia_food_accuracy_audit.md"
+      },
+      {
+        "document": "AGENTS.md",
+        "target": "ops/development-server.md"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/asia_audit.md",
+        "target": "/Users/jeongyun_shin/foreigner_bm/research_notes/위키백과 음식 정확성 재검토/asia_audit.json"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/asia_audit.md",
+        "target": "/Users/jeongyun_shin/foreigner_bm/research_notes/위키백과 음식 정확성 재검토/ingredient_option_design.md"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/asia_audit.md",
+        "target": "/Users/jeongyun_shin/foreigner_bm/research_notes/위키백과 음식 정확성 재검토/asia_validation.json"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/data_dictionary.md",
+        "target": "../../reports/위키백과 음식 정확성 재검토.md"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/data_dictionary.md",
+        "target": "validation_summary.json"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/europe_audit.md",
+        "target": "europe_audit.json"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/europe_audit.md",
+        "target": "europe_validation.json"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/food_audit.md",
+        "target": "audit_catalog.json"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/ingredient_catalog.md",
+        "target": "food_ingredient_links.json"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/ingredient_option_design.md",
+        "target": "/Users/jeongyun_shin/foreigner_bm/research_notes/음식 룰렛 식이 규칙과 데이터/option_catalog.json"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/ingredient_option_design.md",
+        "target": "/Users/jeongyun_shin/foreigner_bm/research_notes/음식 룰렛 식이 규칙과 데이터/food_data_contract.json"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/other_regions_audit.md",
+        "target": "/Users/jeongyun_shin/foreigner_bm/research_notes/위키백과 음식 정확성 재검토/other_regions_audit.json"
+      },
+      {
+        "document": "research_notes/위키백과 음식 정확성 재검토/other_regions_audit.md",
+        "target": "/Users/jeongyun_shin/foreigner_bm/research_notes/위키백과 음식 정확성 재검토/other_validation.json"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "AGENTS.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research/28_wikipedia_food_accuracy_audit.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "reports/위키백과 음식 정확성 재검토.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research_notes/위키백과 음식 정확성 재검토/food_audit.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research/27_wikipedia_third_food_expansion.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "reports/위키백과 음식 3차 다양성 확장.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research_notes/위키백과 음식 3차 다양성 확장/third_batch_foods.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research_notes/위키백과 음식 3차 다양성 확장/food_catalog.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research/26_wikipedia_country_food_expansion.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "reports/위키백과 나라별 음식 확장 수집.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research_notes/위키백과 나라별 음식 확장 수집/food_catalog.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research/25_wikipedia_world_food_collection.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "reports/위키백과 세계 음식 데이터 수집.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research_notes/위키백과 세계 음식 데이터 수집/food_catalog.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research/24_food_roulette_filter_and_data_plan.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "reports/음식 룰렛 식이 규칙과 데이터.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research/23_food_roulette_data_design.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research/28_wikipedia_food_accuracy_audit.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "reports/위키백과 음식 정확성 재검토.md"
+      },
+      {
+        "document": "STATUS.md",
+        "target": "research_notes/위키백과 음식 정확성 재검토/food_audit.md"
+      }
+    ]
+  },
+  "reproduction": {
+    "merge_command": "python3 research_notes/위키백과 음식 정확성 재검토/merge_audit.py (quote path containing spaces)",
+    "document_validation_command": "python3 research_notes/위키백과 음식 정확성 재검토/validate_package.py (quote path containing spaces)",
+    "merge_helper_sha256": "86652e846f5eb395911a9bad7294f5e78d4931718ff87b2b66e5ec9c55d6e66c",
+    "validation_helper_sha256": "ccefd9f817a0f8b8c26477e7e8c797b20271ef4ad3fdef4c0c84d216d24304d7"
+  }
+}

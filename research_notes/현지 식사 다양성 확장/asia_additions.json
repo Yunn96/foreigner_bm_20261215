@@ -1,0 +1,354 @@
+{
+  "region": "asia_middleeast",
+  "foods": [
+    {
+      "id": "WP8_GLOBAL_001",
+      "compositionId": "WP8_GLOBAL_C001",
+      "nameEn": "Sushi",
+      "nameKo": "초밥",
+      "localNames": [],
+      "countries": [
+        "JP"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "일반 음식의 부분 구성. 이름으로 특정 토핑·단백질·소스·곡물 변형을 고정하지 않음.",
+      "ingredients": [
+        {
+          "id": "WP8_GLOBAL_C001_I001",
+          "termId": "WP8_AS_T001",
+          "raw": "vinegared rice",
+          "nameEn": "vinegared rice",
+          "nameKo": "식초로 간한 밥",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준; 세부 배합·하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sushi"
+          ]
+        },
+        {
+          "id": "WP8_GLOBAL_C001_I002",
+          "termId": "WP8_AS_T002",
+          "raw": "sugar",
+          "nameEn": "sugar",
+          "nameKo": "설탕",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준; 세부 배합·하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sushi"
+          ]
+        },
+        {
+          "id": "WP8_GLOBAL_C001_I003",
+          "termId": "WP8_AS_T003",
+          "raw": "salt",
+          "nameEn": "salt",
+          "nameKo": "소금",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준; 세부 배합·하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sushi"
+          ]
+        },
+        {
+          "id": "WP8_GLOBAL_C001_I004",
+          "termId": "WP8_AS_T004",
+          "raw": "seafood",
+          "nameEn": "seafood",
+          "nameKo": "해산물",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "optional",
+          "role": "component",
+          "form": "Wikipedia 명시 수준; 세부 배합·하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sushi"
+          ],
+          "choiceGroupId": "WP8_GLOBAL_C001_OR01",
+          "choiceGroupIds": [
+            "WP8_GLOBAL_C001_OR01"
+          ],
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP8_GLOBAL_C001_I005",
+          "termId": "WP8_AS_T005",
+          "raw": "vegetables",
+          "nameEn": "vegetables",
+          "nameKo": "채소",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "optional",
+          "role": "component",
+          "form": "Wikipedia 명시 수준; 세부 배합·하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sushi"
+          ],
+          "choiceGroupId": "WP8_GLOBAL_C001_OR01",
+          "choiceGroupIds": [
+            "WP8_GLOBAL_C001_OR01"
+          ],
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP8_GLOBAL_C001_I006",
+          "termId": "WP8_AS_T006",
+          "raw": "meat",
+          "nameEn": "meat",
+          "nameKo": "고기",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "optional",
+          "role": "component",
+          "form": "Wikipedia 명시 수준; 세부 배합·하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sushi"
+          ],
+          "choiceGroupId": "WP8_GLOBAL_C001_OR01",
+          "choiceGroupIds": [
+            "WP8_GLOBAL_C001_OR01"
+          ],
+          "choiceOperator": "OR"
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피가 아님. 미기재 성분의 부재·식이 통과·실제 업소 적합성 미확인.",
+        "국가나 계열 관계에서 재료·식이 판정을 상속하지 않음. 선택 토핑은 고정 핵심 성분이 아님.",
+        "생선이 없는 초밥도 있다. 모든 초밥에 해산물·고기를 동시에 포함시키지 않음."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sushi"
+      ],
+      "mapQuery": "Sushi",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP8_GLOBAL_001",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [],
+      "unresolvedNegativeFindings": []
+    },
+    {
+      "id": "WP8_GLOBAL_002",
+      "compositionId": "WP8_GLOBAL_C002",
+      "nameEn": "Pizza",
+      "nameKo": "피자",
+      "localNames": [],
+      "countries": [
+        "IT"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "일반 음식의 부분 구성. 이름으로 특정 토핑·단백질·소스·곡물 변형을 고정하지 않음.",
+      "ingredients": [
+        {
+          "id": "WP8_GLOBAL_C002_I001",
+          "termId": "WP8_AS_T007",
+          "raw": "dough",
+          "nameEn": "dough",
+          "nameKo": "반죽",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준; 세부 배합·하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pizza"
+          ]
+        },
+        {
+          "id": "WP8_GLOBAL_C002_I002",
+          "termId": "WP8_AS_T008",
+          "raw": "wheat-based dough",
+          "nameEn": "wheat-based dough",
+          "nameKo": "밀 기반 반죽",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준; 세부 배합·하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pizza"
+          ]
+        },
+        {
+          "id": "WP8_GLOBAL_C002_I003",
+          "termId": "WP8_AS_T009",
+          "raw": "tomato sauce",
+          "nameEn": "tomato sauce",
+          "nameKo": "토마토 소스",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준; 세부 배합·하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pizza"
+          ]
+        },
+        {
+          "id": "WP8_GLOBAL_C002_I004",
+          "termId": "WP8_AS_T010",
+          "raw": "cheese",
+          "nameEn": "cheese",
+          "nameKo": "치즈",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준; 세부 배합·하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pizza"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피가 아님. 미기재 성분의 부재·식이 통과·실제 업소 적합성 미확인.",
+        "국가나 계열 관계에서 재료·식이 판정을 상속하지 않음. 선택 토핑은 고정 핵심 성분이 아님.",
+        "원문은 밀 반죽·치즈 등을 전형적 구성으로 설명하며 치즈 없는 marinara도 구분함. 일반 피자 전체의 유제품·밀 포함을 확정하지 않음."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pizza"
+      ],
+      "mapQuery": "Pizza",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP8_GLOBAL_002",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [],
+      "unresolvedNegativeFindings": []
+    }
+  ],
+  "terms": [
+    {
+      "id": "WP8_AS_T001",
+      "raw": "vinegared rice",
+      "nameEn": "vinegared rice",
+      "nameKo": "식초로 간한 밥",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP8_AS_T002",
+      "raw": "sugar",
+      "nameEn": "sugar",
+      "nameKo": "설탕",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP8_AS_T003",
+      "raw": "salt",
+      "nameEn": "salt",
+      "nameKo": "소금",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP8_AS_T004",
+      "raw": "seafood",
+      "nameEn": "seafood",
+      "nameKo": "해산물",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP8_AS_T005",
+      "raw": "vegetables",
+      "nameEn": "vegetables",
+      "nameKo": "채소",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP8_AS_T006",
+      "raw": "meat",
+      "nameEn": "meat",
+      "nameKo": "고기",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP8_AS_T007",
+      "raw": "dough",
+      "nameEn": "dough",
+      "nameKo": "반죽",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP8_AS_T008",
+      "raw": "wheat-based dough",
+      "nameEn": "wheat-based dough",
+      "nameKo": "밀 기반 반죽",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP8_AS_T009",
+      "raw": "tomato sauce",
+      "nameEn": "tomato sauce",
+      "nameKo": "토마토 소스",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP8_AS_T010",
+      "raw": "cheese",
+      "nameEn": "cheese",
+      "nameKo": "치즈",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    }
+  ]
+}

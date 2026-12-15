@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "counts": {
+    "foods": 288,
+    "country_associations": 415,
+    "ingredient_assertions": 1583,
+    "source_urls_attempted": 271,
+    "source_urls_opened_body": 271,
+    "unavailable_source_urls": 0,
+    "evidence": 289,
+    "existing_false_evaluations": 536,
+    "evaluation_decisions": {
+      "retain": 536
+    },
+    "identity_statuses": {
+      "supported": 274,
+      "corrected": 14
+    },
+    "country_statuses": {
+      "supported": 415
+    },
+    "ingredient_statuses": {
+      "supported": 1536,
+      "corrected": 43,
+      "unsupported": 1,
+      "unclear": 3
+    },
+    "overall_statuses": {
+      "supported": 250,
+      "corrected": 35,
+      "unclear": 3
+    },
+    "raw_english_candidate_terms": 609
+  },
+  "checks": [
+    "exact partition",
+    "every original country association",
+    "every original ingredient assertion",
+    "every existing FALSE evaluation",
+    "all source/evidence references",
+    "choice separated from presence enum",
+    "no new TRUE or production eligible",
+    "write scope limited to new asia-prefixed files and ingredient_option_design.md"
+  ],
+  "semantic_verification_is_separate": true
+}

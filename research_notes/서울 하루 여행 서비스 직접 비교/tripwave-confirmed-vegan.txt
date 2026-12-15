@@ -1,0 +1,162 @@
+- navigation:
+  - link "Tripwave":
+    - /url: /trips
+    - img "Tripwave"
+  - link "My Trips":
+    - /url: /trips
+    - text: My Trips
+  - button "Invite"
+  - button "Sign out"
+- generic: Confirmed
+- generic: Creator
+- generic: Your RSVP
+- group "Your RSVP":
+  - button "RSVP Going" [pressed]:
+    - generic: 🎉
+    - generic: Going
+  - button "RSVP Maybe":
+    - generic: 🤔
+    - generic: Maybe
+  - button "RSVP Can't go":
+    - generic: 🚫
+    - generic: Can't go
+- heading "Seoul mixed-diet friends - comparison test" [level=1]
+- link "Trip settings":
+  - /url: /trip/9727a56c-db0f-465d-92ae-31e3fe7c706f/settings
+- text: October
+- generic: Travelers
+- generic: "1"
+- generic: Month
+- generic: October
+- generic: Progress
+- generic: 90%
+- generic: Status
+- generic: Ready
+- generic: Dates Submitted
+- generic: 1/1
+- generic: Votes Submitted
+- generic: 2/1
+- generic: Gather
+- generic: Invite people
+- generic: Vote
+- generic: Dates & places
+- generic: Lock
+- generic: Finalize
+- generic: Go!
+- generic: Trip ready
+- generic: Trip Readiness
+- generic: 4/5 complete
+- list:
+  - generic: Destination chosen
+  - generic: Dates locked
+  - generic: All members RSVPd
+  - generic: Budget set
+  - generic: Ready to go
+- generic: Trip Confirmed
+- heading "All decisions locked in!" [level=2]
+- strong: Oct 23, 2026, Oct 23, 2026
+- strong: Seoul, South Korea
+- text: All decisions locked!
+- generic: Time to start packing. 🎉
+- heading "Countdown" [level=3]
+- generic: "04"
+- generic: Days
+- generic: "03"
+- generic: Hours
+- generic: "37"
+- generic: Min
+- generic: "36"
+- generic: Sec
+- heading "Trip Tools" [level=3]
+- generic: 🌧️
+- generic: Weather in Seoul
+- paragraph: Based on historical averages for your trip dates
+- text: 15°C
+- generic: / 59°F
+- generic: Drizzle
+- generic: Thu, Oct 23
+- generic: 🌧️
+- text: 19°
+- generic: 66°F
+- generic: 11° / 52°F
+- generic: 💧 0.5mm
+- generic: Search Flights
+- paragraph: Find flights to Seoul
+- link "Google Flights":
+  - /url: https://www.google.com/travel/flights?q=flights+to+Seoul
+  - text: Google Flights
+- link "Skyscanner":
+  - /url: https://www.skyscanner.com/transport/flights-to/Seoul/
+  - text: Skyscanner
+- generic: Add to Calendar
+- paragraph: Oct 23, 2026, Oct 23, 2026
+- link "Google Calendar":
+  - /url: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Seoul%20mixed-diet%20friends%20-%20comparison%20test&dates=20261023/20261023&location=Seoul%2C%20South%20Korea
+  - text: Google Calendar
+- button "Apple Calendar (.ics)":
+  - text: Apple Calendar (.ics)
+- tablist "Trip dashboard sections":
+  - tab "Overview" [selected]:
+    - generic: Overview
+  - tab "Dates":
+    - generic: Dates
+  - tab "Places":
+    - generic: Places
+  - tab "Budget":
+    - generic: Budget
+  - tab "Activity":
+    - generic: Activity
+  - button "More":
+    - generic: More
+- heading "Trip Summary" [level=2]
+- paragraph: All decisions are locked. Ready to go!
+- generic: Trip Confirmed
+- paragraph: "Date: Oct 23, 2026, Oct 23, 2026"
+- paragraph:
+  - text: "Destination:"
+  - generic: Seoul, South Korea
+- paragraph: Planning Progress
+- paragraph: 2 of 3 milestones complete
+- generic: 67%
+- list:
+  - generic: Dates
+  - generic: Locked
+  - generic: Destination
+  - generic: Locked
+  - generic: Budget
+  - generic: 0/1 submitted
+- heading "Lock Status" [level=3]
+- paragraph: Date
+- paragraph: Oct 23, 2026, Oct 23, 2026
+- text: Locked
+- button "Request unlock"
+- paragraph: Destination
+- paragraph: Seoul, South Korea
+- text: Locked
+- button "Request unlock"
+- paragraph: Group
+- paragraph: 1 member
+- generic: Jeongyun
+- paragraph: Your Notifications
+- button "All"
+- button "Locks only"
+- button "Muted"
+- paragraph: You'll receive all trip notifications.
+- button "Copy Summary":
+  - text: Copy Summary
+- button "Copy Invite Link":
+  - text: Copy Invite Link
+- paragraph: Group profile
+- paragraph: Based on your group's Tripwave profiles
+- paragraph: Dietary needs
+- generic: Vegan
+- link "Apple Calendar":
+  - /url: /api/trips/9727a56c-db0f-465d-92ae-31e3fe7c706f/calendar
+- link "Google Calendar":
+  - /url: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Seoul%20mixed-diet%20friends%20-%20comparison%20test&dates=20261023/20261023&details=Trip%20planned%20on%20Tripwave&location=Seoul%2C%20South%20Korea
+- link "Download .ics":
+  - /url: /api/trips/9727a56c-db0f-465d-92ae-31e3fe7c706f/calendar
+- button "Open trip chat":
+  - generic: Chat
+- region "Notifications"
+- alert

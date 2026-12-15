@@ -1,0 +1,299 @@
+{
+  "date": "2026-11-21",
+  "scope": [
+    "WP7_AS_007",
+    "WP_D1251"
+  ],
+  "sourcePolicy": "현재 허용된 Wikipedia 및 전문 조리기관 제공 자료. 전문 요리책/현장취재 일반 매체 확장 질문의 답변은 아직 없음.",
+  "kofta": {
+    "previousDisposition": "학교 원사이트 조리표를 찾지 못해 푸드뱅크 재수록만으로는 채택 보류",
+    "newEvidenceChain": [
+      {
+        "url": "https://www.rvfb.org/blog/kofta-bil-bandora-meat-sliders-potatoes-and-tomato-bake",
+        "publisher": "Rainier Valley Food Bank",
+        "readScope": "94–179",
+        "status": "directly_read",
+        "finding": "The Pantry Seattle 제공, Renée Beaudoin 배합에서 조정했다고 명시. 고기/채소, 소스, 선택 고추, 쌀/빵 제공을 실제 재료표·절차에서 대조."
+      },
+      {
+        "url": "https://thepantryseattle.com/",
+        "publisher": "The Pantry Seattle",
+        "readScope": "Our Classes8–10·Dinners17–19",
+        "status": "directly_read",
+        "finding": "직접 실습 조리교육과 기관 요리사 운영을 공식 기관 자체 자료로 확인."
+      },
+      {
+        "url": "https://thepantryseattle.com/class/back-to-basics",
+        "publisher": "The Pantry Seattle",
+        "readScope": "2–7",
+        "status": "directly_read",
+        "finding": "동일 이름 Renée Beaudoin을 담당 조리강사로 명시. 별도 수업의 재료는 코프타로 전파하지 않음."
+      },
+      {
+        "url": "https://www.rvfb.org/blog/2022-annual-report",
+        "publisher": "Rainier Valley Food Bank",
+        "readScope": "Our partnerships565–567",
+        "status": "directly_read",
+        "finding": "기관 파트너 The Pantry Seattle 및 공식 홈페이지 연결 확인."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jordanian_cuisine",
+        "publisher": "Wikipedia contributors",
+        "readScope": "Main dishes184–185",
+        "status": "directly_read",
+        "finding": "토마토소스 코프타와 인접 타히니형을 구별. 전자는 향신 다짐육을 토마토소스에 굽고 밥과 제공하는 음식."
+      }
+    ],
+    "adjudication": "학교 제공을 명시한 공개 재수록본과 기관·강사 관계를 추적했으므로 해당 교육기관 조리형의 보완 근거로 채택한다. 원문이 학교 도메인에만 있어야 한다는 조건을 새로 만들지 않으며 푸드뱅크 전체를 허용 기관으로 승격하지 않는다.",
+    "limits": [
+      "재수록 adaptation이며 원본 배합과 일치한다고 주장하지 않음",
+      "학교 예시는 요르단 전국 필수 배합/현지 섭취빈도/업소 안전 근거가 아님",
+      "양/쇠/혼합은 해당 배합의 대안이며 일반 ground meat의 완결 축종 집합이 아님",
+      "토마토 통조림·몰라세스·빵의 제품 전성분은 미확인",
+      "독립 레시피 여러 개가 확인된 것으로 중복 계산하지 않음"
+    ],
+    "plannedDisplayAssertionsAdded": 19,
+    "runtimeFile": "readings/catalog-partial-kofta-final.mjs"
+  },
+  "dampokhtak": {
+    "method": "공개 Wikipedia MediaWiki API로 판본의 원시 문장을 읽고 2019 재료표, 2023 정보상자 삽입 전후, 현재 본문을 대조. 계정·수정·차단 우회 없음.",
+    "historicalIngredientTable": {
+      "revisionId": 26249235,
+      "section": "مواد لازم برای ۴ نفر",
+      "normalizedIngredients": [
+        "rice",
+        "yellow split fava beans",
+        "onion",
+        "salt",
+        "black pepper",
+        "turmeric",
+        "oil"
+      ],
+      "additionalDisplayedFacts": [
+        "salt historical recipe",
+        "black pepper historical recipe",
+        "oil historical recipe unspecified"
+      ]
+    },
+    "infoboxBoundary": {
+      "before": 37275185,
+      "after": 37412855,
+      "observedChange": "2023-06-27에 다짐육·병아리콩·감자 및 코프타/코틀레트 유사 항목을 가진 정보상자가 들어감. 쌀/잠두·토마토 조리 본문은 유지.",
+      "inferenceLimit": "정보상자가 나중에 들어온 사실만으로 특정 다른 음식에서 복사됐다고 단정하지 않는다. 누락된 인용 근거가 확보되지 않아 동물성 재료의 사실 채택은 계속 보류."
+    },
+    "revisionsRead": [
+      {
+        "revisionId": 26249235,
+        "parentRevisionId": 26249217,
+        "timestamp": "2019-05-24T21:16:53Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=26249235",
+        "wikitextSha256": "9f951f8212cefd5c02c80fdcbc0940c407307deca3251f456ee1c07151acbcce",
+        "infoboxPresent": false,
+        "ingredientTablePresent": true,
+        "mincedMeatPhrasePresent": false
+      },
+      {
+        "revisionId": 29234471,
+        "parentRevisionId": 28528948,
+        "timestamp": "2020-06-07T14:10:52Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=29234471",
+        "wikitextSha256": "879f385bfa977e6e64084dd0ede5ed0715f15e57e4b6cde9a03007b513d6d0ba",
+        "infoboxPresent": false,
+        "ingredientTablePresent": true,
+        "mincedMeatPhrasePresent": false
+      },
+      {
+        "revisionId": 31981316,
+        "parentRevisionId": 30875779,
+        "timestamp": "2021-05-04T12:59:04Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=31981316",
+        "wikitextSha256": "34f9a23b991d87d2103c1566712eaaa2b6f607271d6bb4af693dd43a830eb7bb",
+        "infoboxPresent": false,
+        "ingredientTablePresent": true,
+        "mincedMeatPhrasePresent": false
+      },
+      {
+        "revisionId": 34023974,
+        "parentRevisionId": 31981316,
+        "timestamp": "2022-01-29T07:35:07Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=34023974",
+        "wikitextSha256": "22fcab2fea6fbed1bf2db6ad3099d47c0d46a1ec2a2d27ba905b990913f70da4",
+        "infoboxPresent": false,
+        "ingredientTablePresent": true,
+        "mincedMeatPhrasePresent": false
+      },
+      {
+        "revisionId": 36569605,
+        "parentRevisionId": 34023974,
+        "timestamp": "2023-02-14T09:51:12Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=36569605",
+        "wikitextSha256": "3ccdcb4ed9750b0bb44a31d40cfb2e2c9064375b6f3dca70063d49f7ba65b05f",
+        "infoboxPresent": false,
+        "ingredientTablePresent": true,
+        "mincedMeatPhrasePresent": false
+      },
+      {
+        "revisionId": 37023129,
+        "parentRevisionId": 37023066,
+        "timestamp": "2023-04-24T19:17:12Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=37023129",
+        "wikitextSha256": "3ccdcb4ed9750b0bb44a31d40cfb2e2c9064375b6f3dca70063d49f7ba65b05f",
+        "infoboxPresent": false,
+        "ingredientTablePresent": true,
+        "mincedMeatPhrasePresent": false
+      },
+      {
+        "revisionId": 37275182,
+        "parentRevisionId": 37023129,
+        "timestamp": "2023-06-06T11:26:49Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=37275182",
+        "wikitextSha256": "a9f777e46a26d275fc59fb24d158b4b7748bced48f620b1dcfbf1ebc9ba1445c",
+        "infoboxPresent": false,
+        "ingredientTablePresent": false,
+        "mincedMeatPhrasePresent": false
+      },
+      {
+        "revisionId": 37275185,
+        "parentRevisionId": 37275182,
+        "timestamp": "2023-06-06T11:27:20Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=37275185",
+        "wikitextSha256": "dd4f1a85bed5c81867ac0e357baaa6a1b5c374b52520003ec41c57f09de6d47d",
+        "infoboxPresent": false,
+        "ingredientTablePresent": false,
+        "mincedMeatPhrasePresent": false
+      },
+      {
+        "revisionId": 37412855,
+        "parentRevisionId": 37275185,
+        "timestamp": "2023-06-27T15:05:17Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=37412855",
+        "wikitextSha256": "724f0566ae5f1356d6ce1f2fd262417c352aa2b810309d3d47d64d2dd76b24ce",
+        "infoboxPresent": true,
+        "ingredientTablePresent": false,
+        "mincedMeatPhrasePresent": true
+      },
+      {
+        "revisionId": 37492060,
+        "parentRevisionId": 37412855,
+        "timestamp": "2023-07-10T10:16:42Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=37492060",
+        "wikitextSha256": "5ba763e82470b9599decab7101c0510f4a1a9cb8f875d739b041f86f96137298",
+        "infoboxPresent": true,
+        "ingredientTablePresent": false,
+        "mincedMeatPhrasePresent": true
+      },
+      {
+        "revisionId": 38030829,
+        "parentRevisionId": 38029801,
+        "timestamp": "2023-10-07T09:25:52Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=38030829",
+        "wikitextSha256": "f948a69073b4058f3478ea4dbbf7f40ae0439c38df9dce48cbbffd52721b71cc",
+        "infoboxPresent": true,
+        "ingredientTablePresent": false,
+        "mincedMeatPhrasePresent": true
+      },
+      {
+        "revisionId": 42937449,
+        "parentRevisionId": 40361746,
+        "timestamp": "2025-10-29T13:28:02Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=42937449",
+        "wikitextSha256": "23ce08415fa6f031ddf93e3297cc19d268154af2734bc67848158247cdfe918d",
+        "infoboxPresent": true,
+        "ingredientTablePresent": false,
+        "mincedMeatPhrasePresent": true
+      },
+      {
+        "revisionId": 43164002,
+        "parentRevisionId": 42937449,
+        "timestamp": "2025-12-10T08:29:58Z",
+        "url": "https://fa.wikipedia.org/w/index.php?title=دمپختک&oldid=43164002",
+        "wikitextSha256": "19133dea938da50c2931ef1d06fad3d340b8c629bb1935f23b7d4df1f9ba1420",
+        "infoboxPresent": true,
+        "ingredientTablePresent": false,
+        "mincedMeatPhrasePresent": true
+      }
+    ],
+    "openIssues": [
+      "영문 리마콩과 페르시아어 잠두의 조리형 관계 미확정",
+      "현재 정보상자와 본문 사이의 내용 충돌 미해결",
+      "과거 표의 기름 원료 미상",
+      "YJC 인용 조리법은403 접근실패로 직접 확인하지 못함"
+    ],
+    "completionDisposition": "partial retained; no new completion"
+  },
+  "otherFollowup": [
+    {
+      "foodId": "WP7_AS_007",
+      "url": "https://beitsitti.com/all-recipes/",
+      "status": "direct_html_read",
+      "method": "웹 시간초과 뒤 정상 공개 HTML 다운로드; 36개 recipe 링크의 표시 목록을 읽음",
+      "finding": "토마토형 Kofta b bandura 명명 재료표가 없어 재료 채택 없음",
+      "sha256": "8986f4542d221e98e705d0f9da0346bc3491af736b09928beb5b86eabf243346"
+    },
+    {
+      "foodId": "WP7_AS_007",
+      "url": "https://petraboutiquehotel.com/restaurant-2/",
+      "status": "direct_page_differs_from_search_snippet",
+      "finding": "검색 요약의 Petra Kitchen과 현재 페이지의 Petra Sky Terrace를 구분. 기관 동일성을 추정하지 않고 레시피 출처로 채택하지 않음"
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://www.yjc.ir/fa/news/6177076",
+      "status": "access_denied_403",
+      "finding": "웹 읽기 실패 뒤 정상 curl403. 원문 직접확인·레시피 재료 채택 없음. 차단 우회하지 않음"
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://www-tasnimnews-com.cdn.ampproject.org/c/s/www.tasnimnews.com/fa/news/1397/03/27/1751644/دمپختک-ثبت-ملی-شد/amp",
+      "status": "redirect_without_readable_body",
+      "finding": "국가유산 등록 제목만으로 실제 재료·조리형을 확정하지 않음"
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://www.tasnimnews.com/fa/news/1397/03/27/1751644/دمپختک-ثبت-ملی-شد",
+      "status": "web_tool_inaccessible",
+      "finding": "본문 확인 없음"
+    }
+  ],
+  "buildValidation": {
+    "recordedScopeReviewsClosed": 2224,
+    "partialReviews": 20,
+    "remainingToStart": 0,
+    "reviewedDecisions": 16020,
+    "newBlocks": 7270,
+    "optionPairs": 20196,
+    "poolChecksIncludingCombinations": 683316,
+    "previousBlockedPreserved": 8817,
+    "noFilterComparisons": 166,
+    "liveInputHashesChecked": 56,
+    "newCompleted": 1,
+    "newBlocksInThisChange": 4,
+    "displayAssertionsAddedInThisChange": 22,
+    "changedFoodResults": {
+      "WP7_AS_007": {
+        "E001": "exclude",
+        "E002": "exclude",
+        "E003": "exclude",
+        "E004": "exclude",
+        "E005": "hold",
+        "P001": "hold",
+        "P002": "hold",
+        "P003": "hold",
+        "P008": "hold"
+      },
+      "WP_D1251": {
+        "E001": "unknown",
+        "E002": "unknown",
+        "E003": "unknown",
+        "E004": "unknown",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "hold"
+      }
+    },
+    "trustGate": "not_passed",
+    "completeRecipe": "unverified"
+  }
+}

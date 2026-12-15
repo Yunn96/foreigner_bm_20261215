@@ -1,0 +1,30 @@
+{
+	admin off
+	acme_ca https://acme-v02.api.letsencrypt.org/directory
+}
+
+{$MEAL_SITE_HOST} {
+	encode zstd gzip
+	header {
+		-Server
+		Cache-Control "no-store"
+		X-Content-Type-Options nosniff
+		Referrer-Policy no-referrer
+		X-Robots-Tag "noindex, nofollow, noarchive"
+		Permissions-Policy "geolocation=(self), camera=(), microphone=()"
+		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'"
+	}
+	import /srv/meal/bitetrip/*.caddy
+	redir {$MEAL_PREVIEW_PATH} {$MEAL_PREVIEW_PATH}/ 308
+	handle_path {$MEAL_PREVIEW_PATH}/* {
+		root * /srv/meal/current
+		@files path / /index.html /app.js /catalog.js /state.js /location.js /styles.css /data/menu-sample.json /data/menu-catalog.json /data/venue-locations.json /assets/mark.svg /assets/beef.svg /assets/stew.svg /assets/chicken.svg /assets/tteokbokki.svg /assets/tofu.svg /assets/gimbap.svg /assets/noodles.svg
+		handle @files {
+			file_server
+		}
+		respond "Not found" 404
+	}
+	handle {
+		respond "Not found" 404
+	}
+}

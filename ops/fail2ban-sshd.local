@@ -1,0 +1,13 @@
+# SSH only: 5 failed authentications in 10 minutes => 3-hour IP ban.
+# PasswordAuthentication and PermitRootLogin are managed by sshd, unchanged here.
+[sshd]
+enabled = true
+backend = systemd
+filter = sshd[mode=normal]
+journalmatch = _SYSTEMD_UNIT=ssh.service + _COMM=sshd + _COMM=sshd-session
+port = ssh
+maxretry = 5
+findtime = 10m
+bantime = 3h
+bantime.increment = false
+banaction = nftables[type=multiport]

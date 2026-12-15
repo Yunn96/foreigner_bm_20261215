@@ -1,0 +1,97 @@
+{
+  "date": "2026-10-29",
+  "dataset_version": "0.2.0-wikipedia-research-2026-10-29",
+  "passed": true,
+  "errors": [],
+  "statistics": {
+    "baseline_food_count": 150,
+    "new_raw_food_count": 477,
+    "new_food_count": 477,
+    "canonical_food_count": 627,
+    "composition_count": 627,
+    "semantic_independent_family_count": null,
+    "selected_country_region_count": 35,
+    "selected_country_associations_before": 197,
+    "selected_country_associations_after": 741,
+    "country_food_link_count": 832,
+    "associated_country_region_count": 73,
+    "country_min": 20,
+    "country_median": 21,
+    "country_max": 25,
+    "countries_below_20": [],
+    "ingredient_assertion_count": 3442,
+    "new_ingredient_assertion_count": 2463,
+    "ingredient_presence_counts": {
+      "core": 1884,
+      "typical": 930,
+      "variant_only": 300,
+      "optional": 328
+    },
+    "registered_source_count": 665,
+    "registered_unique_url_count": 665,
+    "ever_directly_read_source_url_count": 624,
+    "failed_only_source_url_count": 41,
+    "urls_with_failure_history": 41,
+    "directly_read_source_language_counts": {
+      "en": 613,
+      "es": 3,
+      "pt": 1,
+      "pl": 3,
+      "uk": 4
+    },
+    "primary_food_source_url_count": 610,
+    "new_primary_food_source_url_count": 461,
+    "evidence_count": 731,
+    "new_evidence_count": 490,
+    "source_urls_with_observed_revision": 141,
+    "reference_profile_count": 178,
+    "option_count": 119,
+    "reference_evaluation_count": 74613,
+    "reference_result_counts": {
+      "TRUE": 0,
+      "FALSE": 1342,
+      "UNKNOWN": 73271
+    },
+    "raw_findings_count": 2498,
+    "raw_finding_result_counts": {
+      "UNKNOWN": 1097,
+      "FALSE": 1401
+    },
+    "discovery_queue_count": 94,
+    "resolved_baseline_queue_count": 3,
+    "relationship_review_group_count": 6,
+    "all_foods_partial": true,
+    "production_eligible_food_count": 0
+  },
+  "checks": [
+    "JSON read and emitted",
+    "unique food/composition/source/evidence/evaluation/profile IDs",
+    "food/source/evidence/finding/profile references",
+    "baseline150 food records unchanged",
+    "baseline17850 evaluations unchanged",
+    "baseline folder and report SHA-256 unchanged",
+    "exactly119 known options once per composition",
+    "FALSE has declared parameters and evidence",
+    "TRUE0 and production eligible0",
+    "35-country same-denominator comparison",
+    "all627 human table rows",
+    "historical queue statuses retained with new resolution",
+    "family overlap candidates disclosed"
+  ],
+  "not_validated": [
+    "Full food_data_contract JSON Schema",
+    "clinical/religious dietary correctness",
+    "every original translation and ingredient assertion",
+    "restaurant/recipe/certification/contact/nutrition truth",
+    "semantic independence of all food families",
+    "Maps search or actual menu availability"
+  ],
+  "baseline_hash_manifest": "baseline_integrity.json",
+  "document_validation": {
+    "local_markdown_links_checked": 24,
+    "errors": [],
+    "report_line_count": 73,
+    "35_country_report_rows_match_json": true,
+    "raw_delta_sha256_matches_ingested": true
+  }
+}

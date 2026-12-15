@@ -1,0 +1,225 @@
+{
+  "status": "PASS",
+  "validatedAt": "2026-11-03T16:58:14.780205+00:00",
+  "scope": "Technical validation only. Fresh source interpretations unadjudicated; no population accuracy or new confirmed defects.",
+  "immutableIntegrity": {
+    "status": "verified",
+    "checkedCount": 41,
+    "files": [
+      "runtime_after.json",
+      "baseline_private.json",
+      "sample_manifest.json",
+      "audit_a_blind.json",
+      "audit_b_blind.json",
+      "audit_c_blind.json",
+      "freeze_holdout.mjs",
+      "paired_baseline_after.json",
+      "holdout_exclusions.json",
+      "previous_audit_hashes.json",
+      "freeze_request.json",
+      "protocol.md",
+      "protocol_blind.md",
+      "output_schema.json",
+      "compare_holdout.py",
+      "compare_paired.py",
+      "measure_repairs.mjs",
+      "snapshot_private/catalog.json",
+      "mvp/food-roulette/public/data/catalog.json",
+      "snapshot_private/app.js",
+      "mvp/food-roulette/src/app.js",
+      "snapshot_private/catalog.js",
+      "mvp/food-roulette/src/catalog.js",
+      "snapshot_private/corrections.js",
+      "mvp/food-roulette/src/corrections.js",
+      "snapshot_private/engine.js",
+      "mvp/food-roulette/src/engine.js",
+      "snapshot_private/policy.js",
+      "mvp/food-roulette/src/policy.js",
+      "snapshot_private/shuffle.js",
+      "mvp/food-roulette/src/shuffle.js",
+      "snapshot_private/sources.js",
+      "mvp/food-roulette/src/sources.js",
+      "snapshot_private/meal-scope-country.json",
+      "mvp/food-roulette/public/data/meal-scope-country.json",
+      "snapshot_private/dining-scope-census.json",
+      "mvp/food-roulette/public/data/dining-scope-census.json",
+      "snapshot_private/dietary-corrections.json",
+      "mvp/food-roulette/public/data/dietary-corrections.json",
+      "snapshot_private/package.json",
+      "mvp/food-roulette/package.json"
+    ],
+    "frozenAt": "2026-11-03T16:38:29.799Z",
+    "priorAuditUnchangedFiles": 54
+  },
+  "referenceFreezes": {
+    "b": {
+      "filename": "audit_b_reference.json",
+      "sha256": "0553feace35fd39394cc27089c73c93179c296633437957819a91da3bf193d5b",
+      "registeredAt": "2026-11-03T16:48:31.774584+00:00",
+      "authorization": "Explicit reader/parent freeze notification"
+    },
+    "a": {
+      "filename": "audit_a_reference.json",
+      "sha256": "46af81d75eefafe3d34b5f3cc353ed05bc7bc93f7bf52757b3b7b61dce8a953f",
+      "registeredAt": "2026-11-03T16:48:58.566642+00:00",
+      "authorization": "Explicit reader/parent freeze notification"
+    },
+    "c": {
+      "filename": "audit_c_reference.json",
+      "sha256": "7a8b5cf985217d22d214467d052e695d4285b6db7478ccfb24243e2a37b666be",
+      "registeredAt": "2026-11-03T16:51:54.714607+00:00",
+      "authorization": "Explicit reader/parent freeze notification"
+    }
+  },
+  "checks": {
+    "primary60UniqueFoods": true,
+    "probability48Risk12Separate": true,
+    "all9Predicates540PrimaryPairs": true,
+    "sixOverlapReads54AdditionalPairsExcludedFromPrimaryDenominators": true,
+    "unknownNeverTrueNegativeOrPass": true,
+    "sourceUnreadSeparatedFromReadButUnresolved": true,
+    "rawArithmeticMatchesPerOptionAndArmTotals": true,
+    "noPriorOrRepairSourceReadFoodInFreshSample": true,
+    "confirmed18StillFailWith168RecordedPoolChecks": true,
+    "prospectiveScope33Matches": true,
+    "negativeSpeciesControls3StayUnknown": true,
+    "oldAuditAndCurrentAppUnchanged": true,
+    "freshCaseTable60Rows": true
+  },
+  "independentArithmetic": {
+    "probability": {
+      "foods": 48,
+      "optionPairs": 432,
+      "rawPairTotals": {
+        "referenceDefinite": 136,
+        "definiteMissedFail": 40,
+        "definiteMissedButHeld": 4,
+        "definiteExploreAllLeak": 36,
+        "definiteEverydayDenominator": 71,
+        "definiteExploreEverydayLeak": 18,
+        "referencePossible": 117,
+        "possibleExploreAllLeak": 117,
+        "potentialOverExclusionUnconfirmed": 0
+      },
+      "referenceOutcomePairs": {
+        "unknown": 179,
+        "possible": 117,
+        "exclude": 136
+      }
+    },
+    "risk_targeted": {
+      "foods": 12,
+      "optionPairs": 108,
+      "rawPairTotals": {
+        "referenceDefinite": 41,
+        "definiteMissedFail": 4,
+        "definiteMissedButHeld": 0,
+        "definiteExploreAllLeak": 4,
+        "definiteEverydayDenominator": 41,
+        "definiteExploreEverydayLeak": 4,
+        "referencePossible": 22,
+        "possibleExploreAllLeak": 18,
+        "potentialOverExclusionUnconfirmed": 4
+      },
+      "referenceOutcomePairs": {
+        "exclude": 41,
+        "unknown": 45,
+        "possible": 22
+      }
+    }
+  },
+  "overlap": {
+    "cases": 6,
+    "optionComparisons": 54,
+    "labelAgreements": 54,
+    "labelAndAssessabilityAgreements": 54,
+    "casesWithOptionDifferences": 0,
+    "casesWithClaimDifferences": 1,
+    "details": [
+      {
+        "caseId": "BTH060",
+        "primaryReader": "b",
+        "overlapReader": "a",
+        "optionDifferences": {},
+        "labelAgreements": 9,
+        "labelAndAssessabilityAgreements": 9,
+        "claimDifferences": {}
+      },
+      {
+        "caseId": "BTH013",
+        "primaryReader": "b",
+        "overlapReader": "a",
+        "optionDifferences": {},
+        "labelAgreements": 9,
+        "labelAndAssessabilityAgreements": 9,
+        "claimDifferences": {}
+      },
+      {
+        "caseId": "BTH043",
+        "primaryReader": "c",
+        "overlapReader": "b",
+        "optionDifferences": {},
+        "labelAgreements": 9,
+        "labelAndAssessabilityAgreements": 9,
+        "claimDifferences": {
+          "mealUsage": {
+            "primary": "unresolved",
+            "overlap": "supported"
+          }
+        }
+      },
+      {
+        "caseId": "BTH015",
+        "primaryReader": "c",
+        "overlapReader": "b",
+        "optionDifferences": {},
+        "labelAgreements": 9,
+        "labelAndAssessabilityAgreements": 9,
+        "claimDifferences": {}
+      },
+      {
+        "caseId": "BTH056",
+        "primaryReader": "a",
+        "overlapReader": "c",
+        "optionDifferences": {},
+        "labelAgreements": 9,
+        "labelAndAssessabilityAgreements": 9,
+        "claimDifferences": {}
+      },
+      {
+        "caseId": "BTH039",
+        "primaryReader": "a",
+        "overlapReader": "c",
+        "optionDifferences": {},
+        "labelAgreements": 9,
+        "labelAndAssessabilityAgreements": 9,
+        "claimDifferences": {}
+      }
+    ]
+  },
+  "tests": {
+    "counts": {
+      "tests": 72,
+      "pass": 72,
+      "fail": 0
+    },
+    "logFile": "app_tests.log",
+    "logSha256": "77eb1ad29915af195a62ab67005910cae0b04477bae0f71b85f81c37e4290735",
+    "note": "Previously completed app tests at frozen implementation; not rerun because app inputs remain unchanged."
+  },
+  "outputSha256": {
+    "comparison_fresh.json": "a74680415d822b5b1bd092285d1bfb947a997b08ecc9fac043d066c6a529568b",
+    "fresh_metrics.md": "d39d869b4999b945f6d56d6d1e4adb7b77939d5b00cb9c2819e028efe78cd417",
+    "fresh_case_results.md": "1f4b3194ac45612a485fc74655c59d0051abd300a1ebe8710978e86eb76fa01e",
+    "fresh_review_queue.json": "7d0eceed9696b17149b4a871e5587c01297b7ba1f9a41ae0258bd528fa8ba5f7",
+    "finalize_holdout.py": "152c88af127afccc9be9c0fbc04ba5890fff948e9421e200c1c39518c9046088"
+  },
+  "supportingArtifactSha256": {
+    "repair_regression.json": "ff815593423373b871c37d9291217f69f0175eb2beebf936073651889fe89796",
+    "prospective_scope_regression.json": "3ffedfb2a5657a2ac8f45fd867ca411193c2be072c821b669b57f40577e4a862",
+    "paired_baseline_after.json": "686e48fff054c038223f60265958b5cc2dde58522fbde54802cdf8defe347df2",
+    "paired_metrics.md": "892f89ba021dde57e938b40ff64e0a1b24d5ad4b65b6c34aa3a5455313c853e2",
+    "implementation_validation.json": "4eea510f4ce9bf74754a49e58b0b876769c7e13ee0cbef26bd5fbefe06426af9",
+    "app_tests.log": "77eb1ad29915af195a62ab67005910cae0b04477bae0f71b85f81c37e4290735"
+  }
+}

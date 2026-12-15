@@ -1,0 +1,205 @@
+- navigation:
+  - link "Tripwave":
+    - /url: /trips
+    - img "Tripwave"
+  - link "My Trips":
+    - /url: /trips
+    - text: My Trips
+  - button "Invite"
+  - button "Sign out"
+- generic: Confirmed
+- generic: Creator
+- generic: Your RSVP
+- group "Your RSVP":
+  - button "RSVP Going" [pressed]:
+    - generic: 🎉
+    - generic: Going
+  - button "RSVP Maybe":
+    - generic: 🤔
+    - generic: Maybe
+  - button "RSVP Can't go":
+    - generic: 🚫
+    - generic: Can't go
+- heading "Seoul mixed-diet friends - comparison test" [level=1]
+- link "Trip settings":
+  - /url: /trip/9727a56c-db0f-465d-92ae-31e3fe7c706f/settings
+- text: October
+- generic: Travelers
+- generic: "1"
+- generic: Month
+- generic: October
+- generic: Progress
+- generic: 90%
+- generic: Status
+- generic: Ready
+- generic: Dates Submitted
+- generic: 1/1
+- generic: Votes Submitted
+- generic: 2/1
+- generic: Gather
+- generic: Invite people
+- generic: Vote
+- generic: Dates & places
+- generic: Lock
+- generic: Finalize
+- generic: Go!
+- generic: Trip ready
+- generic: Trip Readiness
+- generic: 4/5 complete
+- list:
+  - generic: Destination chosen
+  - generic: Dates locked
+  - generic: All members RSVPd
+  - generic: Budget set
+  - generic: Ready to go
+- generic: Trip Confirmed
+- heading "All decisions locked in!" [level=2]
+- strong: Oct 23, 2026, Oct 23, 2026
+- strong: Seoul, South Korea
+- text: All decisions locked!
+- generic: Time to start packing. 🎉
+- heading "Countdown" [level=3]
+- generic: "04"
+- generic: Days
+- generic: "03"
+- generic: Hours
+- generic: "35"
+- generic: Min
+- generic: "47"
+- generic: Sec
+- heading "Trip Tools" [level=3]
+- generic: 🌧️
+- generic: Weather in Seoul
+- paragraph: Based on historical averages for your trip dates
+- text: 15°C
+- generic: / 59°F
+- generic: Drizzle
+- generic: Thu, Oct 23
+- generic: 🌧️
+- text: 19°
+- generic: 66°F
+- generic: 11° / 52°F
+- generic: 💧 0.5mm
+- generic: Search Flights
+- paragraph: Find flights to Seoul
+- link "Google Flights":
+  - /url: https://www.google.com/travel/flights?q=flights+to+Seoul
+  - text: Google Flights
+- link "Skyscanner":
+  - /url: https://www.skyscanner.com/transport/flights-to/Seoul/
+  - text: Skyscanner
+- generic: Add to Calendar
+- paragraph: Oct 23, 2026, Oct 23, 2026
+- link "Google Calendar":
+  - /url: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Seoul%20mixed-diet%20friends%20-%20comparison%20test&dates=20261023/20261023&location=Seoul%2C%20South%20Korea
+  - text: Google Calendar
+- button "Apple Calendar (.ics)":
+  - text: Apple Calendar (.ics)
+- tablist "Trip dashboard sections":
+  - tab "Overview":
+    - generic: Overview
+  - tab "Dates":
+    - generic: Dates
+  - tab "Places":
+    - generic: Places
+  - tab "Budget":
+    - generic: Budget
+  - tab "Activity":
+    - generic: Activity
+  - button "Smart Plan":
+    - generic: Smart Plan
+- link "← Back to trip":
+  - /url: /trip/9727a56c-db0f-465d-92ae-31e3fe7c706f
+- paragraph: Smart plan
+- heading "Vote on the plan" [level=1]
+- paragraph: Thumb-up 1 of 1 attendees and an item auto-promotes to the real itinerary. Strong thumb-down drops it.
+- text: Direction for Plan B (optional)
+- textbox "Direction for Plan B (optional)":
+  - /placeholder: e.g. Go wilder, late nights, no museums.
+  - text: "2 friends: vegan+meat eater. Korean lunch+dinner together. Gyeongbokgung+Hongdae."
+- button "Regenerate plan"
+- button "Generate a Plan B to compare"
+- button "My picks"
+- link "📅 Add to Calendar":
+  - /url: /api/ai/itinerary-draft/calendar?tripId=9727a56c-db0f-465d-92ae-31e3fe7c706f&draftId=2dac844a-dd68-4727-85c0-72130bdf8f8a
+- button "✓ Accept winners"
+- generic: Day 1
+- generic: Fri, Oct 23
+- generic: 🎯
+- generic: Do
+- generic: 10:00, 12:00
+- generic: $3/pp
+- generic: 1 vote from accept
+- paragraph: Explore Gyeongbokgung Palace
+- paragraph: Immerse yourself in the grandeur of Korea's largest royal palace, a perfect start to your Seoul adventure.
+- paragraph:
+  - text: Gyeongbokgung Palace, Seoul
+- button "👍 0":
+  - generic: 👍
+  - generic: "0"
+- button "👎 0":
+  - generic: 👎
+  - generic: "0"
+- generic: 🍽️
+- generic: Eat
+- generic: 12:30, 14:00
+- generic: $40/pp
+- generic: 1 vote from accept
+- paragraph: Lunch at Sanchon (산촌)
+- paragraph: Enjoy a traditional temple cuisine experience with your friend, offering exquisite vegan dishes in a serene setting.
+- paragraph:
+  - text: Sanchon, Jongno-gu, Seoul
+- button "👍 0":
+  - generic: 👍
+  - generic: "0"
+- button "👎 0":
+  - generic: 👎
+  - generic: "0"
+- generic: 🚗
+- generic: Move
+- generic: 14:30, 15:00
+- generic: $2/pp
+- generic: 1 vote from accept
+- paragraph: Travel to Hongdae
+- paragraph: Take the subway from Gyeongbokgung area to Hongdae, a vibrant district known for its youthful energy and street art.
+- paragraph:
+  - text: Seoul Subway
+- button "👍 0":
+  - generic: 👍
+  - generic: "0"
+- button "👎 0":
+  - generic: 👎
+  - generic: "0"
+- generic: 🎯
+- generic: Do
+- generic: 15:00, 18:00
+- generic: 1 vote from accept
+- paragraph: Discover Hongdae's Street Art and Shops
+- paragraph: Wander through the lively streets of Hongdae, admiring vibrant murals, unique boutiques, and street performances.
+- paragraph:
+  - text: Hongdae, Seoul
+- button "👍 0":
+  - generic: 👍
+  - generic: "0"
+- button "👎 0":
+  - generic: 👎
+  - generic: "0"
+- generic: 🍽️
+- generic: Eat
+- generic: 18:30, 20:00
+- generic: $25/pp
+- generic: 1 vote from accept
+- paragraph: Dinner at Plant Cafe Seoul (Hongdae)
+- paragraph: Meet your friend for a delicious and diverse vegan dinner in Hongdae, with options that cater to all tastes.
+- paragraph:
+  - text: Plant Cafe Seoul, Hongdae, Seoul
+- button "👍 0":
+  - generic: 👍
+  - generic: "0"
+- button "👎 0":
+  - generic: 👎
+  - generic: "0"
+- button "Open trip chat":
+  - generic: Chat
+- region "Notifications"
+- alert

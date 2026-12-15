@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-21",
+  "purpose": "남은 부분 검수의 음식명·지역 조리형 연결 대조. 실행 재료나 판정 입력이 아닌 미연결 원문 기록.",
+  "baseline": {"recordedScopeReviewsClosed": 2223, "partialReviews": 21, "newClosed": 0},
+  "sources": [
+    {
+      "id": "laz2020",
+      "url": "https://dergipark.org.tr/tr/download/article-file/969737",
+      "title": "Doğu Karadeniz Bölgesinde Yaşayan Laz Topluluklarının Dili, Gelenekleri ve Mutfak Kültürü Üzerine Bir Araştırma",
+      "authors": ["Dilek Çoşan", "Yılmaz Seçim"],
+      "publisher": "Karadeniz Uluslararası Bilimsel Dergi, 45 (2020), 129–142",
+      "doi": "10.17498/kdeniz.658023",
+      "status": "direct_text_and_page_image_read",
+      "scope": "PDF1 저자 소속, PDF4–5 조사 방법·참여자표, PDF7/인쇄135 Dudey·Malahto 두 문단",
+      "methodLimit": "튀르키예 동부 흑해 지역 라즈인 8명 면담. 특정 응답자의 명명 배합이며 조지아 Sarpi 조리법·전국 대표성·전체 레시피를 증명하지 않는다.",
+      "authorityEvidence": ["neuProgram", "neuAuthor"],
+      "institutionAssessment": "논문 소속과 대학의 조리교육 학과·동일 저자 관계를 직접 대조함. 학술지 게재 자체를 모든 명칭·조리형 동등성의 보증으로 삼지 않음."
+    },
+    {
+      "id": "pilarget2023",
+      "url": "https://dergipark.org.tr/en/download/article-file/2534841",
+      "landingUrl": "https://dergipark.org.tr/en/pub/artvinofd/article/1142906",
+      "title": "Sürdürülebilir bir gelecek için Ekoköy olarak Pilarget",
+      "authors": ["Gamze Banoğlu", "Emrah Yıldırım"],
+      "publisher": "Artvin Çoruh Üniversitesi Orman Fakültesi Dergisi, 24(1) (2023), 18–36",
+      "doi": "10.17474/artvinofd.1142906",
+      "status": "direct_text_and_page_image_read",
+      "scope": "논문 소개 및 PDF8/인쇄25 Pilarget (Ulukent) Gastronomik Kimliği",
+      "finding": "dudeyi를 으깬 양배추 요리로 열거하고 lu princoni·lu ncaxeri·sarma를 별개로 나열한다.",
+      "limit": "재료표가 아니다. 인접 음식의 재료·조리법을 Dudeyi로 옮기지 않음. 이전 ofd.artvin.edu.tr 링크 실패와 새 Dergipark 정식 원문 열람을 구별한다."
+    },
+    {
+      "id": "neuProgram",
+      "url": "https://obs.erbakan.edu.tr/oibs/bologna/progAbout.aspx?curSunit=5006&lang=tr",
+      "publisher": "Necmettin Erbakan Üniversitesi",
+      "status": "directly_read",
+      "scope": "프로그램 설명·학과장·학위 항목",
+      "finding": "음식 조리·실습을 포함한 4년제 Gastronomi ve Mutfak Sanatları 학과와 Yılmaz Seçim의 학과장 소속 확인.",
+      "role": "authority_only"
+    },
+    {
+      "id": "neuAuthor",
+      "url": "https://erbakan.edu.tr/tr/birim/kurumsal-iletisim/haber/ogretim-uyemiz-doc-dr-yilmaz-secime-yilin-gastronomi-akademisyeni-odulu",
+      "publisher": "Necmettin Erbakan Üniversitesi",
+      "status": "directly_read",
+      "scope": "2024-06-11 기관 소식의 저자 소속",
+      "finding": "동일 저자의 관광학부 조리예술 학과 소속을 교차 확인. 수상 사실로 음식 판정 정확도를 인증하지 않음.",
+      "role": "authority_only"
+    },
+    {
+      "id": "tcfResources",
+      "url": "https://turkishculturalfoundation.org/education/educator-resources/online-resources.html",
+      "publisher": "Turkish Cultural Foundation",
+      "status": "directly_read",
+      "scope": "Turkish Cuisine Portal 및 Culinary Arts Center YESAM 항목",
+      "finding": "재단 교육자료에서 요리 포털과 YESAM 연결 확인.",
+      "role": "authority_only"
+    },
+    {
+      "id": "tcfYesam",
+      "url": "https://www.turkishculturalfoundation.org/pages.php?ID=148",
+      "publisher": "Turkish Cultural Foundation",
+      "status": "directly_read",
+      "scope": "YESAM Lecture Series in Istanbul 소개",
+      "finding": "재단 설립 조리예술센터의 음식문화 연구·전통 조리 재현·교육 목적 확인.",
+      "limit": "기관성 확인과 접근 실패한 Laz Mutfağı 본문 확인을 구별함.",
+      "role": "authority_only"
+    }
+  ],
+  "unmappedForms": [
+    {
+      "candidateFoodId": "WP_D1237",
+      "currentName": "Lu Dudey",
+      "sourceId": "laz2020",
+      "sourceFormName": "Dudey / Lu makteyi",
+      "locator": "인쇄135 Dudey 문단, 면담 K5",
+      "ingredientsKo": ["양배추(품종 미명시)", "콩(종류 미명시)", "마늘", "버터", "감자"],
+      "mappedToRuntime": false,
+      "mappingLimit": "현재 Wikipedia의 navy beans·red pkhali·양파·리크 조합 및 조지아 Sarpi 문맥과 정확한 범위 연결 미확정. red pkhali를 이 논문의 양배추로 치환하지 않음. 인접 Luncahey의 옥수수가루·식용유·소금도 옮기지 않음.",
+      "nextEvidenceNeeded": "Lu Dudey와 명명된 튀르키예 Dudey/Lu makteyi의 지역형 관계를 직접 잇는 근거, red pkhali의 해당 음식 문맥 의미 확인."
+    },
+    {
+      "candidateFoodId": "WP_D785",
+      "currentName": "Malakhto",
+      "sourceId": "laz2020",
+      "sourceFormName": "Malahto",
+      "locator": "인쇄135 Malahto 재료·방법 문단, 면담 K6",
+      "ingredientsKo": ["풋깍지콩", "파슬리", "고수", "고춧가루 조각", "헤이즐넛유", "리크", "헤이즐넛", "마늘", "소금", "석류 농축액 또는 레몬즙", "물"],
+      "accompanimentKo": "옥수수빵(별도 곁들임)",
+      "mappedToRuntime": false,
+      "mappingLimit": "조지아 자료의 호두·미숙포도즙과 다른 튀르키예 면담 배합이다. 헤이즐넛을 호두로, 석류/레몬을 포도로 통합하지 않음. 이 자료만으로 조지아 국가관광청의 치즈·버터 설명을 오기라고 확정하지 않음.",
+      "nextEvidenceNeeded": "조지아 Malakhto와 이 명명 지역형의 관계 및 기존 기관 간 설명 충돌 해결."
+    }
+  ],
+  "accessAndScopeLimits": [
+    {
+      "url": "https://www.turkish-cuisine.org/print.php?id=35&link=https%3A%2F%2Fwww.turkish-cuisine.org%2Fosmanlidan-gunumuze-3%2Flaz-mutfagi-35.html",
+      "status": "access_denied_403",
+      "role": "possible_alias_bridge_not_verified",
+      "action": "검색 결과에 보이는 Lu Mk’vaneyi(dudeyi)의 동의명·재료를 확인 원문으로 승격하지 않고 우회하지 않음."
+    },
+    {
+      "url": "https://www.nplg.gov.ge/gwdict/index.php?a=term&d=11&t=2002",
+      "status": "web_timeout_then_normal_curl_410",
+      "role": "botanical_name_lead_only",
+      "finding": "검색 결과의 식물명 사전은 წითელი ფხალი를 근대류 이름으로 연결하나 본문을 직접 확보하지 못함.",
+      "action": "red pkhali를 특정 채소로 확정하지 않음. 다른 요리/시판 제품의 호두·육류 설명도 가져오지 않음."
+    },
+    {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/mumbai/food-and-cuisine.html",
+      "status": "direct_read_timeout",
+      "foodId": "WP7_AS_114",
+      "action": "봄빌 튀김의 병아리콩가루 검색 단서를 새 확인 재료로 승격하지 않음."
+    }
+  ],
+  "decisions": {
+    "newRuntimeAssertions": 0,
+    "newDietaryDecisions": 0,
+    "newCompletedReviews": 0,
+    "reason": "새로 직접 읽은 조리형이 있지만 현재 음식의 명명 범위와 아직 연결되지 않았다. 기관성 확인·원문 확보와 음식별 검수 완료를 구별한다.",
+    "sourceExpansionReply": "not_received",
+    "trustGate": "failed_retained",
+    "completeRecipe": "unverified"
+  }
+}

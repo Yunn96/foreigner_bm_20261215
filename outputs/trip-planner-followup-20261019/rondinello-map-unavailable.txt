@@ -1,0 +1,105 @@
+- generic "Google 지도":
+  - application "지도·지도를 이동하려면 화살표 키를 사용하세요.·특정 장소에 대한 세부정보를 확인하려면 해당 숫자 키를 누르세요."
+  - radiogroup:
+    - radio "추천 이동 수단" [disabled]:
+      - img "추천 이동 수단":
+        - generic: 
+    - radio "운전을 이용할 수 없음" [disabled]:
+      - img "운전을 이용할 수 없음":
+        - generic: 
+    - radio "대중교통":
+      - img "대중교통":
+        - generic: 
+    - radio "도보를 이용할 수 없음" [checked] [disabled]:
+      - img "도보를 이용할 수 없음":
+        - generic: 
+    - radio "자전거를 이용할 수 없음" [disabled]:
+      - img "자전거를 이용할 수 없음":
+        - generic: 
+    - radio "항공편을 이용할 수 없음" [disabled]:
+      - img "항공편을 이용할 수 없음":
+        - generic: 
+  - button "길찾기 모드 닫기":
+    - generic: 
+  - list:
+    - generic: 
+    - generic: 
+    - combobox:
+      - textbox "출발지 경복궁 서울특별시 종로구 사직로 161": 경복궁 서울특별시 종로구 사직로 161
+    - button "검색":
+      - generic: 
+    - button "출발지 삭제":
+      - generic: 
+    - generic: 
+    - generic: 
+    - combobox:
+      - textbox "목적지 홍대입구 서울특별시":
+        - /placeholder: ""
+        - text: 홍대입구 서울특별시
+    - button "검색":
+      - generic: 
+    - button "목적지 삭제":
+      - generic: 
+    - generic: 
+    - combobox:
+      - textbox "목적지 홍대거리 서울특별시 마포구 서교동 347-20":
+        - /placeholder: ""
+        - text: 홍대거리 서울특별시 마포구 서교동 347-20
+    - button "검색":
+      - generic: 
+    - button "목적지 삭제":
+      - generic: 
+  - button
+  - button "Show the Input Tools menu"
+  - list:
+    - button "메뉴":
+      - generic: 
+    - button "저장됨":
+      - generic: 
+      - generic: 저장됨
+    - button "최근 항목":
+      - generic: 
+      - generic: 최근 항목
+    - button "장소 3곳 서울특별시":
+      - generic "장소 3곳": "3"
+      - generic: 서울특별시
+    - button "장소 2곳 진안군 & 대전광역시":
+      - generic "장소 2곳": "2"
+      - generic: 진안군 & 대전광역시
+    - button "베를린":
+      - generic: 베를린
+    - button "앱 설치":
+      - generic: 
+      - generic: 앱 설치
+  - main "경로":
+    - button "옵션" [active]:
+      - generic: 옵션
+    - generic: 
+    - generic: New! 여정을 계속하려면 휴대전화에서 알림을 탭하여 경로를 확인하세요.
+    - button "닫기":
+      - generic: 
+    - alert:
+      - generic: 현재 제공 중인 도보 경로 검색 서비스 범위를 벗어난 검색입니다.
+  - button "측면 패널 접기":
+    - generic: 
+  - generic: 측면 패널 접기
+  - button "Google 앱":
+  - 'button "Google 계정: Jeongyun Shin (sinjeongyun96@gmail.com)"':
+  - button "내 위치 보기":
+    - generic: 
+  - button "확대":
+    - generic: 
+  - button "축소":
+    - generic: 
+  - button "스트리트 뷰 이미지 탐색"
+  - generic "대화형 지도"
+  - generic: 
+  - generic: 레이어
+  - button "레이어"
+  - contentinfo:
+    - text: 지도 데이터 ©2026 TMap Mobility
+    - button "대한민국"
+    - button "약관"
+    - button "개인 정보 보호"
+    - button "제품 의견 보내기"
+  - button "2km": 2km

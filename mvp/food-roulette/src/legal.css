@@ -1,0 +1,12 @@
+/* Privacy policy and support pages: Night Dining colours, plain reading layout. */
+.legal-page .site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.legal-nav { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; }
+.legal-nav a, .legal a { color: var(--gold, #e6c384); }
+.legal { width: min(760px, calc(100% - 40px)); margin: 32px auto 64px; line-height: 1.7; color: var(--ink, #f3ecdf); }
+.legal article + article { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line, #3a403f); }
+.legal h1 { font-family: var(--serif, serif); font-weight: 400; font-size: clamp(28px, 6vw, 38px); line-height: 1.2; }
+.legal h2 { margin-top: 30px; font-size: 18px; }
+.legal h3 { margin-top: 18px; font-size: 15px; }
+.legal p, .legal li { margin-top: 8px; color: var(--sub, #d7cfbf); word-break: keep-all; overflow-wrap: anywhere; }
+.legal ul { padding-left: 20px; list-style: disc; }
+.legal-meta { font-size: 13px; color: var(--muted, #b9b19f); }

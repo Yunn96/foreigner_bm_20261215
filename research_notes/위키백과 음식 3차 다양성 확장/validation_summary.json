@@ -1,0 +1,262 @@
+{
+  "date": "2026-10-29",
+  "dataset_version": "0.3.0-wikipedia-research-2026-10-29",
+  "status": "passed_structural_checks",
+  "statistics": {
+    "baseline_food_count": 627,
+    "new_raw_food_count": 456,
+    "new_food_count": 456,
+    "canonical_food_count": 1083,
+    "composition_count": 1083,
+    "semantic_independent_family_count": null,
+    "new_foods_by_region": {
+      "아시아": 116,
+      "유럽·서아시아": 174,
+      "아프리카·아메리카·오세아니아": 166
+    },
+    "selected_country_region_count": 35,
+    "selected_country_associations_before": 741,
+    "selected_country_associations_added": 513,
+    "selected_country_associations_after": 1254,
+    "country_food_link_count": 1345,
+    "associated_country_region_count": 73,
+    "country_min": 30,
+    "country_median": 36,
+    "country_max": 45,
+    "ingredient_assertion_count": 5872,
+    "new_ingredient_assertion_count": 2430,
+    "ingredient_presence_counts": {
+      "core": 3323,
+      "typical": 1322,
+      "variant_only": 451,
+      "optional": 776
+    },
+    "registered_source_count": 1135,
+    "registered_unique_url_count": 1135,
+    "new_registered_unique_url_count": 470,
+    "source_status_counts": {
+      "directly_read": 953,
+      "failure_history": 178,
+      "failed_without_success": 176,
+      "mismatch_history": 15
+    },
+    "third_batch_observed_unique_url_count": 492,
+    "third_batch_source_status_counts": {
+      "directly_read": 345,
+      "failure_history": 141,
+      "failed_without_success": 141,
+      "mismatch_history": 15
+    },
+    "food_evidence_source_url_count": 910,
+    "third_batch_food_evidence_source_url_count": 305,
+    "third_batch_food_evidence_language_counts": {
+      "en": 284,
+      "de": 4,
+      "es": 10,
+      "pt": 7
+    },
+    "primary_food_source_url_count": 905,
+    "third_batch_primary_food_source_url_count": 301,
+    "evidence_count": 1197,
+    "new_evidence_count": 466,
+    "source_urls_with_observed_revision": 283,
+    "reference_profile_count": 248,
+    "new_reference_profile_count": 70,
+    "option_count": 119,
+    "reference_evaluation_count": 128877,
+    "new_reference_evaluation_count": 54264,
+    "reference_result_counts": {
+      "TRUE": 0,
+      "FALSE": 2580,
+      "UNKNOWN": 126297
+    },
+    "new_reference_result_counts": {
+      "TRUE": 0,
+      "FALSE": 1238,
+      "UNKNOWN": 53026
+    },
+    "new_raw_finding_result_counts": {
+      "UNKNOWN": 1211,
+      "FALSE": 1238
+    },
+    "discovery_queue_count": 264,
+    "new_discovery_queue_count": 170,
+    "relationship_review_group_count": 74,
+    "new_relationship_review_group_count": 68,
+    "new_category_group_counts_overlapping": {
+      "채소": 113,
+      "콩": 55,
+      "곡물·밥·죽": 117,
+      "빵·반죽·면": 91,
+      "수프·스튜·커리": 89,
+      "고기·가금": 104,
+      "어류·해산물": 31,
+      "디저트": 81,
+      "간식": 36
+    },
+    "new_category_group_tag_mapping": {
+      "채소": [
+        "vegetable",
+        "vegetables"
+      ],
+      "콩": [
+        "legume",
+        "legumes"
+      ],
+      "곡물·밥·죽": [
+        "grain",
+        "rice",
+        "porridge",
+        "starch"
+      ],
+      "빵·반죽·면": [
+        "bread",
+        "pasta",
+        "noodle",
+        "noodles",
+        "dumpling",
+        "pancake",
+        "pastry",
+        "pie",
+        "sandwich"
+      ],
+      "수프·스튜·커리": [
+        "soup",
+        "stew",
+        "curry"
+      ],
+      "고기·가금": [
+        "meat",
+        "poultry",
+        "sausage"
+      ],
+      "어류·해산물": [
+        "fish",
+        "seafood"
+      ],
+      "디저트": [
+        "dessert",
+        "cake",
+        "biscuit"
+      ],
+      "간식": [
+        "snack",
+        "street_food"
+      ]
+    },
+    "new_raw_category_counts": {
+      "vegetables": 77,
+      "pancake": 11,
+      "jelly": 2,
+      "legumes": 36,
+      "porridge": 16,
+      "egg": 17,
+      "side": 6,
+      "grain": 73,
+      "meat": 98,
+      "soup": 64,
+      "seafood": 18,
+      "stir-fry": 7,
+      "dessert": 81,
+      "pastry": 10,
+      "fried": 3,
+      "noodles": 10,
+      "stew": 20,
+      "salad": 28,
+      "rice": 28,
+      "bread": 42,
+      "snack": 36,
+      "dumpling": 6,
+      "grilled": 1,
+      "curry": 5,
+      "steamed": 2,
+      "fruit": 13,
+      "wrap": 1,
+      "condiment": 1,
+      "seed": 1,
+      "pickled": 1,
+      "pasta": 7,
+      "cheese": 7,
+      "fish": 13,
+      "appetizer": 5,
+      "dip": 4,
+      "sandwich": 2,
+      "baked dish": 4,
+      "poultry": 6,
+      "nut": 4,
+      "sausage": 2,
+      "grill": 3,
+      "pie": 4,
+      "noodle": 1,
+      "vegetable": 36,
+      "biscuit": 2,
+      "cake": 4,
+      "breakfast": 2,
+      "legume": 19,
+      "starch": 12,
+      "dairy": 12,
+      "sauce": 1
+    },
+    "all_foods_partial": true,
+    "production_eligible_food_count": 0
+  },
+  "checks": {
+    "all_earlier_files_sha256_unchanged": true,
+    "final_regional_input_hashes_match": true,
+    "all_627_baseline_food_objects_unchanged": true,
+    "all_74613_baseline_evaluation_objects_unchanged": true,
+    "all_178_baseline_profiles_unchanged": true,
+    "baseline_evidence_queue_relations_adjustments_preserved": true,
+    "baseline_crosswalk_keys_values_preserved": true,
+    "baseline_source_observation_prefixes_preserved": true,
+    "food_ids_unique": true,
+    "composition_ids_unique": true,
+    "source_ids_unique": true,
+    "evidence_ids_unique": true,
+    "profile_ids_unique": true,
+    "evaluation_ids_unique": true,
+    "queue_ids_unique": true,
+    "relationship_ids_unique": true,
+    "ingredient_assertion_ids_unique": true,
+    "finding_ids_unique": true,
+    "all_evidence_source_refs_exist": true,
+    "food_source_refs_exist": true,
+    "all_structured_evidence_refs_exist": true,
+    "all_new_foods_primary_source_has_confirmed_observation": true,
+    "relationship_refs_exist": true,
+    "new_nested_relationship_refs_remapped": true,
+    "each_food_exact_119_known_option_set": true,
+    "row_profile_composition_finding_refs_exist": true,
+    "false_rows_have_explicit_finding_evidence_parameters_scope": true,
+    "new_false_rows_have_matching_named_core_assertions": true,
+    "new_unassessed_rows_use_original_default_profile": true,
+    "no_true_or_production_eligible": true,
+    "new_maps_queries_untested": true,
+    "country_coverage_counts_match": true,
+    "food_catalog.md_all_food_rows_once": true,
+    "third_batch_foods.md_all_food_rows_once": true,
+    "country_markdown_35_rows_match_json": true,
+    "all_generated_json_parse": true
+  },
+  "baseline_file_count": 31,
+  "baseline_canonical_object_sha256": {
+    "foods": "b7803c8a3a828614a1682136d8f33c16a8b3eb64d36d6912de8dfe0fff8f8103",
+    "evaluation_rows": "d9c6e3ce8f26f570eb204c03e1e93abcd5f8b6bc10b01797b449aa22a70c5c7d",
+    "reference_profiles": "fa366473cb1c500b0a95cba245886b427c4f37901c662af8c669e2ed8316685d"
+  },
+  "regional_input_sha256": {
+    "asia_delta.json": "78fb9d70cf4b6d4c667b2c826506e27e55d9b926b36c11acdc77cef6bcc86196",
+    "europe_delta.json": "5c90d540837bd4610c2f0ca72aa9d3bdbba6d45f6c983c98bccfd5765330ac03",
+    "other_regions_delta.json": "90daee74d10026951644922eb7de3a1632bbb1405dec71dc0780106e3e4d6faf"
+  },
+  "not_validated": [
+    "full food_data_contract JSON Schema compliance",
+    "all original article semantics and translations independently re-reviewed",
+    "all original627 articles re-opened during third batch",
+    "independent food-family uniqueness or roulette weighting",
+    "clinical/individual-user requirement-instance completeness",
+    "restaurant recipes, certifications, cross-contact, serving quantities",
+    "actual Google Maps/mobile/nearby results",
+    "all revision IDs, licences and publication/reuse permissions"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "checksPassed": 11,
+  "checks": [
+    "all_registry_term_ids_exact_once",
+    "all_active_raw_language_inventory_covered",
+    "all_active_assertions_exist_and_exact_match",
+    "unique_definition_ids",
+    "definition_provenance_and_no_dietary_inheritance",
+    "component_provenance",
+    "source_https_wikipedia_only",
+    "links_never_confirm_dish_recipe",
+    "no_expression_automatic_semantic_split",
+    "original_five_inputs_unchanged",
+    "definition_graph_acyclic"
+  ],
+  "meta": {
+    "foodCount": 2244,
+    "assertionCount": 9770,
+    "exactNameLanguageCount": 2403,
+    "termIdCount": 2418,
+    "newlyReadDefinitionSources": 45,
+    "definitions": 48,
+    "linkedExactNameLanguageCount": 74,
+    "linkedAssertions": 950,
+    "linkedFoods": 753,
+    "registryTermCount": 2422,
+    "unusedRegistryTermCount": 4,
+    "flaggedExactNames": 728,
+    "flaggedAssertions": 2874,
+    "flaggedFoods": 1522,
+    "flagsByExactName": {
+      "category_or_open_ended_component": 49,
+      "compound_or_processed_name_candidate": 515,
+      "choice_expression_needs_scope_review": 223,
+      "grouped_expression_needs_scope_review": 51
+    },
+    "dishRecipesNewlyReviewedByThisComponentTask": 0,
+    "recipeCompleteness": "not_established"
+  },
+  "originalInputsUnchanged": true
+}

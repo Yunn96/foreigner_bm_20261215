@@ -1,0 +1,680 @@
+
+> bitetrip-food-roulette@0.1.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: all registered countries have the same source-backed five-axis review and candidate dispositions
+ok 1 - all registered countries have the same source-backed five-axis review and candidate dispositions
+  ---
+  duration_ms: 152.193375
+  type: 'test'
+  ...
+# Subtest: cumulative census preserves all earlier food facts and verified dining links
+ok 2 - cumulative census preserves all earlier food facts and verified dining links
+  ---
+  duration_ms: 144.514292
+  type: 'test'
+  ...
+# Subtest: every candidate including the new international and regional meals reaches the actual country draw
+ok 3 - every candidate including the new international and regional meals reaches the actual country draw
+  ---
+  duration_ms: 4170.559125
+  type: 'test'
+  ...
+# Subtest: new recipes retain partial ingredients and cannot inherit dietary suitability from a destination
+ok 4 - new recipes retain partial ingredients and cannot inherit dietary suitability from a destination
+  ---
+  duration_ms: 1560.010333
+  type: 'test'
+  ...
+# Subtest: source files for the census and all historical audit inputs remain unchanged
+ok 5 - source files for the census and all historical audit inputs remain unchanged
+  ---
+  duration_ms: 864.362291
+  type: 'test'
+  ...
+# Subtest: explicit new animal and allium ingredients retain their actual dietary meanings
+ok 6 - explicit new animal and allium ingredients retain their actual dietary meanings
+  ---
+  duration_ms: 26.204042
+  type: 'test'
+  ...
+# Subtest: all 18 source-adjudicated misses fail and leave actual exploration/draw pools
+ok 7 - all 18 source-adjudicated misses fail and leave actual exploration/draw pools
+  ---
+  duration_ms: 537.030625
+  type: 'test'
+  ...
+# Subtest: correction layer preserves historical data, food counts, countries, identities and meal links
+ok 8 - correction layer preserves historical data, food counts, countries, identities and meal links
+  ---
+  duration_ms: 346.013166
+  type: 'test'
+  ...
+# Subtest: mandatory alternatives do not turn an individual species or optional meat into a definite conflict
+ok 9 - mandatory alternatives do not turn an individual species or optional meat into a definite conflict
+  ---
+  duration_ms: 5.879291
+  type: 'test'
+  ...
+# Subtest: each required branch and source-scoped mandatory group is necessary to sustain a reviewed exclusion
+ok 10 - each required branch and source-scoped mandatory group is necessary to sustain a reviewed exclusion
+  ---
+  duration_ms: 3.733208
+  type: 'test'
+  ...
+# Subtest: unsupported predicates, stale inputs and unreviewed additions cannot enter the layer
+ok 11 - unsupported predicates, stale inputs and unreviewed additions cannot enter the layer
+  ---
+  duration_ms: 2212.644417
+  type: 'test'
+  ...
+# Subtest: all applied review decisions have valid proof and no corrected option creates TRUE
+ok 12 - all applied review decisions have valid proof and no corrected option creates TRUE
+  ---
+  duration_ms: 650.31375
+  type: 'test'
+  ...
+# Subtest: all 33 prior scope holds have explicit prospective scope, with uncertain versions still withheld
+ok 13 - all 33 prior scope holds have explicit prospective scope, with uncertain versions still withheld
+  ---
+  duration_ms: 41.741834
+  type: 'test'
+  ...
+# Subtest: country expansion preserves earlier foods, ingredients, dietary decisions and audit history
+ok 14 - country expansion preserves earlier foods, ingredients, dietary decisions and audit history
+  ---
+  duration_ms: 175.807792
+  type: 'test'
+  ...
+# Subtest: every country target and shortfall reflects actual local-meal candidates, never a padded target
+ok 15 - every country target and shortfall reflects actual local-meal candidates, never a padded target
+  ---
+  duration_ms: 1980.383792
+  type: 'test'
+  ...
+# Subtest: meal inclusion retains directly read sources and distinguishes contextual and regional grounds
+ok 16 - meal inclusion retains directly read sources and distinguishes contextual and regional grounds
+  ---
+  duration_ms: 75.669542
+  type: 'test'
+  ...
+# Subtest: undocumented and partial ingredients never become confirmed dietary matches
+ok 17 - undocumented and partial ingredients never become confirmed dietary matches
+  ---
+  duration_ms: 2931.789292
+  type: 'test'
+  ...
+# Subtest: explicit core animal ingredients exclude the right dietary selections without swapping egg and dairy rules
+ok 18 - explicit core animal ingredients exclude the right dietary selections without swapping egg and dairy rules
+  ---
+  duration_ms: 281.374042
+  type: 'test'
+  ...
+# Subtest: country package verifies all preserved inputs and each regional expansion input
+ok 19 - country package verifies all preserved inputs and each regional expansion input
+  ---
+  duration_ms: 550.482875
+  type: 'test'
+  ...
+# Subtest: compact export has internally consistent counts, 35 countries and all 119 options
+ok 20 - compact export has internally consistent counts, 35 countries and all 119 options
+  ---
+  duration_ms: 51.897042
+  type: 'test'
+  ...
+# Subtest: only directly supported selected-country relations survive the audit gate
+ok 21 - only directly supported selected-country relations survive the audit gate
+  ---
+  duration_ms: 223.894458
+  type: 'test'
+  ...
+# Subtest: unclear identities and composition splits are held; scoped audit corrections are visible
+ok 22 - unclear identities and composition splits are held; scoped audit corrections are visible
+  ---
+  duration_ms: 1494.748
+  type: 'test'
+  ...
+# Subtest: only supported ingredient assertions are active and source references resolve
+ok 23 - only supported ingredient assertions are active and source references resolve
+  ---
+  duration_ms: 1699.285625
+  type: 'test'
+  ...
+# Subtest: sparse negative references always retain exact profile and supported core evidence
+ok 24 - sparse negative references always retain exact profile and supported core evidence
+  ---
+  duration_ms: 38.724792
+  type: 'test'
+  ...
+# Subtest: term matching retains language qualification and does not collapse singulars or compounds
+ok 25 - term matching retains language qualification and does not collapse singulars or compounds
+  ---
+  duration_ms: 3.11375
+  type: 'test'
+  ...
+# Subtest: parent and named variants share weighting groups without merging merely similar dishes
+ok 26 - parent and named variants share weighting groups without merging merely similar dishes
+  ---
+  duration_ms: 2.06325
+  type: 'test'
+  ...
+# Subtest: research inputs still match the exact audit-bound source files used to export
+ok 27 - research inputs still match the exact audit-bound source files used to export
+  ---
+  duration_ms: 4944.699125
+  type: 'test'
+  ...
+# Subtest: dining expansion preserves culinary identity, recipes, verdicts, and prior reviews
+ok 28 - dining expansion preserves culinary identity, recipes, verdicts, and prior reviews
+  ---
+  duration_ms: 452.987333
+  type: 'test'
+  ...
+# Subtest: every destination count and every added meal agree with the actual full draw pool
+ok 29 - every destination count and every added meal agree with the actual full draw pool
+  ---
+  duration_ms: 6056.169667
+  type: 'test'
+  ...
+# Subtest: dining evidence has exact read sources and cannot grant food-fact authority to supplementary articles
+ok 30 - dining evidence has exact read sources and cannot grant food-fact authority to supplementary articles
+  ---
+  duration_ms: 46.399333
+  type: 'test'
+  ...
+# Subtest: generic sushi and pizza stay unverified for dietary suitability; geography and family do not transfer verdicts
+ok 31 - generic sushi and pizza stay unverified for dietary suitability; geography and family do not transfer verdicts
+  ---
+  duration_ms: 1532.6665
+  type: 'test'
+  ...
+# Subtest: all dining inputs and historical source packages are preserved by hash
+ok 32 - all dining inputs and historical source packages are preserved by hash
+  ---
+  duration_ms: 530.561417
+  type: 'test'
+  ...
+# Subtest: new localized recipes distinguish definite egg, chicken, pork and shrimp from optional alternatives
+ok 33 - new localized recipes distinguish definite egg, chicken, pork and shrimp from optional alternatives
+  ---
+  duration_ms: 24.215959
+  type: 'test'
+  ...
+# Subtest: unfiltered discovery is available without inventing dietary suitability
+ok 34 - unfiltered discovery is available without inventing dietary suitability
+  ---
+  duration_ms: 20.297166
+  type: 'test'
+  ...
+# Subtest: strict combines every requirement, keeps missing/unsupported evidence UNKNOWN, and never falls back
+ok 35 - strict combines every requirement, keeps missing/unsupported evidence UNKNOWN, and never falls back
+  ---
+  duration_ms: 13.922167
+  type: 'test'
+  ...
+# Subtest: one documented conflict excludes even when other requirements are UNKNOWN
+ok 36 - one documented conflict excludes even when other requirements are UNKNOWN
+  ---
+  duration_ms: 11.000042
+  type: 'test'
+  ...
+# Subtest: an unresolved ingredient origin remains UNKNOWN and is held from exploration
+ok 37 - an unresolved ingredient origin remains UNKNOWN and is held from exploration
+  ---
+  duration_ms: 2.190541
+  type: 'test'
+  ...
+# Subtest: reusing a profile ID with different parameters cannot reuse its FALSE
+ok 38 - reusing a profile ID with different parameters cannot reuse its FALSE
+  ---
+  duration_ms: 1.191042
+  type: 'test'
+  ...
+# Subtest: broad option cannot accept an unreviewed regional profile solely by option ID
+ok 39 - broad option cannot accept an unreviewed regional profile solely by option ID
+  ---
+  duration_ms: 0.484458
+  type: 'test'
+  ...
+# Subtest: source TRUE cannot become a complete-condition clearance
+ok 40 - source TRUE cannot become a complete-condition clearance
+  ---
+  duration_ms: 19.36275
+  type: 'test'
+  ...
+# Subtest: a changed or unsupported ingredient assertion cannot uphold a dietary FALSE
+ok 41 - a changed or unsupported ingredient assertion cannot uphold a dietary FALSE
+  ---
+  duration_ms: 103.367167
+  type: 'test'
+  ...
+# Subtest: exact ingredient exclusion does not expand navigation groups or infer absence
+ok 42 - exact ingredient exclusion does not expand navigation groups or infer absence
+  ---
+  duration_ms: 54.264083
+  type: 'test'
+  ...
+# Subtest: optional/typical/variant/OR exact matches stay UNKNOWN while withheld from exploration
+ok 43 - optional/typical/variant/OR exact matches stay UNKNOWN while withheld from exploration
+  ---
+  duration_ms: 6.185708
+  type: 'test'
+  ...
+# Subtest: country/category/search apply together and held identities never enter roulette
+ok 44 - country/category/search apply together and held identities never enter roulette
+  ---
+  duration_ms: 0.82475
+  type: 'test'
+  ...
+# Subtest: sanitization strips stale IDs and executable keys while preserving a blocking indicator
+ok 45 - sanitization strips stale IDs and executable keys while preserving a blocking indicator
+  ---
+  duration_ms: 9.683875
+  type: 'test'
+  ...
+# Subtest: corrupt/inaccessible storage fails closed, missing storage starts fresh, saving is bounded to state fields
+ok 46 - corrupt/inaccessible storage fails closed, missing storage starts fresh, saving is bounded to state fields
+  ---
+  duration_ms: 3.668209
+  type: 'test'
+  ...
+# Subtest: roulette gives families equal intervals before selecting members and skips immediate repeats
+ok 47 - roulette gives families equal intervals before selecting members and skips immediate repeats
+  ---
+  duration_ms: 0.66525
+  type: 'test'
+  ...
+# Subtest: Maps encodes Unicode and ampersands, preserves named variants, and never invents current country/location
+ok 48 - Maps encodes Unicode and ampersands, preserves named variants, and never invents current country/location
+  ---
+  duration_ms: 2.452042
+  type: 'test'
+  ...
+# Subtest: unsupported or unmatched personal scope preserves documented research conflicts as UNKNOWN holds
+ok 49 - unsupported or unmatched personal scope preserves documented research conflicts as UNKNOWN holds
+  ---
+  duration_ms: 0.329625
+  type: 'test'
+  ...
+# Subtest: real corrected regional names survive local Maps, native query has an English alternative, peanut conflict is held
+ok 50 - real corrected regional names survive local Maps, native query has an English alternative, peanut conflict is held
+  ---
+  duration_ms: 1041.074959
+  type: 'test'
+  ...
+# Subtest: public policy only grants negative screening to the nine reviewed scopes
+ok 51 - public policy only grants negative screening to the nine reviewed scopes
+  ---
+  duration_ms: 0.332167
+  type: 'test'
+  ...
+# Subtest: real catalog keeps all 119 selections active without introducing any strict positive claims
+ok 52 - real catalog keeps all 119 selections active without introducing any strict positive claims
+  ---
+  duration_ms: 987.987209
+  type: 'test'
+  ...
+# Subtest: fifth review preserves every original food composition, ingredient and verdict
+ok 53 - fifth review preserves every original food composition, ingredient and verdict
+  ---
+  duration_ms: 409.134042
+  type: 'test'
+  ...
+# Subtest: all country counters, daily scope and draw candidates derive from the same complete collection
+ok 54 - all country counters, daily scope and draw candidates derive from the same complete collection
+  ---
+  duration_ms: 1496.744667
+  type: 'test'
+  ...
+# Subtest: Korean meals include samgyeopsal and retain obscure traditional foods only in the full collection
+ok 55 - Korean meals include samgyeopsal and retain obscure traditional foods only in the full collection
+  ---
+  duration_ms: 29.290542
+  type: 'test'
+  ...
+# Subtest: new conflicts use exact reviewed profiles and core sources; no positive suitability is invented
+ok 56 - new conflicts use exact reviewed profiles and core sources; no positive suitability is invented
+  ---
+  duration_ms: 443.623083
+  type: 'test'
+  ...
+# Subtest: fifth package points to the exact unchanged research inputs used for export
+ok 57 - fifth package points to the exact unchanged research inputs used for export
+  ---
+  duration_ms: 72.510584
+  type: 'test'
+  ...
+# Subtest: final meal research preserves all fifth-sample compositions and dietary findings
+ok 58 - final meal research preserves all fifth-sample compositions and dietary findings
+  ---
+  duration_ms: 138.710167
+  type: 'test'
+  ...
+# Subtest: reclassified meals preserve previous decisions and point to directly read usage sources
+ok 59 - reclassified meals preserve previous decisions and point to directly read usage sources
+  ---
+  duration_ms: 40.361458
+  type: 'test'
+  ...
+# Subtest: all 83 countries use their revised meal scope without losing full-collection candidates
+ok 60 - all 83 countries use their revised meal scope without losing full-collection candidates
+  ---
+  duration_ms: 3608.117916
+  type: 'test'
+  ...
+# Subtest: final additions retain exact ingredient terms and only supported negative dietary findings
+ok 61 - final additions retain exact ingredient terms and only supported negative dietary findings
+  ---
+  duration_ms: 5.752791
+  type: 'test'
+  ...
+# Subtest: final package hashes cover preserved fifth research and the final research delta
+ok 62 - final package hashes cover preserved fifth research and the final research delta
+  ---
+  duration_ms: 281.722208
+  type: 'test'
+  ...
+# Subtest: Dibbelabbes bacon and leek exclusions remove the actual food from exploration
+ok 63 - Dibbelabbes bacon and leek exclusions remove the actual food from exploration
+  ---
+  duration_ms: 233.154833
+  type: 'test'
+  ...
+# Subtest: a meat-or-vegetable Ražnjići family is held instead of retaining a definite meat exclusion
+ok 64 - a meat-or-vegetable Ražnjići family is held instead of retaining a definite meat exclusion
+  ---
+  duration_ms: 4.272083
+  type: 'test'
+  ...
+# Subtest: typical, regional and historic ingredient evidence cannot become a definite conflict
+ok 65 - typical, regional and historic ingredient evidence cannot become a definite conflict
+  ---
+  duration_ms: 1.695125
+  type: 'test'
+  ...
+# Subtest: Loco moco beef evidence remains attached to its explicitly named traditional version
+ok 66 - Loco moco beef evidence remains attached to its explicitly named traditional version
+  ---
+  duration_ms: 2.01825
+  type: 'test'
+  ...
+# Subtest: art links accept only reviewed assets for the exact known food and never change food data
+ok 67 - art links accept only reviewed assets for the exact known food and never change food data
+  ---
+  duration_ms: 4.394709
+  type: 'test'
+  ...
+# Subtest: every published art asset exists and matches its registered PNG hash
+ok 68 - every published art asset exists and matches its registered PNG hash
+  ---
+  duration_ms: 20865.482084
+  type: 'test'
+  ...
+# Subtest: every Taiwanese candidate, including positions beyond eight, is reachable in the actual draw
+ok 69 - every Taiwanese candidate, including positions beyond eight, is reachable in the actual draw
+  ---
+  duration_ms: 67.421833
+  type: 'test'
+  ...
+# Subtest: the displayed draw pool shares repeat avoidance, empty and single candidate behavior
+ok 70 - the displayed draw pool shares repeat avoidance, empty and single candidate behavior
+  ---
+  duration_ms: 15.397708
+  type: 'test'
+  ...
+# Subtest: shuffle animation includes the entire candidate pool and ends on the engine-selected food
+ok 71 - shuffle animation includes the entire candidate pool and ends on the engine-selected food
+  ---
+  duration_ms: 18.013958
+  type: 'test'
+  ...
+# Subtest: ingredient inventory covers every current food and country without reviving foods
+ok 72 - ingredient inventory covers every current food and country without reviving foods
+  ---
+  duration_ms: 34.642208
+  type: 'test'
+  ...
+# Subtest: the original five data layers and all 9770 assertions stay unchanged
+ok 73 - the original five data layers and all 9770 assertions stay unchanged
+  ---
+  duration_ms: 581.26775
+  type: 'test'
+  ...
+# Subtest: all reviewed assertions resolve exact terms and canonical approved evidence
+ok 74 - all reviewed assertions resolve exact terms and canonical approved evidence
+  ---
+  duration_ms: 109.995959
+  type: 'test'
+  ...
+# Subtest: every new direct claim has a read receipt for its exact source URL
+ok 75 - every new direct claim has a read receipt for its exact source URL
+  ---
+  duration_ms: 37.967041
+  type: 'test'
+  ...
+# Subtest: all detected grouped cases have dispositions; unresolved cases remain explicit
+ok 76 - all detected grouped cases have dispositions; unresolved cases remain explicit
+  ---
+  duration_ms: 37.381375
+  type: 'test'
+  ...
+# Subtest: shared modifiers and AND within an OR branch survive semantic separation
+ok 77 - shared modifiers and AND within an OR branch survive semantic separation
+  ---
+  duration_ms: 0.55625
+  type: 'test'
+  ...
+# Subtest: ingredient definitions are references, never dish-confirmed ingredients
+ok 78 - ingredient definitions are references, never dish-confirmed ingredients
+  ---
+  duration_ms: 12.616292
+  type: 'test'
+  ...
+# Subtest: alternative branches and historical parent relationships remain addressable
+ok 79 - alternative branches and historical parent relationships remain addressable
+  ---
+  duration_ms: 23.946083
+  type: 'test'
+  ...
+# Subtest: retrieval limits and semantic scope are explicit rather than marked complete
+ok 80 - retrieval limits and semantic scope are explicit rather than marked complete
+  ---
+  duration_ms: 8.33125
+  type: 'test'
+  ...
+# Subtest: country coverage counts every destination independently without recipe-complete claims
+ok 81 - country coverage counts every destination independently without recipe-complete claims
+  ---
+  duration_ms: 43.861416
+  type: 'test'
+  ...
+# Subtest: new direct exact-term statements are conservative holds for core, optional and OR variants
+ok 82 - new direct exact-term statements are conservative holds for core, optional and OR variants
+  ---
+  duration_ms: 14.130208
+  type: 'test'
+  ...
+# Subtest: compound definition children remain separate from dish components and exact exclusions
+ok 83 - compound definition children remain separate from dish components and exact exclusions
+  ---
+  duration_ms: 2.773375
+  type: 'test'
+  ...
+# Subtest: missing proof, stale composition, imprecise names, unread receipts and forged URLs reject new assertions
+ok 84 - missing proof, stale composition, imprecise names, unread receipts and forged URLs reject new assertions
+  ---
+  duration_ms: 12.790208
+  type: 'test'
+  ...
+# Subtest: runtime proof changes stay held and superseded rows only hide with validated replacements
+ok 85 - runtime proof changes stay held and superseded rows only hide with validated replacements
+  ---
+  duration_ms: 1.696583
+  type: 'test'
+  ...
+# Subtest: invalid optional layer degrades to original catalog and stale saved new terms remain blocking
+ok 86 - invalid optional layer degrades to original catalog and stale saved new terms remain blocking
+  ---
+  duration_ms: 0.54325
+  type: 'test'
+  ...
+# Subtest: institutional source links and holds require exact approved URL, source purpose and recipe scope
+ok 87 - institutional source links and holds require exact approved URL, source purpose and recipe scope
+  ---
+  duration_ms: 1.431541
+  type: 'test'
+  ...
+# Subtest: rendering escapes ingredient text, preserves alternatives and uses only safe source links
+ok 88 - rendering escapes ingredient text, preserves alternatives and uses only safe source links
+  ---
+  duration_ms: 3.632875
+  type: 'test'
+  ...
+# Subtest: food details keep useful recipe questions without exposing research workflow or illustration instructions
+ok 89 - food details keep useful recipe questions without exposing research workflow or illustration instructions
+  ---
+  duration_ms: 3.776333
+  type: 'test'
+  ...
+# Subtest: compound OR branches display the ingredients that belong together instead of making each an alternative
+ok 90 - compound OR branches display the ingredients that belong together instead of making each an alternative
+  ---
+  duration_ms: 3.453
+  type: 'test'
+  ...
+# Subtest: new direct optional or alternative ingredient + existing exact identity only adds an option hold
+ok 91 - new direct optional or alternative ingredient + existing exact identity only adds an option hold
+  ---
+  duration_ms: 337.772708
+  type: 'test'
+  ...
+# Subtest: changed direct option proof, prior identity rule or rule source retains a hold without claiming incompatibility
+ok 92 - changed direct option proof, prior identity rule or rule source retains a hold without claiming incompatibility
+  ---
+  duration_ms: 147.996791
+  type: 'test'
+  ...
+# Subtest: all 20,196 food × option assessments preserve prior fails/holds and only add UNKNOWN holds; unfiltered pools stay identical
+ok 93 - all 20,196 food × option assessments preserve prior fails/holds and only add UNKNOWN holds; unfiltered pools stay identical
+  ---
+  duration_ms: 5979.009291
+  type: 'test'
+  ...
+# Subtest: all accepted real newly read direct rows are withheld by exact term with no automatic FALSE
+ok 94 - all accepted real newly read direct rows are withheld by exact term with no automatic FALSE
+  ---
+  duration_ms: 9474.887834
+  type: 'test'
+  ...
+# Subtest: actual institutional direct facts render approved links and retain those sources in exact-term and option holds
+ok 95 - actual institutional direct facts render approved links and retain those sources in exact-term and option holds
+  ---
+  duration_ms: 197.291625
+  type: 'test'
+  ...
+# Subtest: a recorded ingredient closes the missing-evaluation path without claiming recipe certainty
+ok 96 - a recorded ingredient closes the missing-evaluation path without claiming recipe certainty
+  ---
+  duration_ms: 225.131958
+  type: 'test'
+  ...
+# Subtest: literal language-scoped matching cannot infer aliases, subwords, species or absence
+ok 97 - literal language-scoped matching cannot infer aliases, subwords, species or absence
+  ---
+  duration_ms: 12.146084
+  type: 'test'
+  ...
+# Subtest: existing evidence-based FALSE and pre-existing UNKNOWN holds retain their meaning
+ok 98 - existing evidence-based FALSE and pre-existing UNKNOWN holds retain their meaning
+  ---
+  duration_ms: 3.923791
+  type: 'test'
+  ...
+# Subtest: unread, unsupported and changed evidence cannot silently produce a new live guard
+ok 99 - unread, unsupported and changed evidence cannot silently produce a new live guard
+  ---
+  duration_ms: 1.738917
+  type: 'test'
+  ...
+# Subtest: changed runtime assertions or rule proofs stay withheld until review
+ok 100 - changed runtime assertions or rule proofs stay withheld until review
+  ---
+  duration_ms: 4.104333
+  type: 'test'
+  ...
+# Subtest: default meal scope preserves the complete baseline and does not fall back to traditional foods
+ok 101 - default meal scope preserves the complete baseline and does not fall back to traditional foods
+  ---
+  duration_ms: 131.221916
+  type: 'test'
+  ...
+# Subtest: usage eligibility is per country; sharing a food does not propagate local popularity
+ok 102 - usage eligibility is per country; sharing a food does not propagate local popularity
+  ---
+  duration_ms: 6.533667
+  type: 'test'
+  ...
+# Subtest: overlay cannot resurrect held foods, invent links or promote tradition-only evidence
+ok 103 - overlay cannot resurrect held foods, invent links or promote tradition-only evidence
+  ---
+  duration_ms: 5.174333
+  type: 'test'
+  ...
+# Subtest: regional familiar meals require an explicit locality and do not alter dietary findings
+ok 104 - regional familiar meals require an explicit locality and do not alter dietary findings
+  ---
+  duration_ms: 33.479209
+  type: 'test'
+  ...
+# Subtest: contextual meal inclusion requires both meal role and familiarity grounds
+ok 105 - contextual meal inclusion requires both meal role and familiarity grounds
+  ---
+  duration_ms: 55.630958
+  type: 'test'
+  ...
+# Subtest: food and ingredient citations remain Wikipedia-only
+ok 106 - food and ingredient citations remain Wikipedia-only
+  ---
+  duration_ms: 12.531958
+  type: 'test'
+  ...
+# Subtest: supplementary usage links require a reviewed exact URL and an approved publisher host
+ok 107 - supplementary usage links require a reviewed exact URL and an approved publisher host
+  ---
+  duration_ms: 0.55925
+  type: 'test'
+  ...
+# Subtest: documented meat alternatives exclude the group without making each species mandatory
+ok 108 - documented meat alternatives exclude the group without making each species mandatory
+  ---
+  duration_ms: 86.027334
+  type: 'test'
+  ...
+# Subtest: ghee evidence affects dairy exclusion while generic broad recipes keep possible status
+ok 109 - ghee evidence affects dairy exclusion while generic broad recipes keep possible status
+  ---
+  duration_ms: 8.091292
+  type: 'test'
+  ...
+# Subtest: Bibimbap ingredient links now hold it from vegan exploration without inventing definite incompatibility
+ok 110 - Bibimbap ingredient links now hold it from vegan exploration without inventing definite incompatibility
+  ---
+  duration_ms: 41.785041
+  type: 'test'
+  ...
+# Subtest: generic meat and seafood links close the gap while animal species remain unassigned
+ok 111 - generic meat and seafood links close the gap while animal species remain unassigned
+  ---
+  duration_ms: 6.734709
+  type: 'test'
+  ...
+1..111
+# tests 111
+# suites 0
+# pass 111
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 40669.464125

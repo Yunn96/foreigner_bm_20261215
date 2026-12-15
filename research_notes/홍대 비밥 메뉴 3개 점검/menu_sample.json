@@ -1,0 +1,159 @@
+{
+  "dataset_id": "hongdae-bebab-three-menu-pilot",
+  "recorded_on": "2026-10-17",
+  "purpose": "같은 식당에서 비건 여행자와 고기 메뉴를 원하는 일반식 동행의 주문 후보를 비교하는 데이터 견본",
+  "status": "공개 정보에 근거한 후보 선택 가능; 현장 주문 검증 전",
+  "profiles": {
+    "A": {
+      "label": "비건 여행자",
+      "excluded_ingredients": ["육류", "생선", "해산물", "달걀", "유제품", "꿀 등 동물성 재료"],
+      "preferences": ["한식", "비빔밥 또는 찌개"],
+      "additional_conditions": "별도 알레르기·오신채 제외·조리도구 분리 조건을 가정하지 않음",
+      "actual_participant": false
+    },
+    "B": {
+      "label": "식이 제한 없는 동행",
+      "excluded_ingredients": [],
+      "preferences": ["한식", "소고기 메뉴", "A와 같은 식당"],
+      "actual_participant": false
+    }
+  },
+  "venue": {
+    "id": "bebab-hongik-ro-3-3",
+    "name_ko": "비밥",
+    "name_en": "BEBAB",
+    "address_ko": "서울 마포구 홍익로 3-3",
+    "address_source_ids": ["14-S1", "14-S2", "14-S3", "14-S4"],
+    "official_url": "https://bebab.kr/",
+    "live_open_status": null,
+    "hours_status": "출처별 영업시간 차이; 현장 미확인",
+    "hours_observations": [
+      {"source_id": "14-S1", "value": "11:00–19:45"},
+      {"source_id": "14-S4", "value": "월–일 11:00–15:30, 16:30–19:30; 실제 마감 19:45 안내"},
+      {"source_id": "14-S2", "value": "10:00–20:00 및 11:00–20:00 등 혼재; 일부 일정 15:30–16:30 휴식·19:30 주문 마감"}
+    ],
+    "direct_restaurant_confirmation_on": null,
+    "cross_contact_information": "미확보",
+    "full_ingredient_verification": "미수행"
+  },
+  "menus": [
+    {
+      "id": "M01",
+      "venue_id": "bebab-hongik-ro-3-3",
+      "name_ko": "두부비빔밥",
+      "name_en_on_official_menu": "Vegan Bibimbap",
+      "published_aliases": ["두부(비건)비빔밥"],
+      "provider_dietary_label": {"value": "VEGAN", "source_id": "14-S1"},
+      "ingredient_claims": [
+        {"source_id": "14-S1", "summary_ko": "채소·해조류, 감자전분을 입힌 두부 설명", "complete_ingredient_list": false}
+      ],
+      "fit": {
+        "A": {"status": "candidate_provider_declared_vegan", "reason_ko": "업소의 메뉴별 비건 표시에 근거"},
+        "B": {"status": "compatible_but_not_beef_preference", "reason_ko": "식이 제한에는 충돌하지 않지만 고기 선호에는 덜 맞음"}
+      },
+      "price_observations_krw": [
+        {"source_id": "14-S1", "amount": 7500},
+        {"source_id": "14-S2", "amount": 8000},
+        {"source_id": "14-S3", "amount": 8000}
+      ],
+      "price_status": "conflicting_published_prices",
+      "confirmed_current_price_krw": null,
+      "modification_required_for_candidate": false,
+      "modification_availability": "미확인",
+      "unknowns_ko": ["전체 원료", "현재 소스·반찬의 구성과 원료", "당일 판매·품절", "현재 가격"],
+      "web_checked_on": "2026-10-17",
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "M02",
+      "venue_id": "bebab-hongik-ro-3-3",
+      "name_ko": "순두부찌개정식",
+      "name_en_on_official_menu": "Soondubu soup meal set",
+      "published_aliases": ["순두부찌게정식", "순두부정식"],
+      "alias_mapping_note_ko": "공식과 플랫폼의 정식 항목을 대응시킴; 현장 주문명 대조 전. 별도 1,000원 순두부찌개 항목과 구별",
+      "provider_dietary_label": {"value": "VEGAN", "source_id": "14-S1"},
+      "ingredient_claims": [
+        {"source_id": "14-S1", "summary_ko": "순두부·파·마늘·버섯·해조류 설명", "complete_ingredient_list": false}
+      ],
+      "fit": {
+        "A": {"status": "candidate_provider_declared_vegan", "reason_ko": "업소의 메뉴별 비건 표시에 근거. 파·마늘 제외 조건이 추가되면 적합하지 않음"},
+        "B": {"status": "compatible_but_not_beef_preference", "reason_ko": "식이 제한에는 충돌하지 않지만 고기 선호에는 덜 맞음"}
+      },
+      "price_observations_krw": [
+        {"source_id": "14-S1", "amount": 8500},
+        {"source_id": "14-S2", "amount": 8500},
+        {"source_id": "14-S3", "amount": 8500}
+      ],
+      "price_status": "published_prices_agree_current_price_unconfirmed",
+      "confirmed_current_price_krw": null,
+      "modification_required_for_candidate": false,
+      "modification_availability": "미확인",
+      "unknowns_ko": ["전체 원료", "밥·반찬을 포함한 정식의 정확한 구성", "당일 판매·품절", "현장 가격"],
+      "web_checked_on": "2026-10-17",
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "M03",
+      "venue_id": "bebab-hongik-ro-3-3",
+      "name_ko": "차돌비빔밥",
+      "name_en_on_official_menu": "Beef Bibimbap",
+      "published_aliases": [],
+      "provider_dietary_label": {"value": null, "source_id": "14-S1", "note_ko": "별도 식이 표시 대신 소고기 포함 설명으로 판단"},
+      "ingredient_claims": [
+        {"source_id": "14-S1", "summary_ko": "채소와 구운 소고기 설명", "complete_ingredient_list": false}
+      ],
+      "fit": {
+        "A": {"status": "excluded_beef", "reason_ko": "공식 설명에 소고기 포함"},
+        "B": {"status": "candidate_preferred_beef", "reason_ko": "고기 한식 선호에 맞음"}
+      },
+      "price_observations_krw": [
+        {"source_id": "14-S1", "amount": 10000},
+        {"source_id": "14-S2", "amount": 11000},
+        {"source_id": "14-S3", "amount": 11000}
+      ],
+      "price_status": "conflicting_published_prices",
+      "confirmed_current_price_krw": null,
+      "modification_required_for_candidate": false,
+      "modification_availability": "미확인; 소고기 제거 시 비건이라는 근거 없음",
+      "unknowns_ko": ["전체 원료", "당일 판매·품절", "현재 가격"],
+      "web_checked_on": "2026-10-17",
+      "restaurant_confirmed_on": null
+    }
+  ],
+  "meal_suggestions": [
+    {
+      "id": "PAIR01",
+      "choices": {"A": "M01", "B": "M03"},
+      "published_price_totals_krw": [
+        {"source_id": "14-S1", "amount": 17500},
+        {"source_id": "14-S2", "amount": 19000},
+        {"source_id": "14-S3", "amount": 19000}
+      ],
+      "actual_meal_tested": false
+    },
+    {
+      "id": "PAIR02",
+      "choices": {"A": "M02", "B": "M03"},
+      "published_price_totals_krw": [
+        {"source_id": "14-S1", "amount": 18500},
+        {"source_id": "14-S2", "amount": 19500},
+        {"source_id": "14-S3", "amount": 19500}
+      ],
+      "actual_meal_tested": false
+    }
+  ],
+  "sources": [
+    {"id": "14-S1", "url": "https://bebab.kr/", "type": "업소 공식 설명", "verification_status": "확인", "checked_on": "2026-10-17", "menu_updated_on": null},
+    {"id": "14-S2", "url": "https://www.diningcode.com/profile.php?rid=84oz8ja06AlY", "type": "음식점 목록", "verification_status": "확인", "checked_on": "2026-10-17", "menu_updated_on": null},
+    {"id": "14-S3", "url": "https://polle.com/place/4dme7G/%EB%B9%84%EB%B0%A5", "type": "음식점 목록", "verification_status": "확인", "checked_on": "2026-10-17", "menu_updated_on": null},
+    {"id": "14-S4", "url": "https://www.happycow.net/reviews/bebab-seoul-369885", "type": "업소 목록과 이용 후기", "verification_status": "확인", "checked_on": "2026-10-17", "listing_updated_on": "2026-09-02", "menu_updated_on": null},
+    {"id": "14-D1", "url": "https://www.reddit.com/r/koreatravel/comments/16ziovn/best_vegan_food_in_seoul/", "type": "기존 수요 근거 150의 alphabet_789 댓글", "verification_status": "확인", "checked_on": "2026-10-17", "comment_posted_on": null}
+  ],
+  "interpretation_rules_ko": [
+    "확인은 원문과 요약의 대조 상태이며 음식 성분의 현장 검증 상태가 아님",
+    "웹 확인일을 업소 확인일이나 메뉴 수정일로 사용하지 않음",
+    "업소 비건 표시를 모든 알레르기·추가 식이 조건에 대한 적합성으로 변환하지 않음",
+    "게시 가격 합계는 계산값이며 결제 금액을 보장하지 않음",
+    "실제 사용자 효과·독창성·다른 업소의 정보 확보율은 검증하지 않음"
+  ]
+}

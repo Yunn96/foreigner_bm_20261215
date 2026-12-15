@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-04",
+  "passed": true,
+  "checks": [
+    "frozen runtime hash unchanged",
+    "food and composition ids preserved",
+    "added ingredient ids unique after sequential integration",
+    "term references exist",
+    "decision ingredient references exist including phase1 references",
+    "no duplicate food-option proposals",
+    "Wikipedia evidence URLs present",
+    "core decisions use non-OR core ingredients",
+    "required groups have >=2 explicit alternatives",
+    "alternative ingredient union equals evaluated set",
+    "OR ingredient group/operator metadata matches"
+  ],
+  "counts": {
+    "uniqueFoods": 32,
+    "uniqueFoodOptionDecisions": 108,
+    "usedWikipediaPages": 13
+  },
+  "sha256": {
+    "confirmed_repairs_proposed.json": "ac229e72e5874cc10df310f40c1bf888eb1cdb9bc05e9860abb5e98cfb57a5ac",
+    "pattern_repairs_proposed.json": "a1098e1e42c0589b40ec2809e857a4929f5edcc2450e8298744f1c9550326317",
+    "population_pattern_flags.json": "e5b1da6c3a4e2b76ae48da9c86ca1952d6f1c7440ed0c8ebc9209767b363116e"
+  },
+  "limits": "Structure and provenance consistency checks; not runtime engine validation or a new independent food audit."
+}

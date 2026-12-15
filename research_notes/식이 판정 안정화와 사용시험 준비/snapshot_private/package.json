@@ -1,0 +1,20 @@
+{
+  "name": "bitetrip-food-roulette",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Country-based food discovery MVP with evidence-aware dietary filtering",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.js",
+    "data:export": "python3 scripts/export-data.py && python3 scripts/export-everyday.py && python3 scripts/export-final-meals.py && python3 scripts/export-country-meals.py && python3 scripts/export-dining.py",
+    "data:meals": "python3 scripts/export-everyday.py && python3 scripts/export-final-meals.py && python3 scripts/export-country-meals.py && python3 scripts/export-dining.py",
+    "data:final-meals": "python3 scripts/export-final-meals.py",
+    "data:country-meals": "python3 scripts/export-country-meals.py",
+    "data:dining": "python3 scripts/export-dining.py",
+    "data:census": "python3 scripts/export-census.py",
+    "data:corrections": "node scripts/export-stabilized-corrections.mjs",
+    "data:guards": "node scripts/export-ingredient-guards.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

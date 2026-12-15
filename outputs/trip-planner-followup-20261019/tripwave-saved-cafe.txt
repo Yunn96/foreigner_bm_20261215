@@ -1,0 +1,81 @@
+- banner:
+  - navigation "Breadcrumb":
+    - list:
+      - link "All Trips":
+        - /url: /trips
+        - text: All Trips
+      - listitem: /
+      - listitem: Seoul mixed-diet friends - comparison test
+  - link "+ Invite":
+    - /url: /trip/9727a56c-db0f-465d-92ae-31e3fe7c706f/invite
+  - heading "Seoul mixed-diet friends - comparison test" [level=1]
+  - generic: Creator
+  - navigation "Trip sections":
+    - link "Dates Locked":
+      - /url: /trip/9727a56c-db0f-465d-92ae-31e3fe7c706f/dates
+      - text: Dates
+      - generic: Locked
+    - link "Places Locked":
+      - /url: /trip/9727a56c-db0f-465d-92ae-31e3fe7c706f/destinations
+      - text: Places
+      - generic: Locked
+    - link "Budget":
+      - /url: /trip/9727a56c-db0f-465d-92ae-31e3fe7c706f/budget
+    - link "Tasks":
+      - /url: /trip/9727a56c-db0f-465d-92ae-31e3fe7c706f/responsibilities
+    - link "Activity":
+      - /url: /trip/9727a56c-db0f-465d-92ae-31e3fe7c706f/activity
+    - link "Settings":
+      - /url: /trip/9727a56c-db0f-465d-92ae-31e3fe7c706f/settings
+- main:
+  - heading "Itinerary" [level=2]
+  - paragraph: 5 items planned
+  - button "Add Item":
+    - text: Add Item
+  - heading "🪄 AI draft — vote items onto the itinerary" [level=3]:
+    - generic: 🪄
+    - text: AI draft — vote items onto the itinerary
+  - paragraph: Majority of 1 attendees auto-adds an item. Thumbs-down enough and it drops.
+  - button "Show" [active]
+  - button "+ Plan B"
+  - button "Regenerate"
+  - generic: Fri, Oct 23
+  - generic: Traditional Bibimbap Lunch
+  - generic: Restaurant
+  - paragraph: 12:30 PM → 1:30 PM
+  - generic: Gogung Bibimbap, Insadong, Seoul
+  - paragraph: Enjoy a classic Korean bibimbap, with options for both vegan and meat-eaters, in a traditional setting near the palace.
+  - button "Edit item":
+  - button "Delete item":
+  - generic: Discover Hongdae's Youth Culture
+  - generic: Activity
+  - paragraph: 2:30 PM → 6:00 PM
+  - generic: Hongdae, Seoul
+  - paragraph: Immerse yourself in the vibrant streets of Hongdae, known for its indie music, street art, fashion, and unique cafes.
+  - button "Edit item":
+  - button "Delete item":
+  - generic: Explore Gyeongbokgung Palace
+  - generic: Activity
+  - paragraph: 9:30 AM → 12:00 PM
+  - generic: Gyeongbokgung Palace, Seoul
+  - paragraph: Wander through the grandest of Seoul's five palaces, experiencing Joseon Dynasty history and architecture.
+  - button "Edit item":
+  - button "Delete item":
+  - generic: Casual Burger Dinner
+  - generic: Restaurant
+  - paragraph: 6:30 PM → 7:30 PM
+  - generic: The Famous Burger, Hongdae, Seoul
+  - paragraph: Savor gourmet burgers with options for both delicious meat patties and satisfying plant-based alternatives in a trendy Hongdae spot.
+  - button "Edit item":
+  - button "Delete item":
+  - generic: Relaxing Vegan Cafe Break
+  - generic: Activity
+  - paragraph: 1:30 PM → 2:15 PM
+  - generic: Namusae, Ikseondong
+  - paragraph: Unwind with a coffee and a vegan pastry at a charming cafe, fulfilling the group's request for a dedicated rest period.
+  - button "Edit item":
+  - button "Delete item":
+- button "Open trip chat":
+  - generic: Chat
+- region "Notifications"
+- alert: Seoul mixed-diet friends - comparison test

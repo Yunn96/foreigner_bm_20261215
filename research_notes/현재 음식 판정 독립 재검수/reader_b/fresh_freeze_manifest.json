@@ -1,0 +1,30 @@
+{
+  "auditId": "food-audit42-fresh-2026-11-10-v1",
+  "reader": "reader_b",
+  "frozenAt": "2026-11-10T14:46:36.693767Z",
+  "frozen": true,
+  "phase": "fresh_holdout_before_outcome_comparison",
+  "outputs": {
+    "fresh_reference.json": "92703a3a1c59f9f23371ab21c8ca8dad61c18fdba28e76ccc44c7fd9658fbdfa",
+    "fresh_source_ledger.json": "f1093b1ee3fb3b112e4797be5843587e25ffa6ee33102b6a572734df5f59cd65",
+    "fresh_notes.md": "e1a8cfb34b9013446060792a73c10d4f3ba7824a0d16cfee888ffce2898a913d",
+    "fresh_validation.json": "92f2f3b781a6da6f8e0829f0c49844aec6d4767eef53887ab52b7f02bb8272de",
+    "fresh_retrieval_events.json": "fb56c7439375d8f1c228e8a062d1eac7eb88e7f8d317137e482ad35f159f6ed1"
+  },
+  "neutralInputs": {
+    "fresh_reader_b_packet.json": "28d7f11b9390288875b9dacd2dbad92b7c1796e69d670f604a6ec5e24215eab4",
+    "protocol_blind.md": "153c6904384756ab254819238627dcdf434e0cdc4038f1c3cc9030cb71016ba1",
+    "reference_schema.json": "c8482e7b8bbc745ea9db01954c5ab4065d1755ee92720cb6729560d32a6a647d",
+    "fresh_sampling_plan.md": "fad630840b6f87ddcbc81b0a5388908062e8a9a1c820095b0cd7bfc0ddf6cefd",
+    "fresh_scope_protocol_amendment.md": "bae5e60789ea5b0023a526f515e3dd9ea801a7cb2255224dcfc13b5e74199fc9"
+  },
+  "initialFrozenHashes": {
+    "reference.json": "71eaf56b03c6874333d76557afa874fc3e49f3ba99ac18f7d29ff5bdfaf996fc",
+    "source_ledger.json": "a047bc25d59b7a0ae320499aa85a940f596f6f895baff7d308d1119c3d21be63",
+    "notes.md": "f7f08659d0e5b28e311826dfca51f7599d84666f33280270399aeb3b1fd031ca"
+  },
+  "caseCount": 33,
+  "decisionCount": 297,
+  "noCandidateOrOtherReaderOutputsRead": true,
+  "policy": "Do not overwrite frozen reference. Subsequent clarification only in separate amendment. No case replacement."
+}

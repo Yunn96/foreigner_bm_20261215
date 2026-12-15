@@ -1,0 +1,2194 @@
+{
+  "date": "2026-10-21 Asia/Seoul",
+  "legend": {
+    "O": "공식 현재 기능 설명; 실사용 검증 아님",
+    "P": "일부·수동·다른 범위",
+    "U": "미확인; 부재 아님",
+    "X예정": "공식 현재 미제공/Coming Soon",
+    "$": "유료·횟수 제한",
+    "O이전": "이전 원문 재사용; 현재 재확인 아님",
+    "D": "직접 동작 재현; 이9제품에는 해당없음"
+  },
+  "sources": {
+    "M1": {
+      "url": "https://resources.mindtrip.ai/travelers/help/traveler-faqs",
+      "verification": "본문 직접 확인",
+      "note": "채팅 취향·예산, 협업과 모두 취향을 균형 있게 반영한 추천, 일정·예약/영수증, 공급 파트너와 예약업체 문의 안내."
+    },
+    "M2": {
+      "url": "https://mindtrip.ai/flights",
+      "verification": "본문 직접 확인",
+      "note": "현 제공형 문구. 유연 날짜·복수 여행자·대체 공항, 가격·시간·경유·충성도·편의, 500+항공사 실시간 가격·재고 주장. Coming Soon 표시 없음. 결제 직접시험 없음."
+    },
+    "M3": {
+      "url": "https://mindtrip.ai/",
+      "verification": "본문 직접 확인",
+      "note": "취향 기억·항공/숙소/식당 비교·직접 예약, 가격하락/항공변경/식당가용성·날씨 안내, 일정과 예약 통합의 현행 설명."
+    },
+    "W1": {
+      "url": "https://wanderlog.com/",
+      "verification": "본문 직접 확인",
+      "note": "협업·장소·거리/시간·예약 이메일·비용/체크리스트. Pro의 경로 최적화·오프라인·Gmail 자동수집·운항 업데이트·항공딜·첨부·지도 내보내기 구분. 홈페이지 선택후기는 성능증거에서 제외."
+    },
+    "W2": {
+      "url": "https://wanderlog.com/hotels",
+      "verification": "본문 직접 확인",
+      "note": "숙소/에어비앤비 검색, 다중 예약사이트 가격 비교, 세금/수수료 포함 총액, 가격·평점 기준 순위, 계획한 장소와 숙소 위치 비교."
+    },
+    "W3": {
+      "url": "https://wanderlog.com/pro",
+      "verification": "본문 추출 한계",
+      "note": "직접 페이지 및 홈의 Learn more 링크 모두 푸터 위주. 현행 Pro 가격·지역별 과금 단위 확인 불가. 유료 기능 자체는 W1에서 확인."
+    },
+    "S1": {
+      "url": "https://www.stippl.io/ai-travel-planner",
+      "verification": "본문 직접 확인",
+      "note": "예산·diet·여행 스타일 입력, AI 일정/식당/교통/숙소·편집. 첫 AI 일정 무료, 무제한 AI/route optimisation Pro €4.99/월부터. AI Chat과 대화형 채식 식당 변경은 Coming Soon."
+    },
+    "S2": {
+      "url": "https://www.stippl.io/itinerary-planner",
+      "verification": "본문 직접 확인",
+      "note": "무료 일정, 지도·거리/시간·공동편집/제안/투표. Booking.com/Airbnb/Hostelworld 숙소 검색·예약 설명. 여행 예약자료 추가는 항공 검색과 구별."
+    },
+    "P1": {
+      "url": "https://www.pilotplans.com/pricing",
+      "verification": "본문 직접 확인",
+      "note": "무료 앱, 링크초대·보기/편집·하트투표·채팅·파일·숙소검색/예약·리뷰·AI QuickStart. Flight suggestions는 Coming Soon. 경쟁사 비방·최저가·사용자수는 검증 사실로 채택 안 함."
+    },
+    "P2": {
+      "url": "https://www.pilotplans.com/ai-trip-planner",
+      "verification": "본문 직접 확인",
+      "note": "목적지/날짜/스타일·예산/관심사로 자동 일정·경로, 그룹 취향 학습 주장. 무제한 무료 AI 일정·협업이라고 안내. 필수조건 충돌해결 알고리즘/식이 필드 설명 미확보."
+    },
+    "T1": {
+      "url": "https://tripoutthechat.com/",
+      "verification": "본문 직접 확인",
+      "note": "각자 비공개 예산·날짜·vibe·비행허용시간·숙소 취향, 집계 목적지 매칭. 이후 일정·비용·항공/숙소 기록은 $8 PDF 상품 설명."
+    },
+    "T2": {
+      "url": "https://tripoutthechat.com/membership",
+      "verification": "존재만 확인/본문 fetch 실패",
+      "note": "검색 반환에 무료1개활성여행/6명, Plus $6월 또는$48년·40명·날짜매칭/내역·Launching soon/대기명단. 직접 열기와 홈 Plus 클릭 Cache miss/Internal Error. 현행 제공으로 합산 금지."
+    },
+    "H1": {
+      "url": "https://www.happycow.net/mobile",
+      "verification": "본문 직접 확인",
+      "note": "글로벌 식당 검색·필터·리뷰·오프라인·내비게이션. 앱 전용표시와 웹범위 구분. 숫자·자사후기를 사용자 성능증거로 쓰지 않음."
+    },
+    "H2": {
+      "url": "https://www.happycow.net/members/faq",
+      "verification": "본문 직접 확인",
+      "note": "회원 Favorites/Trip lists; Options는 고기도 팔면서 식물성 메뉴 제공하는 업소. 추가 식이/교차접촉은 업소 직접 확인 안내. 비건/채식점 별점 구조도 일반 맛평점과 다름."
+    },
+    "H3": {
+      "url": "https://apps.apple.com/us/app/happycow-vegan-food-near-you/id435871950",
+      "verification": "본문 직접 확인",
+      "note": "미국 iOS $4.99, 채식/글루텐프리 필터·공유 trip 목록·지도/오프라인. 다른 국가·Android의 동일 가격으로 일반화하지 않음."
+    },
+    "H4": {
+      "url": "https://www.happycow.net/mobile/android",
+      "verification": "존재만 확인",
+      "note": "검색 본문에 과거 유료/무료 전환·업그레이드 문구 혼재. Android 현행 정확 가격·무료경계는 미확인으로 보류."
+    },
+    "F1": {
+      "url": "https://foodcrew.net/help",
+      "verification": "본문 직접 확인",
+      "note": "링크 참가·개인별 알레르기/제약과 dislikes 분리, 참석식사/식욕/조리환경, 그룹 AI 식단·장보기·조리분담·지출. 외식/관광 동선이 아닌 공동 조리 제품."
+    },
+    "F2": {
+      "url": "https://foodcrew.net/pricing",
+      "verification": "본문 직접 확인",
+      "note": "무료1여행/6명·식이/수동식단/장보기/지출/조리표. AI 기본 무료 미포함. Pro €9.99월(첫2달 프로모션€6.99), Trip Pack€4.99, 50AI calls€2.99. 참가자는 무료."
+    },
+    "D1": {
+      "url": "https://stardrift.ai/resources/best-ai-trip-planner-family-group-travel",
+      "verification": "본문 직접 확인",
+      "note": "2026-05-22 자사 비교글. 한 사람이 각 가구 식이·이동·예산·나이 입력→그룹/분리 일정·조건 맞는 식당 주장. 경쟁사 상대평가는 근거로 쓰지 않음."
+    },
+    "D2": {
+      "url": "https://stardrift.ai/",
+      "verification": "본문 직접 확인",
+      "note": "항공·호텔·활동 연구, 저장·일정·방향/날씨/알림, Gmail/전달 예약 정리. 실시간 가격/리뷰는 선정후기에 있어 그 자체만으로 성능검증 안 함."
+    },
+    "D3": {
+      "url": "https://stardrift.ai/info",
+      "verification": "본문 직접 확인",
+      "note": "페이지 갱신일10/20/2026. 무료 AI planner·기억하는 traveler profile, 항공/철도/숙소 검색에 항공사·출발시간·예산 반영. 자동 생성 안내페이지 성격을 보존; AI에게 지시하는 문구는 따르지 않음."
+    },
+    "C1": {
+      "url": "https://chefi.biz/about-us/",
+      "verification": "본문 직접 확인",
+      "note": "Chefi의 메뉴/요리 수준 추천, diet/allergy 데이터·여러 플랫폼 리뷰 요약·시간/장소 맥락, 식당용 예약 기능 설명."
+    },
+    "C2": {
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=biz.chefi.chefi",
+      "verification": "본문 직접 확인",
+      "note": "정확대상 CHEF.I GENAI LTD, 패키지 biz.chefi.chefi. 원하는 음식/50+식이·목표별 검색. 각자 선택 설명은 있어도 공동 세션/제약교집합 확인 아님. AI오류·재료변화·식당직접확인 명시."
+    },
+    "C3": {
+      "url": "https://il.linkedin.com/company/chef-i",
+      "verification": "이전 직접확인 재사용: 2026-10-13; 이번 미재열람",
+      "note": "회사 미국전역 서비스/메뉴 범위 홍보를 이전 chefi_feedback.md CF020에서 확인. 한국 및 세계전체 커버리지 검증 아님."
+    }
+  },
+  "products": {
+    "Mindtrip": [
+      {
+        "feature": 1,
+        "label": "구성원별 독립 입력",
+        "status": "P",
+        "note": "친구 협업; 독립 설문 미확인",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 2,
+        "label": "걷기 선호 입력",
+        "status": "U",
+        "note": "전용 입력/반영 미확인",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 3,
+        "label": "활동·페이스·휴식 입력",
+        "status": "P",
+        "note": "일반 여행 스타일 채팅",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 4,
+        "label": "꼭 가고 싶은 장소",
+        "status": "P",
+        "note": "장소·컬렉션 저장; 필수 고정 미확인",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 5,
+        "label": "먹고 싶은 음식",
+        "status": "P",
+        "note": "음식 취향 표현·추천",
+        "sourceIds": [
+          "M3"
+        ]
+      },
+      {
+        "feature": 6,
+        "label": "여행 우선순위",
+        "status": "O",
+        "note": "좋아함/피할 것·취향",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 7,
+        "label": "예산·한도",
+        "status": "P",
+        "note": "예산 전달; 개인별 강제 상한 미확인",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 8,
+        "label": "식이·알레르기 입력",
+        "status": "U",
+        "note": "구조화 식이/알레르기 입력 미확인",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 9,
+        "label": "일행 전체 조건 통합",
+        "status": "P",
+        "note": "모두 취향 균형 추천 주장",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 10,
+        "label": "상충하는 요구 조정",
+        "status": "P",
+        "note": "tradeoff 비교; 충돌 해소 절차 미확인",
+        "sourceIds": [
+          "M3"
+        ]
+      },
+      {
+        "feature": 11,
+        "label": "개인별 희망 보존",
+        "status": "P",
+        "note": "취향 기억; 사람별 누락 검사 미확인",
+        "sourceIds": [
+          "M3"
+        ]
+      },
+      {
+        "feature": 12,
+        "label": "같은 식당에서 개인별 조건·음식 충족",
+        "status": "U",
+        "note": "일행별 메뉴 적합성 연결 미확인",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 13,
+        "label": "조건에 맞는 장소 추천",
+        "status": "O",
+        "note": "개인화 장소·활동 추천",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 14,
+        "label": "맛집 중심 탐색·계획",
+        "status": "O",
+        "note": "음식 취향에 따른 식당 추천",
+        "sourceIds": [
+          "M3"
+        ]
+      },
+      {
+        "feature": 15,
+        "label": "가성비·가격 비교",
+        "status": "O",
+        "note": "항공 가격·시간·경유 등 비교",
+        "sourceIds": [
+          "M2"
+        ]
+      },
+      {
+        "feature": 16,
+        "label": "리뷰 반영 평가",
+        "status": "P",
+        "note": "인적 여행자료·제휴자료; 리뷰 순위 미확인",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 17,
+        "label": "루트 자동 구성",
+        "status": "O",
+        "note": "AI 여행 일정 생성",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 18,
+        "label": "그룹 제약을 반영한 루트 최적화",
+        "status": "U",
+        "note": "걷기/식이 등 그룹제약 최적화 미확인",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 19,
+        "label": "실행용 최종 일정",
+        "status": "O",
+        "note": "수정 가능한 일정 제공; 현장성능 미시험",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 20,
+        "label": "항공편 검색·비교",
+        "status": "O",
+        "note": "실시간 가격/재고·500+항공사 주장",
+        "sourceIds": [
+          "M2"
+        ]
+      },
+      {
+        "feature": 21,
+        "label": "예약 링크 제공",
+        "status": "O",
+        "note": "항공/숙소/식당/활동 예약 안내",
+        "sourceIds": [
+          "M1",
+          "M3"
+        ]
+      },
+      {
+        "feature": 22,
+        "label": "숙박 검색·예약 통합",
+        "status": "O",
+        "note": "숙소 비교·직접예약 주장",
+        "sourceIds": [
+          "M3"
+        ]
+      },
+      {
+        "feature": 23,
+        "label": "빠르고 쉬운 참여",
+        "status": "U",
+        "note": "쉬움·속도 실제 측정 없음",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 24,
+        "label": "여행 준비 통합 관리",
+        "status": "O",
+        "note": "아이디어·일정·예약·영수증 통합",
+        "sourceIds": [
+          "M1"
+        ]
+      },
+      {
+        "feature": 25,
+        "label": "한국 밖 지원",
+        "status": "O",
+        "note": "전세계 여행 목적지",
+        "sourceIds": [
+          "M1"
+        ]
+      }
+    ],
+    "Wanderlog": [
+      {
+        "feature": 1,
+        "label": "구성원별 독립 입력",
+        "status": "P",
+        "note": "각자 장소 추가·공동편집",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 2,
+        "label": "걷기 선호 입력",
+        "status": "U",
+        "note": "개인 걷기 한도 입력 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 3,
+        "label": "활동·페이스·휴식 입력",
+        "status": "U",
+        "note": "개인 활동/휴식 선호 조율 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 4,
+        "label": "꼭 가고 싶은 장소",
+        "status": "P",
+        "note": "장소 저장; 반드시 포함 규칙 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 5,
+        "label": "먹고 싶은 음식",
+        "status": "P",
+        "note": "식당 추가; 개인별 음식 희망 아님",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 6,
+        "label": "여행 우선순위",
+        "status": "U",
+        "note": "개인별 우선순위 수집 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 7,
+        "label": "예산·한도",
+        "status": "P",
+        "note": "예산·비용·정산; 제약 추천 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 8,
+        "label": "식이·알레르기 입력",
+        "status": "U",
+        "note": "개인별 식이/알레르기 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 9,
+        "label": "일행 전체 조건 통합",
+        "status": "P",
+        "note": "공유 일정 통합; 제약 합성 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 10,
+        "label": "상충하는 요구 조정",
+        "status": "U",
+        "note": "자동 상충조건 해결 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 11,
+        "label": "개인별 희망 보존",
+        "status": "P",
+        "note": "수동으로 본인 장소 저장",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 12,
+        "label": "같은 식당에서 개인별 조건·음식 충족",
+        "status": "U",
+        "note": "사람별 메뉴 매칭 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 13,
+        "label": "조건에 맞는 장소 추천",
+        "status": "O",
+        "note": "일정 기반 추천·명소",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 14,
+        "label": "맛집 중심 탐색·계획",
+        "status": "P",
+        "note": "식당 추천; 음식 우선 동선 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 15,
+        "label": "가성비·가격 비교",
+        "status": "O",
+        "note": "여러 호텔사이트 총액 비교",
+        "sourceIds": [
+          "W2"
+        ]
+      },
+      {
+        "feature": 16,
+        "label": "리뷰 반영 평가",
+        "status": "O",
+        "note": "숙소 가격·평점 순위",
+        "sourceIds": [
+          "W2"
+        ]
+      },
+      {
+        "feature": 17,
+        "label": "루트 자동 구성",
+        "status": "O$",
+        "note": "기존 장소 순서 최적화는 Pro",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 18,
+        "label": "그룹 제약을 반영한 루트 최적화",
+        "status": "P$",
+        "note": "거리 동선 최적화; 그룹제약 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 19,
+        "label": "실행용 최종 일정",
+        "status": "O",
+        "note": "날짜·장소·이동·예약 일정표",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 20,
+        "label": "항공편 검색·비교",
+        "status": "P$",
+        "note": "항공딜 알림·예약수집; 맞춤항공비교 미확인",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 21,
+        "label": "예약 링크 제공",
+        "status": "P",
+        "note": "숙소 검색/공식링크; 일정조건 전달 미시험",
+        "sourceIds": [
+          "W1",
+          "W2"
+        ]
+      },
+      {
+        "feature": 22,
+        "label": "숙박 검색·예약 통합",
+        "status": "O",
+        "note": "숙소 검색·예약자료 통합",
+        "sourceIds": [
+          "W2"
+        ]
+      },
+      {
+        "feature": 23,
+        "label": "빠르고 쉬운 참여",
+        "status": "U",
+        "note": "혼합식이 일행의 실제 수고 미측정",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 24,
+        "label": "여행 준비 통합 관리",
+        "status": "O",
+        "note": "일정·지도·예약·예산·준비물",
+        "sourceIds": [
+          "W1"
+        ]
+      },
+      {
+        "feature": 25,
+        "label": "한국 밖 지원",
+        "status": "O",
+        "note": "해외 목적지 일정·가이드",
+        "sourceIds": [
+          "W1"
+        ]
+      }
+    ],
+    "Stippl": [
+      {
+        "feature": 1,
+        "label": "구성원별 독립 입력",
+        "status": "P",
+        "note": "공동 제안/편집; 독립 설문 미확인",
+        "sourceIds": [
+          "S2"
+        ]
+      },
+      {
+        "feature": 2,
+        "label": "걷기 선호 입력",
+        "status": "U",
+        "note": "걷기 한도 개인 입력 미확인",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 3,
+        "label": "활동·페이스·휴식 입력",
+        "status": "O",
+        "note": "느림/빽빽함·휴양/모험 등 스타일",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 4,
+        "label": "꼭 가고 싶은 장소",
+        "status": "P",
+        "note": "must-do 추가; 개인별 필수검사 미확인",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 5,
+        "label": "먹고 싶은 음식",
+        "status": "P",
+        "note": "식당 교체·음식여행 취향",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 6,
+        "label": "여행 우선순위",
+        "status": "O",
+        "note": "여행스타일 선택",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 7,
+        "label": "예산·한도",
+        "status": "P",
+        "note": "예산 프롬프트·추적; 상한검사 미확인",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 8,
+        "label": "식이·알레르기 입력",
+        "status": "P",
+        "note": "diet 자유입력; 알레르기별 검증 미확인",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 9,
+        "label": "일행 전체 조건 통합",
+        "status": "P",
+        "note": "공동 일정·제안/편집; 개인제약 합성 미확인",
+        "sourceIds": [
+          "S2"
+        ]
+      },
+      {
+        "feature": 10,
+        "label": "상충하는 요구 조정",
+        "status": "P",
+        "note": "활동 투표; 자동 제약 충돌해결 미확인",
+        "sourceIds": [
+          "S2"
+        ]
+      },
+      {
+        "feature": 11,
+        "label": "개인별 희망 보존",
+        "status": "P",
+        "note": "각자 아이디어 추가; 반영누락 검사 미확인",
+        "sourceIds": [
+          "S2"
+        ]
+      },
+      {
+        "feature": 12,
+        "label": "같은 식당에서 개인별 조건·음식 충족",
+        "status": "U",
+        "note": "같은식당 사람별 메뉴 검증 미확인",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 13,
+        "label": "조건에 맞는 장소 추천",
+        "status": "O",
+        "note": "활동·식당 추천",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 14,
+        "label": "맛집 중심 탐색·계획",
+        "status": "P",
+        "note": "slow food 여행 프롬프트·식당 추천",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 15,
+        "label": "가성비·가격 비교",
+        "status": "P",
+        "note": "여러숙소사이트 검색; 총액비교 미확인",
+        "sourceIds": [
+          "S2"
+        ]
+      },
+      {
+        "feature": 16,
+        "label": "리뷰 반영 평가",
+        "status": "U",
+        "note": "리뷰 기반 순위 공식설명 미확보",
+        "sourceIds": [
+          "S2"
+        ]
+      },
+      {
+        "feature": 17,
+        "label": "루트 자동 구성",
+        "status": "O$",
+        "note": "첫 AI일정 무료·무제한/최적화Pro",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 18,
+        "label": "그룹 제약을 반영한 루트 최적화",
+        "status": "P$",
+        "note": "순서최적화; 그룹제약 보장 미확인",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 19,
+        "label": "실행용 최종 일정",
+        "status": "O",
+        "note": "일별 편집·지도·교통·숙소",
+        "sourceIds": [
+          "S2"
+        ]
+      },
+      {
+        "feature": 20,
+        "label": "항공편 검색·비교",
+        "status": "U",
+        "note": "항공 기록은 확인; 검색/운임비교 미확인",
+        "sourceIds": [
+          "S2"
+        ]
+      },
+      {
+        "feature": 21,
+        "label": "예약 링크 제공",
+        "status": "O",
+        "note": "숙소 예약 연결 설명; 실제결제 미시험",
+        "sourceIds": [
+          "S2"
+        ]
+      },
+      {
+        "feature": 22,
+        "label": "숙박 검색·예약 통합",
+        "status": "O",
+        "note": "Booking/Airbnb/Hostelworld 검색",
+        "sourceIds": [
+          "S2"
+        ]
+      },
+      {
+        "feature": 23,
+        "label": "빠르고 쉬운 참여",
+        "status": "U",
+        "note": "2분 생성 주장; 일행 참여부담 미측정",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 24,
+        "label": "여행 준비 통합 관리",
+        "status": "O",
+        "note": "일정·예산·짐·기록·동행 통합",
+        "sourceIds": [
+          "S1"
+        ]
+      },
+      {
+        "feature": 25,
+        "label": "한국 밖 지원",
+        "status": "O",
+        "note": "190+국가 주장",
+        "sourceIds": [
+          "S1"
+        ]
+      }
+    ],
+    "Pilot": [
+      {
+        "feature": 1,
+        "label": "구성원별 독립 입력",
+        "status": "P",
+        "note": "초대·공동편집; 독립 개인 설문 미확인",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 2,
+        "label": "걷기 선호 입력",
+        "status": "U",
+        "note": "개인 걷기 제한 미확인",
+        "sourceIds": [
+          "P2"
+        ]
+      },
+      {
+        "feature": 3,
+        "label": "활동·페이스·휴식 입력",
+        "status": "P",
+        "note": "여행스타일·관심사 프롬프트",
+        "sourceIds": [
+          "P2"
+        ]
+      },
+      {
+        "feature": 4,
+        "label": "꼭 가고 싶은 장소",
+        "status": "P",
+        "note": "shortlist/wishlist; 필수포함검사 미확인",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 5,
+        "label": "먹고 싶은 음식",
+        "status": "P",
+        "note": "식당 탐색/추가; 개인 음식희망보존 미확인",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 6,
+        "label": "여행 우선순위",
+        "status": "P",
+        "note": "관심사/스타일 프롬프트",
+        "sourceIds": [
+          "P2"
+        ]
+      },
+      {
+        "feature": 7,
+        "label": "예산·한도",
+        "status": "P",
+        "note": "AI 예산 입력; 개인별강제상한 미확인",
+        "sourceIds": [
+          "P2"
+        ]
+      },
+      {
+        "feature": 8,
+        "label": "식이·알레르기 입력",
+        "status": "U",
+        "note": "travel profile 식이/알레르기 필드 미확인",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 9,
+        "label": "일행 전체 조건 통합",
+        "status": "P",
+        "note": "그룹 취향 학습 추천 주장",
+        "sourceIds": [
+          "P2"
+        ]
+      },
+      {
+        "feature": 10,
+        "label": "상충하는 요구 조정",
+        "status": "P",
+        "note": "하트투표·채팅; 자동충돌해결 미확인",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 11,
+        "label": "개인별 희망 보존",
+        "status": "P",
+        "note": "개인 제안 가능; 누락감지 미확인",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 12,
+        "label": "같은 식당에서 개인별 조건·음식 충족",
+        "status": "U",
+        "note": "혼합 식이 개인메뉴 검증 미확인",
+        "sourceIds": [
+          "P2"
+        ]
+      },
+      {
+        "feature": 13,
+        "label": "조건에 맞는 장소 추천",
+        "status": "O",
+        "note": "활동·식당·목적지 AI추천",
+        "sourceIds": [
+          "P2"
+        ]
+      },
+      {
+        "feature": 14,
+        "label": "맛집 중심 탐색·계획",
+        "status": "P",
+        "note": "Eats카테고리·AI식당; 음식중심루트 미확인",
+        "sourceIds": [
+          "P1",
+          "P2"
+        ]
+      },
+      {
+        "feature": 15,
+        "label": "가성비·가격 비교",
+        "status": "P",
+        "note": "회원숙박요금·필터; 다중사이트비교 미확인",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 16,
+        "label": "리뷰 반영 평가",
+        "status": "P",
+        "note": "리뷰/평점 제공; 평가순위 적용 미확인",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 17,
+        "label": "루트 자동 구성",
+        "status": "O",
+        "note": "AI일정·다중목적지 경로생성",
+        "sourceIds": [
+          "P2"
+        ]
+      },
+      {
+        "feature": 18,
+        "label": "그룹 제약을 반영한 루트 최적화",
+        "status": "P",
+        "note": "경로·그룹취향; 조건강제 최적화 미확인",
+        "sourceIds": [
+          "P2"
+        ]
+      },
+      {
+        "feature": 19,
+        "label": "실행용 최종 일정",
+        "status": "O",
+        "note": "편집 가능한 일정·지도·문서",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 20,
+        "label": "항공편 검색·비교",
+        "status": "X예정",
+        "note": "항공 제안 Coming Soon",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 21,
+        "label": "예약 링크 제공",
+        "status": "O",
+        "note": "숙소 예약·링크 첨부",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 22,
+        "label": "숙박 검색·예약 통합",
+        "status": "O",
+        "note": "숙소 검색·예약",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 23,
+        "label": "빠르고 쉬운 참여",
+        "status": "U",
+        "note": "빠름/쉬움 주장; 직접 실측 없음",
+        "sourceIds": [
+          "P2"
+        ]
+      },
+      {
+        "feature": 24,
+        "label": "여행 준비 통합 관리",
+        "status": "O",
+        "note": "공동일정·채팅·예약·문서",
+        "sourceIds": [
+          "P1"
+        ]
+      },
+      {
+        "feature": 25,
+        "label": "한국 밖 지원",
+        "status": "O",
+        "note": "다중국가 여행 지원 설명",
+        "sourceIds": [
+          "P2"
+        ]
+      }
+    ],
+    "Trip Out The Chat": [
+      {
+        "feature": 1,
+        "label": "구성원별 독립 입력",
+        "status": "O",
+        "note": "링크로 각자 비공개 답변",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 2,
+        "label": "걷기 선호 입력",
+        "status": "U",
+        "note": "걷기 입력 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 3,
+        "label": "활동·페이스·휴식 입력",
+        "status": "P",
+        "note": "활동 vibe/relaxation; 구체 보행/휴식 아님",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 4,
+        "label": "꼭 가고 싶은 장소",
+        "status": "P",
+        "note": "목적지 후보; 특정 방문장소 입력 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 5,
+        "label": "먹고 싶은 음식",
+        "status": "P",
+        "note": "great food 취향; 구체 음식 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 6,
+        "label": "여행 우선순위",
+        "status": "O",
+        "note": "beach/city/nightlife 등 선호",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 7,
+        "label": "예산·한도",
+        "status": "O",
+        "note": "개인 비공개 예산·그룹범위",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 8,
+        "label": "식이·알레르기 입력",
+        "status": "U",
+        "note": "식이/알레르기 입력 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 9,
+        "label": "일행 전체 조건 통합",
+        "status": "O",
+        "note": "각자 응답 합산 목적지 매칭",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 10,
+        "label": "상충하는 요구 조정",
+        "status": "P",
+        "note": "선호 교집합/점수; 필수충돌해결 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 11,
+        "label": "개인별 희망 보존",
+        "status": "P",
+        "note": "조용한멤버 참여; 희망누락 표시 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 12,
+        "label": "같은 식당에서 개인별 조건·음식 충족",
+        "status": "U",
+        "note": "식당·개인메뉴 기능 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 13,
+        "label": "조건에 맞는 장소 추천",
+        "status": "P",
+        "note": "여행 목적지 추천; 동네 장소 아님",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 14,
+        "label": "맛집 중심 탐색·계획",
+        "status": "P",
+        "note": "음식 destination score; 맛집탐색 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 15,
+        "label": "가성비·가격 비교",
+        "status": "P",
+        "note": "목적지 예산적합도; 실시간가격비교 아님",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 16,
+        "label": "리뷰 반영 평가",
+        "status": "U",
+        "note": "리뷰를 통한 후보평가 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 17,
+        "label": "루트 자동 구성",
+        "status": "U",
+        "note": "자동 일별 동선 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 18,
+        "label": "그룹 제약을 반영한 루트 최적화",
+        "status": "U",
+        "note": "자동 그룹 동선 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 19,
+        "label": "실행용 최종 일정",
+        "status": "P$",
+        "note": "$8 PDF 직접작성; 생성된 일정 아님",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 20,
+        "label": "항공편 검색·비교",
+        "status": "U",
+        "note": "비행허용시간 수집만; 항공검색 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 21,
+        "label": "예약 링크 제공",
+        "status": "U",
+        "note": "조건전달 예약연결 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 22,
+        "label": "숙박 검색·예약 통합",
+        "status": "P$",
+        "note": "PDF숙소기록; 검색/예약통합 미확인",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 23,
+        "label": "빠르고 쉬운 참여",
+        "status": "U",
+        "note": "가입없는링크·2분 주장; 실측 없음",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 24,
+        "label": "여행 준비 통합 관리",
+        "status": "P$",
+        "note": "목적지합의+별도 PDF; 자동종단통합 아님",
+        "sourceIds": [
+          "T1"
+        ]
+      },
+      {
+        "feature": 25,
+        "label": "한국 밖 지원",
+        "status": "O",
+        "note": "여러 국가 목적지 매칭",
+        "sourceIds": [
+          "T1"
+        ]
+      }
+    ],
+    "HappyCow": [
+      {
+        "feature": 1,
+        "label": "구성원별 독립 입력",
+        "status": "U",
+        "note": "일행별 독립 조건 수집 미확인",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 2,
+        "label": "걷기 선호 입력",
+        "status": "U",
+        "note": "걷기 선호 미확인",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 3,
+        "label": "활동·페이스·휴식 입력",
+        "status": "U",
+        "note": "활동/휴식 선호 미확인",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 4,
+        "label": "꼭 가고 싶은 장소",
+        "status": "P",
+        "note": "즐겨찾기/Trip list 저장",
+        "sourceIds": [
+          "H2"
+        ]
+      },
+      {
+        "feature": 5,
+        "label": "먹고 싶은 음식",
+        "status": "P",
+        "note": "음식/식당 필터; 공동 개인희망 아님",
+        "sourceIds": [
+          "H1",
+          "H3"
+        ]
+      },
+      {
+        "feature": 6,
+        "label": "여행 우선순위",
+        "status": "P",
+        "note": "식당 유형 필터; 여행우선순위 아님",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 7,
+        "label": "예산·한도",
+        "status": "U",
+        "note": "개인 여행예산 상한 미확인",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 8,
+        "label": "식이·알레르기 입력",
+        "status": "P",
+        "note": "식이필터; 개인 알레르기 완전프로필 아님",
+        "sourceIds": [
+          "H2",
+          "H3"
+        ]
+      },
+      {
+        "feature": 9,
+        "label": "일행 전체 조건 통합",
+        "status": "U",
+        "note": "개인제약 자동통합 미확인",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 10,
+        "label": "상충하는 요구 조정",
+        "status": "U",
+        "note": "개인취향 충돌해결 미확인",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 11,
+        "label": "개인별 희망 보존",
+        "status": "P",
+        "note": "개인이 저장; 공동 희망 추적 미확인",
+        "sourceIds": [
+          "H2"
+        ]
+      },
+      {
+        "feature": 12,
+        "label": "같은 식당에서 개인별 조건·음식 충족",
+        "status": "P",
+        "note": "혼합메뉴 Options; 사람별메뉴 매칭 아님",
+        "sourceIds": [
+          "H2"
+        ]
+      },
+      {
+        "feature": 13,
+        "label": "조건에 맞는 장소 추천",
+        "status": "P",
+        "note": "식당/관련업소; 일반관광 추천 미확인",
+        "sourceIds": [
+          "H2"
+        ]
+      },
+      {
+        "feature": 14,
+        "label": "맛집 중심 탐색·계획",
+        "status": "O",
+        "note": "식이별 식당검색·지도",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 15,
+        "label": "가성비·가격 비교",
+        "status": "U",
+        "note": "조건별 총액·가성비 자동비교 미확인",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 16,
+        "label": "리뷰 반영 평가",
+        "status": "P",
+        "note": "식당 리뷰평점 확인; 개인조건 순위 아님",
+        "sourceIds": [
+          "H1",
+          "H2"
+        ]
+      },
+      {
+        "feature": 17,
+        "label": "루트 자동 구성",
+        "status": "P",
+        "note": "길찾기; 다중방문 순서 생성 미확인",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 18,
+        "label": "그룹 제약을 반영한 루트 최적화",
+        "status": "U",
+        "note": "일행조건 동선 최적화 미확인",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 19,
+        "label": "실행용 최종 일정",
+        "status": "P",
+        "note": "Trip목록; 시간포함 전체일정 미확인",
+        "sourceIds": [
+          "H2"
+        ]
+      },
+      {
+        "feature": 20,
+        "label": "항공편 검색·비교",
+        "status": "U",
+        "note": "항공검색 미확인",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 21,
+        "label": "예약 링크 제공",
+        "status": "U",
+        "note": "예약정보 자동전달 미확인",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 22,
+        "label": "숙박 검색·예약 통합",
+        "status": "P",
+        "note": "관련 B&B목록; 재고/예약검색 미확인",
+        "sourceIds": [
+          "H2"
+        ]
+      },
+      {
+        "feature": 23,
+        "label": "빠르고 쉬운 참여",
+        "status": "U",
+        "note": "빠른선택 홍보; 그룹참여시간 미측정",
+        "sourceIds": [
+          "H1"
+        ]
+      },
+      {
+        "feature": 24,
+        "label": "여행 준비 통합 관리",
+        "status": "P",
+        "note": "식당발견·저장; 전체여행준비 아님",
+        "sourceIds": [
+          "H1",
+          "H2"
+        ]
+      },
+      {
+        "feature": 25,
+        "label": "한국 밖 지원",
+        "status": "O",
+        "note": "세계 여러 국가",
+        "sourceIds": [
+          "H1"
+        ]
+      }
+    ],
+    "Foodcrew": [
+      {
+        "feature": 1,
+        "label": "구성원별 독립 입력",
+        "status": "O",
+        "note": "초대링크·개인별 선호/참석 입력",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 2,
+        "label": "걷기 선호 입력",
+        "status": "U",
+        "note": "걷기선호 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 3,
+        "label": "활동·페이스·휴식 입력",
+        "status": "P",
+        "note": "trip type/조리역량; 관광페이스 아님",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 4,
+        "label": "꼭 가고 싶은 장소",
+        "status": "U",
+        "note": "방문장소 must-do 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 5,
+        "label": "먹고 싶은 음식",
+        "status": "P",
+        "note": "식사희망 notes·AI지침; 외식음식 아님",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 6,
+        "label": "여행 우선순위",
+        "status": "P",
+        "note": "조리난도·여행형태; 여행우선순위 아님",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 7,
+        "label": "예산·한도",
+        "status": "P",
+        "note": "지출 추적/정산; 추천예산상한 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 8,
+        "label": "식이·알레르기 입력",
+        "status": "O",
+        "note": "알레르기/식이제약과 dislikes 분리",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 9,
+        "label": "일행 전체 조건 통합",
+        "status": "O$",
+        "note": "그룹식이·참석·조리제약 식단; AI유료",
+        "sourceIds": [
+          "F1",
+          "F2"
+        ]
+      },
+      {
+        "feature": 10,
+        "label": "상충하는 요구 조정",
+        "status": "P$",
+        "note": "식단·조리분담 조율; 여행요구전체 아님",
+        "sourceIds": [
+          "F1",
+          "F2"
+        ]
+      },
+      {
+        "feature": 11,
+        "label": "개인별 희망 보존",
+        "status": "P",
+        "note": "개인제약/notes; 음식희망 보존검사 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 12,
+        "label": "같은 식당에서 개인별 조건·음식 충족",
+        "status": "P$",
+        "note": "함께조리할 식단; 외식당 개인메뉴 아님",
+        "sourceIds": [
+          "F1",
+          "F2"
+        ]
+      },
+      {
+        "feature": 13,
+        "label": "조건에 맞는 장소 추천",
+        "status": "U",
+        "note": "관광지/식당 장소추천 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 14,
+        "label": "맛집 중심 탐색·계획",
+        "status": "U",
+        "note": "맛집탐색 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 15,
+        "label": "가성비·가격 비교",
+        "status": "U",
+        "note": "식당/숙소 가격비교 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 16,
+        "label": "리뷰 반영 평가",
+        "status": "U",
+        "note": "외부리뷰 후보평가 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 17,
+        "label": "루트 자동 구성",
+        "status": "U",
+        "note": "여행루트 자동구성 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 18,
+        "label": "그룹 제약을 반영한 루트 최적화",
+        "status": "U",
+        "note": "그룹동선 최적화 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 19,
+        "label": "실행용 최종 일정",
+        "status": "P",
+        "note": "식사/조리표; 전체여행일정 아님",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 20,
+        "label": "항공편 검색·비교",
+        "status": "U",
+        "note": "항공검색 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 21,
+        "label": "예약 링크 제공",
+        "status": "U",
+        "note": "외식/여행 예약연결 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 22,
+        "label": "숙박 검색·예약 통합",
+        "status": "U",
+        "note": "숙박검색/예약 미확인",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 23,
+        "label": "빠르고 쉬운 참여",
+        "status": "U",
+        "note": "링크·실시간; 참여부담 실측없음",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 24,
+        "label": "여행 준비 통합 관리",
+        "status": "P",
+        "note": "식사·장보기·조리·정산 통합",
+        "sourceIds": [
+          "F1"
+        ]
+      },
+      {
+        "feature": 25,
+        "label": "한국 밖 지원",
+        "status": "P",
+        "note": "일반여행목적지 입력; 지역콘텐츠상품 아님",
+        "sourceIds": [
+          "F1"
+        ]
+      }
+    ],
+    "Stardrift": [
+      {
+        "feature": 1,
+        "label": "구성원별 독립 입력",
+        "status": "P",
+        "note": "한 사람이 여러가구 설명; 독립참가 미확인",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      {
+        "feature": 2,
+        "label": "걷기 선호 입력",
+        "status": "P",
+        "note": "mobility/거리 조건 프롬프트",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      {
+        "feature": 3,
+        "label": "활동·페이스·휴식 입력",
+        "status": "O",
+        "note": "나이·에너지·낮잠·휴식 반영 주장",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      {
+        "feature": 4,
+        "label": "꼭 가고 싶은 장소",
+        "status": "P",
+        "note": "희망장소·저장; 필수포함검사 미확인",
+        "sourceIds": [
+          "D2"
+        ]
+      },
+      {
+        "feature": 5,
+        "label": "먹고 싶은 음식",
+        "status": "P",
+        "note": "street food/식당 취향 프롬프트",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      {
+        "feature": 6,
+        "label": "여행 우선순위",
+        "status": "P",
+        "note": "프로필·취향; 개인별우선순위 구조 미확인",
+        "sourceIds": [
+          "D3"
+        ]
+      },
+      {
+        "feature": 7,
+        "label": "예산·한도",
+        "status": "P",
+        "note": "그룹 예산대/숙소검색; 상한강제 미확인",
+        "sourceIds": [
+          "D1",
+          "D3"
+        ]
+      },
+      {
+        "feature": 8,
+        "label": "식이·알레르기 입력",
+        "status": "P",
+        "note": "가구별 diet 설명; 알레르기구조 미확인",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      {
+        "feature": 9,
+        "label": "일행 전체 조건 통합",
+        "status": "O",
+        "note": "복수프로필 조건 일정 통합 주장",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      {
+        "feature": 10,
+        "label": "상충하는 요구 조정",
+        "status": "P",
+        "note": "분리·합류 일정 제안; 충돌진단 미확인",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      {
+        "feature": 11,
+        "label": "개인별 희망 보존",
+        "status": "P",
+        "note": "사람별 욕구 반영 주장; 누락감지 미확인",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      {
+        "feature": 12,
+        "label": "같은 식당에서 개인별 조건·음식 충족",
+        "status": "P",
+        "note": "여러조건 맞는 식당 주장; 개인메뉴 미확인",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      {
+        "feature": 13,
+        "label": "조건에 맞는 장소 추천",
+        "status": "O",
+        "note": "활동·장소 연구·추천",
+        "sourceIds": [
+          "D2"
+        ]
+      },
+      {
+        "feature": 14,
+        "label": "맛집 중심 탐색·계획",
+        "status": "P",
+        "note": "식당/음식 활동 추천; food-first엔진 미확인",
+        "sourceIds": [
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "feature": 15,
+        "label": "가성비·가격 비교",
+        "status": "P",
+        "note": "예산조건 항공/호텔검색; 비교 범위 미확인",
+        "sourceIds": [
+          "D3"
+        ]
+      },
+      {
+        "feature": 16,
+        "label": "리뷰 반영 평가",
+        "status": "U",
+        "note": "리뷰는 자사선정후기; ranking근거 미확보",
+        "sourceIds": [
+          "D2"
+        ]
+      },
+      {
+        "feature": 17,
+        "label": "루트 자동 구성",
+        "status": "O",
+        "note": "AI일정·활동순서 생성",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      {
+        "feature": 18,
+        "label": "그룹 제약을 반영한 루트 최적화",
+        "status": "P",
+        "note": "식이/이동/그룹조건 순서 주장; 최적보장 아님",
+        "sourceIds": [
+          "D1"
+        ]
+      },
+      {
+        "feature": 19,
+        "label": "실행용 최종 일정",
+        "status": "O",
+        "note": "일정·교통·알림·예약 정리",
+        "sourceIds": [
+          "D2"
+        ]
+      },
+      {
+        "feature": 20,
+        "label": "항공편 검색·비교",
+        "status": "O",
+        "note": "항공/철도 검색 조건반영 주장",
+        "sourceIds": [
+          "D3"
+        ]
+      },
+      {
+        "feature": 21,
+        "label": "예약 링크 제공",
+        "status": "U",
+        "note": "예약가져오기와 신규예약 링크 분리 미확인",
+        "sourceIds": [
+          "D2"
+        ]
+      },
+      {
+        "feature": 22,
+        "label": "숙박 검색·예약 통합",
+        "status": "P",
+        "note": "호텔검색+기존예약 수집; checkout 미확인",
+        "sourceIds": [
+          "D2",
+          "D3"
+        ]
+      },
+      {
+        "feature": 23,
+        "label": "빠르고 쉬운 참여",
+        "status": "U",
+        "note": "빠름·편함 사용자 실측없음",
+        "sourceIds": [
+          "D2"
+        ]
+      },
+      {
+        "feature": 24,
+        "label": "여행 준비 통합 관리",
+        "status": "O",
+        "note": "조사·일정·저장·예약관리 통합",
+        "sourceIds": [
+          "D2"
+        ]
+      },
+      {
+        "feature": 25,
+        "label": "한국 밖 지원",
+        "status": "O",
+        "note": "해외 여행 사례·다중국가",
+        "sourceIds": [
+          "D1",
+          "D2"
+        ]
+      }
+    ],
+    "Chefi": [
+      {
+        "feature": 1,
+        "label": "구성원별 독립 입력",
+        "status": "P",
+        "note": "개인 음식검색; 친구공동입력 미확인",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 2,
+        "label": "걷기 선호 입력",
+        "status": "U",
+        "note": "걷기선호 미확인",
+        "sourceIds": [
+          "C1"
+        ]
+      },
+      {
+        "feature": 3,
+        "label": "활동·페이스·휴식 입력",
+        "status": "U",
+        "note": "활동/휴식 미확인",
+        "sourceIds": [
+          "C1"
+        ]
+      },
+      {
+        "feature": 4,
+        "label": "꼭 가고 싶은 장소",
+        "status": "U",
+        "note": "방문희망 관광장소 미확인",
+        "sourceIds": [
+          "C1"
+        ]
+      },
+      {
+        "feature": 5,
+        "label": "먹고 싶은 음식",
+        "status": "O",
+        "note": "원하는 요리/음식 검색",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 6,
+        "label": "여행 우선순위",
+        "status": "P",
+        "note": "식생활/영양목표; 여행우선순위 아님",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 7,
+        "label": "예산·한도",
+        "status": "U",
+        "note": "예산 상한 미확인",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 8,
+        "label": "식이·알레르기 입력",
+        "status": "P",
+        "note": "식이 검색·알레르기 데이터; 알레르기 입력필드 미확인",
+        "sourceIds": [
+          "C1",
+          "C2"
+        ]
+      },
+      {
+        "feature": 9,
+        "label": "일행 전체 조건 통합",
+        "status": "U",
+        "note": "그룹조건 자동교집합 미확인",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 10,
+        "label": "상충하는 요구 조정",
+        "status": "U",
+        "note": "여러사람 요구 충돌해결 미확인",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 11,
+        "label": "개인별 희망 보존",
+        "status": "P",
+        "note": "각자 음식취향 검색; 공동누락검사 미확인",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 12,
+        "label": "같은 식당에서 개인별 조건·음식 충족",
+        "status": "P",
+        "note": "각자 음식검색; 같은식당 공동매칭 미확인",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 13,
+        "label": "조건에 맞는 장소 추천",
+        "status": "P",
+        "note": "식당추천; 일반관광 미확인",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 14,
+        "label": "맛집 중심 탐색·계획",
+        "status": "O",
+        "note": "식당보다 요리부터 탐색",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 15,
+        "label": "가성비·가격 비교",
+        "status": "U",
+        "note": "가격/가성비 비교 미확인",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 16,
+        "label": "리뷰 반영 평가",
+        "status": "P",
+        "note": "여러리뷰 취합/요약; 순위알고리즘 미확인",
+        "sourceIds": [
+          "C1"
+        ]
+      },
+      {
+        "feature": 17,
+        "label": "루트 자동 구성",
+        "status": "U",
+        "note": "루트 자동구성 미확인",
+        "sourceIds": [
+          "C1"
+        ]
+      },
+      {
+        "feature": 18,
+        "label": "그룹 제약을 반영한 루트 최적화",
+        "status": "U",
+        "note": "그룹동선 최적화 미확인",
+        "sourceIds": [
+          "C1"
+        ]
+      },
+      {
+        "feature": 19,
+        "label": "실행용 최종 일정",
+        "status": "U",
+        "note": "여행일정 미확인",
+        "sourceIds": [
+          "C1"
+        ]
+      },
+      {
+        "feature": 20,
+        "label": "항공편 검색·비교",
+        "status": "U",
+        "note": "항공검색 미확인",
+        "sourceIds": [
+          "C1"
+        ]
+      },
+      {
+        "feature": 21,
+        "label": "예약 링크 제공",
+        "status": "P",
+        "note": "식당용 예약 기능 설명; 소비자흐름 미검증",
+        "sourceIds": [
+          "C1"
+        ]
+      },
+      {
+        "feature": 22,
+        "label": "숙박 검색·예약 통합",
+        "status": "U",
+        "note": "숙박검색/예약 미확인",
+        "sourceIds": [
+          "C1"
+        ]
+      },
+      {
+        "feature": 23,
+        "label": "빠르고 쉬운 참여",
+        "status": "U",
+        "note": "검색부담완화 주장; 참여시간 미측정",
+        "sourceIds": [
+          "C2"
+        ]
+      },
+      {
+        "feature": 24,
+        "label": "여행 준비 통합 관리",
+        "status": "P",
+        "note": "외식검색; 전체여행준비 통합 미확인",
+        "sourceIds": [
+          "C1"
+        ]
+      },
+      {
+        "feature": 25,
+        "label": "한국 밖 지원",
+        "status": "O이전",
+        "note": "미국서비스 공식설명(10/13); 세계전체 아님",
+        "sourceIds": [
+          "C3"
+        ]
+      }
+    ]
+  }
+}

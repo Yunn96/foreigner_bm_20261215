@@ -1,0 +1,3114 @@
+{
+  "document_type": "조사 카탈로그; 실행 엔진/완성 임상 규칙 아님",
+  "date": "2026-10-28",
+  "timezone": "Asia/Seoul",
+  "coverage": {
+    "original_rows": 55,
+    "by_group": {
+      "A": 20,
+      "D": 8,
+      "M": 21,
+      "F": 6
+    },
+    "worldwide_exhaustive": false,
+    "all_primary_sources_refreshed": false,
+    "validation": {
+      "original_line_set_exact_match": true,
+      "all_original_labels_exact_match": true,
+      "unique_ids": 55,
+      "missing_original_rows": 0,
+      "duplicate_original_rows": 0
+    }
+  },
+  "global_rules": {
+    "hard_filter": "모든 선택 필수 조건이 필요한 증거 범위에서 충족해야 통과. 실패/미확인/미지원이면 제외 또는 적합 룰렛 차단.",
+    "decision_states": [
+      "충족_해당증거범위",
+      "불충족",
+      "미확인",
+      "미지원"
+    ],
+    "scope": [
+      "일반 음식 설명",
+      "문서화된 레시피/제품/분량",
+      "특정 업소·메뉴·시점",
+      "실제 제공/공정"
+    ],
+    "ingredient_absence": "무기재≠부재. 복합원료·육수·소스·고명·조리유와 파생 관계가 미상인 필수 성분은 통과 불가.",
+    "quantity": "분량·단위·가식부·조리 전후·배합·영양소 정의·오차·시점·출처가 필요. 필요 상한/하한을 데이터 불확실성 범위가 넘나들면 미확인.",
+    "clinical_context": "질환/약물은 맥락이지 공통 금지표가 아니다. 기존 개인 계획의 명시 조건만 표현.",
+    "no_fallback": "0개/미지원에서 몰래 조건 완화 금지. 성분 탐색을 별도로 제공해도 임상 조건이 적용된 적합 룰렛으로 표시하지 않는다.",
+    "not_implemented": "현재 실행 코드/세계 음식 DB/식당 검증 없음. 가능한 데이터 구조와 판정 제안이다."
+  },
+  "conditions": [
+    {
+      "id": "A001",
+      "name_ko": "우유 단백질 알레르기",
+      "name_en": "milk allergy",
+      "aliases": [
+        "milk allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 91,
+          "original_label": "우유 단백질 알레르기 / milk allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 17,
+          "original_label": "우유 단백질 알레르기 / milk allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "우유 단백질",
+        "카세인·유청",
+        "버터·기·크림·분유",
+        "우유 유래 복합원료"
+      ],
+      "user_parameters": [
+        "젖 동물종",
+        "이미 안내받은 가열 우유 예외"
+      ],
+      "necessary_data": [
+        "젖 동물종",
+        "전체 복합 성분",
+        "가열 공정",
+        "교차접촉"
+      ],
+      "filter_rule": "락토프리 우유도 우유 성분으로 배제. 산양·양젖을 자동 대체품으로 추천하지 않는다. 가열 예외는 개인 계획과 실제 공정 근거 모두 필요",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "유당을 줄인 락토프리 우유에도 우유 단백질이 있을 수 있다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/patients/food-allergy/ascia-dietary-avoidance-for-food-allergy/cows-milk-dairy",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "우유/유당·파생물·가열 예외"
+        }
+      ]
+    },
+    {
+      "id": "A002",
+      "name_ko": "달걀 알레르기",
+      "name_en": "egg allergy",
+      "aliases": [
+        "egg allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 92,
+          "original_label": "달걀 알레르기 / egg allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 18,
+          "original_label": "달걀 알레르기 / egg allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "달걀 흰자·노른자",
+        "마요네즈·반죽·코팅·결착제"
+      ],
+      "user_parameters": [
+        "대상 조류 알",
+        "의료진이 정한 가열 예외"
+      ],
+      "necessary_data": [
+        "알 종류",
+        "전체 구성",
+        "필요한 시간·온도·조리 매트릭스"
+      ],
+      "filter_rule": "달걀 함유 배제. 잘 익힘이라는 말만으로 허용하지 않고 개인 baked-egg 조건과 실제 형태 일치 필요",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "일부의 가열 달걀 내약성을 모든 사람·모든 조리법으로 확대하지 않는다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/patients/food-allergy/ascia-dietary-avoidance-for-food-allergy/egg",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A003",
+      "name_ko": "땅콩 알레르기",
+      "name_en": "peanut allergy",
+      "aliases": [
+        "peanut allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 93,
+          "original_label": "땅콩 알레르기 / peanut allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 19,
+          "original_label": "땅콩 알레르기 / peanut allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "땅콩",
+        "땅콩 가루·버터·소스·유래유"
+      ],
+      "user_parameters": [
+        "정제유 등의 기존 개인 예외"
+      ],
+      "necessary_data": [
+        "원료 정체성",
+        "기름 정제 방식",
+        "혼합물 구성",
+        "교차접촉"
+      ],
+      "filter_rule": "땅콩 성분 배제. 땅콩을 모든 나무견과·대두·콩류와 동일하게 취급하지 않는다. 표시 면제는 임상 허용 근거가 아니다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "땅콩은 콩류다. 모든 나무견과·대두 알레르기와 자동으로 같지 않다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/patients/food-allergy/peanut-tree-nut-and-seed-allergy",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A004",
+      "name_ko": "나무견과류 알레르기",
+      "name_en": "tree-nut allergy",
+      "aliases": [
+        "tree-nut allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 94,
+          "original_label": "나무견과류 알레르기 / tree-nut allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 20,
+          "original_label": "나무견과류 알레르기 / tree-nut allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "선택한 개별 나무견과와 그 파생물"
+      ],
+      "user_parameters": [
+        "아몬드·호두·캐슈·피스타치오·헤이즐넛·피칸·브라질넛·마카다미아·잣·밤 등 개별 원료",
+        "전종 회피 여부"
+      ],
+      "necessary_data": [
+        "종 ID",
+        "혼합견과 구성",
+        "페이스트·유래유"
+      ],
+      "filter_rule": "선택 종 제외. nuts/mixed nuts처럼 종 미상이면 통과 불가. 예시 종목록은 세계 법정 견과 전수목록이 아니며 땅콩·코코넛·씨앗을 자동 합치지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "하나에 반응한다고 모두에 반응하는 것은 아니지만 혼합·교차접촉도 별도 문제다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://acaai.org/allergies/allergic-conditions/food/tree-nut/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A005",
+      "name_ko": "대두 알레르기",
+      "name_en": "soy allergy",
+      "aliases": [
+        "soy allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 95,
+          "original_label": "대두 알레르기 / soy allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 21,
+          "original_label": "대두 알레르기 / soy allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "대두",
+        "두부·두유·대두단백",
+        "간장·된장 등 대두 함유 원료"
+      ],
+      "user_parameters": [
+        "대두유·레시틴 등의 이미 안내된 예외"
+      ],
+      "necessary_data": [
+        "가공품 구성",
+        "유래/정제 방식"
+      ],
+      "filter_rule": "대두 성분 배제. 대두유·레시틴을 다수가 견딘다는 설명만으로 자동 허용하지 않는다. 다른 모든 콩류를 자동 금지하지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "대두유·레시틴의 내약 예외가 있어 모든 형태를 동일 취급하지 않는다. 다른 콩류도 자동 제외하지 않는다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/patients/food-allergy/ascia-dietary-avoidance-for-food-allergy/soy",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A006",
+      "name_ko": "밀 알레르기",
+      "name_en": "wheat allergy",
+      "aliases": [
+        "wheat allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 96,
+          "original_label": "밀 알레르기 / wheat allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 22,
+          "original_label": "밀 알레르기 / wheat allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "밀 종류와 파생물",
+        "밀가루·밀전분·세몰리나·스펠트"
+      ],
+      "user_parameters": [
+        "밀 외 추가 회피 곡물",
+        "개인 파생물 규칙"
+      ],
+      "necessary_data": [
+        "밀 유래 여부",
+        "제품 구성",
+        "GF 표시는 별도"
+      ],
+      "filter_rule": "밀 함유 배제. GF 표시 밀전분을 밀 알레르기 통과로 바꾸지 않는다. 셀리악과 구별",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "셀리악병과 다르며 글루텐프리 표시만으로 밀 알레르기 적합성을 판단하지 않는다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://acaai.org/allergies/allergic-conditions/food/wheat-gluten/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        },
+        {
+          "url": "https://www.fda.gov/downloads/food/guidanceregulation/guidancedocumentsregulatoryinformation/ucm402559.pdf",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        },
+        {
+          "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/questions-and-answers-gluten-free-food-labeling-final-rule",
+          "historical_provenance": null,
+          "today_status": "확인",
+          "today_scope": "미국 GF와 처리 밀전분"
+        }
+      ]
+    },
+    {
+      "id": "A007",
+      "name_ko": "어류 알레르기",
+      "name_en": "fish allergy",
+      "aliases": [
+        "fish allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 97,
+          "original_label": "어류 알레르기 / fish allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 23,
+          "original_label": "어류 알레르기 / fish allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "선택 어종",
+        "액젓·어류육수·생선젤라틴 등"
+      ],
+      "user_parameters": [
+        "전체 어류/특정 종",
+        "이미 정해진 허용종"
+      ],
+      "necessary_data": [
+        "어종 ID",
+        "육수·액젓 원료종",
+        "혼합어종"
+      ],
+      "filter_rule": "선택 범위의 어류를 배제. 종 미상일 때 필요한 범위를 판정하지 못하면 통과 불가. 갑각류·연체동물과 독립",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "새우·게·조개 알레르기와 분리한다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        },
+        {
+          "url": "https://acaai.org/allergies/allergic-conditions/food/shellfish/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A008",
+      "name_ko": "갑각류 알레르기",
+      "name_en": "crustacean allergy",
+      "aliases": [
+        "crustacean allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 98,
+          "original_label": "갑각류 알레르기 / crustacean allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 24,
+          "original_label": "갑각류 알레르기 / crustacean allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "새우·게·바닷가재·가재·크릴 등 선택 갑각류",
+        "새우젓·육수"
+      ],
+      "user_parameters": [
+        "전체/특정 갑각류 범위"
+      ],
+      "necessary_data": [
+        "종 ID",
+        "젓갈·육수·조미분의 세부 원료"
+      ],
+      "filter_rule": "선택 갑각류 제외. shellfish/seafood만으로 군·종을 추정하지 않는다. 어류·연체동물을 자동 추가하지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "‘해산물’ 하나로 어류·연체동물까지 자동 확장하지 않는다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://acaai.org/allergies/allergic-conditions/food/shellfish/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A009",
+      "name_ko": "연체동물 알레르기",
+      "name_en": "mollusc allergy",
+      "aliases": [
+        "mollusc allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 99,
+          "original_label": "연체동물 알레르기 / mollusc allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 25,
+          "original_label": "연체동물 알레르기 / mollusc allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "조개·굴·홍합·가리비·전복·오징어·문어·달팽이 등 선택 연체동물"
+      ],
+      "user_parameters": [
+        "전체/특정 연체동물 범위"
+      ],
+      "necessary_data": [
+        "종 ID",
+        "굴소스·젓갈·육수 구성"
+      ],
+      "filter_rule": "선택 연체동물 제외. 미국 주요 알레르겐 목록 밖이라고 무시하지 않는다. 굴소스도 실제 대체제품 여부를 읽는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "EU는 갑각류와 별도 범주로 다룬다. 미국 9대의 crustacean shellfish와 범위가 다르다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://food.ec.europa.eu/food-safety/campaign-2026/allergies_en",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A010",
+      "name_ko": "참깨 알레르기",
+      "name_en": "sesame allergy",
+      "aliases": [
+        "sesame allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 100,
+          "original_label": "참깨 알레르기 / sesame allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 26,
+          "original_label": "참깨 알레르기 / sesame allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "참깨",
+        "타히니·참깨 페이스트·분말·참기름"
+      ],
+      "user_parameters": [
+        "이미 안내된 형태별 예외"
+      ],
+      "necessary_data": [
+        "고명·소스·기름·반죽 전체 구성"
+      ],
+      "filter_rule": "참깨 성분 배제. 고명 제거만으로 통과시키지 않는다. 들깨나 다른 씨앗과 원료 정체성을 구별",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "고명 깨만 제거하면 해결된다고 볼 수 없다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.foodauthority.nsw.gov.au/consumer/food-allergies/food-allergens/sesame",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A011",
+      "name_ko": "겨자 알레르기",
+      "name_en": "mustard allergy",
+      "aliases": [
+        "mustard allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 101,
+          "original_label": "겨자 알레르기 / mustard allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 27,
+          "original_label": "겨자 알레르기 / mustard allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "겨자 씨·가루·오일·페이스트 및 소스"
+      ],
+      "user_parameters": [
+        "개인 원료/파생물 범위"
+      ],
+      "necessary_data": [
+        "드레싱·양념의 상세 성분"
+      ],
+      "filter_rule": "겨자 성분 배제. 미국 9대 밖이라는 이유로 무시하지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "미국 9대에 없다고 중요하지 않은 알레르겐이 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://food.ec.europa.eu/food-safety/campaign-2026/allergies_en",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A012",
+      "name_ko": "셀러리 알레르기",
+      "name_en": "celery allergy",
+      "aliases": [
+        "celery allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 102,
+          "original_label": "셀러리 알레르기 / celery allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 28,
+          "original_label": "셀러리 알레르기 / celery allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "셀러리 잎·줄기·뿌리·씨·분말 및 함유물"
+      ],
+      "user_parameters": [
+        "부위·형태별 개인 범위"
+      ],
+      "necessary_data": [
+        "셀러리/셀러리악 정체성",
+        "육수·조미분"
+      ],
+      "filter_rule": "선택 셀러리 원료 배제. 다른 채소/PFAS 범위로 자동 확장하지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "EU 표시 범주이며 다른 채소 알레르기와 자동으로 같지 않다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://food.ec.europa.eu/food-safety/campaign-2026/allergies_en",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A013",
+      "name_ko": "루핀 알레르기",
+      "name_en": "lupin allergy",
+      "aliases": [
+        "lupin allergy"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 103,
+          "original_label": "루핀 알레르기 / lupin allergy"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 29,
+          "original_label": "루핀 알레르기 / lupin allergy"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "루핀 콩·가루·단백질"
+      ],
+      "user_parameters": [
+        "개인 형태별 조건"
+      ],
+      "necessary_data": [
+        "lupin/lupine 정체성",
+        "반죽·대체단백 구성"
+      ],
+      "filter_rule": "루핀 함유 배제. 대두·땅콩 부재를 루핀 부재로 간주하지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "대두·땅콩이라는 이름으로 대신 기록하면 안 된다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://food.ec.europa.eu/food-safety/campaign-2026/allergies_en",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A014",
+      "name_ko": "메밀 및 개별 식품 알레르기",
+      "name_en": "buckwheat, other foods",
+      "aliases": [
+        "buckwheat",
+        "other foods"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 104,
+          "original_label": "메밀 및 개별 식품 알레르기 / buckwheat, other foods"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 30,
+          "original_label": "메밀 및 주요 목록 밖의 개별 식품 알레르기"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "메밀",
+        "키위·복숭아·다른 씨앗 등 개별 원인 식품"
+      ],
+      "user_parameters": [
+        "정확한 식품·종·부위·형태"
+      ],
+      "necessary_data": [
+        "ingredient ID",
+        "현지명/영문명/별칭",
+        "파생 관계"
+      ],
+      "filter_rule": "개별 선택 성분을 제외. 미등록 자유입력을 무시하지 않고 정규화 전 미지원으로 적합 룰렛 차단. 주요 목록을 알레르겐 전수목록으로 쓰지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "주요 표시 목록 밖에도 원인 식품이 있다. 일본 자료는 메밀의 존재 확인용이며 현행 일본 법규 전수 설명이 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.caa.go.jp/en/policy/food_labeling/pdf/food_labelling_cms203_200410_01.pdf",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        },
+        {
+          "url": "https://www.allergy.org.au/patients/food-allergy",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A015",
+      "name_ko": "알파갈 증후군",
+      "name_en": "alpha-gal syndrome",
+      "aliases": [
+        "alpha-gal syndrome"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 105,
+          "original_label": "알파갈 증후군 / alpha-gal syndrome"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 31,
+          "original_label": "알파갈 증후군 / alpha-gal syndrome"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "포유류 고기·내장·육수·지방·젤라틴",
+        "해당하는 유제품/파생물"
+      ],
+      "user_parameters": [
+        "개인의 유제품·젤라틴·기타 파생물 회피 범위"
+      ],
+      "necessary_data": [
+        "동물종",
+        "젤라틴·지방·육수 유래",
+        "개인 계획"
+      ],
+      "filter_rule": "포유류 육류와 계획에 해당하는 파생물 제외. 유래미상 젤라틴 통과 불가. 가금류·생선·달걀 일괄 배제도 유제품 자동 허용도 하지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "모든 동물성 식품을 피하는 비건과 다르다. 유제품 반응도 개인차가 있다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/alpha-gal-syndrome/data-research/products-containing-alpha-gal/index.html",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "포유류·파생물·유제품 개인차"
+        }
+      ]
+    },
+    {
+      "id": "A016",
+      "name_ko": "꽃가루-식품 알레르기 증후군",
+      "name_en": "PFAS, oral allergy syndrome",
+      "aliases": [
+        "PFAS",
+        "oral allergy syndrome"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 106,
+          "original_label": "꽃가루-식품 알레르기 증후군 / PFAS, oral allergy syndrome"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 32,
+          "original_label": "꽃가루-식품 알레르기 증후군 / PFAS, oral allergy syndrome"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 원인 생과일·생채소·견과 및 지정 형태"
+      ],
+      "user_parameters": [
+        "반응 식품",
+        "이미 확인한 생/가열 허용 조건"
+      ],
+      "necessary_data": [
+        "품종·부위",
+        "실제 생/익힘 공정",
+        "모든 등장 재료"
+      ],
+      "filter_rule": "개인 원인 형태 제외. 가열 예외는 개인 계획과 실제 공정 근거가 있어야 한다. 꽃가루 표로 모든 연관 과일을 선제 금지하지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "생것과 조리한 것의 반응이 다를 수 있다. 모든 관련 과일을 선제 배제하는 뜻은 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39488768/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인 불가",
+          "today_scope": "reCAPTCHA. 2026-10-06 초록 확인 기록과 오늘 실패를 분리; AAAAI 별도 공개 설명 확인"
+        },
+        {
+          "url": "https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/oral-allergy-syndrome-(oas)",
+          "historical_provenance": null,
+          "today_status": "확인",
+          "today_scope": "PFAS 개인 식품·생/가열 예외"
+        }
+      ]
+    },
+    {
+      "id": "A017",
+      "name_ko": "식품 단백질 유발 장염 증후군",
+      "name_en": "FPIES",
+      "aliases": [
+        "FPIES"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 107,
+          "original_label": "식품 단백질 유발 장염 증후군 / FPIES"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 33,
+          "original_label": "식품 단백질 유발 장염 증후군 / FPIES"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 FPIES 유발 식품"
+      ],
+      "user_parameters": [
+        "현재 회피/재도입 계획과 유발 목록"
+      ],
+      "necessary_data": [
+        "전 성분",
+        "개인 계획 적용일"
+      ],
+      "filter_rule": "개인 유발 성분 배제. 우유·대두·곡류 공통 제거식을 처방하지 않는다. 지연/비IgE를 경증으로 해석하거나 룰렛 재도입 시험을 하지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "지연 반응도 있으며 영유아 중심이지만 성인도 가능하다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://education.aaaai.org/Non-IgE%20Mediated%20Food%20Allergy:%20FPIES%20and%20FPIAP",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        },
+        {
+          "url": "https://www.aaaai.org/conditions-treatments/allergies/food-allergy",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A018",
+      "name_ko": "식품 단백질 유발 알레르기성 직결장염",
+      "name_en": "FPIAP",
+      "aliases": [
+        "FPIAP"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 108,
+          "original_label": "식품 단백질 유발 알레르기성 직결장염 / FPIAP"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 44,
+          "original_text": "- 영아 동반 가족까지 포함하면 **FPIAP(식품 단백질 유발 알레르기성 직결장염)**도 추가할 수 있다. 주로 영아의 혈변/점액변과 관련한 비IgE 상태로, FPIES와 다른 임상 상태다. [AAAAI](https://education.aaaai.org/Non-IgE%20Mediated%20Food%20Allergy:%20FPIES%20and%20FPIAP)"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "FPIAP 개인 계획의 유발 식품"
+      ],
+      "user_parameters": [
+        "영아/수유 보호자 중 식사 대상",
+        "현재 계획"
+      ],
+      "necessary_data": [
+        "해당 대상 음식 구성",
+        "적용 대상"
+      ],
+      "filter_rule": "기존 개인 계획의 성분만 배제. 진단명만이면 미지원. 앱이 영아 치료·분유·수유부 제거식을 정하지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "FPIES와 동일한 질환이 아니다. 영아 동반 가족까지 볼 때의 추가 범주다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://education.aaaai.org/Non-IgE%20Mediated%20Food%20Allergy:%20FPIES%20and%20FPIAP",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "A019",
+      "name_ko": "호산구성 식도염 제거식",
+      "name_en": "EoE elimination diet",
+      "aliases": [
+        "EoE elimination diet"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 109,
+          "original_label": "호산구성 식도염 제거식 / EoE elimination diet"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 34,
+          "original_label": "호산구성 식도염의 식품 제거식 / EoE elimination diet"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "EoE 현재 제거군"
+      ],
+      "user_parameters": [
+        "개인 제거식 범위·단계·재도입 계획"
+      ],
+      "necessary_data": [
+        "전 성분",
+        "계획 버전",
+        "필요한 질감"
+      ],
+      "filter_rule": "현재 제외군 배제. 1/2/4/6-food 이름만으로 실제 제거군을 추정하지 않는다. IgE 검사나 당일 무증상으로 적합을 판정하지 않는다",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "일반 즉시형 알레르기 검사만으로 원인 식품을 잘 찾기 어렵고 반응은 내시경·생검 등으로 평가한다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.aaaai.org/conditions-treatments/related-conditions/eosinophilic-esophagitis",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "개인 제거식·검사/증상 한계"
+        }
+      ]
+    },
+    {
+      "id": "A020",
+      "name_ko": "식품 의존 운동 유발 아나필락시스",
+      "name_en": "FDEIA, 밀 의존형 WDEIA",
+      "aliases": [
+        "FDEIA",
+        "밀 의존형 WDEIA"
+      ],
+      "kind_context": "알레르기/면역 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 110,
+          "original_label": "식품 의존 운동 유발 아나필락시스 / FDEIA, 밀 의존형 WDEIA"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 43,
+          "original_text": "- 추가 아형 **식품 의존 운동 유발 아나필락시스(FDEIA), 특히 밀 의존형 WDEIA**: 같은 음식이라도 운동·음주·열·일부 소염진통제 등 보조인자와 결합해 심한 반응이 생길 수 있다. 가벼운 걷기도 개인에게 보조인자가 될 수 있어 여행 상황과 접점이 있다. 일반 밀 알레르기·셀리악병과 구분한다. [ASCIA](https://www.allergy.org.au/patients/food-allergy/wheat-dependant-exercise-induced-anaphylaxis)"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "FDEIA/WDEIA 유발 식품 및 보조인자 조건"
+      ],
+      "user_parameters": [
+        "유발식품",
+        "의료진이 정한 활동·음주·약물·열 관련 계획"
+      ],
+      "necessary_data": [
+        "전 성분",
+        "시점·활동·보조인자"
+      ],
+      "filter_rule": "유발 성분의 hard exclusion 가능. 지금 운동 안 함으로 재허용하지 않는다. 가벼운 걷기와 예기치 않은 활동까지 있어 시간 기반 안전 판정은 미지원",
+      "automatic_capability": "개별 원인 재료 배제 가능성; 알레르기 적합 룰렛은 실제 메뉴·교차접촉 관리 없으면 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "같은 식품을 먹었다는 사실만으로 모든 상황의 반응이 같지는 않다. 일반 밀 알레르기·셀리악과 구별한다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/patients/food-allergy/wheat-dependant-exercise-induced-anaphylaxis",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "보조인자·활동·개인 계획"
+        }
+      ]
+    },
+    {
+      "id": "D001",
+      "name_ko": "셀리악병",
+      "name_en": "celiac, coeliac disease",
+      "aliases": [
+        "celiac",
+        "coeliac disease"
+      ],
+      "kind_context": "소화/자가면역/불내증 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 120,
+          "original_label": "셀리악병 / celiac, coeliac disease"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 35,
+          "original_label": "셀리악병 / celiac·coeliac disease"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "밀·보리·호밀·트리티케일·맥아 등 글루텐 원료",
+        "귀리",
+        "교차접촉"
+      ],
+      "user_parameters": [
+        "귀리 개인 계획",
+        "제품·공정 근거 요구"
+      ],
+      "necessary_data": [
+        "전 곡물/파생물",
+        "GF 제품 근거",
+        "교차접촉"
+      ],
+      "filter_rule": "글루텐 함유 배제. 귀리·미상 전분은 근거 없으면 통과 불가. 레시피 GF로 식당 셀리악 적합 단정 금지",
+      "automatic_capability": "명시 성분/검증된 개인 정량조건만 평가 가능성; 이름만의 자동 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "밀 알레르기와 다르다. 밀뿐 아니라 보리·호밀, 귀리의 오염 여부·개인 적합성도 확인한다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/definition-facts",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        },
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "곡물·교차접촉·음식점 확인"
+        },
+        {
+          "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/questions-and-answers-gluten-free-food-labeling-final-rule",
+          "historical_provenance": null,
+          "today_status": "확인",
+          "today_scope": "미국 GF와 처리 밀전분"
+        }
+      ]
+    },
+    {
+      "id": "D002",
+      "name_ko": "비셀리악 글루텐·밀 민감성",
+      "name_en": "NCGS, NCGWS",
+      "aliases": [
+        "NCGS",
+        "NCGWS"
+      ],
+      "kind_context": "소화/자가면역/불내증 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 121,
+          "original_label": "비셀리악 글루텐·밀 민감성 / NCGS, NCGWS"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 36,
+          "original_label": "비셀리악 글루텐/밀 민감성 / NCGS·NCGWS"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "실제 회피하는 밀/글루텐/프럭탄 등"
+      ],
+      "user_parameters": [
+        "이름 외 구체 회피 성분·분량·접촉 기준"
+      ],
+      "necessary_data": [
+        "명시 성분",
+        "필요한 분량별 수치"
+      ],
+      "filter_rule": "NCGS/NCGWS 명칭에서 범위를 추정하지 않는다. 개인 규칙만 적용하며 밀 회피의 호전이 글루텐 단독 원인 입증은 아니다",
+      "automatic_capability": "명시 성분/검증된 개인 정량조건만 평가 가능성; 이름만의 자동 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "밀을 줄여 나아졌다고 글루텐 단독 원인이 입증되는 것은 아니다. 일부 연구는 밀의 프럭탄을 구별했다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/definition-facts",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29102613/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "D003",
+      "name_ko": "유당불내증",
+      "name_en": "lactose intolerance",
+      "aliases": [
+        "lactose intolerance"
+      ],
+      "kind_context": "소화/자가면역/불내증 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 122,
+          "original_label": "유당불내증 / lactose intolerance"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 37,
+          "original_label": "유당불내증 / lactose intolerance"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "유당과 유당 저감 형태"
+      ],
+      "user_parameters": [
+        "한 끼 개인 유당 조건·분량",
+        "무유당 원료만 요구하는지"
+      ],
+      "necessary_data": [
+        "유당 g 또는 검증된 제품 표시",
+        "실제 제공량"
+      ],
+      "filter_rule": "한 끼 모든 구성의 유당 조건 평가. 락토프리 원료 외 다른 소스/우유 확인. 양 미상 통과 불가. 우유 단백질 알레르기와 별개",
+      "automatic_capability": "명시 성분/검증된 개인 정량조건만 평가 가능성; 이름만의 자동 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "전원이 모든 유제품을 완전히 배제하는 것은 아니다. 우유 단백질 알레르기와 다르다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/eating-diet-nutrition",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "유당량 개인차"
+        }
+      ]
+    },
+    {
+      "id": "D004",
+      "name_ko": "과당 흡수불량 관련",
+      "name_en": "fructose malabsorption",
+      "aliases": [
+        "fructose malabsorption"
+      ],
+      "kind_context": "소화/자가면역/불내증 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 123,
+          "original_label": "과당 흡수불량 관련 / fructose malabsorption"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 38,
+          "original_label": "과당 흡수불량에 따른 제한 / fructose malabsorption"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "과잉 과당 관련 성분/분량"
+      ],
+      "user_parameters": [
+        "개인 회피 식품·과당 조건"
+      ],
+      "necessary_data": [
+        "과당/포도당별 양",
+        "조리·제공량",
+        "혼합식"
+      ],
+      "filter_rule": "과일·꿀·시럽 이름으로 허용량 추정 금지. 정량근거 부족은 미판정. 유전성 과당불내증(HFI) 적합 메뉴로 전용 금지",
+      "automatic_capability": "명시 성분/검증된 개인 정량조건만 평가 가능성; 이름만의 자동 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "별도 대사질환인 유전성 과당불내증과 다르다. 후자의 상세 식이는 이번에 따로 검증하지 않았다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.monashfodmap.com/about-fodmap-and-ibs/frequently-asked-questions/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "D005",
+      "name_ko": "폴리올 제한",
+      "name_en": "sorbitol, mannitol 등",
+      "aliases": [
+        "sorbitol",
+        "mannitol 등"
+      ],
+      "kind_context": "소화/자가면역/불내증 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 124,
+          "original_label": "폴리올 제한 / sorbitol, mannitol 등"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 39,
+          "original_label": "폴리올 제한 / sorbitol·mannitol 등"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "소르비톨·만니톨 등 지정 폴리올"
+      ],
+      "user_parameters": [
+        "개별 폴리올·개인 분량 조건"
+      ],
+      "necessary_data": [
+        "감미료 성분",
+        "분량별 함량",
+        "한 끼 구성"
+      ],
+      "filter_rule": "지정 성분 배제 또는 개인 정량조건 평가. 무설탕이 통과 근거가 아니며 주류 알코올과 구별",
+      "automatic_capability": "명시 성분/검증된 개인 정량조건만 평가 가능성; 이름만의 자동 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "‘무설탕’이 해당 개인에게 편안한 음식이라는 보장은 아니다. 알코올 음료를 뜻하는 말도 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.monashfodmap.com/about-fodmap-and-ibs/frequently-asked-questions/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "D006",
+      "name_ko": "저FODMAP",
+      "name_en": "low FODMAP",
+      "aliases": [
+        "low FODMAP"
+      ],
+      "kind_context": "소화/자가면역/불내증 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 125,
+          "original_label": "저FODMAP / low FODMAP"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 15,
+          "original_label": "저포드맵 / Low FODMAP"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "프럭탄·GOS·유당·과잉 과당·소르비톨·만니톨 등 대상군"
+      ],
+      "user_parameters": [
+        "제한/재도입/개인화 단계",
+        "대상군·분량·기존 계획"
+      ],
+      "necessary_data": [
+        "검증된 제품/레시피/분량별 FODMAP",
+        "한 끼 전체 구성",
+        "자료 이용권리"
+      ],
+      "filter_rule": "대상군과 분량이 일치한 근거만 평가. 여러 green serve를 각각 통과시켜 전체 혼합식 적합으로 합성 금지. GF와 별개; 룰렛 재도입 시험 금지",
+      "automatic_capability": "명시 성분/검증된 개인 정량조건만 평가 가능성; 이름만의 자동 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "**제한 → 재도입 → 개인화**의 3단계다. 초기 제한은 보통 2–6주이며 전 항목 영구 배제나 글루텐프리가 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.monashfodmap.com/ibs-central/i-have-ibs/starting-the-low-fodmap-diet/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "3단계와 개인화"
+        },
+        {
+          "url": "https://www.monashfodmap.com/blog/fodmap-stacking-explained/",
+          "historical_provenance": null,
+          "today_status": "확인",
+          "today_scope": "한 끼 분량·합산과 개인차"
+        }
+      ]
+    },
+    {
+      "id": "D007",
+      "name_ko": "아황산염 민감성",
+      "name_en": "sulfite sensitivity",
+      "aliases": [
+        "sulfite sensitivity"
+      ],
+      "kind_context": "소화/자가면역/불내증 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 126,
+          "original_label": "아황산염 민감성 / sulfite sensitivity"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 40,
+          "original_label": "아황산염 민감성 / sulfite sensitivity"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "아황산염·이산화황·관련 보존료"
+      ],
+      "user_parameters": [
+        "이미 안내된 개인 회피 범위"
+      ],
+      "necessary_data": [
+        "첨가물·제품 성분",
+        "자연 발생/잔류량 근거가 필요한 경우 분석"
+      ],
+      "filter_rule": "선택 아황산염 배제. 무첨가는 무함유가 아니다. 황·황산염·설폰아마이드와 구별하고 표시 한계값을 개인 안전량으로 쓰지 않는다",
+      "automatic_capability": "명시 성분/검증된 개인 정량조건만 평가 가능성; 이름만의 자동 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "황·황산염·설폰아마이드 약물 알레르기와 같은 말이 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://allergy.org.au/patients/other-allergy/sulfite-sensitivity",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "아황산염 구별·무첨가와 무함유"
+        }
+      ]
+    },
+    {
+      "id": "D008",
+      "name_ko": "섭취 히스타민 이상반응 의심",
+      "name_en": "suspected histamine intolerance",
+      "aliases": [
+        "suspected histamine intolerance"
+      ],
+      "kind_context": "소화/자가면역/불내증 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 127,
+          "original_label": "섭취 히스타민 이상반응 의심 / suspected histamine intolerance"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+          "line": 41,
+          "original_label": "섭취 히스타민 이상반응 의심 / suspected histamine intolerance"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 지정 회피 식품",
+        "히스타민 함량/보관 조건은 별도"
+      ],
+      "user_parameters": [
+        "이미 정한 개인 계획",
+        "일반 저히스타민 목록 자동 적용 금지"
+      ],
+      "necessary_data": [
+        "개인 계획",
+        "발효/보관 이력과 실제 분석이 필요한 경우"
+      ],
+      "filter_rule": "지정 재료 제외만 가능. 일반 저히스타민 적합 룰렛 미지원. 진단·DAO 검사/보충제 근거의 불확실성을 보존",
+      "automatic_capability": "명시 성분/검증된 개인 정량조건만 평가 가능성; 이름만의 자동 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "확립된 단일 알레르기처럼 설명하지 않는다. 2021 가이드라인은 혈중 DAO 검사와 DAO 보충제의 근거에 한계를 지적한다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인 불가",
+          "today_scope": "reCAPTCHA. 2026-10-06 전문 확인 기록과 오늘 재확인 불가를 분리"
+        }
+      ]
+    },
+    {
+      "id": "M001",
+      "name_ko": "당뇨·혈당 관리",
+      "name_en": "diabetes meal planning",
+      "aliases": [
+        "diabetes meal planning"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 137,
+          "original_label": "당뇨·혈당 관리 / diabetes meal planning"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 16,
+          "original_label": "당뇨·혈당 관리 / Diabetes meal planning"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "탄수화물·분량·시간 등 개인 혈당 관리 계획"
+      ],
+      "user_parameters": [
+        "한 끼 범위·단위·시간"
+      ],
+      "necessary_data": [
+        "전체 구성의 탄수화물/당류·제공량",
+        "필요 시 시간"
+      ],
+      "filter_rule": "질환명만이면 미지원. 개인 수치 대조만 가능. 무설탕을 적합으로 처리하거나 약물/인슐린 용량을 계산하지 않는다",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "설탕만 빼는 조건이 아니며 과일·밥·면 등의 탄수화물도 관련된다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M002",
+      "name_ko": "신장질환 맞춤 식사",
+      "name_en": "renal, CKD diet",
+      "aliases": [
+        "renal",
+        "CKD diet"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 138,
+          "original_label": "신장질환 맞춤 식사 / renal, CKD diet"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 17,
+          "original_label": "신장질환 맞춤 식사 / Renal or CKD diet"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 나트륨·칼륨·인·단백질·수분 조합"
+      ],
+      "user_parameters": [
+        "현재 필요한 하위 제약과 목표"
+      ],
+      "necessary_data": [
+        "M003~M007 중 실제 해당 데이터",
+        "계획 적용일"
+      ],
+      "filter_rule": "CKD 이름만으로 모든 저감 규칙을 켜지 않는다. 명시 하위 조건 AND 평가. 단일 신장식/질환 안전 배지 금지",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "아래 하위 조건이 모든 신장질환자에게 동시에 필요한 것은 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "단일 신장식 없음·개인 계획"
+        }
+      ]
+    },
+    {
+      "id": "M003",
+      "name_ko": "나트륨 조절",
+      "name_en": "low sodium",
+      "aliases": [
+        "low sodium"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 139,
+          "original_label": "나트륨 조절 / low sodium"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 18,
+          "original_label": "나트륨 조절 / Low sodium"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "전체 나트륨"
+      ],
+      "user_parameters": [
+        "개인 한 끼 목표·단위·분량"
+      ],
+      "necessary_data": [
+        "양념·육수·소스 포함 나트륨 mg와 제공량"
+      ],
+      "filter_rule": "전체 분량 수치를 대조. 소금 추가 없음만으로 저나트륨 통과 금지. 일일 목표를 임의로 3등분하지 않는다",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "‘소금 추가하지 않음’과 전체 나트륨이 낮음은 다르다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "단일 신장식 없음·개인 계획"
+        }
+      ]
+    },
+    {
+      "id": "M004",
+      "name_ko": "칼륨 조절",
+      "name_en": "potassium controlled",
+      "aliases": [
+        "potassium controlled"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 140,
+          "original_label": "칼륨 조절 / potassium controlled"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 19,
+          "original_label": "칼륨 조절 / Potassium controlled"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "전체 칼륨"
+      ],
+      "user_parameters": [
+        "줄이기/늘리기/범위와 목표"
+      ],
+      "necessary_data": [
+        "칼륨 mg",
+        "조리·물버림·소금 대체제·분량"
+      ],
+      "filter_rule": "목표 방향부터 확인. CKD라고 무조건 저칼륨을 적용하지 않는다. 실제 조리/분량 미상 통과 불가",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "부족·과잉 모두 문제일 수 있어 무조건 줄이는 공통 규칙이 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "단일 신장식 없음·개인 계획"
+        }
+      ]
+    },
+    {
+      "id": "M005",
+      "name_ko": "인 조절",
+      "name_en": "phosphorus controlled",
+      "aliases": [
+        "phosphorus controlled"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 141,
+          "original_label": "인 조절 / phosphorus controlled"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 20,
+          "original_label": "인 조절 / Phosphorus controlled"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "인 전체량과 인산염 첨가물"
+      ],
+      "user_parameters": [
+        "개인 정량 목표/특정 첨가물 회피"
+      ],
+      "necessary_data": [
+        "인 mg",
+        "제품 성분",
+        "분량"
+      ],
+      "filter_rule": "정량 목표와 첨가물 회피를 별도 평가. 인 수치 누락은 0이 아니다. 칼륨 제한과 별개",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "칼륨 제한과 별개다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "단일 신장식 없음·개인 계획"
+        }
+      ]
+    },
+    {
+      "id": "M006",
+      "name_ko": "단백질 조절",
+      "name_en": "protein controlled",
+      "aliases": [
+        "protein controlled"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 142,
+          "original_label": "단백질 조절 / protein controlled"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 21,
+          "original_label": "단백질 조절 / Protein controlled"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "단백질 또는 특정 아미노산"
+      ],
+      "user_parameters": [
+        "개인 범위·단위",
+        "아미노산은 별도 선택"
+      ],
+      "necessary_data": [
+        "단백질 g",
+        "필요한 아미노산 mg",
+        "분량"
+      ],
+      "filter_rule": "목표 대조. 단백질량을 특정 아미노산량으로 임의 환산 금지. 고기 없음/무단백으로 치환하지 않는다",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "무단백 식사가 아니며 신장질환과 선천대사질환의 목적도 다르다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "단일 신장식 없음·개인 계획"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/msud-suspected-description-in-brief/maple-syrup-urine-disease-msud-detailed-information",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M007",
+      "name_ko": "수분 조절",
+      "name_en": "fluid restriction",
+      "aliases": [
+        "fluid restriction"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 143,
+          "original_label": "수분 조절 / fluid restriction"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 22,
+          "original_label": "수분 조절 / Fluid restriction"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 계획에 포함되는 음료·국물·음식 수분"
+      ],
+      "user_parameters": [
+        "수분 정의·한 끼/기간 목표"
+      ],
+      "necessary_data": [
+        "계획의 합산 범위",
+        "ml",
+        "음료·국물·음식 전체량"
+      ],
+      "filter_rule": "합산 범위가 명확할 때만 대조. 국물만 제외했다고 전체 수분 충족 아님",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "물을 많이 마시는 것이 모두에게 같은 답은 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "단일 신장식 없음·개인 계획"
+        }
+      ]
+    },
+    {
+      "id": "M008",
+      "name_ko": "DASH 식사",
+      "name_en": "DASH eating plan",
+      "aliases": [
+        "DASH eating plan"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 144,
+          "original_label": "DASH 식사 / DASH eating plan"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 23,
+          "original_label": "DASH 식사"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "DASH 패턴과 실제 영양소/식품군 규칙"
+      ],
+      "user_parameters": [
+        "채택한 필수 규칙",
+        "선호인지 구분"
+      ],
+      "necessary_data": [
+        "여러 끼 식품군·분량",
+        "선택 영양소"
+      ],
+      "filter_rule": "단일 메뉴로 전체 DASH 적합 선언 미지원. 명시 개별 규칙만 적용; 패턴 점수가 알레르기 등을 상쇄하지 않는다",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "저염 하나로 정의되지 않는다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhlbi.nih.gov/health/dash-eating-plan",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M009",
+      "name_ko": "지중해식",
+      "name_en": "Mediterranean-style",
+      "aliases": [
+        "Mediterranean-style"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 145,
+          "original_label": "지중해식 / Mediterranean-style"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 24,
+          "original_label": "지중해식 / Mediterranean-style"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "지중해식 패턴·식품군"
+      ],
+      "user_parameters": [
+        "실제 구성/영양소 규칙",
+        "선호/필수"
+      ],
+      "necessary_data": [
+        "식품군·지방 종류·분량·여러 끼 구성"
+      ],
+      "filter_rule": "공통 절대 금지목록 없음. 해당 나라 음식 또는 올리브유만으로 패턴 충족 표시 금지",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "특정 재료의 미량까지 금지하는 인증 규격이 아니다. 건강·취향 목적으로도 따른다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/mediterranean-diet",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M010",
+      "name_ko": "통풍 관련",
+      "name_en": "gout, purine-conscious",
+      "aliases": [
+        "gout",
+        "purine-conscious"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 146,
+          "original_label": "통풍 관련 / gout, purine-conscious"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 25,
+          "original_label": "통풍 관련 식사 / Purine-conscious or gout diet"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 퓨린·알코올·과당 음료 규칙"
+      ],
+      "user_parameters": [
+        "회피 재료/음료",
+        "분량 조건"
+      ],
+      "necessary_data": [
+        "필요 정량값·실제 제공량"
+      ],
+      "filter_rule": "명시 회피재료 제외. 검증된 수치 없는 저퓨린 정량 판정 미지원. 치료 대체 주장 금지",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "식사만으로 치료 전체를 대체한다는 뜻이 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://rheumatology.org/patients/gout",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M011",
+      "name_ko": "결석 종류별·저옥살산",
+      "name_en": "stone-specific, low oxalate",
+      "aliases": [
+        "stone-specific",
+        "low oxalate"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 147,
+          "original_label": "결석 종류별·저옥살산 / stone-specific, low oxalate"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 26,
+          "original_label": "결석 종류별 식사·저옥살산 / Stone-specific, low oxalate"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "결석 종류별 개인 옥살산·나트륨·동물단백 등"
+      ],
+      "user_parameters": [
+        "실제 목표와 식사 조합"
+      ],
+      "necessary_data": [
+        "해당 정량값·분량",
+        "필요한 칼슘/식사 조합"
+      ],
+      "filter_rule": "개인 제약만 평가. 결석명으로 칼슘 일괄 제거 금지. 일반 저옥살산 목록으로 개인 정량 충족 판정 금지",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "모든 결석에 같은 식사법을 쓰거나 칼슘을 일괄 배제하지 않는다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M012",
+      "name_ko": "위마비 관련",
+      "name_en": "gastroparesis",
+      "aliases": [
+        "gastroparesis"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 148,
+          "original_label": "위마비 관련 / gastroparesis"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 27,
+          "original_label": "위마비 관련 / Gastroparesis"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "지방·섬유·질감·한 끼 크기"
+      ],
+      "user_parameters": [
+        "개인 양·질감·분량 계획"
+      ],
+      "necessary_data": [
+        "영양소·제공량",
+        "실제 입자/부드러움"
+      ],
+      "filter_rule": "계획 전체 AND 평가. 소량/부드러움 이름만 통과 금지. 고섬유 건강 가점으로 제약을 무효화하지 않는다",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "‘건강식은 무조건 섬유질이 많을수록 좋다’는 생각이 적용되지 않을 수 있다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/eating-diet-nutrition",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M013",
+      "name_ko": "염증성 장질환 맞춤",
+      "name_en": "IBD, Crohn’s, colitis",
+      "aliases": [
+        "IBD",
+        "Crohn’s",
+        "colitis"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 149,
+          "original_label": "염증성 장질환 맞춤 / IBD, Crohn’s, colitis"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 28,
+          "original_label": "IBD 맞춤 / Crohn’s or colitis diet"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 IBD 유발 성분과 상태별 계획"
+      ],
+      "user_parameters": [
+        "현재 활동기/관해기 등의 계획",
+        "회피 목록"
+      ],
+      "necessary_data": [
+        "전 성분",
+        "계획 버전",
+        "필요한 질감·영양소·분량"
+      ],
+      "filter_rule": "IBD 이름으로 자동 금지표 미지원. IBS/저FODMAP와 구별하고 증상과 염증을 동일시하지 않는다",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "IBS와 다른 질환군이다. 증상을 유발하는 것과 염증을 유발하는 것도 같은 말이 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.crohnscolitisfoundation.org/patientsandcaregivers/diet-and-nutrition/what-should-i-eat",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M014",
+      "name_ko": "저섬유·저잔사",
+      "name_en": "low fiber, low residue",
+      "aliases": [
+        "low fiber",
+        "low residue"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 150,
+          "original_label": "저섬유·저잔사 / low fiber, low residue"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 29,
+          "original_label": "저섬유·저잔사 / Low fiber, low residue"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 섬유량·씨·껍질·입자·질감"
+      ],
+      "user_parameters": [
+        "저섬유/저잔사의 실제 정의·범위·기간"
+      ],
+      "necessary_data": [
+        "섬유 g",
+        "씨/껍질",
+        "조리·분량"
+      ],
+      "filter_rule": "정량과 물성 규칙 각각 평가. 두 용어에 같은 임계치를 강제하거나 모든 IBD의 영구식단으로 사용하지 않는다",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "모든 IBD 환자의 영구 식사법이 아니다. 두 용어의 통일 수치 정의는 이번에 확정하지 않았다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.crohnscolitisfoundation.org/patientsandcaregivers/diet-and-nutrition/what-should-i-eat",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M015",
+      "name_ko": "역류 증상 관련",
+      "name_en": "GERD trigger management",
+      "aliases": [
+        "GERD trigger management"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 151,
+          "original_label": "역류 증상 관련 / GERD trigger management"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 30,
+          "original_label": "역류 증상 관련 / GERD trigger management"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 역류 유발 음식·양·시점"
+      ],
+      "user_parameters": [
+        "실제 유발목록",
+        "시간이 필수인지"
+      ],
+      "necessary_data": [
+        "재료·맵기·지방·분량",
+        "시간"
+      ],
+      "filter_rule": "명시 성분 제외만 가능. GERD라는 이유로 모든 맵기·커피·산성 음식 금지표를 생성하지 않는다. 시점 조건은 음식 DB만으로 충족 불가",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "맵기·지방·카페인 등이 일부에게 문제지만 모두의 공통 금지표는 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition%20",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M016",
+      "name_ko": "비만대사수술 후",
+      "name_en": "post-bariatric diet",
+      "aliases": [
+        "post-bariatric diet"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 152,
+          "original_label": "비만대사수술 후 / post-bariatric diet"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 31,
+          "original_label": "비만대사수술 후 식사 / Post-bariatric diet"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "현재 수술 후 단계의 질감·분량"
+      ],
+      "user_parameters": [
+        "현재 의료 계획의 단계와 조건"
+      ],
+      "necessary_data": [
+        "실제 질감·입자·제공량"
+      ],
+      "filter_rule": "단계 미상은 미지원. 앱이 단계 진행 시기나 질감을 처방하지 않는다",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "‘수술 후 식사’ 하나로 시기·질감을 고정하지 않는다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M017",
+      "name_ko": "덤핑증후군",
+      "name_en": "dumping syndrome",
+      "aliases": [
+        "dumping syndrome"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 153,
+          "original_label": "덤핑증후군 / dumping syndrome"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 32,
+          "original_label": "덤핑증후군 / Dumping syndrome"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "한 끼 크기·단순당·음식/음료 시점"
+      ],
+      "user_parameters": [
+        "개인 분량·당류·시간 계획"
+      ],
+      "necessary_data": [
+        "전체 음식/음료 양·당류·시간"
+      ],
+      "filter_rule": "모든 개인 규칙 AND 평가. 음식 데이터로 시점까지 충족 처리 금지. 위마비와 구별",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "위마비와 같은 조건이 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/dumping-syndrome/eating-diet-nutrition",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M018",
+      "name_ko": "의료용 케톤식",
+      "name_en": "therapeutic ketogenic diet",
+      "aliases": [
+        "therapeutic ketogenic diet"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 154,
+          "original_label": "의료용 케톤식 / therapeutic ketogenic diet"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 33,
+          "original_label": "의료용 케톤식 / Therapeutic ketogenic diet"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "처방 지방:(단백질+탄수화물) 비율·정밀 계량"
+      ],
+      "user_parameters": [
+        "개인 처방과 식사 계획"
+      ],
+      "necessary_data": [
+        "정확한 재료량·영양소·실제 제공·의료 검토"
+      ],
+      "filter_rule": "일반 keto 태그로 미지원. 의료진 검토된 정확한 식사 계획과 실제 자료 없으면 적합 룰렛 차단",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "일반 메뉴의 ‘키토’와 처방된 치료식을 동등하게 취급하지 않는다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.epilepsy.com/treatment/dietary-therapies/ketogenic-diet",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M019",
+      "name_ko": "페닐케톤뇨증",
+      "name_en": "PKU",
+      "aliases": [
+        "PKU"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 155,
+          "original_label": "페닐케톤뇨증 / PKU"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 34,
+          "original_label": "페닐케톤뇨증 / PKU, phenylalanine restricted"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "페닐알라닌·단백질·아스파탐"
+      ],
+      "user_parameters": [
+        "개인 한 끼 계획·특수식 조건"
+      ],
+      "necessary_data": [
+        "페닐알라닌 mg",
+        "아스파탐 성분",
+        "정확한 분량"
+      ],
+      "filter_rule": "아스파탐 명시 배제 가능. PKU 적합은 검증된 개인 계획/정량자료 없으면 미지원. 비건으로 대체 금지",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "고기 제외나 비건과 다르다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nichd.nih.gov/health/topics/pku",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        },
+        {
+          "url": "https://www.nhs.uk/live-well/eat-well/food-types/are-sweeteners-safe/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M020",
+      "name_ko": "갈락토스혈증",
+      "name_en": "galactosaemia",
+      "aliases": [
+        "galactosaemia"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 156,
+          "original_label": "갈락토스혈증 / galactosaemia"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 35,
+          "original_label": "갈락토스혈증 / Galactosaemia"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 갈락토스 관련 계획"
+      ],
+      "user_parameters": [
+        "실제 허용/금지 계획"
+      ],
+      "necessary_data": [
+        "관련 당·제품·분량·계획 근거"
+      ],
+      "filter_rule": "락토프리=갈락토스 없음 금지. 데이터 없으면 미지원. 유당불내증 필터로 대체하지 않는다",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "유당불내증과 다르며 락토프리 우유도 적합하지 않을 수 있다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/supporting-someone-galactosaemia",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        },
+        {
+          "url": "https://yourhealth.leicestershospitals.nhs.uk/library/csi/dietetics/2475-other-products-for-children-on-a-dairy-free-diet/file",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "M021",
+      "name_ko": "단풍당뇨증",
+      "name_en": "maple syrup urine disease, MSUD",
+      "aliases": [
+        "maple syrup urine disease",
+        "MSUD"
+      ],
+      "kind_context": "질환별 기존 계획 또는 식사 패턴",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 157,
+          "original_label": "단풍당뇨증 / maple syrup urine disease, MSUD"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 36,
+          "original_label": "기타 선천대사 조건의 예: MSUD"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "류신·이소류신·발린 등 개인 아미노산"
+      ],
+      "user_parameters": [
+        "개인 처방·특수식"
+      ],
+      "necessary_data": [
+        "아미노산별 mg",
+        "정확한 분량·검토된 계획"
+      ],
+      "filter_rule": "일반 단백질/비건 태그로 미지원. 일반 당뇨/혈당 관리와 다른 조건",
+      "automatic_capability": "개인이 이미 정한 명시 제약만 컴파일; 질환명 자체의 안전 판정 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "이름에 ‘당뇨’가 있어도 일반 당뇨 식사와 다르다. 인용한 영아 안내에서 기전과 개별 계획 필요성만 사용했다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/publications/msud-suspected-description-in-brief/maple-syrup-urine-disease-msud-detailed-information",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "F001",
+      "name_ko": "임신 중 식품 안전",
+      "name_en": "pregnancy food safety",
+      "aliases": [
+        "pregnancy food safety"
+      ],
+      "kind_context": "먹기 기능/생애주기/약물 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 163,
+          "original_label": "임신 중 식품 안전 / pregnancy food safety"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 59,
+          "original_label": "임신 중 식품 안전 / Pregnancy food safety"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "가열·살균·세척·보관·어종/수은"
+      ],
+      "user_parameters": [
+        "개인이 적용하는 임신 중 안전 조건"
+      ],
+      "necessary_data": [
+        "실제 조리/살균/보관/제공 시점",
+        "어종"
+      ],
+      "filter_rule": "생/덜익힘·비살균 등 알려진 불충족 배제 가능. 음식명으로 임신 적합 룰렛 미지원. 모든 해산물 일괄 배제 금지",
+      "automatic_capability": "명시 속성 배제 가능성; 실제 제공·공정이 필수이면 일반 음식 DB로 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "모든 해산물을 제외한다는 뜻이 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/food-safety/foods/pregnant-women.html",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "가열·살균·취급·어종"
+        }
+      ]
+    },
+    {
+      "id": "F002",
+      "name_ko": "면역저하 상태",
+      "name_en": "immunocompromised food safety",
+      "aliases": [
+        "immunocompromised food safety"
+      ],
+      "kind_context": "먹기 기능/생애주기/약물 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 164,
+          "original_label": "면역저하 상태 / immunocompromised food safety"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 60,
+          "original_label": "면역저하 상태의 식품 안전 / Immunocompromised food safety"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "세척·분리·가열·냉장과 개인 취급 지침"
+      ],
+      "user_parameters": [
+        "치료팀의 기존 회피/취급 계획"
+      ],
+      "necessary_data": [
+        "실제 공정·온도·보관·제공",
+        "계획"
+      ],
+      "filter_rule": "알려진 불충족 배제; 취급 미상을 통과시키지 않는다. 일반 DB로 면역저하 적합 미지원; 광범위 호중구감소식 효과 일괄 주장 금지",
+      "automatic_capability": "명시 속성 배제 가능성; 실제 제공·공정이 필수이면 일반 음식 DB로 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "광범위한 ‘호중구감소식’ 제한이 일반식보다 감염을 더 잘 막는다고 일괄 단정할 근거는 명확하지 않다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/food-safety/foods/weakened-immune-systems.html",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "가열·살균·취급"
+        },
+        {
+          "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "F003",
+      "name_ko": "삼킴 장애·질감 조절",
+      "name_en": "dysphagia, texture modified",
+      "aliases": [
+        "dysphagia",
+        "texture modified"
+      ],
+      "kind_context": "먹기 기능/생애주기/약물 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 165,
+          "original_label": "삼킴 장애·질감 조절 / dysphagia, texture modified"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 61,
+          "original_label": "삼킴 장애 / Dysphagia, texture modified"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 IDDSI 음식/음료 수준과 금지 특성"
+      ],
+      "user_parameters": [
+        "평가받은 음식 수준·음료 수준",
+        "시험 조건"
+      ],
+      "necessary_data": [
+        "표준 버전",
+        "실제 제공 온도 시험",
+        "입자·혼합질감"
+      ],
+      "filter_rule": "죽/사진/부드러움으로 판정 금지. 허용 수준과 실제 시험 증거 필요. 씹기 쉬움과 삼킴 안전은 별개",
+      "automatic_capability": "명시 속성 배제 가능성; 실제 제공·공정이 필수이면 일반 음식 DB로 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "IDDSI는 0–7의 8수준이며 음료 0–4, 음식 3–7이다. ‘죽이면 안전’처럼 이름으로 판정하지 않는다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.iddsi.org/standards/framework",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인 불가",
+          "today_scope": "403 Forbidden. 검색 스니펫 존재 확인만, 우회 없음"
+        }
+      ]
+    },
+    {
+      "id": "F004",
+      "name_ko": "씹기 어려움·구강 통증",
+      "name_en": "soft, easy-to-chew",
+      "aliases": [
+        "soft",
+        "easy-to-chew"
+      ],
+      "kind_context": "먹기 기능/생애주기/약물 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 166,
+          "original_label": "씹기 어려움·구강 통증 / soft, easy-to-chew"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 62,
+          "original_label": "씹기 어려움·구강 통증 / Soft or easy-to-chew"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "부드러움·촉촉함·질김·딱딱함 등"
+      ],
+      "user_parameters": [
+        "구체 씹기/구강 요구",
+        "삼킴 조건 별도"
+      ],
+      "necessary_data": [
+        "뼈·껍질·크기·실제 제공 물성"
+      ],
+      "filter_rule": "문서화 물성으로 배제 가능. 미상 제공상태 통과 금지. 일반 easy-to-chew 문구를 임상 IDDSI 수준으로 치환 금지",
+      "automatic_capability": "명시 속성 배제 가능성; 실제 제공·공정이 필수이면 일반 음식 DB로 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "씹기 편함과 삼킴 안전은 별도다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.guysandstthomas.nhs.uk/health-information/diet-recommendations-mouth-problems",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        },
+        {
+          "url": "https://www.iddsi.org/standards/framework",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인 불가",
+          "today_scope": "403 Forbidden. 검색 스니펫 존재 확인만, 우회 없음"
+        }
+      ]
+    },
+    {
+      "id": "F005",
+      "name_ko": "감각 조건·회피제한적 음식섭취장애",
+      "name_en": "sensory needs, ARFID",
+      "aliases": [
+        "sensory needs",
+        "ARFID"
+      ],
+      "kind_context": "먹기 기능/생애주기/약물 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 167,
+          "original_label": "감각 조건·회피제한적 음식섭취장애 / sensory needs, ARFID"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 63,
+          "original_label": "감각 조건·회피제한적 음식섭취장애 / Sensory needs, ARFID"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "개인 맛·냄새·질감·온도·혼합·외형·익숙함"
+      ],
+      "user_parameters": [
+        "실제 회피/허용 특성",
+        "새 음식 허용 범위"
+      ],
+      "necessary_data": [
+        "특성 정의와 검토 근거",
+        "제공 형태",
+        "개인 확인"
+      ],
+      "filter_rule": "명시 특성 대조. ARFID 치료 적합은 미지원. 진단 추정·노출치료·새음식 강요로 룰렛을 사용하지 않는다",
+      "automatic_capability": "명시 속성 배제 가능성; 실제 제공·공정이 필수이면 일반 음식 DB로 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "임상 ARFID는 단순 편식이나 모든 자폐인과 동일하지 않다. 체형·체중 신념이 주원인인 섭식장애와도 구별한다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        },
+        {
+          "url": "https://www.nimh.nih.gov/news/science-updates/2022/adult-picky-eaters-recall-helpful-parent-feeding-strategies",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "미재확인",
+          "today_scope": "오늘 원문을 다시 검증하지 않음"
+        }
+      ]
+    },
+    {
+      "id": "F006",
+      "name_ko": "약물과 음식",
+      "name_en": "medication–food interactions",
+      "aliases": [
+        "medication–food interactions"
+      ],
+      "kind_context": "먹기 기능/생애주기/약물 맥락",
+      "original_crosswalk": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 168,
+          "original_label": "약물과 음식 / medication–food interactions"
+        },
+        {
+          "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+          "line": 64,
+          "original_label": "약물 관련 식이 조건 / Medication-food interactions"
+        }
+      ],
+      "target_ingredients_or_required_conditions": [
+        "의료진/약사에게 안내받은 약물별 회피·시점·일관성"
+      ],
+      "user_parameters": [
+        "실제 규칙",
+        "약 이름만으로 자동 생성 금지"
+      ],
+      "necessary_data": [
+        "해당 성분",
+        "필요 정량/기존 섭취/시간",
+        "지침 버전"
+      ],
+      "filter_rule": "자몽 등 명시 회피 성분 제외 가능. 비타민 K 일관성/전체 약물 적합은 단일 음식으로 미지원. 와파린=비타민 K 전면 금지 아님",
+      "automatic_capability": "명시 속성 배제 가능성; 실제 제공·공정이 필수이면 일반 음식 DB로 적합 미지원",
+      "launch_status": "아직 구현/실자료 검증/임상 검토 없음",
+      "unknown_handling": "필수 파라미터 미상=설정 미완료; 근거 미상=미확인; 평가기 부재=미지원. 해당 필수 조건을 켠 적합 룰렛에서 제외/차단. 알려진 불충족은 즉시 제외.",
+      "clinical_caveats": [
+        "와파린의 비타민 K는 무조건 제거보다 일관성이 중요하다. 자몽은 일부 약에 영향을 주며 모든 약의 공통 금지가 아니다.",
+        "의료 처방·허용량·진단·재도입 계획을 생성하지 않는다. 원료 선별과 실제 식당의 임상 적합성을 구별한다."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/medicines/anticoagulants/considerations/",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "와파린 비타민 K 일관성"
+        },
+        {
+          "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+          "historical_provenance": "2026-10-06 기존 02 및 원노트 확인 기록 재사용",
+          "today_status": "확인",
+          "today_scope": "일부 약물과 자몽·성분 확인"
+        }
+      ]
+    }
+  ],
+  "source_refresh": {
+    "confirmed_count": 18,
+    "confirmed": [
+      {
+        "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "주요 알레르겐·교차접촉"
+      },
+      {
+        "url": "https://www.allergy.org.au/patients/food-allergy/ascia-dietary-avoidance-for-food-allergy/cows-milk-dairy",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "우유/유당·파생물·가열 예외"
+      },
+      {
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "곡물·교차접촉·음식점 확인"
+      },
+      {
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/eating-diet-nutrition",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "유당량 개인차"
+      },
+      {
+        "url": "https://www.monashfodmap.com/ibs-central/i-have-ibs/starting-the-low-fodmap-diet/",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "3단계와 개인화"
+      },
+      {
+        "url": "https://www.monashfodmap.com/blog/fodmap-stacking-explained/",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "한 끼 분량·합산과 개인차"
+      },
+      {
+        "url": "https://www.cdc.gov/food-safety/foods/pregnant-women.html",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "가열·살균·취급·어종"
+      },
+      {
+        "url": "https://www.cdc.gov/food-safety/foods/weakened-immune-systems.html",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "가열·살균·취급"
+      },
+      {
+        "url": "https://www.cdc.gov/alpha-gal-syndrome/data-research/products-containing-alpha-gal/index.html",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "포유류·파생물·유제품 개인차"
+      },
+      {
+        "url": "https://www.aaaai.org/conditions-treatments/related-conditions/eosinophilic-esophagitis",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "개인 제거식·검사/증상 한계"
+      },
+      {
+        "url": "https://www.allergy.org.au/patients/food-allergy/wheat-dependant-exercise-induced-anaphylaxis",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "보조인자·활동·개인 계획"
+      },
+      {
+        "url": "https://www.nhs.uk/conditions/food-intolerance/",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "개인 회피 물질 명칭, 기전 검증의 대용 아님"
+      },
+      {
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "단일 신장식 없음·개인 계획"
+      },
+      {
+        "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "일부 약물과 자몽·성분 확인"
+      },
+      {
+        "url": "https://www.nhs.uk/medicines/anticoagulants/considerations/",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "와파린 비타민 K 일관성"
+      },
+      {
+        "url": "https://allergy.org.au/patients/other-allergy/sulfite-sensitivity",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "아황산염 구별·무첨가와 무함유"
+      },
+      {
+        "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/questions-and-answers-gluten-free-food-labeling-final-rule",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "미국 GF와 처리 밀전분"
+      },
+      {
+        "url": "https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/oral-allergy-syndrome-(oas)",
+        "date": "2026-10-28",
+        "status": "확인",
+        "scope": "PFAS 개인 식품·생/가열 예외"
+      }
+    ],
+    "failed": [
+      {
+        "url": "https://www.iddsi.org/standards/framework",
+        "date": "2026-10-28",
+        "status": "확인 불가",
+        "reason": "403 Forbidden. 검색 스니펫 존재 확인만, 우회 없음"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827/",
+        "date": "2026-10-28",
+        "status": "확인 불가",
+        "reason": "reCAPTCHA. 2026-10-06 전문 확인 기록과 오늘 재확인 불가를 분리"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39488768/",
+        "date": "2026-10-28",
+        "status": "확인 불가",
+        "reason": "reCAPTCHA. 2026-10-06 초록 확인 기록과 오늘 실패를 분리; AAAAI 별도 공개 설명 확인"
+      }
+    ]
+  },
+  "supplemental_crosswalk": [
+    {
+      "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+      "line": 45,
+      "original_terms": [
+        "카페인",
+        "알코올",
+        "살리실산염",
+        "벤조산염",
+        "MSG"
+      ],
+      "disposition": "다른 담당의 P계열 개인 회피 성분으로 교차참조; A/D ID 중복 발급 안 함",
+      "boundary": "NHS가 명칭을 열거한 사실이 각각의 기전·진단·제거식 효과 검증을 뜻하지 않는다. 확진 알레르기로 자동 변환 금지.",
+      "source_url": "https://www.nhs.uk/conditions/food-intolerance/",
+      "source_status": "2026-10-28 본문 확인"
+    },
+    {
+      "path": "research_notes/여행자를 위한 식이 조건 지도/allergy.md",
+      "line": 56,
+      "original_terms": [
+        "유전성 과당불내증"
+      ],
+      "disposition": "HFI 후속 조사 필요; D004 과당 흡수불량과 분리, 자동 지원 안 함",
+      "boundary": "기존 조사에서 상세 치료식 검증하지 않았고 이번에도 하지 않음. HFI 요청을 D004로 처리하지 않고 미지원으로 차단.",
+      "source_url": null,
+      "source_status": "로컬 조사 공백만 확인"
+    },
+    {
+      "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+      "line": 47,
+      "original_terms": [
+        "CDED",
+        "EEN",
+        "SCD"
+      ],
+      "disposition": "개별 IBD 전문 식단 후속 조사; M013 명칭만으로 대신하지 않음",
+      "boundary": "이름을 기존 원노트에서 확인했으나 구성/단계별 규칙 원문은 이번 미검증. 개인 처방 자료 없으면 미지원.",
+      "source_url": null,
+      "source_status": "로컬 조사 공백만 확인"
+    },
+    {
+      "path": "research_notes/여행자를 위한 식이 조건 지도/medical.md",
+      "line": 73,
+      "original_terms": [
+        "모유수유",
+        "영유아 이유식",
+        "고령자의 영양 강화",
+        "항암 중 구강 증상"
+      ],
+      "disposition": "생애주기/영양 지원 후속 조사; 자동 지원 조건 수에 합산 안 함",
+      "boundary": "연령·수유·항암만으로 공통 금지표를 생성하지 않음. 영아/수유부 알레르기 개인 계획은 A018, 구체 구강 물성은 F004와 부분 교차하지만 전체 요구 대체 아님.",
+      "source_url": null,
+      "source_status": "로컬 조사 공백만 확인"
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 112,
+      "original_terms": [
+        "비IgE",
+        "IgG 검사"
+      ],
+      "disposition": "A017~A019의 경계와 공통 입력검증 정책",
+      "boundary": "비IgE=경증/비알레르기 아님. IgG 패널을 임상 확진 목록으로 자동 수입하지 않음. 사용자가 선택한 회피 성분은 별도 개인 조건으로 보존 가능.",
+      "source_url": "https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/igg-food-test",
+      "source_status": "2026-10-06 원노트 본문 확인 기록; 오늘 미재확인"
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 129,
+      "original_terms": [
+        "DAO"
+      ],
+      "disposition": "D008 불확실성 유지",
+      "boundary": "검사/보충제의 효능이나 진단 확정으로 변환하지 않음. 2021 가이드라인의 현재 최신성 전수 검증 안 함.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827/",
+      "source_status": "과거 전문 확인; 오늘 reCAPTCHA 실패"
+    }
+  ],
+  "adversarial_cases": [
+    {
+      "case": "우유 알레르기 + 락토프리 우유 소스",
+      "expected": "A001 불충족; lactose-free 태그가 덮어쓰지 못함"
+    },
+    {
+      "case": "밀 알레르기 + GF 표시 처리 밀전분",
+      "expected": "A006 불충족; D001의 글루텐 규칙과 독립"
+    },
+    {
+      "case": "셀리악 + 밀 없음 + 보리맥아",
+      "expected": "D001 불충족"
+    },
+    {
+      "case": "셀리악 + GF 레시피 + 공용 튀김유/국수물 관리 미상",
+      "expected": "실제 적합 미확인; 적합 룰렛 제외"
+    },
+    {
+      "case": "땅콩만 회피 + 대두",
+      "expected": "땅콩이라는 이유로 대두 자동 제외하지 않음; 실제 땅콩/교차접촉 근거는 계속 필요"
+    },
+    {
+      "case": "캐슈 회피 + nuts 원료만 표기",
+      "expected": "종 미상으로 A004 미확인, 통과 금지"
+    },
+    {
+      "case": "어류 회피 + 액젓 숨김",
+      "expected": "전체 복합원료 그래프에서 어류 함유를 잡아 불충족"
+    },
+    {
+      "case": "갑각류 회피 + 연체동물만 명시",
+      "expected": "군을 자동 동일시하지 않음; 복합/접촉 미상은 여전히 미확인"
+    },
+    {
+      "case": "참깨 회피 + 고명 제거 + 참기름 유지",
+      "expected": "A010 불충족"
+    },
+    {
+      "case": "알파갈 + 생선 요리 + 돼지 지방",
+      "expected": "A015 불충족"
+    },
+    {
+      "case": "PFAS 또는 달걀 알레르기 + cooked 태그만 있음",
+      "expected": "개인 허용 예외/실제 공정 없으면 통과 금지"
+    },
+    {
+      "case": "FPIES/EoE + 먹고 바로 증상 없었음",
+      "expected": "안전 근거 아님; 기존 제외규칙 유지"
+    },
+    {
+      "case": "WDEIA + 운동 안 한다는 선택 + 밀 음식",
+      "expected": "밀 유발 회피 규칙 유지; 자동 시간 기반 재허용 금지"
+    },
+    {
+      "case": "저FODMAP + 각 재료 소량 green + 합산/완성분량 미상",
+      "expected": "D006 미확인; 전체 dish 저FODMAP 불가"
+    },
+    {
+      "case": "과당 흡수불량 필터를 HFI에 적용",
+      "expected": "다른 조건. HFI 미지원 차단"
+    },
+    {
+      "case": "아황산염 무첨가 + 자연 발생 가능 제품",
+      "expected": "무함유 근거로 통과 금지"
+    },
+    {
+      "case": "신장식 선택만 있고 수치/방향 없음",
+      "expected": "설정 미완료/미지원; 전체 저칼륨·저단백 자동 설정 금지"
+    },
+    {
+      "case": "인 수치 빈칸 + 저인 조건",
+      "expected": "빈칸을 0으로 처리하지 않고 미확인"
+    },
+    {
+      "case": "한 끼 상한 바로 아래 추정값이나 오차범위는 상한 초과",
+      "expected": "정량 충족 미확인"
+    },
+    {
+      "case": "의료용 케톤식 + 일반 keto 메뉴",
+      "expected": "M018 미지원, 일반 프리셋으로 대체 금지"
+    },
+    {
+      "case": "갈락토스혈증 + 락토프리 우유",
+      "expected": "락토프리만으로 M020 충족 불가"
+    },
+    {
+      "case": "임신/면역저하 + 익힌 요리명 + 보관/살균 미상",
+      "expected": "실제 제공 적합 미확인"
+    },
+    {
+      "case": "IDDSI 요구 + 죽이라는 이름/사진",
+      "expected": "F003 미확인; 실제 제공조건 시험과 개인 수준 필요"
+    },
+    {
+      "case": "와파린 + 비타민 K 채소",
+      "expected": "전면 자동 제외 금지; 일관성은 식사이력 없는 단일 룰렛으로 미지원"
+    },
+    {
+      "case": "미지원 자유입력/의료 조건을 추가했더니 후보 수가 그대로",
+      "expected": "적용한 척 금지; 미지원 이유를 보이고 적합 룰렛 차단"
+    }
+  ]
+}

@@ -1,0 +1,7365 @@
+{
+  "status": "PASS",
+  "completedAt": "2026-11-10T14:28:59.213Z",
+  "liveAppUnchanged": 56,
+  "historicalFilesUnchanged": 830,
+  "originalEngineTests": {
+    "count": 111,
+    "pass": 111,
+    "scope": "Live frozen baseline suite, not a claim that111tests apply the new candidate overlay."
+  },
+  "candidateSpecific": {
+    "globalOptionPairs": 20196,
+    "oldBlocked": 8752,
+    "preservedBlocked": 8752,
+    "newBlocked": 65,
+    "newFail": 37,
+    "newTrue": 0,
+    "noFilterPools": 166,
+    "sourceProofChecks": 99,
+    "actualSingleSelectionChecks": 468,
+    "actualMultiselectionChecks": 3744,
+    "distinctActualPoolCalls": 3468,
+    "historicalFoodPatches": 180,
+    "historicalDecisions": 766
+  },
+  "changedPairs": 99,
+  "changes": [
+    {
+      "foodId": "WP_D010",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E002",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E003",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E004",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E005",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "P001",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E003",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E004",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E005",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D093",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D145",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D145",
+      "optionId": "E003",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E004",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E005",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P003",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "E005",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P003",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D403",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D403",
+      "optionId": "E003",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "E005",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "P002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E002",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E003",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E004",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "P003",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D516",
+      "optionId": "E005",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D516",
+      "optionId": "P002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D571",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D622",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D622",
+      "optionId": "E004",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D656",
+      "optionId": "P003",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D771",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D771",
+      "optionId": "E004",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D1079",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D1079",
+      "optionId": "E004",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "E005",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "P001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E003",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E004",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E005",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "P001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D1285",
+      "optionId": "E003",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP_D1285",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP5_EU_003",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP5_EU_003",
+      "optionId": "E003",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP5_ASX_024",
+      "optionId": "P003",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP5_ASX_024",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "E002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "E005",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "P001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "P002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP5_EUX_025",
+      "optionId": "E005",
+      "before": {
+        "status": "fail",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP5_EUX_025",
+      "optionId": "P002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP5_OTX_037",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP6_OT_006",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP7_AS_005",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E002",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E003",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E004",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E003",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E004",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E005",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P003",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E001",
+      "before": {
+        "status": "fail",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E002",
+      "before": {
+        "status": "fail",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E003",
+      "before": {
+        "status": "fail",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E004",
+      "before": {
+        "status": "fail",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E005",
+      "before": {
+        "status": "fail",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P001",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P002",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP9_AS_012",
+      "optionId": "P003",
+      "before": {
+        "status": "unknown",
+        "hold": false
+      },
+      "after": {
+        "status": "unknown",
+        "hold": true
+      }
+    },
+    {
+      "foodId": "WP9_AS_012",
+      "optionId": "P008",
+      "before": {
+        "status": "unknown",
+        "hold": true
+      },
+      "after": {
+        "status": "fail",
+        "hold": false
+      }
+    }
+  ],
+  "noFilter": [
+    {
+      "country": "KR",
+      "foodScope": "all",
+      "foodCount": 80,
+      "idsSha256": "4ca7a627d39a8a582a82661de05addea015421e923b03d5ad291d10305d6e3c9"
+    },
+    {
+      "country": "KR",
+      "foodScope": "everyday",
+      "foodCount": 53,
+      "idsSha256": "e3e24314abd7d8eba39a06895f49aa2daf8ae2add3f3ba9fbc9ad91ad8fa4c07"
+    },
+    {
+      "country": "JP",
+      "foodScope": "all",
+      "foodCount": 81,
+      "idsSha256": "ed2792d3d8998537bbe506b3579817ba54b13ad409e395ae64f879516299df85"
+    },
+    {
+      "country": "JP",
+      "foodScope": "everyday",
+      "foodCount": 51,
+      "idsSha256": "7b771c7fdee4772656d55c1b69f91cf018cb0a25cfbaf68cfd446acb5dab3c80"
+    },
+    {
+      "country": "CN",
+      "foodScope": "all",
+      "foodCount": 70,
+      "idsSha256": "46314550c5b04c8214fff0962d7630f6cc5b754be1d22b109331e6edd75c0207"
+    },
+    {
+      "country": "CN",
+      "foodScope": "everyday",
+      "foodCount": 35,
+      "idsSha256": "acd57392941829bcf1f20f0fb762d5318df986798ff029cb24a101716b2e16b4"
+    },
+    {
+      "country": "TW",
+      "foodScope": "all",
+      "foodCount": 58,
+      "idsSha256": "31ec2ca107a04816b09f5ca66e4ff42e3a8ea45b459093bdd129aaecb947d7f7"
+    },
+    {
+      "country": "TW",
+      "foodScope": "everyday",
+      "foodCount": 17,
+      "idsSha256": "982bfee89ab7144e43486f970ed3a5e2f7773fa27879f9540ec8b809dce5eb42"
+    },
+    {
+      "country": "VN",
+      "foodScope": "all",
+      "foodCount": 49,
+      "idsSha256": "87e08a218ee132757fbf4d45c432cb1a709cc154cb6c4bfa18e834f49ce90a77"
+    },
+    {
+      "country": "VN",
+      "foodScope": "everyday",
+      "foodCount": 27,
+      "idsSha256": "d03d522e7acd84dce46255d967aa001d98b5ee722b8588d789c332e9cbb3ec1b"
+    },
+    {
+      "country": "TH",
+      "foodScope": "all",
+      "foodCount": 65,
+      "idsSha256": "2632e46ae86df80fb8171c076317057ed81e18c7abb247706925002b9b27b579"
+    },
+    {
+      "country": "TH",
+      "foodScope": "everyday",
+      "foodCount": 35,
+      "idsSha256": "8774a774c9abfddce1fc69b67c6912fe9b0df44dd013f74fc77d254b7d4d253c"
+    },
+    {
+      "country": "ID",
+      "foodScope": "all",
+      "foodCount": 91,
+      "idsSha256": "4d6b8c0d8427ab80b1700bd0419c17f01108e5071fc61fee432764fec33963c5"
+    },
+    {
+      "country": "ID",
+      "foodScope": "everyday",
+      "foodCount": 52,
+      "idsSha256": "469a3358d6613a80a690bae1c11fc92beaca7715ea94336f4f30d30b72d80cfc"
+    },
+    {
+      "country": "MY",
+      "foodScope": "all",
+      "foodCount": 63,
+      "idsSha256": "fd6502a98e8c54539d750d5f92aaf21dbd0cce9f4e12c711ff32a7eff3457625"
+    },
+    {
+      "country": "MY",
+      "foodScope": "everyday",
+      "foodCount": 22,
+      "idsSha256": "7a2d657f9773c11c192a7e800f5d12538948515ec2003f927210ee0fc4a4b4e1"
+    },
+    {
+      "country": "IN",
+      "foodScope": "all",
+      "foodCount": 80,
+      "idsSha256": "f378c9ca6660b071661110d1059156693bdb36eddc7f4d3239fddad94787fbab"
+    },
+    {
+      "country": "IN",
+      "foodScope": "everyday",
+      "foodCount": 54,
+      "idsSha256": "eeffa52871915aec788a24aafa9bd2bd629bca8049e5402f85c74891bae75fca"
+    },
+    {
+      "country": "LK",
+      "foodScope": "all",
+      "foodCount": 41,
+      "idsSha256": "df3ed55cd7fef0fb1b631fb173c33f99a9bd696e01507c6a3d3689efb9e4e65d"
+    },
+    {
+      "country": "LK",
+      "foodScope": "everyday",
+      "foodCount": 8,
+      "idsSha256": "9b0d51c802f1843591d0eaf7acfc083e56d76990e6d2201a98952ae1b754197d"
+    },
+    {
+      "country": "IT",
+      "foodScope": "all",
+      "foodCount": 80,
+      "idsSha256": "292796a1c00a6d6fb5739774bfa5371ae65e905628d57e46a8ab27dd288408ac"
+    },
+    {
+      "country": "IT",
+      "foodScope": "everyday",
+      "foodCount": 53,
+      "idsSha256": "36d3aa4911253e2008298ce95df53d57168a72bc546c0225b068dc5e22d9e880"
+    },
+    {
+      "country": "FR",
+      "foodScope": "all",
+      "foodCount": 75,
+      "idsSha256": "de7f0b683507cd9661aa1aee4169c771c3a6ecfe7d5e024be9144c71b7f56ab9"
+    },
+    {
+      "country": "FR",
+      "foodScope": "everyday",
+      "foodCount": 44,
+      "idsSha256": "b0d0333c33f4cc9d976d6d739c378f218f2068fb7cec9c059146a09c3fac0059"
+    },
+    {
+      "country": "ES",
+      "foodScope": "all",
+      "foodCount": 84,
+      "idsSha256": "d0ff43fd3f6d39578f68d8587e95558a42128566edb1c9dd20a09bcbbc1aabe4"
+    },
+    {
+      "country": "ES",
+      "foodScope": "everyday",
+      "foodCount": 46,
+      "idsSha256": "0ea9e6d753e6ec7e6f672aabbe506a6ab5614ee4f50aa0dfc61a4b162881c0d6"
+    },
+    {
+      "country": "PT",
+      "foodScope": "all",
+      "foodCount": 51,
+      "idsSha256": "05c9f7ac437a544fb531446d9e0879433fc1a78fea9da83fa25dbeccd8c8112f"
+    },
+    {
+      "country": "PT",
+      "foodScope": "everyday",
+      "foodCount": 15,
+      "idsSha256": "bee094a138dd85d202897e68b9f583511483f8a607d751cf3d925684b84dc47d"
+    },
+    {
+      "country": "DE",
+      "foodScope": "all",
+      "foodCount": 78,
+      "idsSha256": "de4848a907dd7265309245b33670012db7c935958d8ba07429637d200b9623f1"
+    },
+    {
+      "country": "DE",
+      "foodScope": "everyday",
+      "foodCount": 34,
+      "idsSha256": "bd635d18171b4283286f754169416564ffdfa2a97829b4022ed61f07edb825e7"
+    },
+    {
+      "country": "GR",
+      "foodScope": "all",
+      "foodCount": 57,
+      "idsSha256": "33da406064276b65e69ceb4e7768601f964ce1fab669960c4c8207aec3bef5d6"
+    },
+    {
+      "country": "GR",
+      "foodScope": "everyday",
+      "foodCount": 21,
+      "idsSha256": "7383808301bf01417c7aa3d0b52d9182f19507c334434cf27e8a930e3c126ab7"
+    },
+    {
+      "country": "PL",
+      "foodScope": "all",
+      "foodCount": 55,
+      "idsSha256": "53a7bd6c273274264a678c6bcb851a4dc89ec0e456ee7c124f0556e0e2195119"
+    },
+    {
+      "country": "PL",
+      "foodScope": "everyday",
+      "foodCount": 26,
+      "idsSha256": "c0eaa344fba4f6cd4083f67ba18903c97827ed3be749aa3fed1f22b1bcf4e891"
+    },
+    {
+      "country": "UA",
+      "foodScope": "all",
+      "foodCount": 55,
+      "idsSha256": "ed61645eccd37dead7950058b4fa6a6c646d341a1a6593dd163ddee74c0ea557"
+    },
+    {
+      "country": "UA",
+      "foodScope": "everyday",
+      "foodCount": 21,
+      "idsSha256": "3467dc5bce602a0309f8731b411b1701f02881d094d1622af7cdb058abcaf318"
+    },
+    {
+      "country": "TR",
+      "foodScope": "all",
+      "foodCount": 60,
+      "idsSha256": "e6557ba051d8ec58f0ebb44794e15ad51848b7ae5c3ac6f93b05047b180d7198"
+    },
+    {
+      "country": "TR",
+      "foodScope": "everyday",
+      "foodCount": 30,
+      "idsSha256": "f1811db3e3618f5f4897ed06e500a5be40ccb2decc34144c5eb4b8f6247fca2d"
+    },
+    {
+      "country": "GE",
+      "foodScope": "all",
+      "foodCount": 47,
+      "idsSha256": "d89409fb7b6c02ab7111d8b51dc680e89d246fbb6a77cd781c90910ac42fa9e2"
+    },
+    {
+      "country": "GE",
+      "foodScope": "everyday",
+      "foodCount": 28,
+      "idsSha256": "c518a468af5823a6e43229dfd3c2e6d61a01709fbf7c2faf118bc08a0d25ccd7"
+    },
+    {
+      "country": "LB",
+      "foodScope": "all",
+      "foodCount": 45,
+      "idsSha256": "5a62d861d8f88fd2d77d5a308342931a7bd59b8ce45fd83173b4614701dfc1c5"
+    },
+    {
+      "country": "LB",
+      "foodScope": "everyday",
+      "foodCount": 13,
+      "idsSha256": "be3b2a52d2ffc173f0a070f57c4d08b79fa4edab1a4af5c6353ecc4484ac906c"
+    },
+    {
+      "country": "IR",
+      "foodScope": "all",
+      "foodCount": 51,
+      "idsSha256": "2216d3bd566df99071722d8a8a621b3f51cefa44fcfd6b169443ecfe053ad115"
+    },
+    {
+      "country": "IR",
+      "foodScope": "everyday",
+      "foodCount": 11,
+      "idsSha256": "4bfb8793dd8c8cbcfb9145df82f1daa18c4fec8a2677b2a7f211d54a015ec817"
+    },
+    {
+      "country": "MA",
+      "foodScope": "all",
+      "foodCount": 41,
+      "idsSha256": "57acf6fea7c1c91c0fd28fccd7b064175b144226fd85fff5f50195820089b010"
+    },
+    {
+      "country": "MA",
+      "foodScope": "everyday",
+      "foodCount": 9,
+      "idsSha256": "9e36498f55de8876647101d5277bb979136c8bff538fa5bbcc5fdd3458f14c11"
+    },
+    {
+      "country": "ET",
+      "foodScope": "all",
+      "foodCount": 36,
+      "idsSha256": "19fb0861771d4d77d65605652b8a6fa326bd6654d8502a3fbe54bf176a97c3e9"
+    },
+    {
+      "country": "ET",
+      "foodScope": "everyday",
+      "foodCount": 7,
+      "idsSha256": "2c3d23de4bcd0c8f2418047eab0b1b89621106458497a5eb8f625b308e468ab0"
+    },
+    {
+      "country": "NG",
+      "foodScope": "all",
+      "foodCount": 54,
+      "idsSha256": "f812276568d5e4651e2ad22c1f2a67805bdf81231bb78328e2e913c080ebcab4"
+    },
+    {
+      "country": "NG",
+      "foodScope": "everyday",
+      "foodCount": 27,
+      "idsSha256": "e1810f2a0e8eb48421a871969e7798da25ba264d33b1a1f33418a14dd9dcccb2"
+    },
+    {
+      "country": "GH",
+      "foodScope": "all",
+      "foodCount": 42,
+      "idsSha256": "9ff22d9dceac495cae70fb0a29c49af9fd3dff84582b7b4ffe70a2bfdf8aec42"
+    },
+    {
+      "country": "GH",
+      "foodScope": "everyday",
+      "foodCount": 23,
+      "idsSha256": "56aeec1abc00a82b1ed02c83c48c65d244a7bc81b7542361edd91494a2a9b695"
+    },
+    {
+      "country": "EG",
+      "foodScope": "all",
+      "foodCount": 40,
+      "idsSha256": "41556e5e22c0919d8b10c2b4a093f45622ba62c0e74787e7df80c39c6970b1c2"
+    },
+    {
+      "country": "EG",
+      "foodScope": "everyday",
+      "foodCount": 7,
+      "idsSha256": "a2c3602a73b466e156313bc74f957fd293f00e809e66a88966c8415e98a1307c"
+    },
+    {
+      "country": "ZA",
+      "foodScope": "all",
+      "foodCount": 42,
+      "idsSha256": "3a295c9784a5fe3b23a0c09abc6ea324698d4bb0ca148c6e497ea9c67b723c61"
+    },
+    {
+      "country": "ZA",
+      "foodScope": "everyday",
+      "foodCount": 13,
+      "idsSha256": "981ce5c042f1d8f48260314864dd4c579f67bcf1613c7f2dbfcdba1809a9f0f7"
+    },
+    {
+      "country": "MX",
+      "foodScope": "all",
+      "foodCount": 57,
+      "idsSha256": "d521d57afee7df2754b44a64992a14977f1bc1e21dd3574447a18cb4f1f00405"
+    },
+    {
+      "country": "MX",
+      "foodScope": "everyday",
+      "foodCount": 30,
+      "idsSha256": "3ed8cbc5b9c523adb1eef50a74f36a4bf151d4ad868ad4bf19e56a28e7a7fb61"
+    },
+    {
+      "country": "BR",
+      "foodScope": "all",
+      "foodCount": 65,
+      "idsSha256": "debae9244f5ad8f95298eae5150c8b4c9f10164672fba7d537822e52863bfc13"
+    },
+    {
+      "country": "BR",
+      "foodScope": "everyday",
+      "foodCount": 32,
+      "idsSha256": "e380aa09dbf9e77b0bb613fe394b6b04e7190ca3a888d89bd93b2a79694dc0e6"
+    },
+    {
+      "country": "PE",
+      "foodScope": "all",
+      "foodCount": 70,
+      "idsSha256": "1309d9d1658e78ee34545d0128e47adc9bcd2ba47a86b40cdf991cfac5e5efcc"
+    },
+    {
+      "country": "PE",
+      "foodScope": "everyday",
+      "foodCount": 50,
+      "idsSha256": "3e5b1b3658e46b42179973db82cae263a2354775c05847ebb4f8bf2ebd48cd59"
+    },
+    {
+      "country": "AR",
+      "foodScope": "all",
+      "foodCount": 45,
+      "idsSha256": "42d4d359ae3ae24b88466519c4909268b9a84921061fdcc327c60513903dc400"
+    },
+    {
+      "country": "AR",
+      "foodScope": "everyday",
+      "foodCount": 25,
+      "idsSha256": "8daeb0fdc4bf18f21e2c6e7aeb0d750fb6cf4cfa12419916a9e9ad0a33b6bed8"
+    },
+    {
+      "country": "US",
+      "foodScope": "all",
+      "foodCount": 83,
+      "idsSha256": "343cc84a45009f02b81de87fca225d4735f5bbff77ad7b61680e555051b62805"
+    },
+    {
+      "country": "US",
+      "foodScope": "everyday",
+      "foodCount": 55,
+      "idsSha256": "4990839aad32bf17f1bdaada2daeae00be65be792caf3a742f32791952142f3a"
+    },
+    {
+      "country": "AU",
+      "foodScope": "all",
+      "foodCount": 42,
+      "idsSha256": "428291f9e3f5372b0335d97fc404c982139b1146cbd4014fb4b0ba792c890566"
+    },
+    {
+      "country": "AU",
+      "foodScope": "everyday",
+      "foodCount": 20,
+      "idsSha256": "ed6c55bf1bf355903f9c4c46c95b183a48168e67f75d3f226afd32e6e6027065"
+    },
+    {
+      "country": "NZ",
+      "foodScope": "all",
+      "foodCount": 34,
+      "idsSha256": "88f0e0c29301654af4b40e9d057bb411f739de8f9b05b39176fb669ed0bbdbad"
+    },
+    {
+      "country": "NZ",
+      "foodScope": "everyday",
+      "foodCount": 9,
+      "idsSha256": "a44ffc19575bfce6227c66342e1c62dfa8304c7d151de47bc73fe7d97f8e2e40"
+    },
+    {
+      "country": "SG",
+      "foodScope": "all",
+      "foodCount": 27,
+      "idsSha256": "19f431b7dbd27797d0dad01157f292f165f5671cefb162ec95ed1544c5ad2f8f"
+    },
+    {
+      "country": "SG",
+      "foodScope": "everyday",
+      "foodCount": 27,
+      "idsSha256": "19f431b7dbd27797d0dad01157f292f165f5671cefb162ec95ed1544c5ad2f8f"
+    },
+    {
+      "country": "PH",
+      "foodScope": "all",
+      "foodCount": 22,
+      "idsSha256": "db54ddaeab362fe10472006ef343dbc90507c5e59012f189beef63fe3a08959a"
+    },
+    {
+      "country": "PH",
+      "foodScope": "everyday",
+      "foodCount": 21,
+      "idsSha256": "84c62d4064d5082d9d648d482e27e5f512c107e25dadc436a0a8df18019b8d56"
+    },
+    {
+      "country": "KH",
+      "foodScope": "all",
+      "foodCount": 8,
+      "idsSha256": "e1c3a8611c068e8f5c829bae1d68ed29c7df831c0307202485f5e44d9a190757"
+    },
+    {
+      "country": "KH",
+      "foodScope": "everyday",
+      "foodCount": 8,
+      "idsSha256": "e1c3a8611c068e8f5c829bae1d68ed29c7df831c0307202485f5e44d9a190757"
+    },
+    {
+      "country": "LA",
+      "foodScope": "all",
+      "foodCount": 16,
+      "idsSha256": "82037f902b945ec6fc5f3d4482de5efcbbdcad80a53e49578ae9a11a16a71c76"
+    },
+    {
+      "country": "LA",
+      "foodScope": "everyday",
+      "foodCount": 16,
+      "idsSha256": "82037f902b945ec6fc5f3d4482de5efcbbdcad80a53e49578ae9a11a16a71c76"
+    },
+    {
+      "country": "MM",
+      "foodScope": "all",
+      "foodCount": 10,
+      "idsSha256": "5bdeeecac79d7d595af3729eadd546e1f901988e4e474dcd5bacfb023c4ff298"
+    },
+    {
+      "country": "MM",
+      "foodScope": "everyday",
+      "foodCount": 8,
+      "idsSha256": "c4b6e3ab49b153402d2fef990c1d5dfa1068a449541b7d3b8298ad55244a8f1b"
+    },
+    {
+      "country": "NP",
+      "foodScope": "all",
+      "foodCount": 7,
+      "idsSha256": "fc4c863a5261a04535bc5239d090b482b42ab7f14a7f35c4ed552c0c4eb40c03"
+    },
+    {
+      "country": "NP",
+      "foodScope": "everyday",
+      "foodCount": 7,
+      "idsSha256": "fc4c863a5261a04535bc5239d090b482b42ab7f14a7f35c4ed552c0c4eb40c03"
+    },
+    {
+      "country": "BD",
+      "foodScope": "all",
+      "foodCount": 8,
+      "idsSha256": "0e99b0d9aedc58c1f553022df66e11e11eb1897ceb16d7ac3404a6c54af23a97"
+    },
+    {
+      "country": "BD",
+      "foodScope": "everyday",
+      "foodCount": 7,
+      "idsSha256": "83cb1d6e1bc10bc921f00f285e2e65ef6ebad3e4cffb30e060e755e5eb9cae50"
+    },
+    {
+      "country": "PK",
+      "foodScope": "all",
+      "foodCount": 19,
+      "idsSha256": "5e50073edfd7b341eed601b2d018a032e8774b3c4f3ac7fda0a0637f04b7d6e1"
+    },
+    {
+      "country": "PK",
+      "foodScope": "everyday",
+      "foodCount": 19,
+      "idsSha256": "5e50073edfd7b341eed601b2d018a032e8774b3c4f3ac7fda0a0637f04b7d6e1"
+    },
+    {
+      "country": "MN",
+      "foodScope": "all",
+      "foodCount": 7,
+      "idsSha256": "4afb7d056171f0bb240facd31b3fdeaf4ac6c670ceef5cefe3e29cef098d21ab"
+    },
+    {
+      "country": "MN",
+      "foodScope": "everyday",
+      "foodCount": 7,
+      "idsSha256": "4afb7d056171f0bb240facd31b3fdeaf4ac6c670ceef5cefe3e29cef098d21ab"
+    },
+    {
+      "country": "BT",
+      "foodScope": "all",
+      "foodCount": 9,
+      "idsSha256": "6ae7822cdbdbf06ca923d9f901398bbc2e728a0b24c3d8ba94a64b7726ab7d99"
+    },
+    {
+      "country": "BT",
+      "foodScope": "everyday",
+      "foodCount": 8,
+      "idsSha256": "15c53434249549bc0ecd3bc69f334f14d23d4dba7ca23d01f8cb31eb4a46ebbd"
+    },
+    {
+      "country": "GB",
+      "foodScope": "all",
+      "foodCount": 26,
+      "idsSha256": "c4b32b2e20b400bbe5b53b8a1760386e64c01a9b0b604c0d729e9fcaead57273"
+    },
+    {
+      "country": "GB",
+      "foodScope": "everyday",
+      "foodCount": 26,
+      "idsSha256": "c4b32b2e20b400bbe5b53b8a1760386e64c01a9b0b604c0d729e9fcaead57273"
+    },
+    {
+      "country": "IE",
+      "foodScope": "all",
+      "foodCount": 9,
+      "idsSha256": "f8b28a33934bd71c29a24248242e478f5cbe6aa59c251ede00d296dd384a1ec6"
+    },
+    {
+      "country": "IE",
+      "foodScope": "everyday",
+      "foodCount": 8,
+      "idsSha256": "f52317a5abed52311ac5e10cfdb961398a1e55d993b360ffcaee3722ca11d4df"
+    },
+    {
+      "country": "BE",
+      "foodScope": "all",
+      "foodCount": 9,
+      "idsSha256": "708b48e69056bc1a02ab4e08e5caedd000b60246348037f2516a0528e13b3a05"
+    },
+    {
+      "country": "BE",
+      "foodScope": "everyday",
+      "foodCount": 9,
+      "idsSha256": "708b48e69056bc1a02ab4e08e5caedd000b60246348037f2516a0528e13b3a05"
+    },
+    {
+      "country": "NL",
+      "foodScope": "all",
+      "foodCount": 11,
+      "idsSha256": "95c182a843d35fb95c1b6ba09b980dc37ff026d77255c309429f4b46c8d7179c"
+    },
+    {
+      "country": "NL",
+      "foodScope": "everyday",
+      "foodCount": 11,
+      "idsSha256": "95c182a843d35fb95c1b6ba09b980dc37ff026d77255c309429f4b46c8d7179c"
+    },
+    {
+      "country": "CH",
+      "foodScope": "all",
+      "foodCount": 18,
+      "idsSha256": "8f365b61130e0deda0444f1bcf735e246387f1a85b3466c4c5e2b4c383840da1"
+    },
+    {
+      "country": "CH",
+      "foodScope": "everyday",
+      "foodCount": 16,
+      "idsSha256": "55009c5818ca8f214317e21f6db68cab238a1204c65f2d3ddd528d45068fec92"
+    },
+    {
+      "country": "AT",
+      "foodScope": "all",
+      "foodCount": 17,
+      "idsSha256": "41d3f0d07170cf8eb9f08041beed14e58f775e384a1af77006c52f334f6faf01"
+    },
+    {
+      "country": "AT",
+      "foodScope": "everyday",
+      "foodCount": 16,
+      "idsSha256": "075e43c075886469f606fd4eaffcef5fd044fdd727173848cf7c7ef39219332a"
+    },
+    {
+      "country": "HU",
+      "foodScope": "all",
+      "foodCount": 13,
+      "idsSha256": "2aa024b25b2fcf61a9fe5d76ae13145002c4352ec154884202e5d31010bdf45f"
+    },
+    {
+      "country": "HU",
+      "foodScope": "everyday",
+      "foodCount": 13,
+      "idsSha256": "2aa024b25b2fcf61a9fe5d76ae13145002c4352ec154884202e5d31010bdf45f"
+    },
+    {
+      "country": "CZ",
+      "foodScope": "all",
+      "foodCount": 12,
+      "idsSha256": "8f5f6053cf1c7122cc35102a202864c1726b3061c7a1851db86c73396eea690b"
+    },
+    {
+      "country": "CZ",
+      "foodScope": "everyday",
+      "foodCount": 7,
+      "idsSha256": "d83cddcb2df089e2b33d27f3caa93e3b718bc0345959b7657784dd173761b96e"
+    },
+    {
+      "country": "RO",
+      "foodScope": "all",
+      "foodCount": 7,
+      "idsSha256": "c8e445610d65a33bcd220f3e0858849f1ab1f500aa4507c8318f24a07c5838f4"
+    },
+    {
+      "country": "RO",
+      "foodScope": "everyday",
+      "foodCount": 6,
+      "idsSha256": "f46bad2e5b3ff8f75bedc28b4297da3e82b39457930614da2502a44e0c487f88"
+    },
+    {
+      "country": "SE",
+      "foodScope": "all",
+      "foodCount": 23,
+      "idsSha256": "136d855b463bef9bb292c1e5ae90cb3520d9f15fad19191969d00c0646ba0aae"
+    },
+    {
+      "country": "SE",
+      "foodScope": "everyday",
+      "foodCount": 23,
+      "idsSha256": "136d855b463bef9bb292c1e5ae90cb3520d9f15fad19191969d00c0646ba0aae"
+    },
+    {
+      "country": "NO",
+      "foodScope": "all",
+      "foodCount": 15,
+      "idsSha256": "7d9fc0385aed4839054fd56a501b9d01a6a6fea39d0dfb0db45c081ba73524eb"
+    },
+    {
+      "country": "NO",
+      "foodScope": "everyday",
+      "foodCount": 15,
+      "idsSha256": "7d9fc0385aed4839054fd56a501b9d01a6a6fea39d0dfb0db45c081ba73524eb"
+    },
+    {
+      "country": "DK",
+      "foodScope": "all",
+      "foodCount": 11,
+      "idsSha256": "ceb5b7ded700f18b53c62a34be7bffbf7c25a095b41e63253a13a66caec0988f"
+    },
+    {
+      "country": "DK",
+      "foodScope": "everyday",
+      "foodCount": 11,
+      "idsSha256": "ceb5b7ded700f18b53c62a34be7bffbf7c25a095b41e63253a13a66caec0988f"
+    },
+    {
+      "country": "FI",
+      "foodScope": "all",
+      "foodCount": 17,
+      "idsSha256": "279ccaa0511100c4a32181c55aa88181347f4d296eabd13eadede1a7eb453e3f"
+    },
+    {
+      "country": "FI",
+      "foodScope": "everyday",
+      "foodCount": 17,
+      "idsSha256": "279ccaa0511100c4a32181c55aa88181347f4d296eabd13eadede1a7eb453e3f"
+    },
+    {
+      "country": "HR",
+      "foodScope": "all",
+      "foodCount": 8,
+      "idsSha256": "278cf48132259d9779219932c9dc1322486c42ec6496f0ab9a7e62e46ed42839"
+    },
+    {
+      "country": "HR",
+      "foodScope": "everyday",
+      "foodCount": 8,
+      "idsSha256": "278cf48132259d9779219932c9dc1322486c42ec6496f0ab9a7e62e46ed42839"
+    },
+    {
+      "country": "RS",
+      "foodScope": "all",
+      "foodCount": 12,
+      "idsSha256": "6ea6bd156848dc4151a94e4ca65131912e5f0c7e3e71cbd6dd0bd371ad4922df"
+    },
+    {
+      "country": "RS",
+      "foodScope": "everyday",
+      "foodCount": 11,
+      "idsSha256": "4c1bbec0b1a8c099e37d6c7d1adaa716af24ee12e0478507162e9bb96fce1272"
+    },
+    {
+      "country": "BA",
+      "foodScope": "all",
+      "foodCount": 9,
+      "idsSha256": "2f9e0cc9b129b470ef5bc404a6f03494b311ac139947635fc89ea4d4f7a80119"
+    },
+    {
+      "country": "BA",
+      "foodScope": "everyday",
+      "foodCount": 9,
+      "idsSha256": "2f9e0cc9b129b470ef5bc404a6f03494b311ac139947635fc89ea4d4f7a80119"
+    },
+    {
+      "country": "CA",
+      "foodScope": "all",
+      "foodCount": 17,
+      "idsSha256": "45002c677de88bdc387041cc6502a526246bec2b8a8659bf4443d8fac6f8c51f"
+    },
+    {
+      "country": "CA",
+      "foodScope": "everyday",
+      "foodCount": 17,
+      "idsSha256": "45002c677de88bdc387041cc6502a526246bec2b8a8659bf4443d8fac6f8c51f"
+    },
+    {
+      "country": "CO",
+      "foodScope": "all",
+      "foodCount": 8,
+      "idsSha256": "9a35960d08b759d1d43ff14c04caa5190a60ae05f2cf846f2f415957a90d2ea8"
+    },
+    {
+      "country": "CO",
+      "foodScope": "everyday",
+      "foodCount": 8,
+      "idsSha256": "9a35960d08b759d1d43ff14c04caa5190a60ae05f2cf846f2f415957a90d2ea8"
+    },
+    {
+      "country": "CL",
+      "foodScope": "all",
+      "foodCount": 13,
+      "idsSha256": "7eeddf419d27767aaff3a0066834955de0281c2f3e8067fc62b20c7c176c966a"
+    },
+    {
+      "country": "CL",
+      "foodScope": "everyday",
+      "foodCount": 13,
+      "idsSha256": "7eeddf419d27767aaff3a0066834955de0281c2f3e8067fc62b20c7c176c966a"
+    },
+    {
+      "country": "EC",
+      "foodScope": "all",
+      "foodCount": 10,
+      "idsSha256": "2c284ae8703d4c1662199735fdb52e2d681bb709fa0e6f5f328f0c1b36097faf"
+    },
+    {
+      "country": "EC",
+      "foodScope": "everyday",
+      "foodCount": 10,
+      "idsSha256": "2c284ae8703d4c1662199735fdb52e2d681bb709fa0e6f5f328f0c1b36097faf"
+    },
+    {
+      "country": "BO",
+      "foodScope": "all",
+      "foodCount": 8,
+      "idsSha256": "3ced3231085e3857057a0b7ec2f8576de1103fbb0f67a227cdbdff7891d4a2bf"
+    },
+    {
+      "country": "BO",
+      "foodScope": "everyday",
+      "foodCount": 8,
+      "idsSha256": "3ced3231085e3857057a0b7ec2f8576de1103fbb0f67a227cdbdff7891d4a2bf"
+    },
+    {
+      "country": "CR",
+      "foodScope": "all",
+      "foodCount": 14,
+      "idsSha256": "028b3138c51ef6320f414a24ff7ab0f67fd2f479b74d3d37b9226cc1f954f2bb"
+    },
+    {
+      "country": "CR",
+      "foodScope": "everyday",
+      "foodCount": 14,
+      "idsSha256": "028b3138c51ef6320f414a24ff7ab0f67fd2f479b74d3d37b9226cc1f954f2bb"
+    },
+    {
+      "country": "CU",
+      "foodScope": "all",
+      "foodCount": 5,
+      "idsSha256": "c212d43b614d354707b83e0e57895a3ffddb120846f65db905ca5f67a22c95d2"
+    },
+    {
+      "country": "CU",
+      "foodScope": "everyday",
+      "foodCount": 5,
+      "idsSha256": "c212d43b614d354707b83e0e57895a3ffddb120846f65db905ca5f67a22c95d2"
+    },
+    {
+      "country": "DO",
+      "foodScope": "all",
+      "foodCount": 7,
+      "idsSha256": "dcf03256bddeaa0fe6481e7e302e386f2afc4b17dfac8d1cf5f17f86d5843197"
+    },
+    {
+      "country": "DO",
+      "foodScope": "everyday",
+      "foodCount": 7,
+      "idsSha256": "dcf03256bddeaa0fe6481e7e302e386f2afc4b17dfac8d1cf5f17f86d5843197"
+    },
+    {
+      "country": "JM",
+      "foodScope": "all",
+      "foodCount": 11,
+      "idsSha256": "354bc709d8ec96ca4c5d8b6cfbeff18b1a043092ae57c42efeafd7726faa42aa"
+    },
+    {
+      "country": "JM",
+      "foodScope": "everyday",
+      "foodCount": 11,
+      "idsSha256": "354bc709d8ec96ca4c5d8b6cfbeff18b1a043092ae57c42efeafd7726faa42aa"
+    },
+    {
+      "country": "GT",
+      "foodScope": "all",
+      "foodCount": 7,
+      "idsSha256": "2beea23c0cd39d4b66ff91cba6d99367ecadeb368468de6903059c971bb72c0a"
+    },
+    {
+      "country": "GT",
+      "foodScope": "everyday",
+      "foodCount": 7,
+      "idsSha256": "2beea23c0cd39d4b66ff91cba6d99367ecadeb368468de6903059c971bb72c0a"
+    },
+    {
+      "country": "PA",
+      "foodScope": "all",
+      "foodCount": 3,
+      "idsSha256": "26d9d0fdb9fb8b28a771f1411c661137802ef925dd1fa217b2a05d7936d092a5"
+    },
+    {
+      "country": "PA",
+      "foodScope": "everyday",
+      "foodCount": 2,
+      "idsSha256": "9a6c2710f15a83f8cad2f9e5bc84c9a8a6f578b1a97b9cf67b1010a917bee5db"
+    },
+    {
+      "country": "TN",
+      "foodScope": "all",
+      "foodCount": 8,
+      "idsSha256": "d0223a5539123a99670d8f1f0966a518d37cea6931f6299d043b83d2a4efc1b0"
+    },
+    {
+      "country": "TN",
+      "foodScope": "everyday",
+      "foodCount": 8,
+      "idsSha256": "d0223a5539123a99670d8f1f0966a518d37cea6931f6299d043b83d2a4efc1b0"
+    },
+    {
+      "country": "DZ",
+      "foodScope": "all",
+      "foodCount": 13,
+      "idsSha256": "68db1c5c95c9d8a4b98ca79b757d620efcc49ec8c0960ca7d858bb7e090a70f1"
+    },
+    {
+      "country": "DZ",
+      "foodScope": "everyday",
+      "foodCount": 13,
+      "idsSha256": "68db1c5c95c9d8a4b98ca79b757d620efcc49ec8c0960ca7d858bb7e090a70f1"
+    },
+    {
+      "country": "KE",
+      "foodScope": "all",
+      "foodCount": 6,
+      "idsSha256": "4052ade0ccc1094e1d5267446afd52af26b980ac79764c2ecdd981f22df08f35"
+    },
+    {
+      "country": "KE",
+      "foodScope": "everyday",
+      "foodCount": 6,
+      "idsSha256": "4052ade0ccc1094e1d5267446afd52af26b980ac79764c2ecdd981f22df08f35"
+    },
+    {
+      "country": "TZ",
+      "foodScope": "all",
+      "foodCount": 6,
+      "idsSha256": "263d33203e559271e970577888278064c8b8eeacbb0bb489aba32de5db4f736e"
+    },
+    {
+      "country": "TZ",
+      "foodScope": "everyday",
+      "foodCount": 6,
+      "idsSha256": "263d33203e559271e970577888278064c8b8eeacbb0bb489aba32de5db4f736e"
+    },
+    {
+      "country": "SN",
+      "foodScope": "all",
+      "foodCount": 11,
+      "idsSha256": "1000713658824182a18bd1aa4e4864d04490a39a4b9a8774fd72bfa7c2cd8968"
+    },
+    {
+      "country": "SN",
+      "foodScope": "everyday",
+      "foodCount": 9,
+      "idsSha256": "5482db8d134904d6353cf24a7e1c974a31aaf0f1c3faa89197a20fccc259a447"
+    },
+    {
+      "country": "JO",
+      "foodScope": "all",
+      "foodCount": 16,
+      "idsSha256": "18cbab0a6d57fb373cf2adbfba919dd9792bd24a53581508be442ae19cc8aa56"
+    },
+    {
+      "country": "JO",
+      "foodScope": "everyday",
+      "foodCount": 12,
+      "idsSha256": "8d2b22aafb374330940adc5bbce39f1e1449c9fdb6cda3f67f392df2ae370726"
+    },
+    {
+      "country": "IL",
+      "foodScope": "all",
+      "foodCount": 12,
+      "idsSha256": "f7d1a1bbc279d9ce48f772c2b9c66181573af1e56956378cf0e583e4a46a2b77"
+    },
+    {
+      "country": "IL",
+      "foodScope": "everyday",
+      "foodCount": 12,
+      "idsSha256": "f7d1a1bbc279d9ce48f772c2b9c66181573af1e56956378cf0e583e4a46a2b77"
+    },
+    {
+      "country": "AE",
+      "foodScope": "all",
+      "foodCount": 9,
+      "idsSha256": "3b70d8e851adad60792ca646457285356f49b4e1aff99e26eacd2c462affb552"
+    },
+    {
+      "country": "AE",
+      "foodScope": "everyday",
+      "foodCount": 9,
+      "idsSha256": "3b70d8e851adad60792ca646457285356f49b4e1aff99e26eacd2c462affb552"
+    },
+    {
+      "country": "SA",
+      "foodScope": "all",
+      "foodCount": 8,
+      "idsSha256": "858a7ebcd4a7a5d892c50bf01e6e1c04ddf28002983a5912b5f97b6aadf9b1bb"
+    },
+    {
+      "country": "SA",
+      "foodScope": "everyday",
+      "foodCount": 6,
+      "idsSha256": "f7a7b170a5c7c462f2c380226da07732ce1c72eddbcf478001cfc0ac06b90b91"
+    },
+    {
+      "country": "OM",
+      "foodScope": "all",
+      "foodCount": 7,
+      "idsSha256": "fde86e6831a94dccf255d00d65881895c1076fca26df271423a8f25682bd7e52"
+    },
+    {
+      "country": "OM",
+      "foodScope": "everyday",
+      "foodCount": 6,
+      "idsSha256": "0e994ee3f9163aa2dc8af7c4e106b2943cb6e7cbe5d6d536e48d904007fc46c9"
+    },
+    {
+      "country": "FJ",
+      "foodScope": "all",
+      "foodCount": 4,
+      "idsSha256": "cf66173ef6d47cf829c120b8db7aeb4b2010b2f62748bdb74518c71b4c1ce2f9"
+    },
+    {
+      "country": "FJ",
+      "foodScope": "everyday",
+      "foodCount": 3,
+      "idsSha256": "1a11d8058929f2324d74cf89f014f1fc0fc47e2f658033c8b6d48ec551c5e246"
+    }
+  ],
+  "targetedChecks": [
+    {
+      "foodId": "WP_D010",
+      "optionId": "E001",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E001",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E001",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E001",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E002",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E002",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E002",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E002",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E003",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E003",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E003",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E003",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E004",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E004",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E004",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E004",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E005",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E005",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E005",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "E005",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "P001",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "P001",
+      "country": "JP",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "P001",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D010",
+      "optionId": "P001",
+      "country": "JP",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D093",
+      "optionId": "P008",
+      "country": "LB",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D093",
+      "optionId": "P008",
+      "country": "LB",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D093",
+      "optionId": "P008",
+      "country": "LB",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D093",
+      "optionId": "P008",
+      "country": "LB",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "E005",
+      "country": "VN",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "E005",
+      "country": "VN",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "E005",
+      "country": "VN",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "E005",
+      "country": "VN",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "P001",
+      "country": "VN",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "P001",
+      "country": "VN",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "P001",
+      "country": "VN",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "P001",
+      "country": "VN",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "P008",
+      "country": "VN",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "P008",
+      "country": "VN",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "P008",
+      "country": "VN",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1120",
+      "optionId": "P008",
+      "country": "VN",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1285",
+      "optionId": "E003",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1285",
+      "optionId": "E003",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1285",
+      "optionId": "E003",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1285",
+      "optionId": "E003",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1285",
+      "optionId": "P008",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1285",
+      "optionId": "P008",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1285",
+      "optionId": "P008",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1285",
+      "optionId": "P008",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E002",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E002",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E002",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E002",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E004",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E004",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E004",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E004",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E005",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E005",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E005",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "E005",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P001",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P001",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P001",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P001",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P002",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P002",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P002",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P002",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P003",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P003",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P003",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P003",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P008",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P008",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P008",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D163",
+      "optionId": "P008",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D403",
+      "optionId": "E001",
+      "country": "GE",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D403",
+      "optionId": "E001",
+      "country": "GE",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D403",
+      "optionId": "E001",
+      "country": "GE",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D403",
+      "optionId": "E001",
+      "country": "GE",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D403",
+      "optionId": "E003",
+      "country": "GE",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D403",
+      "optionId": "E003",
+      "country": "GE",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D403",
+      "optionId": "E003",
+      "country": "GE",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D403",
+      "optionId": "E003",
+      "country": "GE",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E001",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E001",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E001",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E001",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E001",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E001",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E001",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E001",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E002",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E002",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E002",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E002",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E002",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E002",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E002",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E002",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E003",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E003",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E003",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E003",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E003",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E003",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E003",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E003",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E004",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E004",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E004",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E004",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E004",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E004",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E004",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "E004",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "P003",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "P003",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "P003",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "P003",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "P003",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "P003",
+      "country": "GH",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "P003",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D486",
+      "optionId": "P003",
+      "country": "GH",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D571",
+      "optionId": "P008",
+      "country": "PE",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D571",
+      "optionId": "P008",
+      "country": "PE",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D571",
+      "optionId": "P008",
+      "country": "PE",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D571",
+      "optionId": "P008",
+      "country": "PE",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D656",
+      "optionId": "P003",
+      "country": "CN",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D656",
+      "optionId": "P003",
+      "country": "CN",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D656",
+      "optionId": "P003",
+      "country": "CN",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D656",
+      "optionId": "P003",
+      "country": "CN",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_ASX_024",
+      "optionId": "P003",
+      "country": "MM",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_ASX_024",
+      "optionId": "P003",
+      "country": "MM",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_ASX_024",
+      "optionId": "P003",
+      "country": "MM",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_ASX_024",
+      "optionId": "P003",
+      "country": "MM",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_ASX_024",
+      "optionId": "P008",
+      "country": "MM",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_ASX_024",
+      "optionId": "P008",
+      "country": "MM",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_ASX_024",
+      "optionId": "P008",
+      "country": "MM",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_ASX_024",
+      "optionId": "P008",
+      "country": "MM",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "E002",
+      "country": "CH",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "E002",
+      "country": "CH",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "E002",
+      "country": "CH",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "E002",
+      "country": "CH",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "E005",
+      "country": "CH",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "E005",
+      "country": "CH",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "E005",
+      "country": "CH",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "E005",
+      "country": "CH",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "P001",
+      "country": "CH",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "P001",
+      "country": "CH",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "P001",
+      "country": "CH",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "P001",
+      "country": "CH",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "P002",
+      "country": "CH",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "P002",
+      "country": "CH",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "P002",
+      "country": "CH",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "optionId": "P002",
+      "country": "CH",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_OTX_037",
+      "optionId": "P008",
+      "country": "IL",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_OTX_037",
+      "optionId": "P008",
+      "country": "IL",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_OTX_037",
+      "optionId": "P008",
+      "country": "IL",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_OTX_037",
+      "optionId": "P008",
+      "country": "IL",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_AS_005",
+      "optionId": "P008",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_AS_005",
+      "optionId": "P008",
+      "country": "KR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_AS_005",
+      "optionId": "P008",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_AS_005",
+      "optionId": "P008",
+      "country": "KR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E001",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E001",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E001",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E001",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E002",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E002",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E002",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E002",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E003",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E003",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E003",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E003",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E004",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E004",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E004",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E004",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E005",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E005",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E005",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "E005",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P001",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P001",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P001",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P001",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P002",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P002",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P002",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P002",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P008",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P008",
+      "country": "HU",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P008",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "optionId": "P008",
+      "country": "HU",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P001",
+      "country": "DO",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P001",
+      "country": "DO",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P001",
+      "country": "DO",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P001",
+      "country": "DO",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P002",
+      "country": "DO",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P002",
+      "country": "DO",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P002",
+      "country": "DO",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P002",
+      "country": "DO",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P003",
+      "country": "DO",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P003",
+      "country": "DO",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P003",
+      "country": "DO",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "optionId": "P003",
+      "country": "DO",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P001",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P001",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P001",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P001",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P002",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P002",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P002",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P002",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P008",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P008",
+      "country": "NG",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P008",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "optionId": "P008",
+      "country": "NG",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E001",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E001",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E001",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E001",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E001",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E001",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E001",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E001",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E002",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E002",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E002",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E002",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E002",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E002",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E002",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E002",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E003",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E003",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E003",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E003",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E003",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E003",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E003",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E003",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E004",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E004",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E004",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E004",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E004",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E004",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E004",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E004",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E005",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E005",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E005",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E005",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E005",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E005",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E005",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "E005",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P001",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P001",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P001",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P001",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P001",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P001",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P001",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P001",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P002",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P002",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P002",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P002",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P002",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P002",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P002",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P002",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P008",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P008",
+      "country": "ID",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P008",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P008",
+      "country": "ID",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P008",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P008",
+      "country": "MY",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P008",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D036",
+      "optionId": "P008",
+      "country": "MY",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1079",
+      "optionId": "E001",
+      "country": "NZ",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1079",
+      "optionId": "E001",
+      "country": "NZ",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1079",
+      "optionId": "E001",
+      "country": "NZ",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1079",
+      "optionId": "E001",
+      "country": "NZ",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1079",
+      "optionId": "E004",
+      "country": "NZ",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1079",
+      "optionId": "E004",
+      "country": "NZ",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1079",
+      "optionId": "E004",
+      "country": "NZ",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1079",
+      "optionId": "E004",
+      "country": "NZ",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E001",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E001",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E001",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E001",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E002",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E002",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E002",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E002",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E003",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E003",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E003",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E003",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E004",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E004",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E004",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E004",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E005",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E005",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E005",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "E005",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "P001",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "P001",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "P001",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "P001",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "P008",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "P008",
+      "country": "UA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "P008",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D1220",
+      "optionId": "P008",
+      "country": "UA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D145",
+      "optionId": "E001",
+      "country": "AU",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D145",
+      "optionId": "E001",
+      "country": "AU",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D145",
+      "optionId": "E001",
+      "country": "AU",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D145",
+      "optionId": "E001",
+      "country": "AU",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D145",
+      "optionId": "E003",
+      "country": "AU",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D145",
+      "optionId": "E003",
+      "country": "AU",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D145",
+      "optionId": "E003",
+      "country": "AU",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D145",
+      "optionId": "E003",
+      "country": "AU",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "E005",
+      "country": "TR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "E005",
+      "country": "TR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "E005",
+      "country": "TR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "E005",
+      "country": "TR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P002",
+      "country": "TR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P002",
+      "country": "TR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P002",
+      "country": "TR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P002",
+      "country": "TR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P003",
+      "country": "TR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P003",
+      "country": "TR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P003",
+      "country": "TR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P003",
+      "country": "TR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P008",
+      "country": "TR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P008",
+      "country": "TR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P008",
+      "country": "TR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D389",
+      "optionId": "P008",
+      "country": "TR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "E005",
+      "country": "ET",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "E005",
+      "country": "ET",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "E005",
+      "country": "ET",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "E005",
+      "country": "ET",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "P002",
+      "country": "ET",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "P002",
+      "country": "ET",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "P002",
+      "country": "ET",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "P002",
+      "country": "ET",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "P008",
+      "country": "ET",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "P008",
+      "country": "ET",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "P008",
+      "country": "ET",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D461",
+      "optionId": "P008",
+      "country": "ET",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D516",
+      "optionId": "E005",
+      "country": "ZA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D516",
+      "optionId": "E005",
+      "country": "ZA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D516",
+      "optionId": "E005",
+      "country": "ZA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D516",
+      "optionId": "E005",
+      "country": "ZA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D516",
+      "optionId": "P002",
+      "country": "ZA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D516",
+      "optionId": "P002",
+      "country": "ZA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D516",
+      "optionId": "P002",
+      "country": "ZA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D516",
+      "optionId": "P002",
+      "country": "ZA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D622",
+      "optionId": "E001",
+      "country": "NZ",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D622",
+      "optionId": "E001",
+      "country": "NZ",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D622",
+      "optionId": "E001",
+      "country": "NZ",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D622",
+      "optionId": "E001",
+      "country": "NZ",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D622",
+      "optionId": "E004",
+      "country": "NZ",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D622",
+      "optionId": "E004",
+      "country": "NZ",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D622",
+      "optionId": "E004",
+      "country": "NZ",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D622",
+      "optionId": "E004",
+      "country": "NZ",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D771",
+      "optionId": "E001",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D771",
+      "optionId": "E001",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D771",
+      "optionId": "E001",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D771",
+      "optionId": "E001",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D771",
+      "optionId": "E004",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D771",
+      "optionId": "E004",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D771",
+      "optionId": "E004",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP_D771",
+      "optionId": "E004",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": false,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EU_003",
+      "optionId": "E001",
+      "country": "IT",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EU_003",
+      "optionId": "E001",
+      "country": "IT",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EU_003",
+      "optionId": "E001",
+      "country": "IT",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EU_003",
+      "optionId": "E001",
+      "country": "IT",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EU_003",
+      "optionId": "E003",
+      "country": "IT",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EU_003",
+      "optionId": "E003",
+      "country": "IT",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EU_003",
+      "optionId": "E003",
+      "country": "IT",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EU_003",
+      "optionId": "E003",
+      "country": "IT",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_025",
+      "optionId": "E005",
+      "country": "RO",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_025",
+      "optionId": "E005",
+      "country": "RO",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_025",
+      "optionId": "E005",
+      "country": "RO",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_025",
+      "optionId": "E005",
+      "country": "RO",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_025",
+      "optionId": "P002",
+      "country": "RO",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_025",
+      "optionId": "P002",
+      "country": "RO",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_025",
+      "optionId": "P002",
+      "country": "RO",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP5_EUX_025",
+      "optionId": "P002",
+      "country": "RO",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP6_OT_006",
+      "optionId": "P008",
+      "country": "SA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP6_OT_006",
+      "optionId": "P008",
+      "country": "SA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP6_OT_006",
+      "optionId": "P008",
+      "country": "SA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP6_OT_006",
+      "optionId": "P008",
+      "country": "SA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E001",
+      "country": "BE",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E001",
+      "country": "BE",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E001",
+      "country": "BE",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E001",
+      "country": "BE",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E001",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E001",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E001",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E001",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E002",
+      "country": "BE",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E002",
+      "country": "BE",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E002",
+      "country": "BE",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E002",
+      "country": "BE",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E002",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E002",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E002",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E002",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E003",
+      "country": "BE",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E003",
+      "country": "BE",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E003",
+      "country": "BE",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E003",
+      "country": "BE",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E003",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E003",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E003",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E003",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E004",
+      "country": "BE",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E004",
+      "country": "BE",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E004",
+      "country": "BE",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E004",
+      "country": "BE",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E004",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E004",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E004",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "E004",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "P008",
+      "country": "BE",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "P008",
+      "country": "BE",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "P008",
+      "country": "BE",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "P008",
+      "country": "BE",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "P008",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "P008",
+      "country": "FR",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "P008",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "optionId": "P008",
+      "country": "FR",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E001",
+      "country": "DZ",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E001",
+      "country": "DZ",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E001",
+      "country": "DZ",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E001",
+      "country": "DZ",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E002",
+      "country": "DZ",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E002",
+      "country": "DZ",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E002",
+      "country": "DZ",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E002",
+      "country": "DZ",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E003",
+      "country": "DZ",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E003",
+      "country": "DZ",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E003",
+      "country": "DZ",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E003",
+      "country": "DZ",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E004",
+      "country": "DZ",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E004",
+      "country": "DZ",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E004",
+      "country": "DZ",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E004",
+      "country": "DZ",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E005",
+      "country": "DZ",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E005",
+      "country": "DZ",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E005",
+      "country": "DZ",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "optionId": "E005",
+      "country": "DZ",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP9_AS_012",
+      "optionId": "P003",
+      "country": "LA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP9_AS_012",
+      "optionId": "P003",
+      "country": "LA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP9_AS_012",
+      "optionId": "P003",
+      "country": "LA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP9_AS_012",
+      "optionId": "P003",
+      "country": "LA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": true,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP9_AS_012",
+      "optionId": "P008",
+      "country": "LA",
+      "foodScope": "all",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP9_AS_012",
+      "optionId": "P008",
+      "country": "LA",
+      "foodScope": "all",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP9_AS_012",
+      "optionId": "P008",
+      "country": "LA",
+      "foodScope": "everyday",
+      "mode": "strict",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    },
+    {
+      "foodId": "WP9_AS_012",
+      "optionId": "P008",
+      "country": "LA",
+      "foodScope": "everyday",
+      "mode": "explore",
+      "inScope": true,
+      "beforeVisible": false,
+      "afterVisible": false,
+      "afterDrawCandidate": false
+    }
+  ]
+}

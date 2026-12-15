@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-21",
+  "purpose": "이전 묶음에서 새로 읽지 않은 Tukun-ik·파키스탄 라임 치킨의 상세 배합 및 허용 기관 근거 추가 확인. 미채택 배합은 실행 입력과 분리한다.",
+  "targetedFoods": [
+    "WP7_OT_053",
+    "WP9_AS_017"
+  ],
+  "readings": [
+    {
+      "foodId": "WP9_AS_017",
+      "url": "https://masala.tv/chinese-lemon-chicken-recipe/",
+      "publisher": "Masala TV / Dawat / Abida Baloch",
+      "status": "directly_read_but_source_policy_unresolved",
+      "readMethod": "웹 도구 cache miss 후 동일 공개 주소의 정상 HTML 응답에서 제목·방송일·별도 배합표·조리절을 읽음",
+      "locator": "2020-08-06 방송 소개; Chinese Lemon Chicken Ingredient & Recipe; 이어지는15 Minutes Fried Rice",
+      "sha256": "c7f11de67509609f9d8a4fa186c52637c1fcefc2ca758664e34d8b6471b34e29",
+      "namedForm": "Abida Baloch의 Chinese Lemon Chicken. 현재 Wikipedia의 파키스탄식 Chicken with Lime을 보완할 후보이나 자동 명명 연결·실행 반영은 하지 않음.",
+      "unadoptedComposition": {
+        "chickenPreparation": [
+          "닭고기",
+          "달걀",
+          "간장",
+          "화이트 식초",
+          "옥수수 전분",
+          "원료 미상 기름",
+          "소금",
+          "후추"
+        ],
+        "lemonSauce": [
+          "원료 미상 기름",
+          "마늘",
+          "생강",
+          "닭 육수",
+          "간장",
+          "레몬즙",
+          "갈색 설탕",
+          "소금",
+          "옥수수 전분"
+        ],
+        "garnishOrServing": [
+          "참깨",
+          "쪽파류(green onions)",
+          "레몬 조각"
+        ],
+        "adjacentRecipeNotTransferred": [
+          "볶음밥의 버터",
+          "볶음밥의 굴소스",
+          "볶음밥의 혼합 채소",
+          "볶음밥의 쌀"
+        ]
+      },
+      "limit": "전문 방송 요리사의 직접 귀속 배합이지만 기존에 허용한 공공기관·전문 조리기관 또는 기관 확인 교육자 요건은 아직 확인하지 못했다. 유명세·방송 출연·동명이인 대학 언어학자를 조리기관 권위로 대신하지 않는다. 해당 재료를 현재 음식의 보편 필수나 실제 업소 안전 근거로 쓰지 않는다."
+    },
+    {
+      "foodId": "WP9_AS_017",
+      "url": "https://navttc.gov.pk/qualifications/",
+      "publisher": "National Vocational and Technical Training Commission, Pakistan",
+      "status": "directly_read",
+      "locator": "Professional Chef Level3/Level4 Curriculum 및3 Months Lesson Plan의 공식 연결",
+      "finding": "이전 검색의 Diploma Courses/Professhional_Chef.pdf는404였다. 현재 공식 목록에서2026/08 경로의 교재 파일을 직접 찾아 읽었다.",
+      "limit": "공식 목록의 존재가 목표 레시피를 수록했다는 뜻은 아니다. 업로드 경로2026을 문서 저작연도로 바꾸지 않는다."
+    },
+    {
+      "foodId": "WP9_AS_017",
+      "url": "https://navttc.gov.pk/wp-content/uploads/2026/08/CBT/ProfessionalChef/Curr/Level3.rar",
+      "publisher": "NAVTTC",
+      "status": "downloaded_text_searched_selected_passages_read",
+      "locator": "공개 묶음의05 _CurriculumDocumentCHEF_DE_PARTIE.docx;2019-11-14 표제;본문2156문단 텍스트 탐색",
+      "sha256": "b0d4960f555e052a7b9966ca259241e81c15e33b2f6954fe81489bd9f87804ed",
+      "documentSha256": "0a74c4dff31d5b719add5f044f9eded9899b4f4c739e2036cc52d0a205185bcf",
+      "finding": "추출 본문의 lemon/lime/chinese/oriental 검색과 해당 구간에서 범용 채소·조달·청소용 재료 목록만 확인했다. 목표 치킨의 배합표를 확보하지 못했다.",
+      "limit": "전체 문서 의미·그림을 전수 판독한 검수가 아니다. 범용 레몬·달걀·우유·버터 목록을 특정 치킨에 연결하지 않는다."
+    },
+    {
+      "foodId": "WP9_AS_017",
+      "url": "https://navttc.gov.pk/wp-content/uploads/2026/08/CBT/ProfessionalChef/Curr/Level4.rar",
+      "publisher": "NAVTTC / Government of Pakistan",
+      "status": "downloaded_text_searched_selected_passages_read",
+      "locator": "공개 묶음의Curriculum Professional Chef- level 4.docx;본문2793문단 텍스트 탐색",
+      "sha256": "ef3db0a5610054be288ed1d17fa9bd2b9bad72a78e6dd117ba0dc34f9b23f585",
+      "documentSha256": "7387361a93953caabbabef7b9bb345b05af3f8ed5515e26fc037e2902aa64325",
+      "finding": "범용 재료·청소 목록에 레몬이 등장하지만 이번 검색·해당 문단 판독에서 라임 치킨의 소스 원료표는 확보하지 못했다.",
+      "limit": "본문 추출 검색 범위이며 이미지나 모든 조리형의 부재를 확정하지 않는다. 기관 교재의 일반 조리 재료를 개별 음식에 복사하지 않는다."
+    },
+    {
+      "foodId": "WP9_AS_017",
+      "url": "https://navttc.gov.pk/wp-content/uploads/2026/08/LessonPlans/3Months/ProfessionalChef.pdf",
+      "publisher": "NAVTTC",
+      "status": "downloaded_text_searched_selected_passage_read",
+      "locator": "34쪽 PDF 추출 본문 검색;PDF15의Chinese Master Stock 수업 항목",
+      "sha256": "1762678747dd69fd118acac3bfc428f8d552f9d3678318298f99b3c8c4f3f5c0",
+      "finding": "중식 육수 수업명은 있으나 목표 치킨에 그 육수를 쓴다는 연결과 배합은 확보하지 못했다.",
+      "limit": "전체PDF의 시각·의미 전수검수로 세지 않으며 다른 육수 배합을 목표 음식에 적용하지 않는다."
+    },
+    {
+      "foodId": "WP9_AS_017",
+      "url": "https://tevtreform.jobs.gov.pk/wp-content/uploads/2022/05/Learner-Guide-L2-chef.pdf",
+      "publisher": "NAVTTC, Government of Pakistan",
+      "status": "previous_download_researched_not_new_fetch",
+      "locator": "기존168쪽 파일의lemon/lime 텍스트 탐색;PDF38·46·51·93–94·120·138 검색 적중 구간",
+      "sha256": "06acd04c10db1b5d6a24bdaa1c8641377c46a2376fbe11dabf0c977700f30a6c",
+      "finding": "일반 조리·생선·샐러드·청소·케밥·시험 보기에서 레몬을 찾았으나 해당 치킨 조리법을 확보하지 못했다.",
+      "limit": "이전 파일 재사용과 새 온라인 원문 확보를 구별한다. 검색 적중 구간만 판독했다."
+    },
+    {
+      "foodId": "WP7_OT_053",
+      "url": "https://www.mrmenu.co/guatemala/restaurantes/deleite-ancestral/",
+      "publisher": "Mister Menú",
+      "status": "directly_read_but_no_target_recipe",
+      "locator": "12–29행: 운영자·지역 식재료 설명·수업·대표 메뉴명",
+      "finding": "San Juan La Laguna의 Deleite Ancestral이 요리 수업을 제공하고 Tukunik을 대표 메뉴로 소개하는 자료를 읽었다.",
+      "limit": "식당 전반의 옥수수·콩·제철 채소·단백질을 Tukunik 배합으로 옮기지 않는다. 교육기관 확인이나 상세 레시피를 확보한 것이 아니며 Saveur의 별도 가정 배합과 동일 조리형이라고 단정하지 않는다."
+    }
+  ],
+  "accessFailures": [
+    {
+      "foodId": "WP7_OT_053",
+      "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/san-juan-la-laguna-es-color-tradicion-y-memoria-ancestral/",
+      "publisher": "Diario de Centro América",
+      "status": "403_forbidden_no_bypass",
+      "finding": "검색에는Deleite Ancestral의 조리 전승 소개가 있으나 직접 열람 실패. 확인된 본문으로 세지 않는다."
+    },
+    {
+      "foodId": "WP7_OT_053",
+      "url": "https://inguat.gob.gt/es/descargas-inguat-guatemala/46-guias-turisticas.html?download=1146%3Aguia-turistica-de-solola-2026",
+      "publisher": "INGUAT",
+      "status": "404_not_found",
+      "finding": "검색된2026 Sololá 안내 파일을 직접 열지 못했다. 목표 배합 포함 여부 미확인."
+    },
+    {
+      "foodId": "WP9_AS_017",
+      "url": "https://navttc.gov.pk/NVQs/Diploma%20Courses/Professhional_Chef.pdf",
+      "publisher": "NAVTTC",
+      "status": "404_not_found",
+      "finding": "이전 경로는404. 현재 공식 목록의다른 교육 자료를 위와 같이 읽었지만 목표 배합은 확보하지 못했다."
+    }
+  ],
+  "searchOnlyRejectedLeads": [
+    {
+      "foodId": "WP9_AS_017",
+      "url": "https://www.urdupoint.com/cooking/urdu-recipe/chicken-with-lime-4364.html",
+      "reason": "정확한Chicken With Lime 명칭의 상세 배합 단서는 있으나 이번에는 검색만 보았고 허용 기관·저자 권위 미확인이다."
+    },
+    {
+      "foodId": "WP9_AS_017",
+      "url": "https://www.uob.edu.pk/Prospectus/BS-Prospectus-2018.pdf",
+      "reason": "검색된Abida Baloch는Brahui 언어·문학 교수 항목이다. 방송 요리사의 동일 인물·조리교육 경력이라고 추정하지 않는다."
+    },
+    {
+      "foodId": "WP7_OT_053",
+      "url": "https://almg.org.gt/wp-content/uploads/2025/09/LIBRO-KUMATZIJJ-C.L-USPANTEKA-.pdf",
+      "reason": "다른 언어의과일 단어kaxlan tukun 적중이다. 목표 음식의 이름·재료로 사용하지 않았다."
+    }
+  ],
+  "decision": {
+    "newClosed": 0,
+    "newIngredientStatements": 0,
+    "newOptionDecisions": 0,
+    "recordedScopeChecked": 2231,
+    "partial": 13,
+    "remainingToStart": 0,
+    "changesRuntime": false,
+    "changesDietaryResults": false,
+    "sourcePolicyExpansionReply": "not_received",
+    "overallReliabilityGate": "failed_preserved",
+    "blocker": "공개 상세 배합의 출처 허용 범위 또는 현재 허용 기관의 명명 배합·충돌 해소 원문이 필요하다. 기존 기본 설명·메뉴명·수업명만으로 완료할 수 없다."
+  },
+  "integrity": {
+    "reviewInputsChecked": 183,
+    "liveInputsChecked": 56,
+    "allHashesMatch": true,
+    "unchangedOutputHashes": {
+      "validation.json": "e425d8192462679837ad600db949582e0d4c9e7167486737ce7451c3ec8d6ee4",
+      "food-register.json": "4472222c9e11fcf6be43d555d05fdd62a60c682e209077fab5a4cc449d0dc058",
+      "verified-foods.md": "f9b3b07727ce41f6d3f500aa24a437b584a02470a97bd513653fcb5ab6d6e499"
+    },
+    "runtimeValidationReexecuted": false
+  }
+}

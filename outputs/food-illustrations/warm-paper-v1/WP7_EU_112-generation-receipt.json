@@ -1,0 +1,20 @@
+{
+  "id": "WP7_EU_112",
+  "basePromptSha256": "ddb25d2ba2121a0ebfff9422590664260665ffd40069d6751dd32cd46fb534a7",
+  "sourceUrls": [
+    "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+    "https://tradicional.dgadr.gov.pt/pt/cat/pratos-a-base-de-peixe/137-lampreia-arroz-de-cabidela-e-bordalesa"
+  ],
+  "scope": "Representative visual morphology based on existing source-linked partial facts and directly read descriptions; no ingredient-data correction or claim of recipe completeness or dietary suitability.",
+  "prompt": "Use case: stylized-concept. Create ONE standalone food illustration for BiteTrip. Style reference only: attached warm-paper board. Use soft gouache brushwork, fine paper grain inside objects, warm ivory ceramics where appropriate, natural appetizing colors, friendly rounded shapes and refined editorial clarity. Do not copy its four-panel layout or unrelated foods. No text, flags, logos, hands, faces, utensils or decorative ingredients. Single whole food/serving centered in a square canvas, 15 percent clear padding, transparent background with no paper rectangle or circle. Three-quarter overhead view; characteristic silhouette and preparation must read at 96px. No photograph, heavy outlines or shiny 3D. Do not make different foods into the same generic bowl. The art is one representative preparation, not proof of ingredients, absence, completeness or dietary suitability.\nSubject identity: Lampreia à bordalesa (Lampreia à bordalesa). Local names: Lampreia à bordalesa. Cultural context: PT. Food categories: meal.\nDepict the recognizable traditional serving shape of this specifically named food. Choose ONE coherent representative preparation. Preserve its distinct texture, silhouette, cooking method and serving form. Do not turn bread/pastry/grilled food into a soup bowl. Keep accompaniments minimal.\nExisting partial ingredient evidence for context (do not place every ingredient visibly; optional and regional alternatives are NOT all simultaneously present): {\"core\":[\"lamprey\"]}.\nUse the documented central ingredients as context. Do not invent ingredient absence or dietary labels. Where versions vary, choose one visually coherent form rather than combining all versions.\nOnly create this ONE food image; no collage. Reproduce the warm-paper reference art direction, not any unrelated dish in it.\nVisual form clarification for this one representative illustration: Portuguese lampreia a Bordalesa, representative Douro–Tamega form: cooked lamprey segments in a dark sauce poured over toast, accompanied by a modest separate portion of white rice on the same plate. Do not mix the rice into the sauce as in lamprey rice.",
+  "referenced_image_paths": [
+    "/Users/jeongyun_shin/foreigner_bm/outputs/food-illustration-styles/retro-refinement/b-warm-print.png"
+  ],
+  "transparent_background": true,
+  "sourceRead": {
+    "publisher": "Direção-Geral de Agricultura e Desenvolvimento Rural, Portuguese public administration",
+    "url": "https://tradicional.dgadr.gov.pt/pt/cat/pratos-a-base-de-peixe/137-lampreia-arroz-de-cabidela-e-bordalesa",
+    "readScope": "Ingredients and preparation paragraphs, lines 218–221; institution statement lines 73 and 245. Douro–Tamega representative form only.",
+    "paraphrase": "Portuguese lampreia a Bordalesa, representative Douro–Tamega form: cooked lamprey segments in a dark sauce poured over toast, accompanied by a modest separate portion of white rice on the same plate. Do not mix the rice into the sauce as in lamprey rice."
+  }
+}

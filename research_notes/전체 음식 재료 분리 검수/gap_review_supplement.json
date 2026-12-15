@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-05",
+  "sources": [
+    {
+      "id": "R41_SUPP_S01",
+      "url": "https://www.gobatumi.com/en/news/rogor-gavertot-qobuletshi-plajs-mighma-%E2%80%93-turistuli-gzamkvlevi",
+      "status": "read",
+      "readDate": "2026-11-05",
+      "section": "Having fun in Kobuleti: local cuisine paragraph",
+      "paraphraseKo": "코불레티·므티랄라·킨트리시 식당 문맥에서 이아크니를 삶은 송아지고기에 호두와 향신료를 더한 음식으로 설명한다.",
+      "readScope": "해당 음식 설명 문단 직접 판독. 전체 조리법 아님.",
+      "publisher": "Department of Tourism and Resorts of Ajara Autonomous Republic",
+      "institutionType": "public_institution",
+      "sourceRole": "food_ingredient_recipe",
+      "recipeScope": "Kobuleti Iakhni preparation described by GoBatumi; partial composition only",
+      "authorityVerified": true,
+      "authorityUrls": [
+        "https://www.gobatumi.com/en/about-the-department",
+        "https://www.gobatumi.com/en/about-gobatumi-com"
+      ],
+      "authorityEvidenceKo": "부서 소개는 조지아 아자라 자치공화국 정부기관임을 명시하고 웹사이트 소개는 부서 소유 공식 안내임을 명시한다."
+    },
+    {
+      "id": "R41_SUPP_S02",
+      "url": "https://www.visitgreece.gr/en/experiences/gastronomy/greek-wines/traditional-wintertime-dishes",
+      "status": "read",
+      "readDate": "2026-11-05",
+      "section": "Epirus / Metsovo paragraph",
+      "paraphraseKo": "메초보의 콘토수블리를 꼬치에 끼워 바비큐한 고기 조각으로 설명한다. 축종·양념은 특정하지 않는다.",
+      "readScope": "메초보 음식 설명 및 GNTO 공식 사이트 표시 직접 판독. 전체 조리법 아님.",
+      "publisher": "Greek National Tourism Organisation",
+      "institutionType": "public_institution",
+      "sourceRole": "food_ingredient_recipe",
+      "recipeScope": "Metsovo kontosouvli described by Visit Greece; unspecified meat only",
+      "authorityVerified": true,
+      "authorityUrls": [
+        "https://www.visitgreece.gr/en"
+      ],
+      "authorityEvidenceKo": "읽은 페이지와 홈페이지가 Greek National Tourism Organisation 공식 웹사이트라고 명시한다."
+    }
+  ],
+  "foods": [
+    {
+      "foodId": "WP7_EU_194",
+      "compositionId": "WP7_EU_194_C",
+      "reviewStatus": "partial",
+      "scopeNoteKo": "코불레티 이아크니에 한정된 공공 관광기관의 부분 구성 설명. 이아크니라는 이름의 모든 조리형에 일반화하지 않음.",
+      "sourceIds": [
+        "R41_SUPP_S01"
+      ],
+      "assertions": [
+        {
+          "id": "R41_SUPP_WP7_EU_194_I001",
+          "termId": null,
+          "nameKo": "송아지고기",
+          "nameEn": "veal",
+          "raw": "veal",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "main",
+          "sourceUrls": [
+            "https://www.gobatumi.com/en/news/rogor-gavertot-qobuletshi-plajs-mighma-%E2%80%93-turistuli-gzamkvlevi"
+          ],
+          "sourceIds": [
+            "R41_SUPP_S01"
+          ],
+          "status": "source_reviewed",
+          "evidenceKo": "코불레티·므티랄라·킨트리시 식당 문맥에서 이아크니를 삶은 송아지고기에 호두와 향신료를 더한 음식으로 설명한다.",
+          "recipeScope": "Kobuleti Iakhni preparation described by GoBatumi; partial composition only"
+        },
+        {
+          "id": "R41_SUPP_WP7_EU_194_I002",
+          "termId": null,
+          "nameKo": "호두",
+          "nameEn": "walnut",
+          "raw": "walnut",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "seasoning",
+          "sourceUrls": [
+            "https://www.gobatumi.com/en/news/rogor-gavertot-qobuletshi-plajs-mighma-%E2%80%93-turistuli-gzamkvlevi"
+          ],
+          "sourceIds": [
+            "R41_SUPP_S01"
+          ],
+          "status": "source_reviewed",
+          "evidenceKo": "코불레티·므티랄라·킨트리시 식당 문맥에서 이아크니를 삶은 송아지고기에 호두와 향신료를 더한 음식으로 설명한다.",
+          "recipeScope": "Kobuleti Iakhni preparation described by GoBatumi; partial composition only"
+        },
+        {
+          "id": "R41_SUPP_WP7_EU_194_I003",
+          "termId": null,
+          "nameKo": "향신료(종류 미상)",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "seasoning",
+          "sourceUrls": [
+            "https://www.gobatumi.com/en/news/rogor-gavertot-qobuletshi-plajs-mighma-%E2%80%93-turistuli-gzamkvlevi"
+          ],
+          "sourceIds": [
+            "R41_SUPP_S01"
+          ],
+          "status": "source_reviewed",
+          "evidenceKo": "코불레티·므티랄라·킨트리시 식당 문맥에서 이아크니를 삶은 송아지고기에 호두와 향신료를 더한 음식으로 설명한다.",
+          "recipeScope": "Kobuleti Iakhni preparation described by GoBatumi; partial composition only"
+        }
+      ],
+      "alternativeGroups": [],
+      "uncertainties": [
+        "전체 조리법·모든 지역 변형의 재료는 미확인. 읽지 못한 출처와 다른 음식의 성분으로 빈칸을 채우지 않음."
+      ],
+      "recipeCompleteness": "not_established",
+      "dietaryEffect": "none"
+    },
+    {
+      "foodId": "WP7_EU_288",
+      "compositionId": "WP7_EU_288_C",
+      "reviewStatus": "partial",
+      "scopeNoteKo": "메초보 콘토수블리라는 이름의 구성에서 고기 사용만 확인. 돼지·양·염소 등 축종은 확인 못함.",
+      "sourceIds": [
+        "R41_SUPP_S02"
+      ],
+      "assertions": [
+        {
+          "id": "R41_SUPP_WP7_EU_288_I001",
+          "termId": null,
+          "nameKo": "고기(축종 미상)",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "main",
+          "sourceUrls": [
+            "https://www.visitgreece.gr/en/experiences/gastronomy/greek-wines/traditional-wintertime-dishes"
+          ],
+          "sourceIds": [
+            "R41_SUPP_S02"
+          ],
+          "status": "source_reviewed",
+          "evidenceKo": "메초보의 콘토수블리를 꼬치에 끼워 바비큐한 고기 조각으로 설명한다. 축종·양념은 특정하지 않는다.",
+          "recipeScope": "Metsovo kontosouvli described by Visit Greece; unspecified meat only"
+        }
+      ],
+      "alternativeGroups": [],
+      "uncertainties": [
+        "전체 조리법·모든 지역 변형의 재료는 미확인. 읽지 못한 출처와 다른 음식의 성분으로 빈칸을 채우지 않음."
+      ],
+      "recipeCompleteness": "not_established",
+      "dietaryEffect": "none"
+    },
+    {
+      "foodId": "WP_D967",
+      "compositionId": "WP_C967",
+      "reviewStatus": "unresolved",
+      "scopeNoteKo": "Maasa: University of Ghana 저장소의 조리 설명 검색 결과를 찾았으나 원문 API는 400 OK 오류, 다운로드 주소는 로그인 화면이었다. 검색 스니펫을 직접 판독 근거로 승격하지 않음.",
+      "sourceIds": [],
+      "assertions": [],
+      "alternativeGroups": [],
+      "uncertainties": [
+        "전체 조리법·모든 지역 변형의 재료는 미확인. 읽지 못한 출처와 다른 음식의 성분으로 빈칸을 채우지 않음."
+      ],
+      "recipeCompleteness": "not_established",
+      "dietaryEffect": "none"
+    },
+    {
+      "foodId": "WP9_OT_008",
+      "compositionId": "WP9_OT_C008",
+      "reviewStatus": "unresolved",
+      "scopeNoteKo": "Costa Rican chop suey: INA·문화부·문화정보시스템 범위를 탐색했으나 해당 지역 음식의 판독 가능한 기관 조리법 미확보. INA 상표와 동명이인 레시피는 요리기관으로 보지 않음. arroz cantonés나 일반 중국 chop suey의 재료를 이식하지 않음.",
+      "sourceIds": [],
+      "assertions": [],
+      "alternativeGroups": [],
+      "uncertainties": [
+        "전체 조리법·모든 지역 변형의 재료는 미확인. 읽지 못한 출처와 다른 음식의 성분으로 빈칸을 채우지 않음."
+      ],
+      "recipeCompleteness": "not_established",
+      "dietaryEffect": "none"
+    },
+    {
+      "foodId": "WP9_OT_014",
+      "compositionId": "WP9_OT_C014",
+      "reviewStatus": "unresolved",
+      "scopeNoteKo": "Khanz u-bnin: 관광기관·요리기관 및 아랍어 명칭으로 탐색했으나 검증 가능한 기관 조리법 미확보. 상업 광고·잡지·포럼의 주장이나 모로코 일반 식재료를 해당 샌드위치의 구성으로 쓰지 않음.",
+      "sourceIds": [],
+      "assertions": [],
+      "alternativeGroups": [],
+      "uncertainties": [
+        "전체 조리법·모든 지역 변형의 재료는 미확인. 읽지 못한 출처와 다른 음식의 성분으로 빈칸을 채우지 않음."
+      ],
+      "recipeCompleteness": "not_established",
+      "dietaryEffect": "none"
+    }
+  ],
+  "meta": {
+    "reviewedFoods": 5,
+    "supplementedFoods": 2,
+    "stillNoDefensibleCompositionFoods": 3,
+    "newAssertions": 4,
+    "completeRecipes": 0,
+    "previousGapFilePreserved": true
+  }
+}

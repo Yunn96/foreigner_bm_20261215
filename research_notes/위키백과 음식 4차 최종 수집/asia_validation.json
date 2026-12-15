@@ -1,0 +1,22 @@
+{
+  "foods": 75,
+  "sources": 73,
+  "evidence": 75,
+  "ingredient_assertions": 396,
+  "choice_groups": 26,
+  "dietary_false_findings": 196,
+  "new_true": 0,
+  "identity_relationships": 7,
+  "queue": 28,
+  "exact_baseline_name_duplicates": [],
+  "checks_passed": [
+    "all ids unique",
+    "source/evidence/assertion references resolve",
+    "FALSE depend only on scoped core assertions",
+    "exact reference profiles and parameters reused",
+    "no TRUE or production eligibility",
+    "all ingredient group ids among audited20",
+    "named composition relationships retain no automatic independent ticket",
+    "raw source language and editorial translations separate"
+  ]
+}

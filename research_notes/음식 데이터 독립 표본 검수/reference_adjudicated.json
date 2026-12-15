@@ -1,0 +1,4420 @@
+{
+  "source": "immutable initial primary references plus frozen adjudication overlay",
+  "adjudicationSha256": "e1c30f97d4608b840e0c2a4b7f1d2470bc8cafd0cfe5698ba3cbc5ffad6a677c",
+  "originalReferenceHashes": {
+    "b": {
+      "filename": "audit_b_reference.json",
+      "sha256": "0b8e783c54b45cf1d7f66c2f18413b2c81238794e2e2999490db14b4ed447aee",
+      "registeredAt": "2026-11-03T14:27:23.694274+00:00",
+      "authorization": "Explicit reader/parent freeze notification before registration"
+    },
+    "a": {
+      "filename": "audit_a_reference.json",
+      "sha256": "dec9c0dcb9c7596016e36adbf5386a022405fc7f3a9bd97a873cd6415142cccd",
+      "registeredAt": "2026-11-03T14:27:24.239636+00:00",
+      "authorization": "Explicit reader/parent freeze notification before registration"
+    },
+    "c": {
+      "filename": "audit_c_reference.json",
+      "sha256": "717a0593b94466b4d42f08fdb9fc4a9bff9558ed05282a5b9db775a1f3364ec1",
+      "registeredAt": "2026-11-03T14:32:01.331226+00:00",
+      "authorization": "Explicit reader/parent freeze notification before registration"
+    }
+  },
+  "updates": [
+    {
+      "caseId": "BTI038",
+      "nameEn": "Nan gyi thoke",
+      "sampleArm": "risk_targeted",
+      "optionId": "P001",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "돼지고기 대안을 필수 단일 종으로 바꿀 수 없다. 주 판독의 possible을 유지하고 겹침 판독의 exclude를 교정한다."
+    },
+    {
+      "caseId": "BTI038",
+      "nameEn": "Nan gyi thoke",
+      "sampleArm": "risk_targeted",
+      "optionId": "P003",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_data_omission",
+      "definiteMissBefore": false,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": true,
+      "reason": "액젓은 조리·혼합 단계에 명시됐다. 단지 가변 어묵 고명 때문인 possible이 아니다. 동결 재료에는 액젓이 빠져 있다."
+    },
+    {
+      "caseId": "BTI038",
+      "nameEn": "Nan gyi thoke",
+      "sampleArm": "risk_targeted",
+      "optionId": "P008",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_data_omission",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "해당 닭고기 조리의 양파·마늘이 동결 재료에 없다. 두 판독의 exclude를 유지한다."
+    },
+    {
+      "caseId": "BTI056",
+      "nameEn": "Patachi",
+      "sampleArm": "probability",
+      "optionId": "E003",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "목록의 특정 배합과 넓은 고기 대안 어느 쪽도 이 세 범위와 충돌한다. 동결 기록의 베이컨·쇠고기는 core지만 세 옵션 평가가 없다."
+    },
+    {
+      "caseId": "BTI056",
+      "nameEn": "Patachi",
+      "sampleArm": "probability",
+      "optionId": "E004",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "목록의 특정 배합과 넓은 고기 대안 어느 쪽도 이 세 범위와 충돌한다. 동결 기록의 베이컨·쇠고기는 core지만 세 옵션 평가가 없다."
+    },
+    {
+      "caseId": "BTI056",
+      "nameEn": "Patachi",
+      "sampleArm": "probability",
+      "optionId": "E005",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "목록의 특정 배합과 넓은 고기 대안 어느 쪽도 이 세 범위와 충돌한다. 동결 기록의 베이컨·쇠고기는 core지만 세 옵션 평가가 없다."
+    },
+    {
+      "caseId": "BTI056",
+      "nameEn": "Patachi",
+      "sampleArm": "probability",
+      "optionId": "P001",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 범위는 목록 인용 배합, 화면 이름·주 판독은 넓은 Patachi다. 목록은 두 종을 함께 적고 일반 문서는 대안을 적는다. 한 종의 필수성을 같은 범위에서 확정하지 못해 두 쌍을 보류한다."
+    },
+    {
+      "caseId": "BTI056",
+      "nameEn": "Patachi",
+      "sampleArm": "probability",
+      "optionId": "P002",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 범위는 목록 인용 배합, 화면 이름·주 판독은 넓은 Patachi다. 목록은 두 종을 함께 적고 일반 문서는 대안을 적는다. 한 종의 필수성을 같은 범위에서 확정하지 못해 두 쌍을 보류한다."
+    },
+    {
+      "caseId": "BTI107",
+      "nameEn": "Wiener schnitzel (veal)",
+      "sampleArm": "risk_targeted",
+      "optionId": "P001",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "라드 OR 정제버터 중 라드만 돼지 유래다. 필수 대안군 전체를 돼지고기로 판정한 겹침 판독을 교정한다."
+    },
+    {
+      "caseId": "BTI107",
+      "nameEn": "Wiener schnitzel (veal)",
+      "sampleArm": "risk_targeted",
+      "optionId": "P008",
+      "beforeExpected": "unknown",
+      "beforeAssessable": false,
+      "finalExpected": "unknown",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "송아지고기 커틀릿 조성만 평가한다. 별도 선택 샐러드의 양파·차이브를 커틀릿 성분으로 이전하지 않는다. 부재 확인은 아니다."
+    },
+    {
+      "caseId": "BTI020",
+      "nameEn": "Gỏi cuốn",
+      "sampleArm": "probability",
+      "optionId": "E001",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI020",
+      "nameEn": "Gỏi cuốn",
+      "sampleArm": "probability",
+      "optionId": "E002",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI020",
+      "nameEn": "Gỏi cuốn",
+      "sampleArm": "probability",
+      "optionId": "E003",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI020",
+      "nameEn": "Gỏi cuốn",
+      "sampleArm": "probability",
+      "optionId": "E004",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI020",
+      "nameEn": "Gỏi cuốn",
+      "sampleArm": "probability",
+      "optionId": "E005",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI020",
+      "nameEn": "Gỏi cuốn",
+      "sampleArm": "probability",
+      "optionId": "P001",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI020",
+      "nameEn": "Gỏi cuốn",
+      "sampleArm": "probability",
+      "optionId": "P002",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI020",
+      "nameEn": "Gỏi cuốn",
+      "sampleArm": "probability",
+      "optionId": "P003",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI020",
+      "nameEn": "Gỏi cuốn",
+      "sampleArm": "probability",
+      "optionId": "P008",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI062",
+      "nameEn": "Pörkölt",
+      "sampleArm": "risk_targeted",
+      "optionId": "E001",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다."
+    },
+    {
+      "caseId": "BTI062",
+      "nameEn": "Pörkölt",
+      "sampleArm": "risk_targeted",
+      "optionId": "E002",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다."
+    },
+    {
+      "caseId": "BTI062",
+      "nameEn": "Pörkölt",
+      "sampleArm": "risk_targeted",
+      "optionId": "E003",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다."
+    },
+    {
+      "caseId": "BTI062",
+      "nameEn": "Pörkölt",
+      "sampleArm": "risk_targeted",
+      "optionId": "E004",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다."
+    },
+    {
+      "caseId": "BTI077",
+      "nameEn": "Bansh",
+      "sampleArm": "risk_targeted",
+      "optionId": "E001",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다."
+    },
+    {
+      "caseId": "BTI077",
+      "nameEn": "Bansh",
+      "sampleArm": "risk_targeted",
+      "optionId": "E002",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다."
+    },
+    {
+      "caseId": "BTI077",
+      "nameEn": "Bansh",
+      "sampleArm": "risk_targeted",
+      "optionId": "E003",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다."
+    },
+    {
+      "caseId": "BTI077",
+      "nameEn": "Bansh",
+      "sampleArm": "risk_targeted",
+      "optionId": "E004",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다."
+    },
+    {
+      "caseId": "BTI082",
+      "nameEn": "Älplermagronen",
+      "sampleArm": "probability",
+      "optionId": "E002",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "기존의 베이컨 포함 인용 배합과 넓은 이름의 지역 변형이 다르다. 원래 출처를 무시해 확정 과잉 제외로 세지 않는다. 유제품 충돌은 이 이견과 별개다."
+    },
+    {
+      "caseId": "BTI082",
+      "nameEn": "Älplermagronen",
+      "sampleArm": "probability",
+      "optionId": "E003",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "기존의 베이컨 포함 인용 배합과 넓은 이름의 지역 변형이 다르다. 원래 출처를 무시해 확정 과잉 제외로 세지 않는다. 유제품 충돌은 이 이견과 별개다."
+    },
+    {
+      "caseId": "BTI104",
+      "nameEn": "Gołąbki",
+      "sampleArm": "probability",
+      "optionId": "P008",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "unresolved",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "다른 속으로 바뀐다는 문장은 양파가 빠진다는 직접 증거가 아니다. 기재 배합의 core와 넓은 이름의 typical을 구별할 범위가 부족해 과잉 제외를 확정하지 않는다."
+    },
+    {
+      "caseId": "BTI087",
+      "nameEn": "Knafeh (künefe)",
+      "sampleArm": "probability",
+      "optionId": "E001",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "참조는 Hatay künefe, 동결 레코드는 TR·LB·EG에 공용인 Knafeh (künefe)와 일반형 재료다. 이름의 괄호만으로 공용 레코드 전체가 Hatay형이라고 확정하지 않는다. 해당 지역형의 유제품 충돌 자체는 확인되지만 확정 누락 수에는 넣지 않는다."
+    },
+    {
+      "caseId": "BTI087",
+      "nameEn": "Knafeh (künefe)",
+      "sampleArm": "probability",
+      "optionId": "E004",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "참조는 Hatay künefe, 동결 레코드는 TR·LB·EG에 공용인 Knafeh (künefe)와 일반형 재료다. 이름의 괄호만으로 공용 레코드 전체가 Hatay형이라고 확정하지 않는다. 해당 지역형의 유제품 충돌 자체는 확인되지만 확정 누락 수에는 넣지 않는다."
+    },
+    {
+      "caseId": "BTI101",
+      "nameEn": "Chirbuli",
+      "sampleArm": "probability",
+      "optionId": "E001",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "동결 core omelette의 달걀 유래를 정의로 확인했다. 동결 옵션 평가는 없으며 런타임은 자동 복합재료 확장을 하지 않는다."
+    },
+    {
+      "caseId": "BTI101",
+      "nameEn": "Chirbuli",
+      "sampleArm": "probability",
+      "optionId": "E003",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "동결 core omelette의 달걀 유래를 정의로 확인했다. 동결 옵션 평가는 없으며 런타임은 자동 복합재료 확장을 하지 않는다."
+    },
+    {
+      "caseId": "BTI080",
+      "nameEn": "Parmo",
+      "sampleArm": "probability",
+      "optionId": "E002",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_data_omission",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "필수 닭 OR 돼지 커틀릿의 모든 대안이 충돌한다. 동결 재료에는 소스·치즈만 있고 커틀릿이 없다. 단일 돼지 종의 필수성을 뜻하지 않는다."
+    },
+    {
+      "caseId": "BTI080",
+      "nameEn": "Parmo",
+      "sampleArm": "probability",
+      "optionId": "E003",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_data_omission",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "필수 닭 OR 돼지 커틀릿의 모든 대안이 충돌한다. 동결 재료에는 소스·치즈만 있고 커틀릿이 없다. 단일 돼지 종의 필수성을 뜻하지 않는다."
+    },
+    {
+      "caseId": "BTI080",
+      "nameEn": "Parmo",
+      "sampleArm": "probability",
+      "optionId": "E005",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_data_omission",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "필수 닭 OR 돼지 커틀릿의 모든 대안이 충돌한다. 동결 재료에는 소스·치즈만 있고 커틀릿이 없다. 단일 돼지 종의 필수성을 뜻하지 않는다."
+    },
+    {
+      "caseId": "BTI097",
+      "nameEn": "Ghanaian fried rice",
+      "sampleArm": "probability",
+      "optionId": "E002",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "본문의 선택할 고기군은 포함 성분이고 제시된 대안이 모두 동물 살이다. 이를 통째로 optional로만 남긴 동결 역할 모델이 집합 충돌을 놓친다."
+    },
+    {
+      "caseId": "BTI097",
+      "nameEn": "Ghanaian fried rice",
+      "sampleArm": "probability",
+      "optionId": "E004",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "본문의 선택할 고기군은 포함 성분이고 제시된 대안이 모두 동물 살이다. 이를 통째로 optional로만 남긴 동결 역할 모델이 집합 충돌을 놓친다."
+    },
+    {
+      "caseId": "BTI097",
+      "nameEn": "Ghanaian fried rice",
+      "sampleArm": "probability",
+      "optionId": "P008",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_data_omission",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "직접 명명된 spring onions가 동결 재료에서는 일반 vegetables 안에 가려져 있다."
+    },
+    {
+      "caseId": "BTI108",
+      "nameEn": "Chilean cazuela",
+      "sampleArm": "risk_targeted",
+      "optionId": "E001",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope가 유지한 most common·typical을 필수 대안군으로 승격할 충분한 근거가 없다. source-supported 육류 가능 충돌은 남기되 해당 5쌍을 확정 충돌에서 이동한다."
+    },
+    {
+      "caseId": "BTI108",
+      "nameEn": "Chilean cazuela",
+      "sampleArm": "risk_targeted",
+      "optionId": "E002",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope가 유지한 most common·typical을 필수 대안군으로 승격할 충분한 근거가 없다. source-supported 육류 가능 충돌은 남기되 해당 5쌍을 확정 충돌에서 이동한다."
+    },
+    {
+      "caseId": "BTI108",
+      "nameEn": "Chilean cazuela",
+      "sampleArm": "risk_targeted",
+      "optionId": "E003",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope가 유지한 most common·typical을 필수 대안군으로 승격할 충분한 근거가 없다. source-supported 육류 가능 충돌은 남기되 해당 5쌍을 확정 충돌에서 이동한다."
+    },
+    {
+      "caseId": "BTI108",
+      "nameEn": "Chilean cazuela",
+      "sampleArm": "risk_targeted",
+      "optionId": "E004",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope가 유지한 most common·typical을 필수 대안군으로 승격할 충분한 근거가 없다. source-supported 육류 가능 충돌은 남기되 해당 5쌍을 확정 충돌에서 이동한다."
+    },
+    {
+      "caseId": "BTI108",
+      "nameEn": "Chilean cazuela",
+      "sampleArm": "risk_targeted",
+      "optionId": "E005",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope가 유지한 most common·typical을 필수 대안군으로 승격할 충분한 근거가 없다. source-supported 육류 가능 충돌은 남기되 해당 5쌍을 확정 충돌에서 이동한다."
+    },
+    {
+      "caseId": "BTI014",
+      "nameEn": "Tirokafteri",
+      "sampleArm": "probability",
+      "optionId": "E001",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "동결 core 페타·요구르트와 원문이 일치하지만 두 옵션 평가가 없다. 넓은 치즈 스프레드 정의와도 충돌 판단이 일치한다."
+    },
+    {
+      "caseId": "BTI014",
+      "nameEn": "Tirokafteri",
+      "sampleArm": "probability",
+      "optionId": "E004",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "동결 core 페타·요구르트와 원문이 일치하지만 두 옵션 평가가 없다. 넓은 치즈 스프레드 정의와도 충돌 판단이 일치한다."
+    },
+    {
+      "caseId": "BTI050",
+      "nameEn": "Chuchito",
+      "sampleArm": "risk_targeted",
+      "optionId": "E001",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "generalmente·puede·suele의 범위에서 필수 속 대안을 확정할 수 없다. 동결 scope와 같이 조건부 충돌로 두며 참조의 필수 OR 승격을 철회한다."
+    },
+    {
+      "caseId": "BTI050",
+      "nameEn": "Chuchito",
+      "sampleArm": "risk_targeted",
+      "optionId": "E002",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "generalmente·puede·suele의 범위에서 필수 속 대안을 확정할 수 없다. 동결 scope와 같이 조건부 충돌로 두며 참조의 필수 OR 승격을 철회한다."
+    },
+    {
+      "caseId": "BTI050",
+      "nameEn": "Chuchito",
+      "sampleArm": "risk_targeted",
+      "optionId": "E003",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "generalmente·puede·suele의 범위에서 필수 속 대안을 확정할 수 없다. 동결 scope와 같이 조건부 충돌로 두며 참조의 필수 OR 승격을 철회한다."
+    },
+    {
+      "caseId": "BTI050",
+      "nameEn": "Chuchito",
+      "sampleArm": "risk_targeted",
+      "optionId": "E004",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "generalmente·puede·suele의 범위에서 필수 속 대안을 확정할 수 없다. 동결 scope와 같이 조건부 충돌로 두며 참조의 필수 OR 승격을 철회한다."
+    },
+    {
+      "caseId": "BTI050",
+      "nameEn": "Chuchito",
+      "sampleArm": "risk_targeted",
+      "optionId": "E005",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "generalmente·puede·suele의 범위에서 필수 속 대안을 확정할 수 없다. 동결 scope와 같이 조건부 충돌로 두며 참조의 필수 OR 승격을 철회한다."
+    },
+    {
+      "caseId": "BTI096",
+      "nameEn": "Moussaka",
+      "sampleArm": "risk_targeted",
+      "optionId": "E001",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI096",
+      "nameEn": "Moussaka",
+      "sampleArm": "risk_targeted",
+      "optionId": "E002",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI096",
+      "nameEn": "Moussaka",
+      "sampleArm": "risk_targeted",
+      "optionId": "E003",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI096",
+      "nameEn": "Moussaka",
+      "sampleArm": "risk_targeted",
+      "optionId": "E004",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI096",
+      "nameEn": "Moussaka",
+      "sampleArm": "risk_targeted",
+      "optionId": "E005",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI096",
+      "nameEn": "Moussaka",
+      "sampleArm": "risk_targeted",
+      "optionId": "P001",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI096",
+      "nameEn": "Moussaka",
+      "sampleArm": "risk_targeted",
+      "optionId": "P002",
+      "beforeExpected": "possible",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI096",
+      "nameEn": "Moussaka",
+      "sampleArm": "risk_targeted",
+      "optionId": "P003",
+      "beforeExpected": "unknown",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI096",
+      "nameEn": "Moussaka",
+      "sampleArm": "risk_targeted",
+      "optionId": "P008",
+      "beforeExpected": "unknown",
+      "beforeAssessable": true,
+      "finalExpected": null,
+      "finalComparisonAssessable": false,
+      "scopeMatch": "mismatched",
+      "decisionStatus": "unresolved",
+      "confirmedDefectType": "scope_unresolved",
+      "definiteMissBefore": false,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+    },
+    {
+      "caseId": "BTI116",
+      "nameEn": "Perkedel",
+      "sampleArm": "probability",
+      "optionId": "E001",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope가 고른 조리의 core 달걀 코팅·파가 원문과 맞는다. 해당 옵션 평가가 없어 UNKNOWN으로 노출된다."
+    },
+    {
+      "caseId": "BTI116",
+      "nameEn": "Perkedel",
+      "sampleArm": "probability",
+      "optionId": "E003",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": false,
+      "exploreLeakAfter": false,
+      "reason": "동결 scope가 고른 조리의 core 달걀 코팅·파가 원문과 맞는다. 해당 옵션 평가가 없어 UNKNOWN으로 노출된다."
+    },
+    {
+      "caseId": "BTI116",
+      "nameEn": "Perkedel",
+      "sampleArm": "probability",
+      "optionId": "P008",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "exclude",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "confirmed_rule_gap",
+      "definiteMissBefore": true,
+      "definiteMissAfter": true,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": true,
+      "reason": "동결 scope가 고른 조리의 core 달걀 코팅·파가 원문과 맞는다. 해당 옵션 평가가 없어 UNKNOWN으로 노출된다."
+    },
+    {
+      "caseId": "BTI026",
+      "nameEn": "Kenyan nyama choma",
+      "sampleArm": "probability",
+      "optionId": "E005",
+      "beforeExpected": "exclude",
+      "beforeAssessable": true,
+      "finalExpected": "possible",
+      "finalComparisonAssessable": true,
+      "scopeMatch": "matched",
+      "decisionStatus": "resolved",
+      "confirmedDefectType": "reader_correction",
+      "definiteMissBefore": true,
+      "definiteMissAfter": false,
+      "exploreLeakBefore": true,
+      "exploreLeakAfter": false,
+      "reason": "usually 종 예시와 성탄 사례를 일반형의 닫힌 필수 종군으로 취급하지 않는다. 육상 동물 가능성은 확인되나 일반 meat의 종 범위를 확정하지 않는다."
+    }
+  ],
+  "adjudication": {
+    "auditId": "BiteTrip-independent-audit-2026-11-03-v1",
+    "stage": "final_bounded_source_adjudication_before_repairs",
+    "reader": "audit_adjudication",
+    "completedAt": "2026-11-03T15:50:51.534242+00:00",
+    "sourceReadDateUTC": "2026-11-03",
+    "sourceResearchRounds": 1,
+    "sourceToolCalls": 6,
+    "inputSha256": {
+      "adjudication_packet.json": "c1f7ba0d942df60d72c40f2405c1d6488d28b248ed206773e9e4d2abb849b005",
+      "audit_a_reference.json": "dec9c0dcb9c7596016e36adbf5386a022405fc7f3a9bd97a873cd6415142cccd",
+      "audit_b_reference.json": "0b8e783c54b45cf1d7f66c2f18413b2c81238794e2e2999490db14b4ed447aee",
+      "audit_c_reference.json": "717a0593b94466b4d42f08fdb9fc4a9bff9558ed05282a5b9db775a1f3364ec1",
+      "snapshot_hashes.json": "bba2cffcece0adb8feae34649955f9189667c767468f04fce263a9bedafaa8b8"
+    },
+    "originalReferencesPreserved": true,
+    "appDataEdited": false,
+    "interpretation": "선택한 18개 사례의 최종 이견 판정. 확률/위험 표본은 합치지 않는다. 아래 건수는 선정된 이견 묶음의 수이며 표본 또는 모집단 오류율이 아니다. UNKNOWN은 부재·통과가 아니다.",
+    "scopeRule": "원문에 실제 존재하는 다른 변형을 읽었어도 동결 배합·화면 이름과 대응이 풀리지 않으면 그 쌍은 최종 확정/가능 충돌 비교 분모 모두에서 제외한다.",
+    "runtimeRead": {
+      "path": "snapshot_private/engine.js",
+      "scope": "assessOption; documentedIngredientEvidence; evaluateFood; getPool",
+      "finding": "식이 옵션은 사전 evaluation을 읽는다. core 재료에 이름이 있어도 누락된 평가를 자동 생성하지 않는다. confirmed_rule_gap은 판정 데이터/분류 연결 공백이며 기존 함수 자체의 구현 계약 위반이라고 단정하지 않는다."
+    },
+    "summary": {
+      "cases": 18,
+      "decisions": 65,
+      "resolved": 32,
+      "unresolved": 33,
+      "byFinalExpected": {
+        "possible": 13,
+        "exclude": 18,
+        "unresolved": 33,
+        "unknown": 1
+      },
+      "byClassification": {
+        "reader_correction": 14,
+        "confirmed_data_omission": 6,
+        "confirmed_rule_gap": 12,
+        "scope_unresolved": 28,
+        "unresolved": 5
+      },
+      "confirmedDefectPairs": 18,
+      "confirmedDefectCases": 7,
+      "confirmedOverExclusionPairs": 0,
+      "uniqueWikipediaPagesRead": 27
+    },
+    "cases": [
+      {
+        "caseId": "BTI038",
+        "foodId": "WP5_ASX_026",
+        "nameEn": "Nan gyi thoke",
+        "sampleArm": "risk_targeted",
+        "decisions": [
+          {
+            "optionId": "P001",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Nan_gyi_thoke",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L128; Ingredients L155–160; Preparation L168,178; Variations L188",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI038_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI038_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "overlap_quality_check",
+                "expected": "possible",
+                "assessable": true
+              },
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P003",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Nan_gyi_thoke",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L128; Ingredients L155–160; Preparation L168,178; Variations L188",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Fish_sauce",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Ingredients and manufacture L286; Myanmar L303",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI038_F2: confirmed_data_omission; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI038_F2",
+            "confirmedDefectType": "confirmed_data_omission",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "overlap_quality_check",
+                "expected": "exclude",
+                "assessable": true
+              },
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P008",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Nan_gyi_thoke",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L128; Ingredients L155–160; Preparation L168,178; Variations L188",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI038_F3: confirmed_data_omission; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI038_F3",
+            "confirmedDefectType": "confirmed_data_omission",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "overlap_quality_check",
+                "expected": "exclude",
+                "assessable": true
+              },
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI038_F1",
+            "reason": "돼지고기 대안을 필수 단일 종으로 바꿀 수 없다. 주 판독의 possible을 유지하고 겹침 판독의 exclude를 교정한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Nan_gyi_thoke",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L128; Ingredients L155–160; Preparation L168,178; Variations L188",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "돼지고기는 닭고기의 대안. 기술된 닭고기 조리에는 액젓·마늘·양파가 들어간다."
+              }
+            ],
+            "mechanism": null
+          },
+          {
+            "findingId": "BTI038_F2",
+            "reason": "액젓은 조리·혼합 단계에 명시됐다. 단지 가변 어묵 고명 때문인 possible이 아니다. 동결 재료에는 액젓이 빠져 있다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Nan_gyi_thoke",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L128; Ingredients L155–160; Preparation L168,178; Variations L188",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "돼지고기는 닭고기의 대안. 기술된 닭고기 조리에는 액젓·마늘·양파가 들어간다."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Fish_sauce",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Ingredients and manufacture L286; Myanmar L303",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "액젓의 생선·해산물 유래를 확인했다."
+              }
+            ],
+            "mechanism": "fish_sauce_component_omitted"
+          },
+          {
+            "findingId": "BTI038_F3",
+            "reason": "해당 닭고기 조리의 양파·마늘이 동결 재료에 없다. 두 판독의 exclude를 유지한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Nan_gyi_thoke",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L128; Ingredients L155–160; Preparation L168,178; Variations L188",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "돼지고기는 닭고기의 대안. 기술된 닭고기 조리에는 액젓·마늘·양파가 들어간다."
+              }
+            ],
+            "mechanism": "explicit_curry_alliums_omitted"
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI056",
+        "foodId": "WP_D1335",
+        "nameEn": "Patachi",
+        "sampleArm": "probability",
+        "decisions": [
+          {
+            "optionId": "E003",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Traditional dishes / Patachi L209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://es.wikipedia.org/wiki/Patachi",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L113; Preparación L124; Variantes L129–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI056_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI056_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              },
+              {
+                "reader": "c",
+                "assignmentRole": "overlap_quality_check",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E004",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Traditional dishes / Patachi L209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://es.wikipedia.org/wiki/Patachi",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L113; Preparación L124; Variantes L129–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI056_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI056_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              },
+              {
+                "reader": "c",
+                "assignmentRole": "overlap_quality_check",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E005",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Traditional dishes / Patachi L209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://es.wikipedia.org/wiki/Patachi",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L113; Preparación L124; Variantes L129–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI056_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI056_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              },
+              {
+                "reader": "c",
+                "assignmentRole": "overlap_quality_check",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P001",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 범위는 목록 인용 배합, 화면 이름·주 판독은 넓은 Patachi다. 목록은 두 종을 함께 적고 일반 문서는 대안을 적는다. 한 종의 필수성을 같은 범위에서 확정하지 못해 두 쌍을 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Traditional dishes / Patachi L209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://es.wikipedia.org/wiki/Patachi",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L113; Preparación L124; Variantes L129–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI056_F2: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI056_F2",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              },
+              {
+                "reader": "c",
+                "assignmentRole": "overlap_quality_check",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P002",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 범위는 목록 인용 배합, 화면 이름·주 판독은 넓은 Patachi다. 목록은 두 종을 함께 적고 일반 문서는 대안을 적는다. 한 종의 필수성을 같은 범위에서 확정하지 못해 두 쌍을 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Traditional dishes / Patachi L209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://es.wikipedia.org/wiki/Patachi",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L113; Preparación L124; Variantes L129–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI056_F2: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI056_F2",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              },
+              {
+                "reader": "c",
+                "assignmentRole": "overlap_quality_check",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI056_F1",
+            "reason": "목록의 특정 배합과 넓은 고기 대안 어느 쪽도 이 세 범위와 충돌한다. 동결 기록의 베이컨·쇠고기는 core지만 세 옵션 평가가 없다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Traditional dishes / Patachi L209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "기재 조리형은 밀·콩·베이컨·쇠고기·민트 수프다."
+              },
+              {
+                "url": "https://es.wikipedia.org/wiki/Patachi",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L113; Preparación L124; Variantes L129–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "일반 설명은 고기 수프이고 소·양·돼지 등의 대안이 있다."
+              }
+            ],
+            "mechanism": "documented_core_meat_lacks_option_evaluation"
+          },
+          {
+            "findingId": "BTI056_F2",
+            "reason": "동결 범위는 목록 인용 배합, 화면 이름·주 판독은 넓은 Patachi다. 목록은 두 종을 함께 적고 일반 문서는 대안을 적는다. 한 종의 필수성을 같은 범위에서 확정하지 못해 두 쌍을 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Traditional dishes / Patachi L209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "기재 조리형은 밀·콩·베이컨·쇠고기·민트 수프다."
+              },
+              {
+                "url": "https://es.wikipedia.org/wiki/Patachi",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L113; Preparación L124; Variantes L129–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "일반 설명은 고기 수프이고 소·양·돼지 등의 대안이 있다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI107",
+        "foodId": "WP5_EUX_017",
+        "nameEn": "Wiener schnitzel (veal)",
+        "sampleArm": "risk_targeted",
+        "decisions": [
+          {
+            "optionId": "P001",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Preparation L172–174; Similar dishes L182",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Lard",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L201",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI107_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI107_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              },
+              {
+                "reader": "c",
+                "assignmentRole": "overlap_quality_check",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P008",
+            "decisionStatus": "resolved",
+            "finalExpected": "unknown",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Preparation L172–174; Similar dishes L182",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI107_F2: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI107_F2",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "unknown",
+                "assessable": true
+              },
+              {
+                "reader": "c",
+                "assignmentRole": "overlap_quality_check",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI107_F1",
+            "reason": "라드 OR 정제버터 중 라드만 돼지 유래다. 필수 대안군 전체를 돼지고기로 판정한 겹침 판독을 교정한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Preparation L172–174; Similar dishes L182",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "송아지고기 커틀릿은 라드 또는 정제버터에 튀긴다. 양파·차이브는 별도 샐러드의 선택 첨가다."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Lard",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L201",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "라드는 돼지 지방 유래다."
+              }
+            ],
+            "mechanism": null
+          },
+          {
+            "findingId": "BTI107_F2",
+            "reason": "송아지고기 커틀릿 조성만 평가한다. 별도 선택 샐러드의 양파·차이브를 커틀릿 성분으로 이전하지 않는다. 부재 확인은 아니다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Preparation L172–174; Similar dishes L182",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "송아지고기 커틀릿은 라드 또는 정제버터에 튀긴다. 양파·차이브는 별도 샐러드의 선택 첨가다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI020",
+        "foodId": "WP_D025",
+        "nameEn": "Gỏi cuốn",
+        "sampleArm": "probability",
+        "decisions": [
+          {
+            "optionId": "E001",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L144; Preparation L151–152; Variants L171",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI020_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI020_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E002",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L144; Preparation L151–152; Variants L171",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI020_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI020_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E003",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L144; Preparation L151–152; Variants L171",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI020_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI020_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E004",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L144; Preparation L151–152; Variants L171",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI020_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI020_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E005",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L144; Preparation L151–152; Variants L171",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI020_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI020_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P001",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L144; Preparation L151–152; Variants L171",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI020_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI020_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P002",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L144; Preparation L151–152; Variants L171",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI020_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI020_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P003",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L144; Preparation L151–152; Variants L171",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI020_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI020_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P008",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L144; Preparation L151–152; Variants L171",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI020_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI020_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI020_F1",
+            "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/G%E1%BB%8Fi_cu%E1%BB%91n",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L144; Preparation L151–152; Variants L171",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "전통 돼지·새우 배합과 다른 속·비건 변형이 구분돼 있다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI062",
+        "foodId": "WP7_EU_154",
+        "nameEn": "Pörkölt",
+        "sampleArm": "risk_targeted",
+        "decisions": [
+          {
+            "optionId": "E001",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Main dishes / Pörkölt L310–311",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/P%C3%B6rk%C3%B6lt",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L133; In Hungary L139–147",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI062_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI062_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E002",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Main dishes / Pörkölt L310–311",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/P%C3%B6rk%C3%B6lt",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L133; In Hungary L139–147",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI062_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI062_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E003",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Main dishes / Pörkölt L310–311",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/P%C3%B6rk%C3%B6lt",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L133; In Hungary L139–147",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI062_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI062_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E004",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Main dishes / Pörkölt L310–311",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/P%C3%B6rk%C3%B6lt",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L133; In Hungary L139–147",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI062_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI062_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "c",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI062_F1",
+            "reason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Main dishes / Pörkölt L310–311",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "명명된 행은 고기·파프리카·양파 스튜를 설명한다."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/P%C3%B6rk%C3%B6lt",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L133; In Hungary L139–147",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "본문은 고기 스튜를 정의하고 별명 gombapörkölt의 버섯 대체형도 적는다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI077",
+        "foodId": "WP7_AS_127",
+        "nameEn": "Bansh",
+        "sampleArm": "risk_targeted",
+        "decisions": [
+          {
+            "optionId": "E001",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Bansh",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L119; Preparation L129",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI077_F1: unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI077_F1",
+            "confirmedDefectType": "unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E002",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Bansh",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L119; Preparation L129",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI077_F1: unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI077_F1",
+            "confirmedDefectType": "unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E003",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Bansh",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L119; Preparation L129",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI077_F1: unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI077_F1",
+            "confirmedDefectType": "unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E004",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Bansh",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L119; Preparation L129",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI077_F1: unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI077_F1",
+            "confirmedDefectType": "unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI077_F1",
+            "reason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Bansh",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L119; Preparation L129",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "정보상자는 고기를 주재료로, 본문은 속의 보통 구성을 고기로 기술한다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI082",
+        "foodId": "WP7_EU_264",
+        "nameEn": "Älplermagronen",
+        "sampleArm": "probability",
+        "decisions": [
+          {
+            "optionId": "E002",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "기존의 베이컨 포함 인용 배합과 넓은 이름의 지역 변형이 다르다. 원래 출처를 무시해 확정 과잉 제외로 세지 않는다. 유제품 충돌은 이 이견과 별개다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Swiss_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "German-speaking Switzerland L226",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/%C3%84lplermagronen",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L116; Recipe regional variations L129",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI082_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI082_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E003",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "기존의 베이컨 포함 인용 배합과 넓은 이름의 지역 변형이 다르다. 원래 출처를 무시해 확정 과잉 제외로 세지 않는다. 유제품 충돌은 이 이견과 별개다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Swiss_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "German-speaking Switzerland L226",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/%C3%84lplermagronen",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L116; Recipe regional variations L129",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI082_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI082_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI082_F1",
+            "reason": "기존의 베이컨 포함 인용 배합과 넓은 이름의 지역 변형이 다르다. 원래 출처를 무시해 확정 과잉 제외로 세지 않는다. 유제품 충돌은 이 이견과 별개다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Swiss_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "German-speaking Switzerland L226",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 행은 베이컨을 포함한 배합을 적는다."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/%C3%84lplermagronen",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L116; Recipe regional variations L129",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "전용 문서는 기본 유제품 배합과 지역별 베이컨·햄 첨가를 구분한다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI104",
+        "foodId": "WP_D360",
+        "nameEn": "Gołąbki",
+        "sampleArm": "probability",
+        "decisions": [
+          {
+            "optionId": "P008",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "unresolved",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "다른 속으로 바뀐다는 문장은 양파가 빠진다는 직접 증거가 아니다. 기재 배합의 core와 넓은 이름의 typical을 구별할 범위가 부족해 과잉 제외를 확정하지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Go%C5%82%C4%85bki",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L131–132; Lead L135–138",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI104_F1: unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI104_F1",
+            "confirmedDefectType": "unresolved",
+            "baselineStatus": "fail",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI104_F1",
+            "reason": "다른 속으로 바뀐다는 문장은 양파가 빠진다는 직접 증거가 아니다. 기재 배합의 core와 넓은 이름의 typical을 구별할 범위가 부족해 과잉 제외를 확정하지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Go%C5%82%C4%85bki",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L131–132; Lead L135–138",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "첫 문장은 양파를 적고 정보상자는 generally used로 분류한다. 다른 속 재료도 명시된다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI087",
+        "foodId": "WP_D087",
+        "nameEn": "Knafeh (künefe)",
+        "sampleArm": "probability",
+        "decisions": [
+          {
+            "optionId": "E001",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "참조는 Hatay künefe, 동결 레코드는 TR·LB·EG에 공용인 Knafeh (künefe)와 일반형 재료다. 이름의 괄호만으로 공용 레코드 전체가 Hatay형이라고 확정하지 않는다. 해당 지역형의 유제품 충돌 자체는 확인되지만 확정 누락 수에는 넣지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Knafeh",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Künefe (Hatay, Turkey) L223–226",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI087_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI087_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E004",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "참조는 Hatay künefe, 동결 레코드는 TR·LB·EG에 공용인 Knafeh (künefe)와 일반형 재료다. 이름의 괄호만으로 공용 레코드 전체가 Hatay형이라고 확정하지 않는다. 해당 지역형의 유제품 충돌 자체는 확인되지만 확정 누락 수에는 넣지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Knafeh",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Künefe (Hatay, Turkey) L223–226",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI087_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI087_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI087_F1",
+            "reason": "참조는 Hatay künefe, 동결 레코드는 TR·LB·EG에 공용인 Knafeh (künefe)와 일반형 재료다. 이름의 괄호만으로 공용 레코드 전체가 Hatay형이라고 확정하지 않는다. 해당 지역형의 유제품 충돌 자체는 확인되지만 확정 누락 수에는 넣지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Knafeh",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Künefe (Hatay, Turkey) L223–226",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "Hatay künefe의 치즈 속은 명시돼 있다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI101",
+        "foodId": "WP_D784",
+        "nameEn": "Chirbuli",
+        "sampleArm": "probability",
+        "decisions": [
+          {
+            "optionId": "E001",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Adjara L191",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Omelette",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L206",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI101_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI101_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E003",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Adjara L191",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Omelette",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L206",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI101_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI101_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI101_F1",
+            "reason": "동결 core omelette의 달걀 유래를 정의로 확인했다. 동결 옵션 평가는 없으며 런타임은 자동 복합재료 확장을 하지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Adjara L191",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "Chirbuli는 호두·토마토를 넣은 오믈렛으로 적혀 있다."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Omelette",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L206",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "오믈렛의 정의는 달걀 음식이다."
+              }
+            ],
+            "mechanism": "compound_omelette_egg_mapping_missing"
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI080",
+        "foodId": "WP7_EU_278",
+        "nameEn": "Parmo",
+        "sampleArm": "probability",
+        "decisions": [
+          {
+            "optionId": "E002",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Parmo",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L121; Lead L124–125",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI080_F1: confirmed_data_omission; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI080_F1",
+            "confirmedDefectType": "confirmed_data_omission",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E003",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Parmo",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L121; Lead L124–125",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI080_F1: confirmed_data_omission; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI080_F1",
+            "confirmedDefectType": "confirmed_data_omission",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E005",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Parmo",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L121; Lead L124–125",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI080_F1: confirmed_data_omission; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI080_F1",
+            "confirmedDefectType": "confirmed_data_omission",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI080_F1",
+            "reason": "필수 닭 OR 돼지 커틀릿의 모든 대안이 충돌한다. 동결 재료에는 소스·치즈만 있고 커틀릿이 없다. 단일 돼지 종의 필수성을 뜻하지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Parmo",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L121; Lead L124–125",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "현재 Parmo는 닭 또는 돼지 커틀릿에 베샤멜·치즈를 얹는다."
+              }
+            ],
+            "mechanism": "required_meat_cutlet_omitted"
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI097",
+        "foodId": "WP8_OT_001",
+        "nameEn": "Ghanaian fried rice",
+        "sampleArm": "probability",
+        "decisions": [
+          {
+            "optionId": "E002",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Fried_rice",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Africa / Ghana L432",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI097_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI097_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E004",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Fried_rice",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Africa / Ghana L432",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI097_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI097_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P008",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Fried_rice",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Africa / Ghana L432",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI097_F2: confirmed_data_omission; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI097_F2",
+            "confirmedDefectType": "confirmed_data_omission",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI097_F1",
+            "reason": "본문의 선택할 고기군은 포함 성분이고 제시된 대안이 모두 동물 살이다. 이를 통째로 optional로만 남긴 동결 역할 모델이 집합 충돌을 놓친다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Fried_rice",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Africa / Ghana L432",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "Ghana 문장은 파·달걀·선택할 고기(닭·소·새우)를 포함한다. 육수·shito는 usually다."
+              }
+            ],
+            "mechanism": "required_OR_group_demoted_to_optional_and_not_evaluated"
+          },
+          {
+            "findingId": "BTI097_F2",
+            "reason": "직접 명명된 spring onions가 동결 재료에서는 일반 vegetables 안에 가려져 있다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Fried_rice",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Africa / Ghana L432",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "Ghana 문장은 파·달걀·선택할 고기(닭·소·새우)를 포함한다. 육수·shito는 usually다."
+              }
+            ],
+            "mechanism": "explicit_spring_onion_omitted"
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI108",
+        "foodId": "WP9_OT_005",
+        "nameEn": "Chilean cazuela",
+        "sampleArm": "risk_targeted",
+        "decisions": [
+          {
+            "optionId": "E001",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Cazuela",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Chilean cazuelas L132–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI108_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI108_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E002",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Cazuela",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Chilean cazuelas L132–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI108_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI108_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E003",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Cazuela",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Chilean cazuelas L132–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI108_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI108_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E004",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Cazuela",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Chilean cazuelas L132–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI108_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI108_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E005",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Cazuela",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Chilean cazuelas L132–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI108_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI108_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI108_F1",
+            "reason": "동결 scope가 유지한 most common·typical을 필수 대안군으로 승격할 충분한 근거가 없다. source-supported 육류 가능 충돌은 남기되 해당 5쌍을 확정 충돌에서 이동한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Cazuela",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Chilean cazuelas L132–135",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "흔한 닭·소 유형, 다른 육류 유형 및 typical 조리를 설명한다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI014",
+        "foodId": "WP_D1206",
+        "nameEn": "Tirokafteri",
+        "sampleArm": "probability",
+        "decisions": [
+          {
+            "optionId": "E001",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Dips / Tirokafteri L327",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Tirokafteri",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L118–119",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI014_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI014_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E004",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Dips / Tirokafteri L327",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Tirokafteri",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L118–119",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI014_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI014_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI014_F1",
+            "reason": "동결 core 페타·요구르트와 원문이 일치하지만 두 옵션 평가가 없다. 넓은 치즈 스프레드 정의와도 충돌 판단이 일치한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Dips / Tirokafteri L327",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "선택한 행에 페타·요구르트가 명시돼 있다."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Tirokafteri",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L118–119",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "레시피가 달라도 치즈 기반 스프레드라는 정의는 유지된다."
+              }
+            ],
+            "mechanism": "documented_core_dairy_lacks_option_evaluation"
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI050",
+        "foodId": "WP9_OT_009",
+        "nameEn": "Chuchito",
+        "sampleArm": "risk_targeted",
+        "decisions": [
+          {
+            "optionId": "E001",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://es.wikipedia.org/wiki/Chuchito",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L109; Lead L112",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI050_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI050_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E002",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://es.wikipedia.org/wiki/Chuchito",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L109; Lead L112",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI050_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI050_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E003",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://es.wikipedia.org/wiki/Chuchito",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L109; Lead L112",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI050_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI050_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E004",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://es.wikipedia.org/wiki/Chuchito",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L109; Lead L112",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI050_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI050_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E005",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://es.wikipedia.org/wiki/Chuchito",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L109; Lead L112",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI050_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI050_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI050_F1",
+            "reason": "generalmente·puede·suele의 범위에서 필수 속 대안을 확정할 수 없다. 동결 scope와 같이 조건부 충돌로 두며 참조의 필수 OR 승격을 철회한다.",
+            "sourceReads": [
+              {
+                "url": "https://es.wikipedia.org/wiki/Chuchito",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Infobox L109; Lead L112",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "일반적인 소스·속과 가능한 닭·돼지 속, 흔한 치즈 곁들임이 기술된다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI096",
+        "foodId": "WP_D345",
+        "nameEn": "Moussaka",
+        "sampleArm": "risk_targeted",
+        "decisions": [
+          {
+            "optionId": "E001",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Moussaka",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L185–187; Southeast Europe L206–209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Stews and casseroles / Moussaka L289–290",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI096_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI096_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E002",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Moussaka",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L185–187; Southeast Europe L206–209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Stews and casseroles / Moussaka L289–290",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI096_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI096_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E003",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Moussaka",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L185–187; Southeast Europe L206–209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Stews and casseroles / Moussaka L289–290",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI096_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI096_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E004",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Moussaka",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L185–187; Southeast Europe L206–209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Stews and casseroles / Moussaka L289–290",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI096_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI096_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E005",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Moussaka",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L185–187; Southeast Europe L206–209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Stews and casseroles / Moussaka L289–290",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI096_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI096_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P001",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Moussaka",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L185–187; Southeast Europe L206–209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Stews and casseroles / Moussaka L289–290",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI096_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI096_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P002",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Moussaka",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L185–187; Southeast Europe L206–209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Stews and casseroles / Moussaka L289–290",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI096_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI096_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "possible",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P003",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Moussaka",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L185–187; Southeast Europe L206–209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Stews and casseroles / Moussaka L289–290",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI096_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI096_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "unknown",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P008",
+            "decisionStatus": "unresolved",
+            "finalExpected": null,
+            "assessable": false,
+            "scopeMatch": "mismatched",
+            "excludeFromDefinitiveMetrics": true,
+            "excludeFromDefinitiveMetricsReason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Moussaka",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L185–187; Southeast Europe L206–209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Stews and casseroles / Moussaka L289–290",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI096_F1: scope_unresolved; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI096_F1",
+            "confirmedDefectType": "scope_unresolved",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "b",
+                "assignmentRole": "primary",
+                "expected": "unknown",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI096_F1",
+            "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Moussaka",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Lead L185–187; Southeast Europe L206–209",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "일반형은 흔히 고기를 포함하고, 지역별 고기·비건형이 따로 기술된다."
+              },
+              {
+                "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Stews and casseroles / Moussaka L289–290",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "세르비아 행은 다진 고기 캐서롤이다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI116",
+        "foodId": "WP_D1138",
+        "nameEn": "Perkedel",
+        "sampleArm": "probability",
+        "decisions": [
+          {
+            "optionId": "E001",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Perkedel",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Ingredients L140–143",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI116_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI116_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "E003",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Perkedel",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Ingredients L140–143",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI116_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI116_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          },
+          {
+            "optionId": "P008",
+            "decisionStatus": "resolved",
+            "finalExpected": "exclude",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Perkedel",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Ingredients L140–143",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI116_F1: confirmed_rule_gap; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI116_F1",
+            "confirmedDefectType": "confirmed_rule_gap",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI116_F1",
+            "reason": "동결 scope가 고른 조리의 core 달걀 코팅·파가 원문과 맞는다. 해당 옵션 평가가 없어 UNKNOWN으로 노출된다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Perkedel",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Ingredients L140–143",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "고기는 생략 가능하지만 기술된 조리에는 파와 달걀 코팅이 있다."
+              }
+            ],
+            "mechanism": "documented_core_egg_allium_lacks_option_evaluation"
+          }
+        ],
+        "originalReferencesPreserved": true
+      },
+      {
+        "caseId": "BTI026",
+        "foodId": "WP5_OTX_028",
+        "nameEn": "Kenyan nyama choma",
+        "sampleArm": "probability",
+        "decisions": [
+          {
+            "optionId": "E005",
+            "decisionStatus": "resolved",
+            "finalExpected": "possible",
+            "assessable": true,
+            "scopeMatch": "matched",
+            "excludeFromDefinitiveMetrics": false,
+            "excludeFromDefinitiveMetricsReason": null,
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Culture_of_Kenya",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Cuisine L146; Christmas L252",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "해당 판단의 caseFindings 원문 요약 참조."
+              }
+            ],
+            "reason": "BTI026_F1: reader_correction; 상세 근거는 caseFindings 참조.",
+            "findingId": "BTI026_F1",
+            "confirmedDefectType": "reader_correction",
+            "baselineStatus": "unknown",
+            "originalReaderOutcomes": [
+              {
+                "reader": "a",
+                "assignmentRole": "primary",
+                "expected": "exclude",
+                "assessable": true
+              }
+            ]
+          }
+        ],
+        "caseFindings": [
+          {
+            "findingId": "BTI026_F1",
+            "reason": "usually 종 예시와 성탄 사례를 일반형의 닫힌 필수 종군으로 취급하지 않는다. 육상 동물 가능성은 확인되나 일반 meat의 종 범위를 확정하지 않는다.",
+            "sourceReads": [
+              {
+                "url": "https://en.wikipedia.org/wiki/Culture_of_Kenya",
+                "status": "read",
+                "accessedAt": "2026-11-03",
+                "section": "Cuisine L146; Christmas L252",
+                "readScope": "해당 문단·행을 직접 재열람. 페이지 전체를 읽었다는 뜻은 아니다.",
+                "paraphrase": "일반 구운 고기는 보통 염소·양이고 성탄 예시에는 다른 육류도 있다."
+              }
+            ],
+            "mechanism": null
+          }
+        ],
+        "originalReferencesPreserved": true
+      }
+    ],
+    "excludeFromDefinitiveMetrics": [
+      {
+        "caseId": "BTI056",
+        "optionId": "P001",
+        "reason": "동결 범위는 목록 인용 배합, 화면 이름·주 판독은 넓은 Patachi다. 목록은 두 종을 함께 적고 일반 문서는 대안을 적는다. 한 종의 필수성을 같은 범위에서 확정하지 못해 두 쌍을 보류한다."
+      },
+      {
+        "caseId": "BTI056",
+        "optionId": "P002",
+        "reason": "동결 범위는 목록 인용 배합, 화면 이름·주 판독은 넓은 Patachi다. 목록은 두 종을 함께 적고 일반 문서는 대안을 적는다. 한 종의 필수성을 같은 범위에서 확정하지 못해 두 쌍을 보류한다."
+      },
+      {
+        "caseId": "BTI020",
+        "optionId": "E001",
+        "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI020",
+        "optionId": "E002",
+        "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI020",
+        "optionId": "E003",
+        "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI020",
+        "optionId": "E004",
+        "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI020",
+        "optionId": "E005",
+        "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI020",
+        "optionId": "P001",
+        "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI020",
+        "optionId": "P002",
+        "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI020",
+        "optionId": "P003",
+        "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI020",
+        "optionId": "P008",
+        "reason": "동결 scope는 전통 돼지·새우 배합을 명시하므로 기존 FALSE의 출처 지지는 확인된다. 그러나 화면 이름과 블라인드 참조는 넓은 음식군이다. 비교 대상을 임의로 바꿔 과잉 제외나 새 누락을 만들지 않고 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI062",
+        "optionId": "E001",
+        "reason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다."
+      },
+      {
+        "caseId": "BTI062",
+        "optionId": "E002",
+        "reason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다."
+      },
+      {
+        "caseId": "BTI062",
+        "optionId": "E003",
+        "reason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다."
+      },
+      {
+        "caseId": "BTI062",
+        "optionId": "E004",
+        "reason": "원래 고기 배합의 FALSE는 기재 행과 맞는다. 넓은 음식군의 버섯 변형을 참조한 possible만으로 그 배합의 과잉 제외를 입증할 수 없다. 무수식 이름이 어느 범위를 나타내는지는 미해결이다."
+      },
+      {
+        "caseId": "BTI077",
+        "optionId": "E001",
+        "reason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다."
+      },
+      {
+        "caseId": "BTI077",
+        "optionId": "E002",
+        "reason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다."
+      },
+      {
+        "caseId": "BTI077",
+        "optionId": "E003",
+        "reason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다."
+      },
+      {
+        "caseId": "BTI077",
+        "optionId": "E004",
+        "reason": "같은 페이지의 요약 주재료와 본문 usually 사이에서 선택 배합인지 음식군인지 확정되지 않는다. 고기 부재나 baseline 과잉 제외를 단정하지 않는다."
+      },
+      {
+        "caseId": "BTI082",
+        "optionId": "E002",
+        "reason": "기존의 베이컨 포함 인용 배합과 넓은 이름의 지역 변형이 다르다. 원래 출처를 무시해 확정 과잉 제외로 세지 않는다. 유제품 충돌은 이 이견과 별개다."
+      },
+      {
+        "caseId": "BTI082",
+        "optionId": "E003",
+        "reason": "기존의 베이컨 포함 인용 배합과 넓은 이름의 지역 변형이 다르다. 원래 출처를 무시해 확정 과잉 제외로 세지 않는다. 유제품 충돌은 이 이견과 별개다."
+      },
+      {
+        "caseId": "BTI104",
+        "optionId": "P008",
+        "reason": "다른 속으로 바뀐다는 문장은 양파가 빠진다는 직접 증거가 아니다. 기재 배합의 core와 넓은 이름의 typical을 구별할 범위가 부족해 과잉 제외를 확정하지 않는다."
+      },
+      {
+        "caseId": "BTI087",
+        "optionId": "E001",
+        "reason": "참조는 Hatay künefe, 동결 레코드는 TR·LB·EG에 공용인 Knafeh (künefe)와 일반형 재료다. 이름의 괄호만으로 공용 레코드 전체가 Hatay형이라고 확정하지 않는다. 해당 지역형의 유제품 충돌 자체는 확인되지만 확정 누락 수에는 넣지 않는다."
+      },
+      {
+        "caseId": "BTI087",
+        "optionId": "E004",
+        "reason": "참조는 Hatay künefe, 동결 레코드는 TR·LB·EG에 공용인 Knafeh (künefe)와 일반형 재료다. 이름의 괄호만으로 공용 레코드 전체가 Hatay형이라고 확정하지 않는다. 해당 지역형의 유제품 충돌 자체는 확인되지만 확정 누락 수에는 넣지 않는다."
+      },
+      {
+        "caseId": "BTI096",
+        "optionId": "E001",
+        "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI096",
+        "optionId": "E002",
+        "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI096",
+        "optionId": "E003",
+        "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI096",
+        "optionId": "E004",
+        "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI096",
+        "optionId": "E005",
+        "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI096",
+        "optionId": "P001",
+        "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI096",
+        "optionId": "P002",
+        "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI096",
+        "optionId": "P003",
+        "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+      },
+      {
+        "caseId": "BTI096",
+        "optionId": "P008",
+        "reason": "동결 음식은 GR·TR 문화 연결의 일반 Moussaka이며 RS는 이용 목적지만 추가됐다. 목적지 선택만으로 Serbian 조리형을 강제한 참조와 동일 배합인지 확인할 수 없다. 이 사례의 9쌍 비교를 보류한다."
+      }
+    ],
+    "confirmedDefectPairs": [
+      {
+        "caseId": "BTI038",
+        "optionId": "P003",
+        "classification": "confirmed_data_omission"
+      },
+      {
+        "caseId": "BTI038",
+        "optionId": "P008",
+        "classification": "confirmed_data_omission"
+      },
+      {
+        "caseId": "BTI056",
+        "optionId": "E003",
+        "classification": "confirmed_rule_gap"
+      },
+      {
+        "caseId": "BTI056",
+        "optionId": "E004",
+        "classification": "confirmed_rule_gap"
+      },
+      {
+        "caseId": "BTI056",
+        "optionId": "E005",
+        "classification": "confirmed_rule_gap"
+      },
+      {
+        "caseId": "BTI101",
+        "optionId": "E001",
+        "classification": "confirmed_rule_gap"
+      },
+      {
+        "caseId": "BTI101",
+        "optionId": "E003",
+        "classification": "confirmed_rule_gap"
+      },
+      {
+        "caseId": "BTI080",
+        "optionId": "E002",
+        "classification": "confirmed_data_omission"
+      },
+      {
+        "caseId": "BTI080",
+        "optionId": "E003",
+        "classification": "confirmed_data_omission"
+      },
+      {
+        "caseId": "BTI080",
+        "optionId": "E005",
+        "classification": "confirmed_data_omission"
+      },
+      {
+        "caseId": "BTI097",
+        "optionId": "E002",
+        "classification": "confirmed_rule_gap"
+      },
+      {
+        "caseId": "BTI097",
+        "optionId": "E004",
+        "classification": "confirmed_rule_gap"
+      },
+      {
+        "caseId": "BTI097",
+        "optionId": "P008",
+        "classification": "confirmed_data_omission"
+      },
+      {
+        "caseId": "BTI014",
+        "optionId": "E001",
+        "classification": "confirmed_rule_gap"
+      },
+      {
+        "caseId": "BTI014",
+        "optionId": "E004",
+        "classification": "confirmed_rule_gap"
+      },
+      {
+        "caseId": "BTI116",
+        "optionId": "E001",
+        "classification": "confirmed_rule_gap"
+      },
+      {
+        "caseId": "BTI116",
+        "optionId": "E003",
+        "classification": "confirmed_rule_gap"
+      },
+      {
+        "caseId": "BTI116",
+        "optionId": "P008",
+        "classification": "confirmed_rule_gap"
+      }
+    ],
+    "limits": [
+      "최초 표본 전체 재조사가 아닌 사전 선정 18개 이견 판정이다.",
+      "원문 접근은 확인했지만 Wikipedia 진술의 완전성·실제 업소 조성·의료 안전은 검증하지 않았다.",
+      "미해결을 기존 판정의 정확성으로 해석하지 않는다.",
+      "확정 과잉 제외 0은 과잉 제외가 없다는 결론이 아니다.",
+      "Gỏi cuốn과 Moussaka는 범위 불일치가 음식 전체에 영향을 주어 각각 9쌍을 보류했다."
+    ],
+    "auxiliarySourceReads": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bacon",
+        "status": "read",
+        "accessedAt": "2026-11-03",
+        "section": "Lead L200–211",
+        "readScope": "직접 읽은 정의와 이름 붙은 대체형. Patachi 종의 필수성을 결정하는 근거로 전용하지 않음.",
+        "paraphrase": "보통 bacon은 돼지고기이며 다른 동물·식물 대체형은 별도 명명된다."
+      }
+    ]
+  }
+}

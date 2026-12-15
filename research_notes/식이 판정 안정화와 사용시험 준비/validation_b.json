@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-04",
+  "status": "PASS",
+  "counts": {
+    "cases": 23,
+    "allOptionDispositions": 207,
+    "patchFoods": 23,
+    "decisions": 111,
+    "kinds": {
+      "required_any_of": 11,
+      "core": 9,
+      "possible": 79,
+      "unknown": 12
+    },
+    "priorDefiniteMissPairs": 21,
+    "priorDefiniteMissClassification": {
+      "confirmed_app_defect": 20,
+      "reference_overstatement": 1
+    },
+    "confirmedDefectFoods": 6,
+    "confirmedDefectPairs": 20,
+    "TRUE_or_safePassDecisions": 0
+  },
+  "proofs": 111,
+  "decisionPairs": 111,
+  "actualPoolChecks": 1932,
+  "multiConditionChecks": 111,
+  "errors": [],
+  "hashes": {
+    "adjudication_b.json": "fffd8edef628817d99a9818d5f0edce60b876da7ea473af9f55a866da130ac37",
+    "proposals_b.json": "71dafd5ca2022c16910b23a5850b4918931ed8751ad70665b5bc46f9358fb4aa",
+    "notes_b.md": "c59dc118d177d3ca63000bc518e2d82b87105046380a62f90ed02e501bc887b3",
+    "source_read_b.json": "d57325d08e599d1614a35d57e1076c35b60698a9b789d7f38c9d9db9b2b1d217"
+  },
+  "probeExamples": [
+    {
+      "foodId": "WP_D111",
+      "optionId": "E001",
+      "country": "MA",
+      "candidateMode": "all",
+      "mode": "explore",
+      "status": "unknown",
+      "poolKeys": [
+        "all",
+        "countryFoods",
+        "eligible",
+        "unknown",
+        "excluded",
+        "visible",
+        "evaluationById",
+        "mode",
+        "foodScope",
+        "hasFilters",
+        "counts"
+      ]
+    },
+    {
+      "foodId": "WP_D111",
+      "optionId": "E001",
+      "country": "MA",
+      "candidateMode": "all",
+      "mode": "strict",
+      "status": "unknown",
+      "poolKeys": [
+        "all",
+        "countryFoods",
+        "eligible",
+        "unknown",
+        "excluded",
+        "visible",
+        "evaluationById",
+        "mode",
+        "foodScope",
+        "hasFilters",
+        "counts"
+      ]
+    },
+    {
+      "foodId": "WP_D111",
+      "optionId": "E001",
+      "country": "MA",
+      "candidateMode": "everyday",
+      "mode": "explore",
+      "status": "unknown",
+      "poolKeys": [
+        "all",
+        "countryFoods",
+        "eligible",
+        "unknown",
+        "excluded",
+        "visible",
+        "evaluationById",
+        "mode",
+        "foodScope",
+        "hasFilters",
+        "counts"
+      ]
+    }
+  ]
+}

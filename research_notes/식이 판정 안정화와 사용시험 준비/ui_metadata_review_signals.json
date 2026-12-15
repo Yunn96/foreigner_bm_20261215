@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-04",
+  "status": "observed_app_metadata_only_not_source_adjudicated",
+  "cases": [
+    {
+      "foodId": "WP_D004",
+      "nameEn": "Samgye-tang",
+      "observation": "Current app ingredient list has garlic, rice, jujube, mung bean and ginseng; E001 exploration shows this food. A food-specific primary ingredient omission is suspected; current Wikipedia has not been reread in this repair round.",
+      "confirmedDefect": false,
+      "action": "Preserve as priority source-review signal; never infer a new ingredient from name or familiarity alone.",
+      "sourceReadThisRound": false
+    }
+  ],
+  "scope": "This signal is separate from the 2609 frozen pattern pairs and any later fresh holdout; no dietary accuracy metric or source verified claim."
+}

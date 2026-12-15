@@ -1,0 +1,488 @@
+{
+  "checked_at": "2026-10-28",
+  "dataset_version": "0.1.0-wikipedia-research-2026-10-28",
+  "status": "passed_limited_structural_and_reference_checks",
+  "statistics": {
+    "raw_food_record_count": 150,
+    "canonical_food_count": 150,
+    "composition_count": 150,
+    "primary_food_article_count": 149,
+    "registered_source_count": 154,
+    "registered_source_status_counts": {
+      "확인": 152,
+      "확인 불가": 2
+    },
+    "evidence_count": 241,
+    "ingredient_assertion_count": 979,
+    "ingredient_presence_counts": {
+      "core": 449,
+      "typical": 272,
+      "variant_only": 116,
+      "optional": 142
+    },
+    "selected_country_region_count": 35,
+    "associated_country_region_count": 73,
+    "country_food_link_count": 288,
+    "discovery_queue_count": 3,
+    "observed_revision_id_count": 10,
+    "option_count": 119,
+    "reference_evaluation_count": 17850,
+    "reference_result_counts": {
+      "TRUE": 0,
+      "FALSE": 223,
+      "UNKNOWN": 17627
+    },
+    "raw_findings_count": 532,
+    "raw_finding_result_counts": {
+      "UNKNOWN": 250,
+      "FALSE": 282
+    },
+    "reference_adjustment_count": 59,
+    "production_eligible_food_count": 0,
+    "all_foods_partial": true,
+    "source_languages": [
+      "en"
+    ],
+    "unique_raw_category_labels": 80,
+    "verbatim_quote_word_count": 0
+  },
+  "checks": [
+    "JSON parse and required research fields",
+    "Unique source/evidence/food/composition/evaluation IDs",
+    "Canonical source URL uniqueness and original-ID crosswalk coverage",
+    "All ingredient/country/name/variant/finding evidence references resolve",
+    "All sources referenced by accepted food evidence recorded as directly opened",
+    "Exactly119 distinct known option IDs per documented composition",
+    "No TRUE; no production-eligible foods; all partial compositions preserved",
+    "FALSE only from accepted original scoped finding with declared reference parameters",
+    "Conditional P010 examples separated; ambiguous meat subtype not promoted",
+    "Direct quote total <=20 words per article (actual0)",
+    "Observed revision IDs preserved; unknown remains null",
+    "Report appendix contains all canonical food IDs and119optionIDs"
+  ],
+  "not_validated": [
+    "Whole food_data_contract JSON Schema conformity",
+    "Wikipedia underlying factual reliability or independent food-source triangulation",
+    "Clinical correctness for a person or restaurant safety",
+    "Serving sizes/nutrition/certification/cross-contact",
+    "Native-language translation review",
+    "Google Maps actual queries/device/location/results",
+    "Per-article exact reuse terms or rights of images",
+    "Worldwide or per-country completeness"
+  ],
+  "qa_adjustments": [
+    {
+      "food_id": "WP_D051",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C051_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D052",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C052_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D053",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C053_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D054",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C054_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D055",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C055_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D056",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C056_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D057",
+      "option_id": "E005",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C057_F005",
+      "reason_code": "ANIMAL_GROUP_UNRESOLVED"
+    },
+    {
+      "food_id": "WP_D057",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C057_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D058",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C058_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D059",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C059_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D060",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C060_F007",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D061",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C061_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D062",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C062_F008",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D063",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C063_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D064",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C064_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D065",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C065_F008",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D066",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C066_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D067",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C067_F007",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D068",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C068_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D069",
+      "option_id": "E005",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C069_F005",
+      "reason_code": "ANIMAL_GROUP_UNRESOLVED"
+    },
+    {
+      "food_id": "WP_D069",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C069_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D070",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C070_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D071",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C071_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D072",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C072_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D073",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C073_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D074",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C074_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D075",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C075_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D076",
+      "option_id": "E005",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C076_F005",
+      "reason_code": "ANIMAL_GROUP_UNRESOLVED"
+    },
+    {
+      "food_id": "WP_D076",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C076_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D077",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C077_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D078",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C078_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D079",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C079_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D080",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C080_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D081",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C081_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D082",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C082_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D083",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C083_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D084",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C084_F007",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D085",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C085_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D086",
+      "option_id": "E005",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C086_F005",
+      "reason_code": "ANIMAL_GROUP_UNRESOLVED"
+    },
+    {
+      "food_id": "WP_D086",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C086_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D087",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C087_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D088",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C088_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D089",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C089_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D090",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C090_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D091",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C091_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D092",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C092_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D093",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C093_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D094",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C094_F007",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D095",
+      "option_id": "E005",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C095_F005",
+      "reason_code": "ANIMAL_GROUP_UNRESOLVED"
+    },
+    {
+      "food_id": "WP_D095",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C095_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D096",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C096_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D097",
+      "option_id": "E005",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C097_F005",
+      "reason_code": "ANIMAL_GROUP_UNRESOLVED"
+    },
+    {
+      "food_id": "WP_D097",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C097_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D098",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C098_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D099",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C099_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D100",
+      "option_id": "P010",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C100_F006",
+      "reason_code": "CONDITIONAL_EXAMPLE_ONLY"
+    },
+    {
+      "food_id": "WP_D118",
+      "option_id": "E005",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C118_F005",
+      "reason_code": "ANIMAL_GROUP_UNRESOLVED"
+    },
+    {
+      "food_id": "WP_D119",
+      "option_id": "E005",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C119_F005",
+      "reason_code": "ANIMAL_GROUP_UNRESOLVED"
+    },
+    {
+      "food_id": "WP_D147",
+      "option_id": "E005",
+      "action": "FALSE_to_UNKNOWN_in_reference_matrix",
+      "finding_id": "WP_C147_F005",
+      "reason_code": "ANIMAL_GROUP_UNRESOLVED"
+    }
+  ]
+}

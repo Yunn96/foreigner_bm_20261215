@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-21",
+  "purpose": "남은 음식의 새 공개 근거와 연결 보류; 실행 자료나 검수 완료 수를 바꾸지 않음",
+  "readings": [
+    {
+      "foodId": "WP7_OT_073",
+      "url": "https://www.vidasaludable.gob.mx/alimentacion-saludable",
+      "publisher": "멕시코 정부 Vida Saludable 공개 지역 조리자료",
+      "status": "directly_read",
+      "scope": "Chiapas306; Shispola327–357",
+      "finding": "종전502였던 본문을 이번에 직접 읽었다. 명명 Shispola의 재료12개와 조리수 사용을 별도 표로 보존.",
+      "limit": "Chispola·Shishpolá와의 동일명/지역 범위 대응은 여전히 미확정. 현재 음식의 실행 재료로 전파하지 않음."
+    },
+    {
+      "foodId": "WP7_OT_073",
+      "url": "https://publicacionescientificas.fadu.uba.ar/index.php/RLFD/es/article/download/2966/3074/9275",
+      "publisher": "Universidad de Buenos Aires FADU RedDyA 공개 학술지",
+      "status": "search_only_direct_open_failed",
+      "scope": "검색 색인의 pp181·183; 본문 열기 cache miss",
+      "finding": "검색 색인에 Tuxtla/Ocozocoautla의 Sispolá 조리형 차이가 나타남. 직접 원문 확인은 아직 실패.",
+      "limit": "검색문구를 확인된 재료나 명칭 동등성 근거로 채택하지 않음. article/view/2966은 redirect loop."
+    },
+    {
+      "foodId": "WP_D785",
+      "url": "https://visitbatumi.com/ka/acharuli-samzareul-592",
+      "publisher": "Ajara 관광휴양부 공식 포털",
+      "status": "directly_read",
+      "scope": "244–245; 기관 소유263",
+      "finding": "Borano의 유제품과 Malakhto의 어린콩·호두·미숙포도즙/향신료를 구분한 조지아어 공식 본문.",
+      "limit": "앞서 읽은 지역기관 영어본과 부합하지만 국가관광청의 다른 명명 설명 충돌을 정정한 문서는 아니며 향신료 세부 배합도 미확인."
+    },
+    {
+      "foodId": "WP_D785",
+      "url": "https://fabula.ge/acharuli-samzareulo/",
+      "publisher": "Fabula.ge",
+      "status": "directly_read_lead_only",
+      "scope": "75–80",
+      "finding": "VisitBatumi 공식 원문으로 가는 링크를 추적하는 데 사용.",
+      "limit": "민간 글의 국가관광청 오기 주장을 공공기관 정정으로 세지 않음. 여기서 새 재료를 채택하지 않음."
+    },
+    {
+      "foodId": "WP_D795",
+      "url": "https://places.georgia.travel/en/establishments/lagazi",
+      "publisher": "Georgian National Tourism Administration",
+      "status": "directly_read",
+      "scope": "43–44; 발행 주체66",
+      "finding": "Upper Alvani 업소가 Tushetian Gordila를 제공하고 손님과 조리를 한다는 명명 정보.",
+      "limit": "주변의 밀 품종/제분 체험 문장은 Gordila의 정확한 반죽 재료표가 아니다. 특정 밀·유제품·달걀을 이 음식에 연결하지 않음."
+    },
+    {
+      "foodId": "WP_D795",
+      "url": "https://www.nplg.gov.ge/wikidict/index.php/გორდილა",
+      "publisher": "National Parliamentary Library of Georgia",
+      "status": "direct_open_failed",
+      "scope": "웹 도구 접근 오류 후 같은 공개 URL 일반 다운로드",
+      "finding": "일반 HTTP 요청도410 Gone으로 종료.",
+      "limit": "사전 정의를 읽은 것으로 세지 않으며 추가 재시도/차단 우회 없음."
+    },
+    {
+      "foodIds": [
+        "WP5_ASX_036",
+        "WP7_AS_126"
+      ],
+      "url": "https://chefwaheed.netlify.app/",
+      "publisher": "Chef Waheed Culinary Academy로 표기된 공개 사이트",
+      "status": "directly_read_lead_only",
+      "scope": "Premium Cooking Course·Our Story",
+      "finding": "Degi Chana Pulao·Allo Tahri를 교육 목록에 포함한 강좌 소개.",
+      "limit": "재료표가 공개되어 있지 않고 이 사이트의 운영 주체·외부 기관 관계도 추가 확인 필요. 수강 신청·결제·연락 없이 단서로만 보존."
+    }
+  ],
+  "unmappedForms": [
+    {
+      "targetFoodId": "WP7_OT_073",
+      "sourceUrl": "https://www.vidasaludable.gob.mx/alimentacion-saludable",
+      "sourceName": "Shispola (caldo de res con repollo y garbanzo)",
+      "region": "Chiapas",
+      "sourceLocator": "327–357",
+      "mappingStatus": "unresolved",
+      "ingredients": [
+        {
+          "sourceTerm": "Carne de res",
+          "nameKo": "쇠고기"
+        },
+        {
+          "sourceTerm": "Garbanzo",
+          "nameKo": "병아리콩"
+        },
+        {
+          "sourceTerm": "Bicarbonato",
+          "nameKo": "중탄산염"
+        },
+        {
+          "sourceTerm": "Cebolla",
+          "nameKo": "양파"
+        },
+        {
+          "sourceTerm": "Repollo",
+          "nameKo": "양배추"
+        },
+        {
+          "sourceTerm": "Cilantro",
+          "nameKo": "고수"
+        },
+        {
+          "sourceTerm": "Chile guajillo",
+          "nameKo": "과히요 고추"
+        },
+        {
+          "sourceTerm": "Ajo",
+          "nameKo": "마늘"
+        },
+        {
+          "sourceTerm": "Pimienta gorda",
+          "nameKo": "올스파이스"
+        },
+        {
+          "sourceTerm": "Jitomate",
+          "nameKo": "토마토"
+        },
+        {
+          "sourceTerm": "Sal",
+          "nameKo": "소금"
+        },
+        {
+          "sourceTerm": "Masa de maíz",
+          "nameKo": "옥수수 마사"
+        }
+      ],
+      "processIngredient": {
+        "sourceTerm": "agua",
+        "nameKo": "물"
+      },
+      "runtimeAdopted": false,
+      "reason": "서로 유사한 철자와 지역 요리라는 사실만으로 현재 ID에 연결하지 않음. 현재 Chispola의 이전 쇠고기 판정과 부분 검수를 유지."
+    }
+  ],
+  "searchLimits": [
+    {
+      "foodId": "WP_D1288",
+      "finding": "rice kenkey/Emo dokonu 검색에서 현재 목표 조리형의 허용 기관 원문 재료표를 새로 확보하지 못함. 옥수수 kenkey 자료는 대체하지 않음."
+    },
+    {
+      "foodId": "WP9_OT_014",
+      "finding": "원본 국가 연결은 모로코(MA)임을 대장에서 재확인. 동명 표현이 쓰인 포럼·홍보·민간 기사에서 배합을 가져오지 않음."
+    }
+  ]
+}

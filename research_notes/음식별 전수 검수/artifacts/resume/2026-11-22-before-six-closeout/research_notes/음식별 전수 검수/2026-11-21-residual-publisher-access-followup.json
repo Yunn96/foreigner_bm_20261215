@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-21",
+  "purpose": "남은 음식의 명명 원문·기관성·공개 레시피 접근을 추가 점검한 기록. 새 배합이나 완료 수를 만들지 않는다.",
+  "policy": "Wikipedia 및 기존 허용 기관·검증된 조리교육자의 직접 귀속 공개 배합 범위 유지. 일반 요리책·현장취재 확대 질문의 답변은 미수신이다.",
+  "targetedFoods": [
+    "WP_D785",
+    "WP_D1237",
+    "WP_D1245",
+    "WP_D1248",
+    "WP_D1251",
+    "WP_D1266",
+    "WP_D1288",
+    "WP7_AS_130",
+    "WP7_AS_145",
+    "WP7_OT_073",
+    "WP9_OT_014"
+  ],
+  "untouchedRemainingFoods": [
+    "WP7_OT_053",
+    "WP9_AS_017"
+  ],
+  "readings": [
+    {
+      "foodId": "WP_D1251",
+      "url": "https://www.divertimenti.co.uk/pages/meet-the-teachers",
+      "publisher": "Divertimenti Cookery School",
+      "status": "directly_read",
+      "locator": "Sabrina Ghayour 항목, 이번 웹 원문571–581행, 특히579행",
+      "finding": "학교 자체 강사 소개가 Sabrina Ghayour의 해당 조리학교 교육 활동을 명시한다. 전문 조리교육자 여부를 학교 원문으로 확인했다.",
+      "limit": "해당 책의 모든 레시피가 학교 교재 또는 학교 인증 배합이라는 뜻은 아니다. 이 기관 확인만으로 미열람 담포흐타크 재료를 추가할 수 없다."
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://www.hachette.co.uk/titles/sabrina-ghayour/flavour/9781783255108/",
+      "publisher": "Hachette UK / Octopus",
+      "status": "directly_read_metadata_only",
+      "locator": "제목·저자·2023-10-12 발행·ISBN9781783255108·공개 내용 소개; 일반 공개 HTML 추가 대조",
+      "finding": "Sabrina Ghayour의 Flavour 원판 서지 사항을 확인했다. Read Excerpt 표시는 있으나 이번 응답에는 그 링크가 가리키는 실제 발췌 본문이 없었다.",
+      "limit": "목차 일부·홍보 소개는 실제 담포흐타크 재료표가 아니다. 공개 페이지에서 읽지 못한 배합을 추정하지 않는다."
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://www.hachette.co.uk/titles/sabrina-ghayour/flavor/9781783256280/",
+      "publisher": "Hachette UK",
+      "status": "directly_read_metadata_only",
+      "locator": "2024-03-05 ebook/ISBN9781783256280 및 Read Excerpt 링크; 일반 공개 HTML",
+      "finding": "Flavor 전자책 판본을 확인했다. 발췌 링크를 열어도 같은 소개 화면으로 돌아갔고 실제 목표 레시피 본문은 확보하지 못했다.",
+      "limit": "2023년 Flavour와2024년 Flavor의 판본 정보를 구분한다. 출판 연도나 표기 차이만으로 배합이 동일하다고 하지 않는다."
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://books.google.com/books?id=YBLeEAAAQBAJ",
+      "publisher": "Google Books / Hachette UK 서지·공개 미리보기",
+      "status": "directly_read_public_metadata_after_web_cache_miss",
+      "locator": "공개 서지 화면의 다른 판본 및 preview 링크",
+      "finding": "목표 책의 공개 서지에서 미리보기 제공 판본Amy7EAAAQBAJ로 이어지는 연결을 확인했다.",
+      "limit": "서지만 읽은 것을 조리법 원문 판독으로 세지 않는다. 로그인·구매·계정 변경은 하지 않았다."
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://books.google.com/books?id=Amy7EAAAQBAJ&pg=PT299&hl=en",
+      "publisher": "Google Books / Hachette UK",
+      "status": "recipe_full_page_not_available_in_public_preview",
+      "locator": "공개 책 내부검색의 dampokhtak 결과와 인접PT299 페이지",
+      "finding": "책 내부 검색은 PT143·PT285·PT300·PT302의 명칭 단서를 돌려줬다. PT300과 인접PT299는 실제 페이지 내용/이미지를 제공하지 않았다. 따라서 목표 재료표와 조리절을 읽지 못했다.",
+      "limit": "검색 스니펫의 곁들임 추천이나 인접 파스타를 담포흐타크 재료로 옮기지 않는다. 미리보기 제한을 우회하거나 비공개 페이지를 내려받지 않았다."
+    }
+  ],
+  "searchOnlyLeads": [
+    {
+      "foodId": "WP_D1251",
+      "url": "https://www.cuisine.co.nz/flavour/",
+      "status": "search_excerpt_only_direct_open_cache_miss",
+      "finding": "서평은 책 속 담포흐타크를 잠두 쌀밥으로 소개하지만 목표 레시피 원문은 아니다. 식재료 근거로 채택하지 않았다."
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://www.eatyourbooks.com/library/recipes/3128680/roasted-tomatoes-with-labneh-",
+      "status": "search_excerpt_only_direct_open_cache_miss",
+      "finding": "다른 음식의 곁들임 목록에 담포흐타크가 등장한다. 라브네·토마토를 담포흐타크 재료로 옮기지 않았다."
+    },
+    {
+      "foodId": "WP_D1251",
+      "url": "https://t.me/s/sanazsaniaofficial?before=466",
+      "status": "search_excerpt_only",
+      "finding": "요리명 목록의 담포흐타크는 레시피가 아니다. 다른 팔라펠 게시물의 잠두 설명을 이 음식의 배합으로 쓰지 않았다."
+    },
+    {
+      "foodId": "WP_D1245",
+      "url": "https://cookpad.com/ae/%D9%88%D8%B5%D9%81%D8%A7%D8%AA/4553826",
+      "status": "search_excerpt_only_unqualified_author",
+      "finding": "Bob sas 명의 설명이 Abu shoushe·taro 명칭과 병아리콩/렌틸 조리형을 언급하지만 허용 기관 또는 검증된 조리교육자 배합이 아니다. 재료표에 채택하지 않았다."
+    },
+    {
+      "foodId": "WP_D1266",
+      "url": "https://www.studycountry.com/guide/MA-gastronomy.htm",
+      "status": "search_excerpt_only_unqualified_publisher",
+      "finding": "오렌지·계피 설명이 반복된다. 허용 기관의 원문과 혼합 표제의 관계 해소를 대신하지 못한다."
+    },
+    {
+      "foodId": "WP_D1288",
+      "url": "https://colemanpublication.com/wp-content/uploads/2023/09/CULTURAL_LANDSCAPES_AND_FOOD_PRODUCTION_IN_GHANA-FULL-NOTES.pdf",
+      "status": "search_excerpt_only",
+      "finding": "쌀 케이크 분류가 반복되지만 목표 상세 조리법은 검색 결과에서 확보되지 않았다. 문서 전체·기관성을 새로 검수했다고 하지 않는다."
+    },
+    {
+      "foodId": "WP7_AS_130",
+      "url": "https://www.academia.edu/30054110/Bhutan_The_land_of_thunder_dragon",
+      "status": "search_excerpt_only",
+      "finding": "쌀·남은 채소 설명은 상세 재가열 배합이 아니다. academia.edu 업로드 자체를 대학 조리기관 인증으로 세지 않는다."
+    },
+    {
+      "foodId": "WP7_OT_073",
+      "url": "https://atlas.inpi.gob.mx/choles-etnografia-2/",
+      "status": "search_reobservation_of_previously_read_source",
+      "finding": "기존 쇠고기·병아리콩·양배추 설명이 다시 검색됐다. 새 상세 조리표 또는 Shishpolá와의 명시 동의명 근거는 확보하지 못했다."
+    }
+  ],
+  "otherSearchOutcomes": [
+    "Malakhto의 치즈 설명을 반복한 여행/민간 페이지는 기존 기관 간 충돌을 해소하지 않는다.",
+    "Lu Dudey의 red pkhali와 기관 Luqu Dudei 사이 관계를 새 원문으로 확정하지 못했다. 앞선 사전·구술 기록은 그대로 보존한다.",
+    "Deleh mehshi의 Broummana 명명형은 기존 식품회사 소개와 블로그 목록이 재검색됐을 뿐, 기관의 상세 속·양념 레시피를 새로 확보하지 못했다.",
+    "Barout del batata와 Ramzi Choueiri의 명명 조리법 연결은 이번 검색에서 확보하지 못했다. 비슷한 감자 요리·다른 돼지 갈비 문장을 연결하지 않는다.",
+    "Khanz u-bnin은 Choumicha/OFPPT/공식 관광 자료 검색에서 사용할 명명 재료표를 확보하지 못했다. 포럼·광고·위생 보도·동명의 만화는 재료 근거로 채택하지 않았다.",
+    "기존403 자료는 재시도·우회하지 않았다. 요리책 무단 복제 사이트는 열람·다운로드·재료 채택을 하지 않았다."
+  ],
+  "decision": {
+    "newClosed": 0,
+    "newIngredientStatements": 0,
+    "newOptionDecisions": 0,
+    "recordedScopeChecked": 2231,
+    "partial": 13,
+    "remainingToStart": 0,
+    "changesRuntime": false,
+    "changesDietaryResults": false,
+    "overallReliabilityGate": "failed_preserved",
+    "nextEvidenceNeeded": "미열람 전문교육자 레시피의 합법적 공개 본문 또는 남은 명칭/배합을 직접 설명하는 허용 원문. 일반 출처 확대는 사용자 답변 전 자동 허용하지 않는다."
+  },
+  "integrity": {
+    "reviewInputsChecked": 183,
+    "liveInputsChecked": 56,
+    "allHashesMatch": true,
+    "unchangedOutputHashes": {
+      "validation.json": "e425d8192462679837ad600db949582e0d4c9e7167486737ce7451c3ec8d6ee4",
+      "food-register.json": "4472222c9e11fcf6be43d555d05fdd62a60c682e209077fab5a4cc449d0dc058",
+      "verified-foods.md": "f9b3b07727ce41f6d3f500aa24a437b584a02470a97bd513653fcb5ab6d6e499"
+    },
+    "runtimeValidationReexecuted": false,
+    "reason": "출처 추적 기록만 추가했으며 실행 입력·후보·판정 대장은 바뀌지 않았다. 684108회 풀 검증은 직전 파키스탄 쌀요리 반영 때의 결과이며 이번 새 실행 수가 아니다."
+  }
+}

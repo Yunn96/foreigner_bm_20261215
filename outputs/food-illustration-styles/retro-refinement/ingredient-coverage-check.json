@@ -1,0 +1,823 @@
+{
+  "date": "2026-11-04",
+  "purpose": "Confirm existing ingredient separation before producing the selected warm-paper food illustrations",
+  "selectedStyle": {
+    "name": "웜 페이퍼",
+    "reference": "b-warm-print.png",
+    "userSelected": true
+  },
+  "counts": {
+    "foods": 2244,
+    "countries": 83,
+    "foodsWithActiveIngredientRecords": 2187,
+    "foodsWithoutActiveIngredientRecords": 57,
+    "ingredientAssertionsBeforeCorrectionOverlay": 9622,
+    "activeIngredientAssertionsAfterCorrectionOverlay": 9770,
+    "ingredientTerms": 2422,
+    "assertionsWithSourceUrls": 9770,
+    "assertionsWithResolvedTermId": 9770,
+    "foodsWithSourceUrls": 2244,
+    "presenceCounts": {
+      "core": 6084,
+      "typical": 2061,
+      "variant_only": 696,
+      "optional": 929
+    }
+  },
+  "bounds": [
+    "This is a local structural count, not a new source reread or a complete ingredient accuracy audit.",
+    "Ingredient assertion counts include repeat use of the same ingredient across foods.",
+    "An empty active array may reflect absent documentation or prior withheld assertions; it does not establish ingredient absence.",
+    "Nonempty records remain partial recipes; compound sauces and cooking variants are not exhaustively decomposed.",
+    "Food shape, cut, cooking appearance, vessel and representative variant must be checked for illustration production.",
+    "Generated illustration ingredients must not modify dietary facts."
+  ],
+  "foodsWithoutActiveIngredientRecords": [
+    {
+      "id": "WP_D018",
+      "nameKo": "량피",
+      "nameEn": "Liangpi",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Liangpi"
+      ],
+      "uncertainties": [
+        "밀/쌀 선택",
+        "양념·고명",
+        "문서 추가 인용 필요 배너 있음",
+        "정량·가공 보조제·실제 업소 원료·교차접촉·인증 미확인",
+        "감사에서 교정·보류된 재료 진술 1건은 이 화면의 재료 필터에 적용하지 않았습니다."
+      ]
+    },
+    {
+      "id": "WP_D531",
+      "nameKo": "타코",
+      "nameEn": "Taco",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Taco"
+      ],
+      "uncertainties": [
+        "전체 레시피 및 복합재료 하위성분",
+        "음식별 가능한 대체재와 실제 선택",
+        "조리유·육수·소스의 세부 구성과 양",
+        "인증·교차접촉·업소별 조리법",
+        "임상 조건별 허용량과 실제 섭취량",
+        "복합 식품·버터·기·치즈의 원료 유래를 이름만으로 추론하지 않음",
+        "Google 지도 검색 적합성·현지 식당 판매 여부 미검증",
+        "감사에서 교정·보류된 재료 진술 1건은 이 화면의 재료 필터에 적용하지 않았습니다."
+      ]
+    },
+    {
+      "id": "WP_D539",
+      "nameKo": "틀라코요",
+      "nameEn": "Tlacoyo",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tlacoyo"
+      ],
+      "uncertainties": [
+        "전체 레시피 및 복합재료 하위성분",
+        "음식별 가능한 대체재와 실제 선택",
+        "조리유·육수·소스의 세부 구성과 양",
+        "인증·교차접촉·업소별 조리법",
+        "임상 조건별 허용량과 실제 섭취량",
+        "복합 식품·버터·기·치즈의 원료 유래를 이름만으로 추론하지 않음",
+        "Google 지도 검색 적합성·현지 식당 판매 여부 미검증",
+        "감사에서 교정·보류된 재료 진술 1건은 이 화면의 재료 필터에 적용하지 않았습니다."
+      ]
+    },
+    {
+      "id": "WP_D560",
+      "nameKo": "아히 데 가이나",
+      "nameEn": "Ají de gallina",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina"
+      ],
+      "uncertainties": [
+        "전체 레시피 및 복합재료 하위성분",
+        "음식별 가능한 대체재와 실제 선택",
+        "조리유·육수·소스의 세부 구성과 양",
+        "인증·교차접촉·업소별 조리법",
+        "임상 조건별 허용량과 실제 섭취량",
+        "복합 식품·버터·기·치즈의 원료 유래를 이름만으로 추론하지 않음",
+        "Google 지도 검색 적합성·현지 식당 판매 여부 미검증",
+        "감사에서 교정·보류된 재료 진술 9건은 이 화면의 재료 필터에 적용하지 않았습니다."
+      ]
+    },
+    {
+      "id": "WP_D579",
+      "nameKo": "산드위치 데 미가",
+      "nameEn": "Sándwich de miga",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga"
+      ],
+      "uncertainties": [
+        "전체 레시피 및 복합재료 하위성분",
+        "음식별 가능한 대체재와 실제 선택",
+        "조리유·육수·소스의 세부 구성과 양",
+        "인증·교차접촉·업소별 조리법",
+        "임상 조건별 허용량과 실제 섭취량",
+        "복합 식품·버터·기·치즈의 원료 유래를 이름만으로 추론하지 않음",
+        "Google 지도 검색 적합성·현지 식당 판매 여부 미검증",
+        "감사에서 교정·보류된 재료 진술 1건은 이 화면의 재료 필터에 적용하지 않았습니다."
+      ]
+    },
+    {
+      "id": "WP_D967",
+      "nameKo": "마아사",
+      "nameEn": "Maasa",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ghanaian_cuisine"
+      ],
+      "uncertainties": [
+        "복합 원료의 하위 성분·조리유·소스 전체 배합",
+        "업소별 변형·분량·영양 수치·교차 접촉·인증",
+        "감사에서 교정·보류된 재료 진술 3건은 이 화면의 재료 필터에 적용하지 않았습니다."
+      ]
+    },
+    {
+      "id": "WP7_EU_017",
+      "nameKo": "Coddle",
+      "nameEn": "Coddle",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Irish_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_018",
+      "nameKo": "Waterzooi",
+      "nameEn": "Waterzooi",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Belgian_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_022",
+      "nameKo": "Cjarsons",
+      "nameEn": "Cjarsons",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Italian_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_053",
+      "nameKo": "Cannelloni",
+      "nameEn": "Cannelloni",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sicilian_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_082",
+      "nameKo": "Weißwurst",
+      "nameEn": "Weißwurst",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/List_of_German_dishes"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_086",
+      "nameKo": "Potjevleesch",
+      "nameEn": "Potjevleesch",
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Cuisine_française"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_110",
+      "nameKo": "Caparrones",
+      "nameEn": "Caparrones",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Spanish_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_117",
+      "nameKo": "Karminadle",
+      "nameEn": "Karminadle",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Polish_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_127",
+      "nameKo": "Kebabpizza",
+      "nameEn": "Kebabpizza",
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Husmanskost"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_132",
+      "nameKo": "Kaalilaatikko",
+      "nameEn": "Kaalilaatikko",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Finnish_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_147",
+      "nameKo": "Főzelék",
+      "nameEn": "Főzelék",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Hungarian_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_160",
+      "nameKo": "Babi pangang speciaal",
+      "nameEn": "Babi pangang speciaal",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Dutch_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_162",
+      "nameKo": "Broodje pom",
+      "nameEn": "Broodje pom",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Dutch_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_163",
+      "nameKo": "Zrazy",
+      "nameEn": "Zrazy",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_168",
+      "nameKo": "Chebureki",
+      "nameEn": "Chebureki",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_169",
+      "nameKo": "Lancashire hotpot",
+      "nameEn": "Lancashire hotpot",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/British_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_170",
+      "nameKo": "Steak and kidney pudding",
+      "nameEn": "Steak and kidney pudding",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/British_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_171",
+      "nameKo": "Cornish pasty",
+      "nameEn": "Cornish pasty",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/British_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_172",
+      "nameKo": "Faggots and peas",
+      "nameEn": "Faggots and peas",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/English_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_173",
+      "nameKo": "Jellied eels with mash",
+      "nameEn": "Jellied eels with mash",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/English_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_174",
+      "nameKo": "Korma",
+      "nameEn": "Korma",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/British_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_175",
+      "nameKo": "Jalfrezi",
+      "nameEn": "Jalfrezi",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/British_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_176",
+      "nameKo": "Madras curry",
+      "nameEn": "Madras curry",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/British_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_177",
+      "nameKo": "Balti",
+      "nameEn": "Balti",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/British_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_178",
+      "nameKo": "Bhuna",
+      "nameEn": "Bhuna",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/British_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_179",
+      "nameKo": "Dopiaza",
+      "nameEn": "Dopiaza",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/British_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_180",
+      "nameKo": "British vindaloo",
+      "nameEn": "British vindaloo",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/British_cuisine",
+        "https://en.wikipedia.org/wiki/Vindaloo"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_194",
+      "nameKo": "Iakhni",
+      "nameEn": "Iakhni",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Georgian_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_226",
+      "nameKo": "Montreal smoked meat sandwich",
+      "nameEn": "Montreal smoked meat sandwich",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Cuisine_of_Quebec"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_227",
+      "nameKo": "Montreal hot dog",
+      "nameEn": "Montreal hot dog",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Cuisine_of_Quebec"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_244",
+      "nameKo": "Welsh rarebit",
+      "nameEn": "Welsh rarebit",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Welsh_rarebit"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_245",
+      "nameKo": "Poulet Gaston Gérard",
+      "nameEn": "Poulet Gaston Gérard",
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Poulet_Gaston_G%C3%A9rard"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_266",
+      "nameKo": "Paistetut muikut",
+      "nameEn": "Paistetut muikut",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Finnish_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_267",
+      "nameKo": "Karelian hot pot",
+      "nameEn": "Karelian hot pot",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Finnish_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_268",
+      "nameKo": "Kalakukko",
+      "nameEn": "Kalakukko",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Finnish_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_269",
+      "nameKo": "Mustamakkara",
+      "nameEn": "Mustamakkara",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Finnish_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_273",
+      "nameKo": "Zillertaler Krapfen",
+      "nameEn": "Zillertaler Krapfen",
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Zillertaler_Krapfen"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_274",
+      "nameKo": "Spice bag",
+      "nameEn": "Spice bag",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Spice_bag"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_283",
+      "nameKo": "Suquet de peix",
+      "nameEn": "Suquet de peix",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Catalan_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_285",
+      "nameKo": "Carne ó caldeiro",
+      "nameEn": "Carne ó caldeiro",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Galician_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_286",
+      "nameKo": "Patsas",
+      "nameEn": "Patsas",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Greek_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_288",
+      "nameKo": "Kontosouvli",
+      "nameEn": "Kontosouvli",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Greek_cuisine"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_293",
+      "nameKo": "Poulet vallée d’Auge",
+      "nameEn": "Poulet vallée d’Auge",
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Poulet_vall%C3%A9e_d%27Auge"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_294",
+      "nameKo": "Tripes à la mode de Caen",
+      "nameEn": "Tripes à la mode de Caen",
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Tripes_%C3%A0_la_mode_de_Caen"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_295",
+      "nameKo": "Ttoro",
+      "nameEn": "Ttoro",
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Ttoro"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_299",
+      "nameKo": "Gallina en pepitoria",
+      "nameEn": "Gallina en pepitoria",
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Pepitoria"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_300",
+      "nameKo": "Rabo de toro",
+      "nameEn": "Rabo de toro",
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Rabo_de_toro"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP7_EU_301",
+      "nameKo": "Callos a la madrileña",
+      "nameEn": "Callos a la madrileña",
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Callos_a_la_madrile%C3%B1a"
+      ],
+      "uncertainties": [
+        "완전한 레시피·실제 업소 구성·교차접촉·인증·미기재 재료 부재 미확인.",
+        "현지명 한국어 음역과 언어코드는 추후 별도 검수.",
+        "이 조사에서는 출처가 식사 이용만 뒷받침하며 구성 재료는 문서화하지 못함. 자동 식이 적합 판정 불가."
+      ]
+    },
+    {
+      "id": "WP9_OT_008",
+      "nameKo": "코스타리카식 찹수이",
+      "nameEn": "Costa Rican chop suey",
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Costa_Rica"
+      ],
+      "uncertainties": [
+        "부분 구성: 미기재 재료의 부재를 뜻하지 않음.",
+        "소스·복합원료·육수·조리유·업소별 변형·교차접촉·인증은 미확인.",
+        "not_documented: 읽은 Wikipedia 문단이 이 현지형의 재료를 구체적으로 설명하지 않아 성분과 식이 finding을 비워 둠."
+      ]
+    },
+    {
+      "id": "WP9_OT_014",
+      "nameKo": "칸즈 우브닌 샌드위치",
+      "nameEn": "Khanz u-bnin",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Moroccan_cuisine"
+      ],
+      "uncertainties": [
+        "부분 구성: 미기재 재료의 부재를 뜻하지 않음.",
+        "소스·복합원료·육수·조리유·업소별 변형·교차접촉·인증은 미확인.",
+        "not_documented: 읽은 Wikipedia 문단이 이 현지형의 재료를 구체적으로 설명하지 않아 성분과 식이 finding을 비워 둠."
+      ]
+    },
+    {
+      "id": "WP9_OT_019",
+      "nameKo": "자메이카 페퍼팟 수프",
+      "nameEn": "Jamaican pepperpot soup",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/List_of_Jamaican_dishes_and_foods"
+      ],
+      "uncertainties": [
+        "부분 구성: 미기재 재료의 부재를 뜻하지 않음.",
+        "소스·복합원료·육수·조리유·업소별 변형·교차접촉·인증은 미확인.",
+        "not_documented: 읽은 Wikipedia 문단이 이 현지형의 재료를 구체적으로 설명하지 않아 성분과 식이 finding을 비워 둠."
+      ]
+    }
+  ],
+  "inputHashes": [
+    {
+      "path": "mvp/food-roulette/public/data/catalog.json",
+      "sha256": "63e1a2ed194a7c6f88143a370bad67ec48738f1aa32e1344a2c7836f1a29801c"
+    },
+    {
+      "path": "mvp/food-roulette/public/data/meal-scope-country.json",
+      "sha256": "0e162c795d483b4a110cec1f255c805edbaf304f899a3e7d90a1043f181dec5f"
+    },
+    {
+      "path": "mvp/food-roulette/public/data/dining-scope-census.json",
+      "sha256": "e547cf180a109c8b57a45e46907dea45b05b05d2fc6886dd4e0c32379987e3fd"
+    },
+    {
+      "path": "mvp/food-roulette/public/data/dietary-corrections.json",
+      "sha256": "27b8c39a3691d95502cabc198ef3b6d0ea085f48683811ebbc18c2b08d92a14a"
+    },
+    {
+      "path": "mvp/food-roulette/public/data/ingredient-guards.json",
+      "sha256": "cbad53dc5b2269205db38079c35aeeb192251bb764d3e1c64d644d40651b4c15"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-21",
+  "purpose": "아자리아 기관 원문 조리책의 발행정보·음식별 직접 판독. 새 실행 반영과 미연결 배합을 구별.",
+  "sources": [
+    {
+      "id": "ajaraPortal",
+      "url": "https://visitajara.com/ka/brochures",
+      "publisher": "Tourism Product Development Agency",
+      "status": "directly_read",
+      "scope": "Culinary trip in Georgia / Culinary trip in Ajara 다운로드 폴더와 기관 푸터",
+      "folderUrls": [
+        "https://drive.google.com/drive/folders/1ZV-bGNCfj1z1MVrk7hW3mdWaFzV_mCcL",
+        "https://drive.google.com/drive/folders/1EPyCNLCvqBg1HuAghFFziHyOBJDiwAiM"
+      ],
+      "acquisition": "공식 페이지 링크를 따라 Google Drive 연결 도구로 공개 폴더/파일을 읽고 제공된 파일 참조로 다운로드. 임시 다운로드 토큰은 저장하지 않음."
+    },
+    {
+      "id": "ethno2026",
+      "url": "https://drive.google.com/file/d/1SjRcaB6aGWBGtpFh4s5UW8_YJpaQWiX3/view",
+      "title": "Culinary Trip to Ethnographic Georgia",
+      "publisher": "Tourism Product Development Agency, Department of Tourism and Resorts of Ajara",
+      "year": 2026,
+      "isbn": "978-9941-8-8603-4",
+      "pdfPages": 161,
+      "bytes": 43456046,
+      "sha256": "8b4c13321b4e94387ab2416e938117f3462d2af9adf9825d65d22c1222761636",
+      "status": "direct_page_image_read",
+      "scope": "PDF1–2 발행정보, PDF4 목차, PDF24 왼쪽/인쇄44 Malakhto, PDF34 왼쪽/인쇄64 Lukududei, PDF122 오른쪽/인쇄241 Gordila",
+      "authority": "판권·기관명·민속학/어휘학 기고자·Keti Kvichidze의 레시피 조사 담당·번역자를 직접 이미지로 읽음. 책 발간을 업소 안전 인증으로 해석하지 않음.",
+      "extractionLimit": "첫 두 쪽 외 본문 텍스트 인코딩이 깨져 선택 페이지를 이미지로 읽었다. 전161쪽을 의미 검수한 것이 아니다."
+    },
+    {
+      "id": "ajara2024",
+      "url": "https://drive.google.com/file/d/1nlq-yMX6ZSl7k_Tg64KFByQ3emkns5Ey/view",
+      "title": "კულინარიული მოგზაურობა აჭარაში",
+      "publisher": "Tourism Product Development Agency, Department of Tourism and Resorts of Ajara",
+      "year": 2024,
+      "isbn": "978-9941-8-6357-8",
+      "pdfPages": 252,
+      "bytes": 60940921,
+      "sha256": "81d41ab0874a493f8fe06469f2519e5ba09c63344190d2880d6d26deccf650df",
+      "status": "direct_page_image_read",
+      "scope": "PDF2 판권, PDF4–7 목차, PDF72 Luqu Dudei 재료/방법, PDF251 제작자·기관 표시",
+      "authority": "기관이 직접 제작했다고 판권/크레디트에 명시. 관광기관의 2022년 동명 교재 소개와 이2024판을 동일 판본으로 주장하지 않음.",
+      "extractionLimit": "본문 텍스트층 없음. 선택 페이지 이미지 판독이며 전체252쪽 검수가 아님."
+    },
+    {
+      "id": "ajaraManual2022",
+      "url": "https://serviceajara.ge/Textbook/1160/",
+      "publisher": "Department of Tourism and Resorts of Ajara, Service Development Division",
+      "status": "directly_read",
+      "scope": "38–42 저자·발행연도2022",
+      "role": "기관이 동명 조리교재를 제작한 관계 확인. 이번2024 PDF의 발행일은 그 PDF 판권으로 별도 확인."
+    },
+    {
+      "id": "ajaraTraining2022",
+      "url": "https://serviceajara.ge/Training/1069/",
+      "publisher": "Department of Tourism and Resorts of Ajara",
+      "status": "directly_read",
+      "scope": "2022년7월17일 Sarpi Numanishvili 가정의 Laz 요리 실습·Irakli Todadze 및 Luqu Dudei/Malakhto 명명 목록",
+      "role": "지역·명명 음식의 조리교육 행사 존재. 이 일정 자체는 재료표가 아니다."
+    },
+    {
+      "id": "freshWiki22",
+      "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "directly_read",
+      "scope": "Adjara193·Lazeti223–230·Gordila245",
+      "finding": "기존 명명 행과 red Pkhali가 개별 Pkhali 요리 문서로 연결된다는 점을 재확인. 이 링크만으로 특정 잎채소·완성 소스·호두/고기 배합을 확정하지 않음."
+    }
+  ],
+  "appliedNamedForms": [
+    {
+      "foodId": "WP_D795",
+      "sourceId": "ethno2026",
+      "locator": "인쇄241/PDF122 오른쪽",
+      "rawName": "Gordila",
+      "addedIngredientStatements": 10,
+      "decision": "반죽 가루·발효 대안·물·소금과 유제품 곁들임을 분리. 명명 기록 범위 검수 완료; 기관 배합의 곁들임으로 E001/E004 보류."
+    },
+    {
+      "foodId": "WP_D785",
+      "sourceId": "ethno2026",
+      "locator": "인쇄44/PDF24 왼쪽",
+      "rawName": "Malakhto",
+      "addedIngredientStatements": 12,
+      "decision": "기존 러시아어형6진술을 보존하고 새 기관형12진술. 조리절 정제버터로 E001/E004 보류. GNTA 치즈 설명 충돌은 남아 부분 검수."
+    }
+  ],
+  "unmappedNamedForms": [
+    {
+      "candidateFoodId": "WP_D1237",
+      "sourceId": "ethno2026",
+      "locator": "인쇄64/PDF34 왼쪽",
+      "sourceName": "Lukududei",
+      "region": "Lazeti",
+      "ingredientsKo": [
+        "콩(종류 미명시)",
+        "케즈하라: 원문의 turnip cabbage/kohlrabi, 잎·줄기·속 부분",
+        "감자(방법에서는 선택)",
+        "리크",
+        "마늘",
+        "버터 또는 소기름 대안",
+        "페퍼 가루(종류 미명시)",
+        "고수",
+        "파슬리",
+        "소금",
+        "호두(도입 설명)",
+        "삶는 물"
+      ],
+      "mappedToRuntime": false,
+      "scopeLimit": "이 명명형은 케즈하라를 배추과 식물로 설명한다. 현재 Wiki의 Lu Dudey/red Pkhali와 정확한 동의명·식물/조리물 관계가 해결되지 않았다. 현재 red pkhali를 콜라비로 교체하거나 소기름을 모든 Lu Dudey 필수로 전파하지 않는다. 영어 조리표의 버터/소기름은 대안이다."
+    },
+    {
+      "candidateFoodId": "WP_D1237",
+      "sourceId": "ajara2024",
+      "locator": "인쇄72/PDF72",
+      "sourceName": "ლუყუ დუდეი",
+      "region": "아자리아 해안 Sarpi",
+      "ingredientsKo": [
+        "კეჟერა ფხალი(케제라 프할리)",
+        "호두",
+        "버터",
+        "고수",
+        "소금",
+        "페퍼(종류 미명시)",
+        "삶는 물"
+      ],
+      "mappedToRuntime": false,
+      "scopeLimit": "명명된 Sarpi형의 잎·부푼 줄기 부분을 익히는 방식. 재료표에 콩이 없으며 2026년 영어형의 콩/소기름과 하나의 필수 배합으로 합치지 않는다. 현재 Lu Dudey 이름과 red pkhali 의미의 해결 근거를 더 확보해야 한다."
+    }
+  ],
+  "notAdopted": [
+    {
+      "url": "https://culinaryexpeditiongeorgia.wordpress.com/",
+      "reason": "기관 실습 참가 기록과 저자 관계의 새로운 단서이나 이 블로그의 배합을 기관 발간 조리표로 바꾸어 부르지 않음. 실제 기관 책을 직접 읽은 뒤도 블로그의 다른 음식 재료를 전파하지 않음."
+    }
+  ],
+  "limits": [
+    "새 정부/전문조리기관 범위 안에서 읽었다. 일반 취재매체·민간 요리책 확대 요청은 여전히 미응답.",
+    "신규 요리 추가·전국 섭취빈도 검증·완전 레시피 확인·사용자 앱 반영이 아니다.",
+    "검수 결과 및 전후 후보 비교는 별도 followup 파일에 빌드 완료 후 기록."
+  ],
+  "accessFailures": [
+    {
+      "url": "https://ka.wikipedia.org/wiki/ფხალი",
+      "status": "web_cache_miss",
+      "use": "내용 미확인으로 성분 근거에 쓰지 않음"
+    },
+    {
+      "url": "https://www.nplg.gov.ge/greenstone3/halftone-library/collection/dictiona/document/HASH02a8b79764c28bc1315d45?ed=1",
+      "status": "web_timeout_then_direct_http_410",
+      "use": "국립도서관의 별도 공개 디지털 사전 경로도 소실. 검색 스니펫의 chard/적엽 식물명을 원문 확인으로 승격하지 않음. 기존 gwdict t=2002 실패 경로는 재시도하지 않았음."
+    }
+  ]
+}

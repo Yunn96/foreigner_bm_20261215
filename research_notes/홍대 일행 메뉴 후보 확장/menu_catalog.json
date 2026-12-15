@@ -1,0 +1,2043 @@
+{
+  "dataset_id": "16-hongdae-mixed-diet-menu-expansion",
+  "schema_version": "research_catalog_v1_not_app_compatible",
+  "recorded_on": "2026-10-18",
+  "timezone": "Asia/Seoul",
+  "status": "public_evidence_candidates_not_confirmed_recommendations",
+  "actual_meal_tested": false,
+  "legacy_dataset_context": {
+    "path": "research_notes/홍대 비밥 메뉴 3개 점검/menu_sample.json",
+    "reused_as_background_only": true,
+    "merged": false,
+    "note_ko": "기존 비밥 M01~03을 병합·가격 갱신하지 않음. 검색 결과와 직접열람 본문 차이는 가격 인상 확정이 아님."
+  },
+  "profiles": {
+    "A": {
+      "label": {
+        "ko": "비건 여행자",
+        "en": "Vegan traveler"
+      },
+      "excludes": [
+        "meat",
+        "fish",
+        "seafood",
+        "egg",
+        "dairy",
+        "honey"
+      ],
+      "additional_allergies": null,
+      "allium_exclusion_assumed": false,
+      "separate_preparation_required_assumed": false,
+      "actual_participant": false
+    },
+    "B": {
+      "label": {
+        "ko": "실제 고기를 원하는 일반식 동행",
+        "en": "Unrestricted companion who wants meat"
+      },
+      "dietary_restrictions": [],
+      "wants_actual_meat": true,
+      "actual_participant": false
+    }
+  },
+  "venues": [
+    {
+      "id": "16-V01",
+      "name": {
+        "ko": "치킨인더키친 홍대",
+        "en": "Chicken in the Kitchen — Hongdae"
+      },
+      "english_name_type": "researcher_display_name",
+      "scope": "core_hongdae_yeonnam",
+      "status": "candidate_platform_vegan_label",
+      "address": {
+        "ko": "서울 마포구 와우산로29길 4-42",
+        "source_ids": [
+          "16-CORE-S01",
+          "16-CORE-S02",
+          "16-CORE-S03"
+        ],
+        "floor": null,
+        "observations": [
+          {
+            "source_id": "16-CORE-S02",
+            "floor": "2층"
+          },
+          {
+            "source_id": "16-CORE-S03",
+            "floor": "1층"
+          }
+        ],
+        "conflict_ko": "도로명 일치, 층수 상충"
+      },
+      "coordinates": null,
+      "current_hours": null,
+      "live_open_status": null,
+      "seating_for_two_confirmed": null,
+      "restaurant_confirmed_on": null,
+      "web_checked_on": "2026-10-18",
+      "source_ids": [
+        "16-CORE-S01",
+        "16-CORE-S02",
+        "16-CORE-S03"
+      ],
+      "card": {
+        "summary": {
+          "ko": "비건 치킨과 일반 치킨의 메뉴 근거가 있어요. 소스와 현재 판매를 확인하세요.",
+          "en": "Published menus list vegan and regular chicken. Confirm the sauces and current availability."
+        },
+        "staff_question": {
+          "ko": "공개 메뉴의 “This is Not a Chicken (Vegan)”과 비건 떡볶이를 오늘 주문할 수 있나요? 비건용 소스와 곁들임, 튀김옷에 육류·생선·해산물·달걀·유제품·꿀이 없는지 확인 부탁드립니다. 동행은 범프오브치킨을 먹으려고 합니다. 현재 가격과 양도 알려 주세요.",
+          "en": "Are “This is Not a Chicken (Vegan)” and vegan tteokbokki available today? Please confirm the vegan sauces, sides and coating contain no meat, fish, seafood, eggs, dairy or honey. My companion would like the regular fried chicken. What are the current prices and portion sizes?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      },
+      "unknowns": {
+        "ko": "현재 영업·당일 판매·현재 가격·전체 원료와 조리도구 분리는 확인하지 않았어요.",
+        "en": "Current opening status, availability, prices, full ingredients and separate preparation have not been confirmed."
+      },
+      "hours_note_ko": "월요일 휴무·주말 마감이 출처마다 다름",
+      "official_menu_directly_read": false,
+      "official_channel_attempt_ko": "HappyCow에서 연결한 Instagram 열기 Internal Error. 원문 미확보."
+    },
+    {
+      "id": "16-V02",
+      "name": {
+        "ko": "비비리2",
+        "en": "Bibili — Hongdae branch"
+      },
+      "english_name_type": "researcher_display_name",
+      "scope": "core_hongdae_yeonnam",
+      "status": "requires_staff_component_confirmation",
+      "address": {
+        "ko": "서울 마포구 와우산로23길 48 지하1층",
+        "source_ids": [
+          "16-CORE-S04",
+          "16-CORE-S05",
+          "16-CORE-S06"
+        ],
+        "floor": "B1",
+        "observations": [],
+        "floor_source_ids": [
+          "16-CORE-S06"
+        ]
+      },
+      "coordinates": null,
+      "current_hours": null,
+      "live_open_status": null,
+      "seating_for_two_confirmed": null,
+      "restaurant_confirmed_on": null,
+      "web_checked_on": "2026-10-18",
+      "source_ids": [
+        "16-CORE-S04",
+        "16-CORE-S05",
+        "16-CORE-S06"
+      ],
+      "card": {
+        "summary": {
+          "ko": "직원이 확인한 나물·소스로 골라 담는 후보입니다. 국과 김치는 별도로 확인하세요. 동행용 고기 토핑은 당일 제공 여부를 물어보세요.",
+          "en": "Build a bowl using vegetables and sauces confirmed by staff. Check soup and kimchi separately, and ask whether meat toppings are available today."
+        },
+        "staff_question": {
+          "ko": "저는 육류, 생선·해산물, 달걀, 유제품, 꿀을 먹지 않습니다. 오늘 나물·고추장·강된장 중 액젓이나 동물성 육수가 없는 것은 무엇인가요? 국과 김치도 따로 알려 주세요. 동행이 먹을 고기 토핑은 오늘 있나요?",
+          "en": "I do not eat meat, fish, seafood, eggs, dairy or honey. Which vegetables and sauces are free from fish sauce and animal stock today? Please also identify the soup and kimchi. Is a meat topping available for my companion?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      },
+      "unknowns": {
+        "ko": "현재 영업·당일 판매·현재 가격·전체 원료와 조리도구 분리는 확인하지 않았어요.",
+        "en": "Current opening status, availability, prices, full ingredients and separate preparation have not been confirmed."
+      },
+      "official_menu_directly_read": false
+    },
+    {
+      "id": "16-V03",
+      "name": {
+        "ko": "연남그곳",
+        "en": "Yeonnam There"
+      },
+      "english_name_type": "researcher_display_name",
+      "scope": "core_hongdae_yeonnam",
+      "status": "requires_staff_modification_confirmation",
+      "address": {
+        "ko": "서울 마포구 연희로1길 19",
+        "source_ids": [
+          "16-YN-S1",
+          "16-YN-S2"
+        ],
+        "floor": "1층",
+        "observations": [],
+        "floor_source_ids": [
+          "16-YN-S2"
+        ]
+      },
+      "coordinates": null,
+      "current_hours": null,
+      "live_open_status": null,
+      "seating_for_two_confirmed": null,
+      "restaurant_confirmed_on": null,
+      "web_checked_on": "2026-10-18",
+      "source_ids": [
+        "16-YN-S1",
+        "16-YN-S2"
+      ],
+      "card": {
+        "summary": {
+          "ko": "비건 주문 경험은 있지만 달걀 별도 제공 후기가 있어요. 먼저 확인하세요.",
+          "en": "Reviews report vegan orders, but one diner received an egg on the side. Ask before choosing."
+        },
+        "staff_question": {
+          "ko": "저는 고기·생선·해산물·달걀·유제품·꿀을 먹지 않습니다. 비빔밥을 달걀 없이, 소스·국·반찬까지 동물성 재료 없이 주문할 수 있나요? 동행은 제육정식을 먹으려고 합니다. 오늘 두 메뉴를 주문할 수 있고 가격은 각각 얼마인가요?",
+          "en": "I do not eat meat, fish, seafood, eggs, dairy or honey. Can the bibimbap be served without egg and with animal-free sauce, soup and sides? My companion would like the spicy pork meal set. Are both available today, and what are the prices?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      },
+      "unknowns": {
+        "ko": "현재 영업·당일 판매·현재 가격·전체 원료와 조리도구 분리는 확인하지 않았어요.",
+        "en": "Current opening status, availability, prices, full ingredients and separate preparation have not been confirmed."
+      },
+      "hours_note_ko": "HappyCow 일요일 휴무 문구와 월–일 시간, 다이닝코드 월요일 휴무가 상충",
+      "official_menu_directly_read": false,
+      "official_channel_attempt_ko": "Instagram·Restaurant Guru 메뉴·메뉴 이미지 열기 실패. 현재 공식 비건 표시 미확보."
+    },
+    {
+      "id": "16-V04",
+      "name": {
+        "ko": "진청유점",
+        "en": "Jincheongyujeom"
+      },
+      "english_name_type": "researcher_display_name",
+      "scope": "core_hongdae_yeonnam",
+      "status": "hold_no_menu_level_vegan_evidence",
+      "address": {
+        "ko": "서울 마포구 동교로46길 27",
+        "source_ids": [
+          "16-YN-S3",
+          "16-YN-S4",
+          "16-YN-S5"
+        ],
+        "floor": null,
+        "observations": []
+      },
+      "coordinates": null,
+      "current_hours": null,
+      "live_open_status": null,
+      "seating_for_two_confirmed": null,
+      "restaurant_confirmed_on": null,
+      "web_checked_on": "2026-10-18",
+      "source_ids": [
+        "16-YN-S3",
+        "16-YN-S4",
+        "16-YN-S5"
+      ],
+      "card": {
+        "summary": {
+          "ko": "공식 메뉴는 확보했지만 비건 메뉴는 확인 전이에요. 문의용으로만 보세요.",
+          "en": "The restaurant-linked menu is available, but no vegan dish has been established. Inquiry only."
+        },
+        "staff_question": {
+          "ko": "들기름막국수나 오늘의 제철비빔밥을 고기·생선·해산물·달걀·유제품·꿀 없이 주문할 수 있나요? 간장 드레싱이나 된장 양념, 함께 나오는 반찬에도 동물성 재료가 없는지 확인 부탁드립니다. 동행은 양지곰탕을 주문하려고 합니다.",
+          "en": "Can the perilla-oil noodles or today’s seasonal bibimbap be made without meat, fish, seafood, eggs, dairy or honey? Please check the dressing, soybean-paste seasoning and sides too. My companion would like the beef brisket soup."
+        },
+        "copy_type": "researcher_draft_not_sent"
+      },
+      "unknowns": {
+        "ko": "현재 영업·당일 판매·현재 가격·전체 원료와 조리도구 분리는 확인하지 않았어요.",
+        "en": "Current opening status, availability, prices, full ingredients and separate preparation have not been confirmed."
+      },
+      "official_menu_url": "https://jincheong-menu.vercel.app/en",
+      "official_menu_directly_read": true,
+      "official_source_basis_ko": "업소명 Linktree가 연결한 다국어 메뉴",
+      "guardrails": [
+        {
+          "ko": "같은 제철비빔밥의 겨울형은 꼬막 포함. 가을 설명을 겨울에 재사용하지 않음.",
+          "en": "The winter seasonal bibimbap contains cockles. Do not reuse the autumn description.",
+          "source_ids": [
+            "16-YN-S4"
+          ]
+        },
+        {
+          "ko": "올방개묵 샐러드에는 보코치니 치즈, 명란감자전에는 명란 마요 설명. 비건 추천 제외.",
+          "en": "The jelly salad lists bocconcini cheese; the pollock-roe potato pancake lists roe mayonnaise. Do not label these vegan.",
+          "source_ids": [
+            "16-YN-S4"
+          ]
+        },
+        {
+          "ko": "2025년 여름 방문기의 소고기 약고추장은 과거 기록. 현재 가을 구성으로 단정하지 않음.",
+          "en": "A 2025 summer review reports beef chili paste; this does not establish the current autumn recipe.",
+          "source_ids": [
+            "16-YN-S6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16-V05",
+      "name": {
+        "ko": "샐러마리",
+        "en": "SELERMARI"
+      },
+      "english_name_type": "researcher_display_name",
+      "scope": "adjacent_mangwon",
+      "status": "adjacent_candidate_review_and_media",
+      "address": {
+        "ko": "서울 마포구 망원로 55-3 1층",
+        "source_ids": [
+          "16-SH-S1",
+          "16-SH-S2",
+          "16-SH-S4"
+        ],
+        "floor": "1층",
+        "observations": [
+          {
+            "source_ids": [
+              "16-SH-S1",
+              "16-SH-S2"
+            ],
+            "value": "망원로55-3 / 망원동421-17",
+            "usage": "current_listing_candidate"
+          },
+          {
+            "source_id": "16-SH-S3",
+            "value": "망원동457-30",
+            "usage": "old_listing_do_not_geocode"
+          }
+        ]
+      },
+      "coordinates": null,
+      "current_hours": null,
+      "live_open_status": null,
+      "seating_for_two_confirmed": null,
+      "restaurant_confirmed_on": null,
+      "web_checked_on": "2026-10-18",
+      "source_ids": [
+        "16-SH-S1",
+        "16-SH-S2",
+        "16-SH-S4"
+      ],
+      "card": {
+        "summary": {
+          "ko": "망원 인접 대안. 머쉬룸 김밥의 비건 소개와 고기 김밥 메뉴가 있어요.",
+          "en": "Nearby Mangwon alternative: mushroom gimbap is described as vegan, with meat gimbap options for a companion."
+        },
+        "staff_question": {
+          "ko": "머쉬룸 김밥을 비건으로 주문하려고 해요. 지금도 소스·밑간·곁들임까지 육류, 생선·해산물, 달걀, 유제품, 꿀 없이 제공되나요? 별도 변경이 필요한가요? 동행은 LA 김밥이나 불고기 김밥을 먹으려고 하는데 어떤 고기가 들어가고 오늘 함께 주문할 수 있나요? 현재 가격도 알려 주세요.",
+          "en": "I would like the mushroom gimbap vegan. Are its seasoning, sauce and accompaniments free of meat, fish, seafood, eggs, dairy and honey? Does it need changes? What meat do LA gimbap and bulgogi gimbap contain? Are both choices available today, and at what prices?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      },
+      "unknowns": {
+        "ko": "현재 영업·당일 판매·현재 가격·전체 원료와 조리도구 분리는 확인하지 않았어요.",
+        "en": "Current opening status, availability, prices, full ingredients and separate preparation have not been confirmed."
+      },
+      "official_menu_directly_read": false
+    },
+    {
+      "id": "16-V06",
+      "name": {
+        "ko": "보물섬김밥",
+        "en": "Bomulseom Gimbap"
+      },
+      "english_name_type": "researcher_display_name",
+      "scope": "adjacent_mangwon",
+      "status": "adjacent_takeaway_candidate",
+      "address": {
+        "ko": "서울 마포구 월드컵로13길 50 1층",
+        "source_ids": [
+          "16-SH-S7",
+          "16-SH-S8"
+        ],
+        "floor": "1층",
+        "observations": []
+      },
+      "coordinates": null,
+      "current_hours": null,
+      "live_open_status": null,
+      "seating_for_two_confirmed": null,
+      "restaurant_confirmed_on": null,
+      "web_checked_on": "2026-10-18",
+      "source_ids": [
+        "16-SH-S7",
+        "16-SH-S8"
+      ],
+      "card": {
+        "summary": {
+          "ko": "망원 포장 대안. 비건 버전과 소고기 김밥이 목록에 있어요. 착석은 미확인이에요.",
+          "en": "Mangwon takeaway option: menus list vegan and beef gimbap. Seating is unconfirmed."
+        },
+        "staff_question": {
+          "ko": "보물섬김밥을 일반 유부김밥이 아니라 비건 버전으로 주문하고 싶어요. 유부·장아찌의 양념과 함께 주시는 국물까지 동물성 재료 없이 가능한가요? 동행은 소고기김밥을 주문할게요. 오늘 가격과 주문 가능 여부, 둘이 앉아 먹을 자리도 알려 주세요.",
+          "en": "I would like the vegan version of Bomulseom gimbap. Are the tofu and pickle seasonings and any accompanying soup vegan? My companion would like beef gimbap. Are both available today, what are the prices, and is there seating for two?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      },
+      "unknowns": {
+        "ko": "현재 영업·당일 판매·현재 가격·전체 원료와 조리도구 분리는 확인하지 않았어요.",
+        "en": "Current opening status, availability, prices, full ingredients and separate preparation have not been confirmed."
+      },
+      "meal_mode": "takeaway_candidate",
+      "official_menu_directly_read": false
+    }
+  ],
+  "menus": [
+    {
+      "id": "16-M01",
+      "venue_id": "16-V01",
+      "name": {
+        "ko": "비건 치킨",
+        "en": "This is Not a Chicken (Vegan)"
+      },
+      "english_name_type": "platform_menu_not_provider_verified",
+      "source_menu_name": "This is Not a Chicken (Vegan)",
+      "dietary_evidence_status": "platform_menu_vegan_label",
+      "source_ids": [
+        "16-CORE-S01",
+        "16-CORE-S02"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "공개 메뉴는 버섯·밀·콩 단백질과 디핑소스 3종을 설명합니다.",
+            "en": "The menu platform describes mushrooms, wheat and soy protein, with three dips."
+          },
+          "source_ids": [
+            "16-CORE-S01"
+          ]
+        },
+        {
+          "text": {
+            "ko": "2026-10-07 후기가 비건 치킨·비건 마요네즈를 언급합니다.",
+            "en": "A 7 October 2026 review reports vegan chicken and vegan mayonnaise."
+          },
+          "source_ids": [
+            "16-CORE-S02"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "현재 비건용 소스·튀김옷·곁들임 전체 원료, 양·가격·판매",
+        "en": "Current dip, coating and side ingredients; portions, price and availability"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-CORE-S01",
+          "amount_krw": 16000,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "platform_menu_vegan_label",
+          "vegan_suitability": null,
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "ask_staff"
+        },
+        "B": {
+          "status": "does_not_meet_actual_meat_preference",
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": false,
+          "next_action": "choose_meat_option"
+        }
+      },
+      "display": {
+        "section": "candidates_with_questions",
+        "summary": {
+          "ko": "메뉴 플랫폼의 별도 비건 치킨. 소스와 곁들임은 확인하세요.",
+          "en": "A separate vegan chicken listing. Confirm its sauces and sides."
+        },
+        "staff_question": {
+          "ko": "공개 메뉴의 “This is Not a Chicken (Vegan)”과 비건 떡볶이를 오늘 주문할 수 있나요? 비건용 소스와 곁들임, 튀김옷에 육류·생선·해산물·달걀·유제품·꿀이 없는지 확인 부탁드립니다. 동행은 범프오브치킨을 먹으려고 합니다. 현재 가격과 양도 알려 주세요.",
+          "en": "Are “This is Not a Chicken (Vegan)” and vegan tteokbokki available today? Please confirm the vegan sauces, sides and coating contain no meat, fish, seafood, eggs, dairy or honey. My companion would like the regular fried chicken. What are the current prices and portion sizes?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      },
+      "approximate_price_leads": [
+        {
+          "source_id": "16-CORE-S03",
+          "amount_krw": 18500,
+          "is_current_confirmed": false,
+          "is_approximate": true,
+          "exact_menu_mapping_confirmed": false
+        }
+      ],
+      "contains_as_stated": [
+        "wheat",
+        "soy"
+      ],
+      "brand_note_ko": "WEMEET는 2024년 자기 업소라고 주장한 계정의 협업 설명. 현재 원료 브랜드·상품명으로 확정하지 않음."
+    },
+    {
+      "id": "16-M02",
+      "venue_id": "16-V01",
+      "name": {
+        "ko": "비건 떡볶이",
+        "en": "Vegan tteokbokki"
+      },
+      "english_name_type": "researcher_translation",
+      "source_menu_name": "비건떡볶이 Vegan Toppoki",
+      "dietary_evidence_status": "platform_menu_vegan_label",
+      "source_ids": [
+        "16-CORE-S01",
+        "16-CORE-S02"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "떡·튀긴 두부·고추장 소스를 설명한 별도 메뉴입니다. 일반 떡볶이는 어묵을 명시합니다.",
+            "en": "A separate listing describes rice cakes, fried tofu and gochujang sauce; the regular version lists fish cake."
+          },
+          "source_ids": [
+            "16-CORE-S01"
+          ]
+        },
+        {
+          "text": {
+            "ko": "2024년 후기에는 품절 시 비건 어묵을 비건 스팸으로 바꾼 경험이 있습니다.",
+            "en": "A 2024 review describes a vegan Spam substitution when vegan fish cake was unavailable."
+          },
+          "source_ids": [
+            "16-CORE-S02"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "오늘의 토핑·육수·소스 전체 원료, 판매·가격",
+        "en": "Today’s toppings, broth and full sauce ingredients; availability and price"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-CORE-S01",
+          "amount_krw": 6000,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "platform_menu_vegan_label",
+          "vegan_suitability": null,
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "ask_staff"
+        },
+        "B": {
+          "status": "does_not_meet_actual_meat_preference",
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": false,
+          "next_action": "choose_meat_option"
+        }
+      },
+      "display": {
+        "section": "candidates_with_questions",
+        "summary": {
+          "ko": "일반 떡볶이와 다른 비건 표기 메뉴. 현재 구성은 물어보세요.",
+          "en": "A vegan-labelled version distinct from regular tteokbokki. Ask about today’s components."
+        },
+        "staff_question": {
+          "ko": "공개 메뉴의 “This is Not a Chicken (Vegan)”과 비건 떡볶이를 오늘 주문할 수 있나요? 비건용 소스와 곁들임, 튀김옷에 육류·생선·해산물·달걀·유제품·꿀이 없는지 확인 부탁드립니다. 동행은 범프오브치킨을 먹으려고 합니다. 현재 가격과 양도 알려 주세요.",
+          "en": "Are “This is Not a Chicken (Vegan)” and vegan tteokbokki available today? Please confirm the vegan sauces, sides and coating contain no meat, fish, seafood, eggs, dairy or honey. My companion would like the regular fried chicken. What are the current prices and portion sizes?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M03",
+      "venue_id": "16-V01",
+      "name": {
+        "ko": "범프오브치킨",
+        "en": "Fried chicken — Bump of Chicken"
+      },
+      "english_name_type": "researcher_translation",
+      "source_menu_name": "범프오브치킨 Fried Chicken",
+      "dietary_evidence_status": "contains_chicken",
+      "source_ids": [
+        "16-CORE-S01"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "공개 메뉴에 일반 후라이드 치킨으로 올라 있습니다.",
+            "en": "The menu platform lists regular fried chicken."
+          },
+          "source_ids": [
+            "16-CORE-S01"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "현재 판매·가격·양",
+        "en": "Current availability, price and portion size"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-CORE-S01",
+          "amount_krw": 25000,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "excluded_contains_animal_ingredients",
+          "vegan_suitability": false,
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "exclude"
+        },
+        "B": {
+          "status": "meat_preference_candidate",
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": true,
+          "next_action": "confirm_current_menu"
+        }
+      },
+      "display": {
+        "section": "meat_options",
+        "summary": {
+          "ko": "닭고기를 원하는 동행의 후보예요.",
+          "en": "A candidate for the companion who wants chicken."
+        },
+        "staff_question": {
+          "ko": "공개 메뉴의 “This is Not a Chicken (Vegan)”과 비건 떡볶이를 오늘 주문할 수 있나요? 비건용 소스와 곁들임, 튀김옷에 육류·생선·해산물·달걀·유제품·꿀이 없는지 확인 부탁드립니다. 동행은 범프오브치킨을 먹으려고 합니다. 현재 가격과 양도 알려 주세요.",
+          "en": "Are “This is Not a Chicken (Vegan)” and vegan tteokbokki available today? Please confirm the vegan sauces, sides and coating contain no meat, fish, seafood, eggs, dairy or honey. My companion would like the regular fried chicken. What are the current prices and portion sizes?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      },
+      "approximate_price_leads": [
+        {
+          "source_id": "16-CORE-S03",
+          "amount_krw": 26000,
+          "is_current_confirmed": false,
+          "is_approximate": true,
+          "exact_menu_mapping_confirmed": false
+        }
+      ]
+    },
+    {
+      "id": "16-M04",
+      "venue_id": "16-V02",
+      "name": {
+        "ko": "무제한 비빔밥 — 비건 재료 확인 후 구성",
+        "en": "Build-your-own bibimbap — confirm vegan ingredients"
+      },
+      "english_name_type": "researcher_selection_draft",
+      "source_menu_name": "무제한 비빔밥",
+      "dietary_evidence_status": "requires_staff_component_confirmation",
+      "source_ids": [
+        "16-CORE-S04",
+        "16-CORE-S05",
+        "16-CORE-S06"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "2026-09-19 후기는 직원에게 물어 비건 재료를 골랐다고 합니다.",
+            "en": "A 19 September 2026 review reports selecting vegan ingredients with staff help."
+          },
+          "source_ids": [
+            "16-CORE-S05"
+          ]
+        },
+        {
+          "text": {
+            "ko": "2025년 국의 비건 여부 후기는 서로 다릅니다.",
+            "en": "2025 reviews disagree about whether the soup was vegan."
+          },
+          "source_ids": [
+            "16-CORE-S05"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "오늘 나물·고추장·강된장·국·김치의 성분과 고기 없는 구성 가능 여부",
+        "en": "Today’s vegetables, sauces, soup and kimchi ingredients; whether a vegan bowl can be assembled"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-CORE-S04",
+          "amount_krw": 9000,
+          "is_current_confirmed": false,
+          "unit": "per_person_buffet"
+        },
+        {
+          "source_id": "16-CORE-S06",
+          "amount_krw": 9000,
+          "is_current_confirmed": false,
+          "unit": "per_person_buffet",
+          "observation_date": "2026-03-11"
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "requires_staff_component_confirmation",
+          "vegan_suitability": null,
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "ask_staff"
+        },
+        "B": {
+          "status": "does_not_meet_actual_meat_preference",
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": false,
+          "next_action": "choose_meat_option"
+        }
+      },
+      "display": {
+        "section": "candidates_with_questions",
+        "summary": {
+          "ko": "고기·달걀을 빼는 것만으로 부족해요. 직원이 확인한 재료만 고르세요.",
+          "en": "Omitting meat and egg is not enough. Choose only ingredients confirmed by staff."
+        },
+        "staff_question": {
+          "ko": "저는 육류, 생선·해산물, 달걀, 유제품, 꿀을 먹지 않습니다. 오늘 나물·고추장·강된장 중 액젓이나 동물성 육수가 없는 것은 무엇인가요? 국과 김치도 따로 알려 주세요. 동행이 먹을 고기 토핑은 오늘 있나요?",
+          "en": "I do not eat meat, fish, seafood, eggs, dairy or honey. Which vegetables and sauces are free from fish sauce and animal stock today? Please also identify the soup and kimchi. Is a meat topping available for my companion?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M05",
+      "venue_id": "16-V02",
+      "name": {
+        "ko": "무제한 비빔밥 — 고기 토핑 선택",
+        "en": "Build-your-own bibimbap with meat topping"
+      },
+      "english_name_type": "researcher_selection_draft",
+      "source_menu_name": "무제한 비빔밥",
+      "dietary_evidence_status": "meat_topping_reported",
+      "source_ids": [
+        "16-CORE-S04",
+        "16-CORE-S06"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "2024-12-15와 2026-03-11 이용 후기가 고기 토핑을 설명합니다.",
+            "en": "Reviews from December 2024 and March 2026 describe meat toppings."
+          },
+          "source_ids": [
+            "16-CORE-S04",
+            "16-CORE-S06"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "오늘 고기 토핑 제공·육종·현재 가격",
+        "en": "Meat topping availability today, meat type and current price"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-CORE-S04",
+          "amount_krw": 9000,
+          "is_current_confirmed": false,
+          "unit": "per_person_buffet"
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "excluded_contains_animal_ingredients",
+          "vegan_suitability": false,
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "exclude"
+        },
+        "B": {
+          "status": "meat_preference_candidate",
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": true,
+          "next_action": "confirm_current_menu"
+        }
+      },
+      "display": {
+        "section": "meat_options",
+        "summary": {
+          "ko": "동일 뷔페에서 고기 토핑 선택. 오늘 제공 여부를 확인하세요.",
+          "en": "Choose meat toppings at the same buffet; confirm they are available today."
+        },
+        "staff_question": {
+          "ko": "저는 육류, 생선·해산물, 달걀, 유제품, 꿀을 먹지 않습니다. 오늘 나물·고추장·강된장 중 액젓이나 동물성 육수가 없는 것은 무엇인가요? 국과 김치도 따로 알려 주세요. 동행이 먹을 고기 토핑은 오늘 있나요?",
+          "en": "I do not eat meat, fish, seafood, eggs, dairy or honey. Which vegetables and sauces are free from fish sauce and animal stock today? Please also identify the soup and kimchi. Is a meat topping available for my companion?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      },
+      "meat_species": null
+    },
+    {
+      "id": "16-M06",
+      "venue_id": "16-V03",
+      "name": {
+        "ko": "비빔밥 — 비건 조정 문의",
+        "en": "Bibimbap — ask about vegan preparation"
+      },
+      "english_name_type": "researcher_translation",
+      "source_menu_name": "비빔밥 (이용자 후기 명칭)",
+      "dietary_evidence_status": "review_reported_adjustable_confirmation_required",
+      "source_ids": [
+        "16-YN-S1"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "2026-08-30 후기는 비건 표시를 보았지만 달걀이 별도로 나왔다고 합니다.",
+            "en": "A 30 August 2026 reviewer reports a vegan label but an egg served on the side."
+          },
+          "source_ids": [
+            "16-YN-S1"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "정확한 주문명·달걀 미제공·소스·국·반찬·오늘 조정 가능 여부·가격",
+        "en": "Exact order name, no egg, sauce, soup, sides, availability of changes and price"
+      },
+      "published_price_observations": [],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "review_reported_adjustable_confirmation_required",
+          "vegan_suitability": null,
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "ask_staff"
+        },
+        "B": {
+          "status": "does_not_meet_actual_meat_preference",
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": false,
+          "next_action": "choose_meat_option"
+        }
+      },
+      "display": {
+        "section": "candidates_with_questions",
+        "summary": {
+          "ko": "비건 주문 경험을 바탕으로 한 문의 후보. 달걀·소스·반찬을 확인하세요.",
+          "en": "An inquiry candidate based on diner reports. Confirm egg, sauce and sides."
+        },
+        "staff_question": {
+          "ko": "저는 고기·생선·해산물·달걀·유제품·꿀을 먹지 않습니다. 비빔밥을 달걀 없이, 소스·국·반찬까지 동물성 재료 없이 주문할 수 있나요? 동행은 제육정식을 먹으려고 합니다. 오늘 두 메뉴를 주문할 수 있고 가격은 각각 얼마인가요?",
+          "en": "I do not eat meat, fish, seafood, eggs, dairy or honey. Can the bibimbap be served without egg and with animal-free sauce, soup and sides? My companion would like the spicy pork meal set. Are both available today, and what are the prices?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M07",
+      "venue_id": "16-V03",
+      "name": {
+        "ko": "제육정식",
+        "en": "Spicy pork meal set"
+      },
+      "english_name_type": "researcher_translation",
+      "source_menu_name": "제육정식",
+      "dietary_evidence_status": "contains_pork_and_egg",
+      "source_ids": [
+        "16-YN-S2"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "제육볶음·밥·잡채·계란말이·나물 반찬 구성 설명이 있습니다.",
+            "en": "The menu lists spicy pork, rice, japchae, rolled omelette and vegetables."
+          },
+          "source_ids": [
+            "16-YN-S2"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "현재 가격·판매·반찬 변경",
+        "en": "Current price, availability and side-dish changes"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-YN-S2",
+          "amount_krw": 13000,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "excluded_contains_animal_ingredients",
+          "vegan_suitability": false,
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "exclude"
+        },
+        "B": {
+          "status": "meat_preference_candidate",
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": true,
+          "next_action": "confirm_current_menu"
+        }
+      },
+      "display": {
+        "section": "meat_options",
+        "summary": {
+          "ko": "돼지고기 정식 후보. 비건인 사람의 메뉴와 따로 확인하세요.",
+          "en": "A pork meal candidate; assess separately from the vegan diner’s order."
+        },
+        "staff_question": {
+          "ko": "저는 고기·생선·해산물·달걀·유제품·꿀을 먹지 않습니다. 비빔밥을 달걀 없이, 소스·국·반찬까지 동물성 재료 없이 주문할 수 있나요? 동행은 제육정식을 먹으려고 합니다. 오늘 두 메뉴를 주문할 수 있고 가격은 각각 얼마인가요?",
+          "en": "I do not eat meat, fish, seafood, eggs, dairy or honey. Can the bibimbap be served without egg and with animal-free sauce, soup and sides? My companion would like the spicy pork meal set. Are both available today, and what are the prices?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M08",
+      "venue_id": "16-V04",
+      "name": {
+        "ko": "들기름막국수",
+        "en": "Perilla Oil Makguksu"
+      },
+      "english_name_type": "provider_menu",
+      "source_menu_name": "Perilla Oil Makguksu",
+      "dietary_evidence_status": "hold_dietary_unconfirmed",
+      "source_ids": [
+        "16-YN-S4",
+        "16-YN-S5"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "공식 연결 메뉴는 메밀면·들기름·간장 드레싱·다시마 식초를 설명합니다. 비건 표시는 미확보입니다.",
+            "en": "The restaurant-linked menu lists buckwheat noodles, perilla oil, soy dressing and kelp vinegar, without an established vegan label."
+          },
+          "source_ids": [
+            "16-YN-S4"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "드레싱의 생선·육류 성분, 면의 달걀, 반찬, 변경 가능 여부",
+        "en": "Fish or meat in dressing, egg in noodles, sides and possible changes"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-YN-S4",
+          "amount_krw": 11000,
+          "is_current_confirmed": false
+        },
+        {
+          "source_id": "16-YN-S5",
+          "amount_krw": 11000,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "hold_dietary_unconfirmed",
+          "vegan_suitability": null,
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "ask_staff"
+        },
+        "B": {
+          "status": "meat_preference_not_established",
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": null,
+          "next_action": "ask_staff_before_any_preference_classification"
+        }
+      },
+      "display": {
+        "section": "inquiry_only",
+        "summary": {
+          "ko": "비건 여부 미확인. 추천 메뉴가 아닌 문의 대상이에요.",
+          "en": "Vegan suitability unconfirmed. For inquiry, not a vegan recommendation."
+        },
+        "staff_question": {
+          "ko": "들기름막국수나 오늘의 제철비빔밥을 고기·생선·해산물·달걀·유제품·꿀 없이 주문할 수 있나요? 간장 드레싱이나 된장 양념, 함께 나오는 반찬에도 동물성 재료가 없는지 확인 부탁드립니다. 동행은 양지곰탕을 주문하려고 합니다.",
+          "en": "Can the perilla-oil noodles or today’s seasonal bibimbap be made without meat, fish, seafood, eggs, dairy or honey? Please check the dressing, soybean-paste seasoning and sides too. My companion would like the beef brisket soup."
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M09",
+      "venue_id": "16-V04",
+      "name": {
+        "ko": "가을 제철비빔밥",
+        "en": "Seasonal Bibimbap (Autumn)"
+      },
+      "english_name_type": "provider_menu",
+      "source_menu_name": "Seasonal Bibimbap (Autumn)",
+      "dietary_evidence_status": "hold_dietary_unconfirmed",
+      "source_ids": [
+        "16-YN-S4",
+        "16-YN-S5"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "가을 설명은 곤드레·된장입니다. 같은 메뉴의 겨울형은 꼬막 포함입니다.",
+            "en": "The autumn description lists gondre greens and soybean paste; the winter version contains cockles."
+          },
+          "source_ids": [
+            "16-YN-S4"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "오늘 계절 구성·된장과 양념·달걀·김치·반찬",
+        "en": "Today’s seasonal version, paste and seasoning, egg, kimchi and sides"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-YN-S4",
+          "amount_krw": 13000,
+          "is_current_confirmed": false
+        },
+        {
+          "source_id": "16-YN-S5",
+          "amount_krw": 13000,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "hold_dietary_unconfirmed",
+          "vegan_suitability": null,
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "ask_staff"
+        },
+        "B": {
+          "status": "meat_preference_not_established",
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": null,
+          "next_action": "ask_staff_before_any_preference_classification"
+        }
+      },
+      "display": {
+        "section": "inquiry_only",
+        "summary": {
+          "ko": "비건 여부 미확인. 추천 메뉴가 아닌 문의 대상이에요.",
+          "en": "Vegan suitability unconfirmed. For inquiry, not a vegan recommendation."
+        },
+        "staff_question": {
+          "ko": "들기름막국수나 오늘의 제철비빔밥을 고기·생선·해산물·달걀·유제품·꿀 없이 주문할 수 있나요? 간장 드레싱이나 된장 양념, 함께 나오는 반찬에도 동물성 재료가 없는지 확인 부탁드립니다. 동행은 양지곰탕을 주문하려고 합니다.",
+          "en": "Can the perilla-oil noodles or today’s seasonal bibimbap be made without meat, fish, seafood, eggs, dairy or honey? Please check the dressing, soybean-paste seasoning and sides too. My companion would like the beef brisket soup."
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M10",
+      "venue_id": "16-V04",
+      "name": {
+        "ko": "양지곰탕",
+        "en": "Beef Brisket Gomtang(Beef Soup)"
+      },
+      "english_name_type": "provider_menu",
+      "source_menu_name": "Beef Brisket Gomtang(Beef Soup)",
+      "dietary_evidence_status": "contains_beef",
+      "source_ids": [
+        "16-YN-S4",
+        "16-YN-S5"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "공식 연결 메뉴에 소고기·소고기 육수·밥을 설명합니다.",
+            "en": "The restaurant-linked menu describes beef, beef broth and rice."
+          },
+          "source_ids": [
+            "16-YN-S4"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "현재 가격·판매",
+        "en": "Current price and availability"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-YN-S4",
+          "amount_krw": 14000,
+          "is_current_confirmed": false
+        },
+        {
+          "source_id": "16-YN-S5",
+          "amount_krw": 14000,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "excluded_contains_animal_ingredients",
+          "vegan_suitability": false,
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "exclude"
+        },
+        "B": {
+          "status": "meat_preference_candidate",
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": true,
+          "next_action": "confirm_current_menu"
+        }
+      },
+      "display": {
+        "section": "meat_options",
+        "summary": {
+          "ko": "소고기 메뉴는 확인했지만 비건 동행의 메뉴는 보류예요.",
+          "en": "A beef dish is listed, but the vegan diner’s pairing remains on hold."
+        },
+        "staff_question": {
+          "ko": "들기름막국수나 오늘의 제철비빔밥을 고기·생선·해산물·달걀·유제품·꿀 없이 주문할 수 있나요? 간장 드레싱이나 된장 양념, 함께 나오는 반찬에도 동물성 재료가 없는지 확인 부탁드립니다. 동행은 양지곰탕을 주문하려고 합니다.",
+          "en": "Can the perilla-oil noodles or today’s seasonal bibimbap be made without meat, fish, seafood, eggs, dairy or honey? Please check the dressing, soybean-paste seasoning and sides too. My companion would like the beef brisket soup."
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M11",
+      "venue_id": "16-V05",
+      "name": {
+        "ko": "머쉬룸 김밥",
+        "en": "Mushroom gimbap"
+      },
+      "english_name_type": "researcher_translation",
+      "source_menu_name": "머쉬룸 김밥",
+      "dietary_evidence_status": "review_and_media_reported_vegan",
+      "source_ids": [
+        "16-SH-S1",
+        "16-SH-S2",
+        "16-SH-S3",
+        "16-SH-S4"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "메뉴·가격은 두 플랫폼, 비건 설명은 매체·이용 후기에서 확보했습니다.",
+            "en": "Menu and price appear on two platforms; vegan descriptions come from media and diner reports."
+          },
+          "source_ids": [
+            "16-SH-S1",
+            "16-SH-S2",
+            "16-SH-S3",
+            "16-SH-S4"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "현재 소스·밑간·곁들임 원료, 별도 변경 필요 여부",
+        "en": "Current sauce, seasoning and sides, and whether changes are needed"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-SH-S1",
+          "amount_krw": 6000,
+          "is_current_confirmed": false
+        },
+        {
+          "source_id": "16-SH-S2",
+          "amount_krw": 6000,
+          "is_current_confirmed": false
+        },
+        {
+          "source_id": "16-SH-S3",
+          "amount_krw": 5500,
+          "is_current_confirmed": false,
+          "observation_date": "2025-09-23",
+          "is_historical": true
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "review_and_media_reported_vegan",
+          "vegan_suitability": null,
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "ask_staff"
+        },
+        "B": {
+          "status": "does_not_meet_actual_meat_preference",
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": false,
+          "next_action": "choose_meat_option"
+        }
+      },
+      "display": {
+        "section": "candidates_with_questions",
+        "summary": {
+          "ko": "망원 대안. 비건으로 소개된 머쉬룸 김밥의 현재 구성을 확인하세요.",
+          "en": "Mangwon alternative: confirm the current mushroom gimbap described as vegan."
+        },
+        "staff_question": {
+          "ko": "머쉬룸 김밥을 비건으로 주문하려고 해요. 지금도 소스·밑간·곁들임까지 육류, 생선·해산물, 달걀, 유제품, 꿀 없이 제공되나요? 별도 변경이 필요한가요? 동행은 LA 김밥이나 불고기 김밥을 먹으려고 하는데 어떤 고기가 들어가고 오늘 함께 주문할 수 있나요? 현재 가격도 알려 주세요.",
+          "en": "I would like the mushroom gimbap vegan. Are its seasoning, sauce and accompaniments free of meat, fish, seafood, eggs, dairy and honey? Does it need changes? What meat do LA gimbap and bulgogi gimbap contain? Are both choices available today, and at what prices?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M12",
+      "venue_id": "16-V05",
+      "name": {
+        "ko": "LA 김밥",
+        "en": "LA gimbap"
+      },
+      "english_name_type": "researcher_translation",
+      "source_menu_name": "LA 김밥",
+      "dietary_evidence_status": "review_reported_chicken",
+      "source_ids": [
+        "16-SH-S1",
+        "16-SH-S2"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "뽈레 HAENA 후기는 닭가슴살을 언급합니다. 날짜는 상대 표기입니다.",
+            "en": "A Polle review by HAENA mentions chicken breast; the date is relative."
+          },
+          "source_ids": [
+            "16-SH-S2"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "현재 닭고기 포함 여부·소스·가격·판매",
+        "en": "Current chicken content, sauce, price and availability"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-SH-S1",
+          "amount_krw": 6000,
+          "is_current_confirmed": false
+        },
+        {
+          "source_id": "16-SH-S2",
+          "amount_krw": 6000,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "excluded_contains_animal_ingredients",
+          "vegan_suitability": false,
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "exclude"
+        },
+        "B": {
+          "status": "meat_preference_candidate",
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": true,
+          "next_action": "confirm_current_menu"
+        }
+      },
+      "display": {
+        "section": "meat_options",
+        "summary": {
+          "ko": "닭가슴살 포함 후기의 고기 후보. LA갈비로 해석하지 않아요.",
+          "en": "A review describes chicken breast; LA does not establish a short-rib filling."
+        },
+        "staff_question": {
+          "ko": "머쉬룸 김밥을 비건으로 주문하려고 해요. 지금도 소스·밑간·곁들임까지 육류, 생선·해산물, 달걀, 유제품, 꿀 없이 제공되나요? 별도 변경이 필요한가요? 동행은 LA 김밥이나 불고기 김밥을 먹으려고 하는데 어떤 고기가 들어가고 오늘 함께 주문할 수 있나요? 현재 가격도 알려 주세요.",
+          "en": "I would like the mushroom gimbap vegan. Are its seasoning, sauce and accompaniments free of meat, fish, seafood, eggs, dairy and honey? Does it need changes? What meat do LA gimbap and bulgogi gimbap contain? Are both choices available today, and at what prices?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M13",
+      "venue_id": "16-V05",
+      "name": {
+        "ko": "불고기 김밥",
+        "en": "Bulgogi gimbap"
+      },
+      "english_name_type": "researcher_translation",
+      "source_menu_name": "불고기 김밥",
+      "dietary_evidence_status": "meat_menu_with_historical_beef_report",
+      "source_ids": [
+        "16-SH-S1",
+        "16-SH-S2",
+        "16-SH-S5"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "현재 목록에 불고기 김밥, 2020년 방문기에는 소고기 설명이 있습니다.",
+            "en": "Current listings name bulgogi gimbap; a 2020 visit report describes beef."
+          },
+          "source_ids": [
+            "16-SH-S1",
+            "16-SH-S2",
+            "16-SH-S5"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "현재 고기 종류·구성·가격·판매",
+        "en": "Current meat type, ingredients, price and availability"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-SH-S1",
+          "amount_krw": 6000,
+          "is_current_confirmed": false
+        },
+        {
+          "source_id": "16-SH-S2",
+          "amount_krw": 6000,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "excluded_contains_animal_ingredients",
+          "vegan_suitability": false,
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "exclude"
+        },
+        "B": {
+          "status": "meat_preference_candidate",
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": true,
+          "next_action": "confirm_current_menu"
+        }
+      },
+      "display": {
+        "section": "meat_options",
+        "summary": {
+          "ko": "불고기 메뉴 후보. 소고기 설명은 과거 후기이므로 재확인하세요.",
+          "en": "Bulgogi candidate; the beef description comes from a historical review."
+        },
+        "staff_question": {
+          "ko": "머쉬룸 김밥을 비건으로 주문하려고 해요. 지금도 소스·밑간·곁들임까지 육류, 생선·해산물, 달걀, 유제품, 꿀 없이 제공되나요? 별도 변경이 필요한가요? 동행은 LA 김밥이나 불고기 김밥을 먹으려고 하는데 어떤 고기가 들어가고 오늘 함께 주문할 수 있나요? 현재 가격도 알려 주세요.",
+          "en": "I would like the mushroom gimbap vegan. Are its seasoning, sauce and accompaniments free of meat, fish, seafood, eggs, dairy and honey? Does it need changes? What meat do LA gimbap and bulgogi gimbap contain? Are both choices available today, and at what prices?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M14",
+      "venue_id": "16-V06",
+      "name": {
+        "ko": "보물섬김밥(비건)",
+        "en": "Bomulseom gimbap — vegan version"
+      },
+      "english_name_type": "researcher_translation",
+      "source_menu_name": "보물섬김밥(비건)",
+      "dietary_evidence_status": "platform_menu_vegan_label",
+      "source_ids": [
+        "16-SH-S7",
+        "16-SH-S8"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "두 플랫폼 메뉴명에 비건 버전이 명시되어 있습니다.",
+            "en": "Two menu platforms explicitly name the vegan version."
+          },
+          "source_ids": [
+            "16-SH-S7",
+            "16-SH-S8"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "현재 비건 버전·유부와 장아찌 양념·국물·판매·가격·착석",
+        "en": "Current vegan version, tofu and pickle seasoning, soup, availability, price and seating"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-SH-S7",
+          "amount_krw": 4500,
+          "is_current_confirmed": false
+        },
+        {
+          "source_id": "16-SH-S8",
+          "amount_krw": 4500,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "platform_menu_vegan_label",
+          "vegan_suitability": null,
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "ask_staff"
+        },
+        "B": {
+          "status": "does_not_meet_actual_meat_preference",
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": false,
+          "next_action": "choose_meat_option"
+        }
+      },
+      "display": {
+        "section": "candidates_with_questions",
+        "summary": {
+          "ko": "비건 버전을 지정하는 포장 후보. 매장 착석은 미확인이에요.",
+          "en": "Request the vegan version for takeaway; seating is unconfirmed."
+        },
+        "staff_question": {
+          "ko": "보물섬김밥을 일반 유부김밥이 아니라 비건 버전으로 주문하고 싶어요. 유부·장아찌의 양념과 함께 주시는 국물까지 동물성 재료 없이 가능한가요? 동행은 소고기김밥을 주문할게요. 오늘 가격과 주문 가능 여부, 둘이 앉아 먹을 자리도 알려 주세요.",
+          "en": "I would like the vegan version of Bomulseom gimbap. Are the tofu and pickle seasonings and any accompanying soup vegan? My companion would like beef gimbap. Are both available today, what are the prices, and is there seating for two?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M15",
+      "venue_id": "16-V06",
+      "name": {
+        "ko": "장아찌김밥(비건)",
+        "en": "Pickled vegetable gimbap — vegan version"
+      },
+      "english_name_type": "researcher_translation",
+      "source_menu_name": "장아찌김밥(비건)",
+      "dietary_evidence_status": "platform_menu_vegan_label",
+      "source_ids": [
+        "16-SH-S7",
+        "16-SH-S8"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "두 플랫폼 메뉴명에 비건 버전이 명시되어 있습니다.",
+            "en": "Two menu platforms explicitly name the vegan version."
+          },
+          "source_ids": [
+            "16-SH-S7",
+            "16-SH-S8"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "현재 비건 버전·유부와 장아찌 양념·국물·판매·가격·착석",
+        "en": "Current vegan version, tofu and pickle seasoning, soup, availability, price and seating"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-SH-S7",
+          "amount_krw": 3500,
+          "is_current_confirmed": false
+        },
+        {
+          "source_id": "16-SH-S8",
+          "amount_krw": 3500,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "platform_menu_vegan_label",
+          "vegan_suitability": null,
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "ask_staff"
+        },
+        "B": {
+          "status": "does_not_meet_actual_meat_preference",
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": false,
+          "next_action": "choose_meat_option"
+        }
+      },
+      "display": {
+        "section": "candidates_with_questions",
+        "summary": {
+          "ko": "비건 버전을 지정하는 포장 후보. 매장 착석은 미확인이에요.",
+          "en": "Request the vegan version for takeaway; seating is unconfirmed."
+        },
+        "staff_question": {
+          "ko": "보물섬김밥을 일반 유부김밥이 아니라 비건 버전으로 주문하고 싶어요. 유부·장아찌의 양념과 함께 주시는 국물까지 동물성 재료 없이 가능한가요? 동행은 소고기김밥을 주문할게요. 오늘 가격과 주문 가능 여부, 둘이 앉아 먹을 자리도 알려 주세요.",
+          "en": "I would like the vegan version of Bomulseom gimbap. Are the tofu and pickle seasonings and any accompanying soup vegan? My companion would like beef gimbap. Are both available today, what are the prices, and is there seating for two?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    },
+    {
+      "id": "16-M16",
+      "venue_id": "16-V06",
+      "name": {
+        "ko": "소고기김밥",
+        "en": "Beef gimbap"
+      },
+      "english_name_type": "researcher_translation",
+      "source_menu_name": "소고기김밥",
+      "dietary_evidence_status": "contains_beef",
+      "source_ids": [
+        "16-SH-S7",
+        "16-SH-S8"
+      ],
+      "known_public_claims": [
+        {
+          "text": {
+            "ko": "두 플랫폼의 같은 주소에 소고기김밥 메뉴가 있습니다.",
+            "en": "Two platforms list beef gimbap at the same address."
+          },
+          "source_ids": [
+            "16-SH-S7",
+            "16-SH-S8"
+          ]
+        }
+      ],
+      "unknowns": {
+        "ko": "현재 판매·가격·착석",
+        "en": "Current availability, price and seating"
+      },
+      "published_price_observations": [
+        {
+          "source_id": "16-SH-S7",
+          "amount_krw": 5500,
+          "is_current_confirmed": false
+        },
+        {
+          "source_id": "16-SH-S8",
+          "amount_krw": 5500,
+          "is_current_confirmed": false
+        }
+      ],
+      "confirmed_current_price_krw": null,
+      "coordinates": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "full_ingredients_verified": false,
+      "eligibility": {
+        "A": {
+          "status": "excluded_contains_animal_ingredients",
+          "vegan_suitability": false,
+          "can_shortlist": false,
+          "can_select_as_confirmed_meal": false,
+          "next_action": "exclude"
+        },
+        "B": {
+          "status": "meat_preference_candidate",
+          "can_shortlist": true,
+          "can_select_as_confirmed_meal": false,
+          "meets_actual_meat_preference": true,
+          "next_action": "confirm_current_menu"
+        }
+      },
+      "display": {
+        "section": "meat_options",
+        "summary": {
+          "ko": "동행의 소고기 김밥 포장 후보예요.",
+          "en": "A beef gimbap takeaway candidate for the companion."
+        },
+        "staff_question": {
+          "ko": "보물섬김밥을 일반 유부김밥이 아니라 비건 버전으로 주문하고 싶어요. 유부·장아찌의 양념과 함께 주시는 국물까지 동물성 재료 없이 가능한가요? 동행은 소고기김밥을 주문할게요. 오늘 가격과 주문 가능 여부, 둘이 앉아 먹을 자리도 알려 주세요.",
+          "en": "I would like the vegan version of Bomulseom gimbap. Are the tofu and pickle seasonings and any accompanying soup vegan? My companion would like beef gimbap. Are both available today, what are the prices, and is there seating for two?"
+        },
+        "copy_type": "researcher_draft_not_sent"
+      }
+    }
+  ],
+  "pairings": [
+    {
+      "id": "16-P01",
+      "venue_id": "16-V01",
+      "scope": "core_hongdae_yeonnam",
+      "A_menu_id": "16-M01",
+      "B_menu_id": "16-M03",
+      "A_alternative_menu_ids": [
+        "16-M02"
+      ],
+      "B_alternative_menu_ids": [],
+      "A_inquiry_only_menu_ids": [],
+      "status": "candidate_confirmation_required",
+      "ready_for_confirmed_order": false,
+      "actual_meal_tested": false,
+      "confirmed_total_krw": null,
+      "staff_question": {
+        "ko": "공개 메뉴의 “This is Not a Chicken (Vegan)”과 비건 떡볶이를 오늘 주문할 수 있나요? 비건용 소스와 곁들임, 튀김옷에 육류·생선·해산물·달걀·유제품·꿀이 없는지 확인 부탁드립니다. 동행은 범프오브치킨을 먹으려고 합니다. 현재 가격과 양도 알려 주세요.",
+        "en": "Are “This is Not a Chicken (Vegan)” and vegan tteokbokki available today? Please confirm the vegan sauces, sides and coating contain no meat, fish, seafood, eggs, dairy or honey. My companion would like the regular fried chicken. What are the current prices and portion sizes?"
+      },
+      "source_ids": [
+        "16-CORE-S01",
+        "16-CORE-S02",
+        "16-CORE-S03"
+      ]
+    },
+    {
+      "id": "16-P02",
+      "venue_id": "16-V02",
+      "scope": "core_hongdae_yeonnam",
+      "A_menu_id": "16-M04",
+      "B_menu_id": "16-M05",
+      "A_alternative_menu_ids": [],
+      "B_alternative_menu_ids": [],
+      "A_inquiry_only_menu_ids": [],
+      "status": "candidate_confirmation_required",
+      "ready_for_confirmed_order": false,
+      "actual_meal_tested": false,
+      "confirmed_total_krw": null,
+      "staff_question": {
+        "ko": "저는 육류, 생선·해산물, 달걀, 유제품, 꿀을 먹지 않습니다. 오늘 나물·고추장·강된장 중 액젓이나 동물성 육수가 없는 것은 무엇인가요? 국과 김치도 따로 알려 주세요. 동행이 먹을 고기 토핑은 오늘 있나요?",
+        "en": "I do not eat meat, fish, seafood, eggs, dairy or honey. Which vegetables and sauces are free from fish sauce and animal stock today? Please also identify the soup and kimchi. Is a meat topping available for my companion?"
+      },
+      "source_ids": [
+        "16-CORE-S04",
+        "16-CORE-S05",
+        "16-CORE-S06"
+      ]
+    },
+    {
+      "id": "16-P03",
+      "venue_id": "16-V03",
+      "scope": "core_hongdae_yeonnam",
+      "A_menu_id": "16-M06",
+      "B_menu_id": "16-M07",
+      "A_alternative_menu_ids": [],
+      "B_alternative_menu_ids": [],
+      "A_inquiry_only_menu_ids": [],
+      "status": "candidate_confirmation_required",
+      "ready_for_confirmed_order": false,
+      "actual_meal_tested": false,
+      "confirmed_total_krw": null,
+      "staff_question": {
+        "ko": "저는 고기·생선·해산물·달걀·유제품·꿀을 먹지 않습니다. 비빔밥을 달걀 없이, 소스·국·반찬까지 동물성 재료 없이 주문할 수 있나요? 동행은 제육정식을 먹으려고 합니다. 오늘 두 메뉴를 주문할 수 있고 가격은 각각 얼마인가요?",
+        "en": "I do not eat meat, fish, seafood, eggs, dairy or honey. Can the bibimbap be served without egg and with animal-free sauce, soup and sides? My companion would like the spicy pork meal set. Are both available today, and what are the prices?"
+      },
+      "source_ids": [
+        "16-YN-S1",
+        "16-YN-S2"
+      ]
+    },
+    {
+      "id": "16-P04",
+      "venue_id": "16-V04",
+      "scope": "core_hongdae_yeonnam",
+      "A_menu_id": null,
+      "B_menu_id": "16-M10",
+      "A_alternative_menu_ids": [],
+      "B_alternative_menu_ids": [],
+      "A_inquiry_only_menu_ids": [
+        "16-M08",
+        "16-M09"
+      ],
+      "status": "hold_A_menu_not_established",
+      "ready_for_confirmed_order": false,
+      "actual_meal_tested": false,
+      "confirmed_total_krw": null,
+      "staff_question": {
+        "ko": "들기름막국수나 오늘의 제철비빔밥을 고기·생선·해산물·달걀·유제품·꿀 없이 주문할 수 있나요? 간장 드레싱이나 된장 양념, 함께 나오는 반찬에도 동물성 재료가 없는지 확인 부탁드립니다. 동행은 양지곰탕을 주문하려고 합니다.",
+        "en": "Can the perilla-oil noodles or today’s seasonal bibimbap be made without meat, fish, seafood, eggs, dairy or honey? Please check the dressing, soybean-paste seasoning and sides too. My companion would like the beef brisket soup."
+      },
+      "source_ids": [
+        "16-YN-S3",
+        "16-YN-S4",
+        "16-YN-S5"
+      ]
+    },
+    {
+      "id": "16-P05",
+      "venue_id": "16-V05",
+      "scope": "adjacent_mangwon",
+      "A_menu_id": "16-M11",
+      "B_menu_id": "16-M12",
+      "A_alternative_menu_ids": [],
+      "B_alternative_menu_ids": [
+        "16-M13"
+      ],
+      "A_inquiry_only_menu_ids": [],
+      "status": "candidate_confirmation_required",
+      "ready_for_confirmed_order": false,
+      "actual_meal_tested": false,
+      "confirmed_total_krw": null,
+      "staff_question": {
+        "ko": "머쉬룸 김밥을 비건으로 주문하려고 해요. 지금도 소스·밑간·곁들임까지 육류, 생선·해산물, 달걀, 유제품, 꿀 없이 제공되나요? 별도 변경이 필요한가요? 동행은 LA 김밥이나 불고기 김밥을 먹으려고 하는데 어떤 고기가 들어가고 오늘 함께 주문할 수 있나요? 현재 가격도 알려 주세요.",
+        "en": "I would like the mushroom gimbap vegan. Are its seasoning, sauce and accompaniments free of meat, fish, seafood, eggs, dairy and honey? Does it need changes? What meat do LA gimbap and bulgogi gimbap contain? Are both choices available today, and at what prices?"
+      },
+      "source_ids": [
+        "16-SH-S1",
+        "16-SH-S2",
+        "16-SH-S4"
+      ]
+    },
+    {
+      "id": "16-P06",
+      "venue_id": "16-V06",
+      "scope": "adjacent_mangwon",
+      "A_menu_id": "16-M14",
+      "B_menu_id": "16-M16",
+      "A_alternative_menu_ids": [
+        "16-M15"
+      ],
+      "B_alternative_menu_ids": [],
+      "A_inquiry_only_menu_ids": [],
+      "status": "takeaway_confirmation_required",
+      "ready_for_confirmed_order": false,
+      "actual_meal_tested": false,
+      "confirmed_total_krw": null,
+      "staff_question": {
+        "ko": "보물섬김밥을 일반 유부김밥이 아니라 비건 버전으로 주문하고 싶어요. 유부·장아찌의 양념과 함께 주시는 국물까지 동물성 재료 없이 가능한가요? 동행은 소고기김밥을 주문할게요. 오늘 가격과 주문 가능 여부, 둘이 앉아 먹을 자리도 알려 주세요.",
+        "en": "I would like the vegan version of Bomulseom gimbap. Are the tofu and pickle seasonings and any accompanying soup vegan? My companion would like beef gimbap. Are both available today, what are the prices, and is there seating for two?"
+      },
+      "source_ids": [
+        "16-SH-S7",
+        "16-SH-S8"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "16-CORE-S01",
+      "url": "https://www.diningcode.com/profile.php?rid=G4hWALKHDcZc",
+      "type": "menu_platform",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-CORE-S02",
+      "url": "https://www.happycow.net/reviews/chicken-in-the-kitchen-seoul-415925",
+      "type": "listing_and_firsthand_reviews",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null,
+      "listing_updated_at": "2024-07-14",
+      "relevant_review_dates": [
+        "2024-06-28",
+        "2024-08-22",
+        "2026-07-14",
+        "2026-10-07"
+      ]
+    },
+    {
+      "id": "16-CORE-S03",
+      "url": "https://eatinkorea.kr/restaurants/chicken-in-the-kitchen",
+      "type": "third_party_guide",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-CORE-S04",
+      "url": "https://www.diningcode.com/profile.php?rid=ssGSbbAz2Bfn",
+      "type": "menu_platform_and_firsthand_reviews",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null,
+      "meat_topping_review_date": "2024-12-15"
+    },
+    {
+      "id": "16-CORE-S05",
+      "url": "https://www.happycow.net/reviews/bibili-seoul-364073",
+      "type": "listing_and_firsthand_reviews",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null,
+      "listing_updated_at": "2023-09-26",
+      "relevant_review_dates": [
+        "2025-10-27",
+        "2025-11-08",
+        "2026-09-19"
+      ]
+    },
+    {
+      "id": "16-CORE-S06",
+      "url": "https://likemonohandmade.tistory.com/125",
+      "type": "firsthand_blog",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null,
+      "published_at": "2026-03-11"
+    },
+    {
+      "id": "16-YN-S1",
+      "url": "https://www.happycow.net/reviews/yeonnam-there-seoul-184736",
+      "verification_status": "확인",
+      "type": "업소 목록·이용자 후기",
+      "listing_updated_on": "2025-12-11",
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "menu_updated_on": null
+    },
+    {
+      "id": "16-YN-S2",
+      "url": "https://www.diningcode.com/profile.php?rid=WYn4ffwcyLOZ",
+      "verification_status": "확인",
+      "type": "음식점 메뉴 목록",
+      "menu_updated_on": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-YN-S3",
+      "url": "https://linktr.ee/jincheongyujeom",
+      "verification_status": "확인",
+      "type": "업소명 링크 모음",
+      "updated_on": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "menu_updated_on": null
+    },
+    {
+      "id": "16-YN-S4",
+      "url": "https://jincheong-menu.vercel.app/en",
+      "verification_status": "확인",
+      "type": "업소 링크에서 연결한 메뉴",
+      "menu_updated_on": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-YN-S5",
+      "url": "https://www.diningcode.com/profile.php?rid=5yyIviClPAfo",
+      "verification_status": "확인",
+      "type": "음식점 메뉴 목록",
+      "menu_updated_on": null,
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-YN-S6",
+      "url": "https://rimiracle.tistory.com/entry/%ED%99%8D%EB%8C%80-7",
+      "verification_status": "확인",
+      "type": "과거 국내 방문기 참고",
+      "published_on": "2025-08-12",
+      "web_checked_on": "2026-10-18",
+      "restaurant_confirmed_on": null,
+      "menu_updated_on": null
+    },
+    {
+      "id": "16-SH-S1",
+      "url": "https://www.diningcode.com/profile.php?rid=E3SJ7u8Lph1t",
+      "type": "menu_platform_and_reviews",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "published_on": null,
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-SH-S2",
+      "url": "https://polle.com/place/2QID8k/%EC%83%90%EB%9F%AC%EB%A7%88%EB%A6%AC",
+      "type": "menu_platform_and_reviews",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "published_on": null,
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-SH-S3",
+      "url": "https://www.happycow.net/reviews/seler-mari-seoul-176826",
+      "type": "listing_and_firsthand_reviews",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "published_on": null,
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-SH-S4",
+      "url": "https://www.harpersbazaar.co.kr/article/1878895",
+      "type": "media_supply_description",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "published_on": "2025-03-21",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-SH-S5",
+      "url": "https://aipharos.com/5606",
+      "type": "historical_firsthand_blog",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "published_on": "2020-08-19",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-SH-S7",
+      "url": "https://www.diningcode.com/profile.php?rid=zRVow7jVNUa3",
+      "type": "menu_platform_and_reviews",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "published_on": null,
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-SH-S8",
+      "url": "https://polle.com/place/4BoaE0/%EB%B3%B4%EB%AC%BC%EC%84%AC%20%EA%B9%80%EB%B0%A5",
+      "type": "menu_platform_and_reviews",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "published_on": null,
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-SH-S9",
+      "url": "https://hap-mang.tistory.com/4",
+      "type": "firsthand_blog",
+      "verification_status": "확인",
+      "web_checked_on": "2026-10-18",
+      "published_on": "2023-03-08",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null
+    },
+    {
+      "id": "16-YN-X1",
+      "url": "https://www.tabling.co.kr/place/67eb74cb03740c14d3994a89",
+      "type": "search_result_only",
+      "verification_status": "존재만 확인",
+      "web_checked_on": "2026-10-18",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null,
+      "limitation_ko": "검색 가격만 확보. 본문 Internal Error. 현재 가격·메뉴 근거로 채택하지 않음."
+    },
+    {
+      "id": "16-YN-X2",
+      "url": "https://www.koreatriptips.com/en/dining/4084003.html",
+      "type": "search_result_only",
+      "verification_status": "존재만 확인",
+      "web_checked_on": "2026-10-18",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null,
+      "limitation_ko": "검색의 비건 옵션 소개만 확보. 본문 Internal Error. 개별 비건 메뉴 근거로 채택하지 않음."
+    },
+    {
+      "id": "16-SH-X1",
+      "url": "https://www.instagram.com/selermari_seoul/",
+      "type": "official_channel_attempt",
+      "verification_status": "확인 불가",
+      "web_checked_on": "2026-10-18",
+      "menu_updated_on": null,
+      "restaurant_confirmed_on": null,
+      "limitation_ko": "Internal Error. 공식 최신 메뉴·직접 비건 표시 미확보."
+    }
+  ],
+  "interpretation_rules": {
+    "verification_means": "Public source text was read and compared; it does not mean recipe or current availability verified.",
+    "unknown_value": null,
+    "no_inferred_vegan_approval": true,
+    "no_inferred_coordinates": true,
+    "web_checked_date_is_not_restaurant_confirmation": true,
+    "english_copy_default": "researcher_translation_unless_provider_menu_explicit",
+    "price_rules": [
+      "Preserve source-specific listed prices and approximate/historical observations.",
+      "Do not calculate a confirmed bill from mixed sources.",
+      "A matching price on two platforms is not independent field verification."
+    ],
+    "eligibility_rules": [
+      "Never infer eligibility from absence of an excluded status.",
+      "All A suitability values remain null or false; no confirmed vegan suitability is asserted.",
+      "Shortlisting a candidate does not mark an order ready.",
+      "Hold menus belong in a separate inquiry panel, not vegan recommendations.",
+      "Unknown A pairing remains null; inquiry menu IDs are distinct."
+    ],
+    "coverage_rules": [
+      "core_hongdae_yeonnam has four venues; adjacent_mangwon has two.",
+      "Mangwon venues do not count toward Hongdae results.",
+      "Takeaway does not establish a shared seated meal."
+    ],
+    "ui_integration": "Current app has one venue, fixed M01-M03 copy and permissive excluded_-only eligibility. Adapter, multiple venues and conditional/hold states must be implemented before use; replacing its JSON alone is not supported."
+  },
+  "summary_counts": {
+    "core_venues_reviewed": 4,
+    "core_candidate_platform_vegan_label": 1,
+    "core_requires_staff_confirmation": 2,
+    "core_hold": 1,
+    "adjacent_venues": 2,
+    "menu_records": 16,
+    "pairing_records": 6,
+    "confirmed_vegan_pairings": 0
+  },
+  "summary_counts_note_ko": "confirmed_vegan_pairings 0은 업소 직접 확인·현장 주문까지 완료한 조합이 없다는 뜻이다. 공개 근거로 검토할 후보가 없다는 뜻이 아니다."
+}

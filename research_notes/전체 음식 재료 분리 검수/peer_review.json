@@ -1,0 +1,1123 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-11-05",
+  "reviewer": "ingredient_components independent of gap author",
+  "inputFile": "/Users/jeongyun_shin/foreigner_bm/research_notes/전체 음식 재료 분리 검수/gap_review_additions.json",
+  "inputSHA256": "2da852e5d5f38765c45bbde880c92daf2f21fa434df8aa27f82b6dfffb035d5a",
+  "scope": "Existing 58 gap-review food scopes only. Structural review covers 551 assertions; semantic cross-read is targeted, not blinded or probabilistic.",
+  "meta": {
+    "structuralFoodCount": 58,
+    "structuralAssertionCount": 551,
+    "structuralErrors": 0,
+    "selectedFoodCount": 12,
+    "selectedAssertionCount": 197,
+    "directFoodPagesRead": 12,
+    "linkedDefinitionPagesRead": 3,
+    "blockedAdditionalPages": 1,
+    "statuses": {
+      "source_confirmed": 8,
+      "needs_clarification": 3,
+      "unsupported_translation": 1
+    },
+    "newFoodCollected": 0,
+    "directDataEdits": 0,
+    "wholeCatalogAccuracyEstimated": false
+  },
+  "structuralErrors": [],
+  "foods": [
+    {
+      "foodId": "WP_D018",
+      "compositionId": "WP_C018",
+      "nameEn": "Liangpi",
+      "assertionCount": 15,
+      "presenceCounts": {
+        "core": 4,
+        "variant_only": 11
+      },
+      "structuralFlags": [
+        {
+          "code": "long_or_broad_recipe_review_candidate",
+          "assertionCount": 15
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "source_confirmed"
+    },
+    {
+      "foodId": "WP_D531",
+      "compositionId": "WP_C531",
+      "nameEn": "Taco",
+      "assertionCount": 18,
+      "presenceCounts": {
+        "core": 2,
+        "variant_only": 7,
+        "optional": 9
+      },
+      "structuralFlags": [
+        {
+          "code": "long_or_broad_recipe_review_candidate",
+          "assertionCount": 18
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "source_confirmed"
+    },
+    {
+      "foodId": "WP_D539",
+      "compositionId": "WP_C539",
+      "nameEn": "Tlacoyo",
+      "assertionCount": 6,
+      "presenceCounts": {
+        "core": 1,
+        "variant_only": 4,
+        "typical": 1
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "source_confirmed"
+    },
+    {
+      "foodId": "WP_D560",
+      "compositionId": "WP_C560",
+      "nameEn": "Ají de gallina",
+      "assertionCount": 19,
+      "presenceCounts": {
+        "core": 5,
+        "typical": 9,
+        "variant_only": 5
+      },
+      "structuralFlags": [
+        {
+          "code": "long_or_broad_recipe_review_candidate",
+          "assertionCount": 19
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "source_confirmed"
+    },
+    {
+      "foodId": "WP_D579",
+      "compositionId": "WP_C579",
+      "nameEn": "Sándwich de miga",
+      "assertionCount": 11,
+      "presenceCounts": {
+        "core": 1,
+        "typical": 2,
+        "variant_only": 7,
+        "optional": 1
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "source_confirmed"
+    },
+    {
+      "foodId": "WP_D967",
+      "compositionId": "WP_C967",
+      "nameEn": "Maasa",
+      "assertionCount": 0,
+      "presenceCounts": {},
+      "structuralFlags": [
+        {
+          "code": "unresolved_no_direct_assertion"
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "needs_clarification"
+    },
+    {
+      "foodId": "WP7_EU_017",
+      "compositionId": "WP7_EU_017_C",
+      "nameEn": "Coddle",
+      "assertionCount": 9,
+      "presenceCounts": {
+        "typical": 7,
+        "optional": 2
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "compositionId": "WP7_EU_018_C",
+      "nameEn": "Waterzooi",
+      "assertionCount": 14,
+      "presenceCounts": {
+        "core": 5,
+        "typical": 5,
+        "optional": 4
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_022",
+      "compositionId": "WP7_EU_022_C",
+      "nameEn": "Cjarsons",
+      "assertionCount": 19,
+      "presenceCounts": {
+        "core": 2,
+        "variant_only": 14,
+        "typical": 3
+      },
+      "structuralFlags": [
+        {
+          "code": "long_or_broad_recipe_review_candidate",
+          "assertionCount": 19
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "source_confirmed"
+    },
+    {
+      "foodId": "WP7_EU_053",
+      "compositionId": "WP7_EU_053_C",
+      "nameEn": "Cannelloni",
+      "assertionCount": 7,
+      "presenceCounts": {
+        "core": 2,
+        "typical": 2,
+        "variant_only": 3
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_082",
+      "compositionId": "WP7_EU_082_C",
+      "nameEn": "Weißwurst",
+      "assertionCount": 9,
+      "presenceCounts": {
+        "core": 3,
+        "typical": 6
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_086",
+      "compositionId": "WP7_EU_086_C",
+      "nameEn": "Potjevleesch",
+      "assertionCount": 11,
+      "presenceCounts": {
+        "typical": 10,
+        "optional": 1
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_110",
+      "compositionId": "WP7_EU_110_C",
+      "nameEn": "Caparrones",
+      "assertionCount": 2,
+      "presenceCounts": {
+        "core": 2
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_117",
+      "compositionId": "WP7_EU_117_C",
+      "nameEn": "Karminadle",
+      "assertionCount": 7,
+      "presenceCounts": {
+        "typical": 6,
+        "core": 1
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_127",
+      "compositionId": "WP7_EU_127_C",
+      "nameEn": "Kebabpizza",
+      "assertionCount": 13,
+      "presenceCounts": {
+        "core": 1,
+        "typical": 7,
+        "variant_only": 3,
+        "optional": 2
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_132",
+      "compositionId": "WP7_EU_132_C",
+      "nameEn": "Kaalilaatikko",
+      "assertionCount": 6,
+      "presenceCounts": {
+        "typical": 6
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_147",
+      "compositionId": "WP7_EU_147_C",
+      "nameEn": "Főzelék",
+      "assertionCount": 32,
+      "presenceCounts": {
+        "core": 1,
+        "variant_only": 14,
+        "typical": 2,
+        "optional": 15
+      },
+      "structuralFlags": [
+        {
+          "code": "long_or_broad_recipe_review_candidate",
+          "assertionCount": 32
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "source_confirmed"
+    },
+    {
+      "foodId": "WP7_EU_160",
+      "compositionId": "WP7_EU_160_C",
+      "nameEn": "Babi pangang speciaal",
+      "assertionCount": 3,
+      "presenceCounts": {
+        "core": 3
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_162",
+      "compositionId": "WP7_EU_162_C",
+      "nameEn": "Broodje pom",
+      "assertionCount": 5,
+      "presenceCounts": {
+        "core": 2,
+        "typical": 3
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_163",
+      "compositionId": "WP7_EU_163_C",
+      "nameEn": "Zrazy",
+      "assertionCount": 7,
+      "presenceCounts": {
+        "variant_only": 7
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_168",
+      "compositionId": "WP7_EU_168_C",
+      "nameEn": "Chebureki",
+      "assertionCount": 12,
+      "presenceCounts": {
+        "core": 7,
+        "variant_only": 3,
+        "typical": 2
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_169",
+      "compositionId": "WP7_EU_169_C",
+      "nameEn": "Lancashire hotpot",
+      "assertionCount": 4,
+      "presenceCounts": {
+        "core": 4
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_170",
+      "compositionId": "WP7_EU_170_C",
+      "nameEn": "Steak and kidney pudding",
+      "assertionCount": 6,
+      "presenceCounts": {
+        "core": 6
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_171",
+      "compositionId": "WP7_EU_171_C",
+      "nameEn": "Cornish pasty",
+      "assertionCount": 7,
+      "presenceCounts": {
+        "core": 5,
+        "typical": 2
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_172",
+      "compositionId": "WP7_EU_172_C",
+      "nameEn": "Faggots and peas",
+      "assertionCount": 9,
+      "presenceCounts": {
+        "typical": 6,
+        "variant_only": 2,
+        "core": 1
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_173",
+      "compositionId": "WP7_EU_173_C",
+      "nameEn": "Jellied eels with mash",
+      "assertionCount": 8,
+      "presenceCounts": {
+        "core": 3,
+        "typical": 4,
+        "optional": 1
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_174",
+      "compositionId": "WP7_EU_174_C",
+      "nameEn": "Korma",
+      "assertionCount": 13,
+      "presenceCounts": {
+        "variant_only": 2,
+        "typical": 9,
+        "optional": 2
+      },
+      "structuralFlags": [
+        {
+          "code": "regional_role_with_global_presence",
+          "assertionId": "R41_WP7_EU_174_I010",
+          "raw": "almonds"
+        },
+        {
+          "code": "regional_role_with_global_presence",
+          "assertionId": "R41_WP7_EU_174_I011",
+          "raw": "cashews"
+        },
+        {
+          "code": "regional_role_with_global_presence",
+          "assertionId": "R41_WP7_EU_174_I012",
+          "raw": "other nuts"
+        },
+        {
+          "code": "regional_role_with_global_presence",
+          "assertionId": "R41_WP7_EU_174_I013",
+          "raw": "coconut"
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "needs_clarification"
+    },
+    {
+      "foodId": "WP7_EU_175",
+      "compositionId": "WP7_EU_175_C",
+      "nameEn": "Jalfrezi",
+      "assertionCount": 6,
+      "presenceCounts": {
+        "variant_only": 4,
+        "typical": 2
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_176",
+      "compositionId": "WP7_EU_176_C",
+      "nameEn": "Madras curry",
+      "assertionCount": 17,
+      "presenceCounts": {
+        "core": 4,
+        "variant_only": 13
+      },
+      "structuralFlags": [
+        {
+          "code": "long_or_broad_recipe_review_candidate",
+          "assertionCount": 17
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_177",
+      "compositionId": "WP7_EU_177_C",
+      "nameEn": "Balti",
+      "assertionCount": 6,
+      "presenceCounts": {
+        "core": 3,
+        "typical": 2,
+        "variant_only": 1
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_178",
+      "compositionId": "WP7_EU_178_C",
+      "nameEn": "Bhuna",
+      "assertionCount": 19,
+      "presenceCounts": {
+        "core": 6,
+        "optional": 13
+      },
+      "structuralFlags": [
+        {
+          "code": "long_or_broad_recipe_review_candidate",
+          "assertionCount": 19
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_179",
+      "compositionId": "WP7_EU_179_C",
+      "nameEn": "Dopiaza",
+      "assertionCount": 18,
+      "presenceCounts": {
+        "core": 1,
+        "variant_only": 17
+      },
+      "structuralFlags": [
+        {
+          "code": "long_or_broad_recipe_review_candidate",
+          "assertionCount": 18
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_180",
+      "compositionId": "WP7_EU_180_C",
+      "nameEn": "British vindaloo",
+      "assertionCount": 5,
+      "presenceCounts": {
+        "typical": 2,
+        "variant_only": 3
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_194",
+      "compositionId": "WP7_EU_194_C",
+      "nameEn": "Iakhni",
+      "assertionCount": 0,
+      "presenceCounts": {},
+      "structuralFlags": [
+        {
+          "code": "unresolved_no_direct_assertion"
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_226",
+      "compositionId": "WP7_EU_226_C",
+      "nameEn": "Montreal smoked meat sandwich",
+      "assertionCount": 8,
+      "presenceCounts": {
+        "core": 2,
+        "typical": 6
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_227",
+      "compositionId": "WP7_EU_227_C",
+      "nameEn": "Montreal hot dog",
+      "assertionCount": 8,
+      "presenceCounts": {
+        "core": 2,
+        "variant_only": 5,
+        "optional": 1
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_244",
+      "compositionId": "WP7_EU_244_C",
+      "nameEn": "Welsh rarebit",
+      "assertionCount": 9,
+      "presenceCounts": {
+        "core": 2,
+        "optional": 7
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_245",
+      "compositionId": "WP7_EU_245_C",
+      "nameEn": "Poulet Gaston Gérard",
+      "assertionCount": 10,
+      "presenceCounts": {
+        "core": 10
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_266",
+      "compositionId": "WP7_EU_266_C",
+      "nameEn": "Paistetut muikut",
+      "assertionCount": 3,
+      "presenceCounts": {
+        "core": 1,
+        "typical": 2
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_267",
+      "compositionId": "WP7_EU_267_C",
+      "nameEn": "Karelian hot pot",
+      "assertionCount": 11,
+      "presenceCounts": {
+        "typical": 6,
+        "variant_only": 2,
+        "optional": 3
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_268",
+      "compositionId": "WP7_EU_268_C",
+      "nameEn": "Kalakukko",
+      "assertionCount": 11,
+      "presenceCounts": {
+        "core": 1,
+        "typical": 4,
+        "optional": 1,
+        "variant_only": 5
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_269",
+      "compositionId": "WP7_EU_269_C",
+      "nameEn": "Mustamakkara",
+      "assertionCount": 6,
+      "presenceCounts": {
+        "core": 5,
+        "typical": 1
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_273",
+      "compositionId": "WP7_EU_273_C",
+      "nameEn": "Zillertaler Krapfen",
+      "assertionCount": 10,
+      "presenceCounts": {
+        "core": 4,
+        "typical": 5,
+        "variant_only": 1
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_274",
+      "compositionId": "WP7_EU_274_C",
+      "nameEn": "Spice bag",
+      "assertionCount": 8,
+      "presenceCounts": {
+        "typical": 6,
+        "variant_only": 1,
+        "optional": 1
+      },
+      "structuralFlags": [
+        {
+          "code": "expression_in_raw_needs_semantic_review",
+          "assertionId": "R41_WP7_EU_274_I001",
+          "raw": "salt and chilli chips"
+        },
+        {
+          "code": "expression_in_raw_needs_semantic_review",
+          "assertionId": "R41_WP7_EU_274_I002",
+          "raw": "salt and chilli chicken"
+        },
+        {
+          "code": "expression_in_raw_needs_semantic_review",
+          "assertionId": "R41_WP7_EU_274_I003",
+          "raw": "red and green peppers"
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_283",
+      "compositionId": "WP7_EU_283_C",
+      "nameEn": "Suquet de peix",
+      "assertionCount": 6,
+      "presenceCounts": {
+        "core": 2,
+        "typical": 1,
+        "variant_only": 3
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_285",
+      "compositionId": "WP7_EU_285_C",
+      "nameEn": "Carne ó caldeiro",
+      "assertionCount": 2,
+      "presenceCounts": {
+        "core": 2
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_286",
+      "compositionId": "WP7_EU_286_C",
+      "nameEn": "Patsas",
+      "assertionCount": 10,
+      "presenceCounts": {
+        "core": 1,
+        "variant_only": 3,
+        "typical": 6
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_288",
+      "compositionId": "WP7_EU_288_C",
+      "nameEn": "Kontosouvli",
+      "assertionCount": 0,
+      "presenceCounts": {},
+      "structuralFlags": [
+        {
+          "code": "unresolved_no_direct_assertion"
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_293",
+      "compositionId": "WP7_EU_293_C",
+      "nameEn": "Poulet vallée d’Auge",
+      "assertionCount": 7,
+      "presenceCounts": {
+        "core": 5,
+        "typical": 2
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_294",
+      "compositionId": "WP7_EU_294_C",
+      "nameEn": "Tripes à la mode de Caen",
+      "assertionCount": 13,
+      "presenceCounts": {
+        "core": 5,
+        "typical": 8
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_295",
+      "compositionId": "WP7_EU_295_C",
+      "nameEn": "Ttoro",
+      "assertionCount": 29,
+      "presenceCounts": {
+        "typical": 14,
+        "variant_only": 12,
+        "optional": 3
+      },
+      "structuralFlags": [
+        {
+          "code": "long_or_broad_recipe_review_candidate",
+          "assertionCount": 29
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "unsupported_translation"
+    },
+    {
+      "foodId": "WP7_EU_299",
+      "compositionId": "WP7_EU_299_C",
+      "nameEn": "Gallina en pepitoria",
+      "assertionCount": 4,
+      "presenceCounts": {
+        "core": 1,
+        "typical": 3
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_300",
+      "compositionId": "WP7_EU_300_C",
+      "nameEn": "Rabo de toro",
+      "assertionCount": 1,
+      "presenceCounts": {
+        "core": 1
+      },
+      "structuralFlags": [
+        {
+          "code": "expression_in_raw_needs_semantic_review",
+          "assertionId": "R41_WP7_EU_300_I001",
+          "raw": "rabo de vaca o toro"
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP7_EU_301",
+      "compositionId": "WP7_EU_301_C",
+      "nameEn": "Callos a la madrileña",
+      "assertionCount": 17,
+      "presenceCounts": {
+        "typical": 13,
+        "variant_only": 3,
+        "optional": 1
+      },
+      "structuralFlags": [
+        {
+          "code": "long_or_broad_recipe_review_candidate",
+          "assertionCount": 17
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP9_OT_008",
+      "compositionId": "WP9_OT_C008",
+      "nameEn": "Costa Rican chop suey",
+      "assertionCount": 0,
+      "presenceCounts": {},
+      "structuralFlags": [
+        {
+          "code": "unresolved_no_direct_assertion"
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP9_OT_014",
+      "compositionId": "WP9_OT_C014",
+      "nameEn": "Khanz u-bnin",
+      "assertionCount": 0,
+      "presenceCounts": {},
+      "structuralFlags": [
+        {
+          "code": "unresolved_no_direct_assertion"
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "not_independently_reread"
+    },
+    {
+      "foodId": "WP9_OT_019",
+      "compositionId": "WP9_OT_C019",
+      "nameEn": "Jamaican pepperpot soup",
+      "assertionCount": 33,
+      "presenceCounts": {
+        "typical": 20,
+        "variant_only": 8,
+        "optional": 5
+      },
+      "structuralFlags": [
+        {
+          "code": "long_or_broad_recipe_review_candidate",
+          "assertionCount": 33
+        }
+      ],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "needs_clarification"
+    },
+    {
+      "foodId": "WP_D004",
+      "compositionId": "WP_C004",
+      "nameEn": "Samgye-tang",
+      "assertionCount": 2,
+      "presenceCounts": {
+        "core": 2
+      },
+      "structuralFlags": [],
+      "structuralCheckStatus": "pass",
+      "semanticReview": "source_confirmed"
+    }
+  ],
+  "semanticReviews": [
+    {
+      "foodId": "WP_D018",
+      "compositionId": "WP_C018",
+      "nameEn": "Liangpi",
+      "reviewedAssertionCount": 15,
+      "status": "source_confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Liangpi",
+      "sectionRead": "Preparation; Types, lines 145–174",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "밀/쌀 반죽 대안을 물·소금과 구별하고, 글루텐·오이·참깨 페이스트 등은 명시 지역형에만 연결한 분리가 원문에 부합한다. 동물성 재료 부재 문구로 식이 적합을 확정하지 않았다.",
+      "affectedAssertionIds": [],
+      "resolution": "no_correction_requested"
+    },
+    {
+      "foodId": "WP_D531",
+      "compositionId": "WP_C531",
+      "nameEn": "Taco",
+      "reviewedAssertionCount": 18,
+      "status": "source_confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Taco",
+      "sectionRead": "Lead, lines 186–203",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "토르티야 두 대안을 제외한 속과 고명은 여러 조리형의 가능 목록이다. 현재 variant/optional 분리가 그 범위를 보존한다.",
+      "affectedAssertionIds": [],
+      "resolution": "no_correction_requested"
+    },
+    {
+      "foodId": "WP_D539",
+      "compositionId": "WP_C539",
+      "nameEn": "Tlacoyo",
+      "reviewedAssertionCount": 6,
+      "status": "source_confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tlacoyo",
+      "sectionRead": "Lead and Variations, lines 120–134",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "마사 기본 구성, 서로 다른 속, 전통형 살사를 구별한다. 라드·소금이 대개 없다는 설명을 전면 부재 규칙으로 쓰지 않는다. 본문에 인용 보강 안내가 있어 독립 사실 확증과 구별한다.",
+      "affectedAssertionIds": [],
+      "resolution": "no_correction_requested"
+    },
+    {
+      "foodId": "WP_D560",
+      "compositionId": "WP_C560",
+      "nameEn": "Ají de gallina",
+      "reviewedAssertionCount": 19,
+      "status": "source_confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aj%C3%AD_de_gallina",
+      "sectionRead": "Lead and infobox, lines 130–137",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "대표 닭 조리형과 칠면조·참치 변형을 명시적으로 구분할 때 core 닭고기를 허용할 수 있다. 우유/증발유 대안, 치즈·견과 예시와 곁들임을 기본 소프리토와 구별한다.",
+      "affectedAssertionIds": [],
+      "resolution": "no_correction_requested"
+    },
+    {
+      "foodId": "WP_D579",
+      "compositionId": "WP_C579",
+      "nameEn": "Sándwich de miga",
+      "reviewedAssertionCount": 11,
+      "status": "source_confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/S%C3%A1ndwich_de_miga",
+      "sectionRead": "Lead, line 120",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "껍질 없는 얇은 빵, 버터/마요네즈 관계, 여러 속과 때때로 넣는 아스파라거스 분리가 부합한다. Butter의 대문자 원문 표기는 보존하며 버터 전역 동의어로 자동 연결하지 않는다.",
+      "affectedAssertionIds": [],
+      "resolution": "no_correction_requested"
+    },
+    {
+      "foodId": "WP_D967",
+      "compositionId": "WP_C967",
+      "nameEn": "Maasa",
+      "reviewedAssertionCount": 0,
+      "status": "needs_clarification",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ghanaian_cuisine",
+      "sectionRead": "Breakfast / Sweet foods, lines 213 and 222",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "koose/akara or maasa 뒤 압축 괄호가 세 식품 재료의 대응을 명확히 정하지 않는다. 마아사에 콩·플랜틴·옥수수를 함께 확정하지 않고 비워 둔 판단은 타당하다. 이 자료만으로 구성 확인은 미해결이다.",
+      "affectedAssertionIds": [],
+      "resolution": "no_correction_requested"
+    },
+    {
+      "foodId": "WP_D004",
+      "compositionId": "WP_C004",
+      "nameEn": "Samgye-tang",
+      "reviewedAssertionCount": 2,
+      "status": "source_confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Samgye-tang",
+      "sectionRead": "Lead, line 140",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "현재 Wikipedia 문장의 통 어린 닭 또는 메추라기 구문을 직접 확인했다. 두 가금류를 모두 필수로 합치지 않는 OR 기록이 원문과 일치한다. 이 확인은 실제 식당 조리법이나 문서 인용문의 독립 검증을 뜻하지 않는다.",
+      "affectedAssertionIds": [],
+      "resolution": "no_correction_requested"
+    },
+    {
+      "foodId": "WP7_EU_022",
+      "compositionId": "WP7_EU_022_C",
+      "nameEn": "Cjarsons",
+      "reviewedAssertionCount": 19,
+      "status": "source_confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cjarsons",
+      "sectionRead": "Description, lines 124–125",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "연질밀/일부 감자 반죽, 지역별 가능한 속, 버터/ont 대체, 훈제 리코타를 구분한 기록이 원문 범위와 부합한다. 속 열거를 모두 필수로 만들지 않았다.",
+      "affectedAssertionIds": [],
+      "resolution": "no_correction_requested"
+    },
+    {
+      "foodId": "WP7_EU_147",
+      "compositionId": "WP7_EU_147_C",
+      "nameEn": "Főzelék",
+      "reviewedAssertionCount": 32,
+      "status": "source_confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/F%C5%91zel%C3%A9k",
+      "sectionRead": "Preparation, lines 132–133",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "채소별 조리형과 선택 양념·고기 토핑을 구분했다. 루와 사워크림은 and/or이므로 상호배타 OR로 만들지 않은 처리도 부합한다.",
+      "affectedAssertionIds": [],
+      "resolution": "no_correction_requested"
+    },
+    {
+      "foodId": "WP7_EU_174",
+      "compositionId": "WP7_EU_174_C",
+      "nameEn": "Korma",
+      "reviewedAssertionCount": 13,
+      "status": "needs_clarification",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Korma",
+      "sectionRead": "Lead; Preparation; In the United Kingdom, lines 165,181–182,213–214",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "I010–I013 견과류·코코넛의 typical은 영국식 범위에만 해당한다. 전역 typical 표시 대신 variant_only+명시 UK 범위를 요청했다. 아몬드/캐슈/다른 견과류의 or 관계도 필요하다. 이 범위와 별개로 기본 액체·요구르트·기·선택 버터/크림은 원문에 있다.",
+      "affectedAssertionIds": [
+        "R41_WP7_EU_174_I010",
+        "R41_WP7_EU_174_I011",
+        "R41_WP7_EU_174_I012",
+        "R41_WP7_EU_174_I013"
+      ],
+      "resolution": "owner_corrected_current_new_layer_original_snapshot_preserved"
+    },
+    {
+      "foodId": "WP7_EU_295",
+      "compositionId": "WP7_EU_295_C",
+      "nameEn": "Ttoro",
+      "reviewedAssertionCount": 29,
+      "status": "unsupported_translation",
+      "sourceUrl": "https://fr.wikipedia.org/wiki/Ttoro",
+      "sectionRead": "Composition, lines 144–145 and three linked taxon pages",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "재료 원어·계절별 종 선택·국물 구성·선택 감자/곁들임은 지원된다. rouget의 붉은 숭어, vive의 독가시치류, étrille의 꽃게류 표시는 해당 원어의 분류 근거로 확인되지 않는다. 원어+보수적 설명으로 교정 요청했다.",
+      "affectedAssertionIds": [
+        "R41_WP7_EU_295_I006",
+        "R41_WP7_EU_295_I009",
+        "R41_WP7_EU_295_I015"
+      ],
+      "resolution": "owner_corrected_current_new_layer_original_snapshot_preserved"
+    },
+    {
+      "foodId": "WP9_OT_019",
+      "compositionId": "WP9_OT_C019",
+      "nameEn": "Jamaican pepperpot soup",
+      "reviewedAssertionCount": 33,
+      "status": "needs_clarification",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jamaican_pepperpot_soup",
+      "sectionRead": "Preparation, line 192",
+      "readDate": "2026-11-05",
+      "directlyOpened": true,
+      "findingKo": "현행 재료와 이탈 무육형 설명은 직접 지원되며 과거 야생동물/대마를 현재 구성에 혼입하지 않았다. Scotch bonnet (or cayenne pepper)를 I025/I026의 명시 OR로 보완해야 한다. typical은 양·전 조리형 필수를 뜻하지 않는다.",
+      "affectedAssertionIds": [
+        "R41_WP9_OT_019_I025",
+        "R41_WP9_OT_019_I026"
+      ],
+      "resolution": "owner_corrected_current_new_layer_original_snapshot_preserved"
+    }
+  ],
+  "additionalSourceReads": [
+    {
+      "url": "https://fr.wikipedia.org/wiki/Trachinidae",
+      "readDate": "2026-11-05",
+      "status": "read",
+      "section": "Lead, lines 148–169",
+      "finding": "vive is the Trachinidae family; no species selected."
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Rouget",
+      "readDate": "2026-11-05",
+      "status": "read",
+      "section": "Lead, lines 116–136",
+      "finding": "Rouget is explicitly an ambiguous vernacular used across several taxa."
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/%C3%89trille",
+      "readDate": "2026-11-05",
+      "status": "read",
+      "section": "Taxonomy and lead, lines 128–159",
+      "finding": "Étrille is Necora puber; do not silently equate with a Korean crab name."
+    },
+    {
+      "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%EB%AF%B8%EB%A6%AC%EA%B3%BC",
+      "readDate": "2026-11-05",
+      "status": "unavailable",
+      "reason": "web tool cache miss; stopped without bypass; Korean page not counted as read."
+    }
+  ],
+  "limitations": [
+    "This validates fidelity to the selected Wikipedia text, not all underlying claims, all foods or restaurant safety.",
+    "The 46 unselected food scopes received structural review only, not new independent semantic review.",
+    "Existing review/hold and historical data remain unchanged; corrections are requested from the owning researcher.",
+    "The 5 unresolved source scopes may receive separately authorized institutional recipe supplementation by the gap author; those are outside this 551-row frozen-input review."
+  ],
+  "resolutionReceipt": "gap_review_peer_qc_receipt.json",
+  "preservedInput": "gap_review_before_peer_qc.json"
+}

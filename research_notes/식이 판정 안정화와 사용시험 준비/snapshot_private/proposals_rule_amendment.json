@@ -1,0 +1,2854 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-04",
+  "status": "source-supported finite rule amendment proposal; parent integration and runtime validation pending",
+  "baseSourceRulesFile": "source_read_rules.json",
+  "baseSourceRulesSha256": "d2fe87b4fe0a96a7901a513731246e06dd5a840309cf856184adddee47a79377",
+  "reasonKo": "통합 점검에서 원래 후보 357개 exact raw+language 목록 밖의 기록 재료 4개가 발견되었다. 기존 72개 정의 열람 기록만 재대조하여 직접 지지되는 범위의 유한 명칭 연결을 추가 제안한다. 새 웹조사·음식 원문 재판정은 하지 않았다.",
+  "sources": [
+    {
+      "id": "MEAT",
+      "url": "https://en.wikipedia.org/wiki/Meat",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Modern usage 338",
+      "paraphrase": "Meat denotes muscle/fat/connective tissue and may include offal; the term can have broader or narrower animal scope. Generic meat does not establish pig, cattle or land-only origin.",
+      "qualification": "Definition/identified section only; not a reread of every food using the ingredient."
+    },
+    {
+      "id": "SEAFOOD",
+      "url": "https://en.wikipedia.org/wiki/Seafood",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Types of seafood 220–240",
+      "paraphrase": "Named fish include tuna, salmon, sardine and anchovy; molluscs include clams, oysters, mussels, octopus and squid; shrimp and prawns are crustaceans. Crab and lobster are also explicitly listed as crustaceans.",
+      "qualification": "Definition/identified section only; not a reread of every food using the ingredient."
+    },
+    {
+      "id": "STOCK",
+      "url": "https://en.wikipedia.org/wiki/Stock_(food)",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead 132; Ingredients 138–141; Types 149–157",
+      "paraphrase": "Stock can derive from animal bones/meat, seafood or vegetables. Only explicitly named animal stock/broth literals are mapped; generic and vegetable stock are excluded.",
+      "qualification": "Types carries a citations-needed notice. This source supports only a possible origin hold when the raw ingredient explicitly names the animal, never required inclusion or ingredient safety."
+    },
+    {
+      "id": "FISHCAKE",
+      "url": "https://en.wikipedia.org/wiki/Fishcake",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead 153–154",
+      "paraphrase": "Fishcake/fish cake consists of fish or seafood with a starchy component. Egg is not inferred for all regional fishcakes.",
+      "qualification": "Definition/identified section only; not a reread of every food using the ingredient."
+    }
+  ],
+  "sourceRecordsAreVerbatimCopiesFromFrozenBase": true,
+  "rules": [
+    {
+      "id": "R38_GUARD_AMEND_MEAT_LITERAL",
+      "language": "en",
+      "rawNames": [
+        "meat"
+      ],
+      "optionIds": [
+        "E001",
+        "E002",
+        "E003",
+        "E004"
+      ],
+      "sourceIds": [
+        "MEAT"
+      ],
+      "reasonKo": "기존 기록의 meat는 동물성 고기를 가리키지만 종류가 미확인이라 채식 조건의 가능한 충돌로 보류합니다.",
+      "reasonEn": "The exact recorded ingredient identifies a possible animal-origin conflict; retain UNKNOWN and withhold it from matching options.",
+      "basis": {
+        "method": "manually reviewed finite literal whitelist; exact raw+language equality only; existing frozen source reads only",
+        "identifiedElement": "animal meat with species unresolved",
+        "literalJustification": {
+          "meat": "The exact English noun meat is the subject of the previously read Meat modern-usage definition. That section describes animal muscle/fat/connective tissue and possible offal while noting broad and narrow usage. The literal supports possible animal-origin conflict; it does not identify a land-only animal or any species."
+        },
+        "note": "Generic meat does not establish land-only meat, pig, cattle, fish, dairy, egg or any named species; do not map E005/P001/P002/P003/P008."
+      },
+      "bounds": "UNKNOWN hold only for an existing supported ingredient assertion; no TRUE/FALSE, required presence, absence, venue safety, hidden ingredient or unlisted synonym inference. Existing food-specific reviewed decisions and valid FALSE results take precedence. Retained food assertions are not newly reread and their evidence quality is not upgraded."
+    },
+    {
+      "id": "R38_GUARD_AMEND_SEAFOOD_LITERAL",
+      "language": "en",
+      "rawNames": [
+        "seafood"
+      ],
+      "optionIds": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "P003"
+      ],
+      "sourceIds": [
+        "SEAFOOD"
+      ],
+      "reasonKo": "기존 기록의 seafood는 생선·연체동물·갑각류일 가능성이 있어 채식·해산물 제외 조건에서 보류합니다.",
+      "reasonEn": "The exact recorded ingredient identifies a possible animal-origin conflict; retain UNKNOWN and withhold it from matching options.",
+      "basis": {
+        "method": "manually reviewed finite literal whitelist; exact raw+language equality only; existing frozen source reads only",
+        "identifiedElement": "possible fish, mollusc or crustacean within the seafood category",
+        "literalJustification": {
+          "seafood": "The exact English category seafood is the subject of the previously read Seafood types table. That table explicitly includes fish, molluscs and crustaceans. An unspecified seafood assertion therefore permits these conflicting animal categories, supporting an UNKNOWN hold. This is not a claim that every possible use of seafood is an animal or that a particular species is present."
+        },
+        "note": "Only the previously read Types of seafood section is relied on. The general lead was not newly checked. No universally animal-only definition, exact species, land meat, eggs or other hidden ingredients are inferred; do not map E005/P001/P002/P008."
+      },
+      "bounds": "UNKNOWN hold only for an existing supported ingredient assertion; no TRUE/FALSE, required presence, absence, venue safety, hidden ingredient or unlisted synonym inference. Existing food-specific reviewed decisions and valid FALSE results take precedence. Retained food assertions are not newly reread and their evidence quality is not upgraded."
+    },
+    {
+      "id": "R38_GUARD_AMEND_MEAT_BROTH_LITERAL",
+      "language": "en",
+      "rawNames": [
+        "meat broth"
+      ],
+      "optionIds": [
+        "E001",
+        "E002",
+        "E003",
+        "E004"
+      ],
+      "sourceIds": [
+        "MEAT",
+        "STOCK"
+      ],
+      "reasonKo": "기존 기록의 meat broth는 고기를 명시한 육수이므로 채식 조건의 가능한 충돌로 보류합니다. 고기 종류는 미확인입니다.",
+      "reasonEn": "The exact recorded ingredient identifies a possible animal-origin conflict; retain UNKNOWN and withhold it from matching options.",
+      "basis": {
+        "method": "manually reviewed finite literal whitelist; exact raw+language equality only; existing frozen source reads only",
+        "identifiedElement": "broth explicitly qualified by animal meat, species unresolved",
+        "literalJustification": {
+          "meat broth": "This is a finite compositional reading of the exact literal meat broth, combining the previously read Meat definition with Stock (food) lead/ingredients passages describing a cooking liquid made by simmering meat and distinguishing animal, seafood and vegetable origins. The word meat is explicitly present in this literal; no generic broth-to-meat inheritance is used. Only possible animal-origin conflict is supported."
+        },
+        "note": "The Stock types section has a citations-needed qualification; the rule is only a possible-origin hold. Generic broth/stock and vegetable broth/stock do not match. No species or land-only inference; do not map E005/P001/P002/P003/P008."
+      },
+      "bounds": "UNKNOWN hold only for an existing supported ingredient assertion; no TRUE/FALSE, required presence, absence, venue safety, hidden ingredient or unlisted synonym inference. Existing food-specific reviewed decisions and valid FALSE results take precedence. Retained food assertions are not newly reread and their evidence quality is not upgraded."
+    },
+    {
+      "id": "R38_GUARD_AMEND_FISHCAKE_LITERAL",
+      "language": "en",
+      "rawNames": [
+        "fishcake"
+      ],
+      "optionIds": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "P003"
+      ],
+      "sourceIds": [
+        "FISHCAKE"
+      ],
+      "reasonKo": "기존 기록의 fishcake는 정의에 생선·해산물 원료가 명시되어 채식·해산물 제외 조건의 가능한 충돌로 보류합니다.",
+      "reasonEn": "The exact recorded ingredient identifies a possible animal-origin conflict; retain UNKNOWN and withhold it from matching options.",
+      "basis": {
+        "method": "manually reviewed finite literal whitelist; exact raw+language equality only; existing frozen source reads only",
+        "identifiedElement": "fish or seafood in fishcake",
+        "literalJustification": {
+          "fishcake": "The previously read Fishcake lead explicitly uses the spelling fishcake and gives fish cake as an alternative spelling, then identifies fish or other seafood and a starchy component. The exact closed-compound spelling is therefore directly supported without substring or synonym expansion."
+        },
+        "note": "No regional egg, milk, wheat, pork or other optional ingredient is inherited. Plant-based qualified names do not match this literal. Do not map E005/P001/P002/P008."
+      },
+      "bounds": "UNKNOWN hold only for an existing supported ingredient assertion; no TRUE/FALSE, required presence, absence, venue safety, hidden ingredient or unlisted synonym inference. Existing food-specific reviewed decisions and valid FALSE results take precedence. Retained food assertions are not newly reread and their evidence quality is not upgraded."
+    }
+  ],
+  "sourceExposure": {
+    "newSourceReads": 0,
+    "actualNewFoodSourceExposureIds": [],
+    "newConservativeDefinitionPageOverlapFoodIds": [],
+    "existingExposureAmendmentFile": "source_exposure_amendment.json",
+    "exposurePolicy": "No new URL was opened. Existing frozen exposure union of 53 remains unchanged. Mechanical inspection or global applicability is not a fresh food source read."
+  },
+  "mechanicalApplicability": {
+    "basisFile": "research_notes/남은 식이 판정 후속 검수/runtime_after.json",
+    "basisSha256": "a8562a8feec3461b37598cf8eaedc2644e3066b2e2840975603dda39c718db4b",
+    "limitations": "These are literal matches in the frozen stage37 runtime, not counts of new holds, source-verified foods or final stage38 results. Current reviewed exclusions and existing valid FALSE take precedence. All current full snapshots must be rebuilt by parent.",
+    "uniqueFoods": 212,
+    "byLiteral": {
+      "meat": {
+        "literal": "en:meat",
+        "matchingFoods": 185,
+        "matchingAssertions": 185,
+        "supportedAssertions": 185,
+        "presenceCounts": {
+          "typical": 19,
+          "optional": 17,
+          "core": 127,
+          "variant_only": 22
+        },
+        "matches": [
+          {
+            "foodId": "WP_D008",
+            "compositionId": "WP_C008",
+            "ingredientId": "WP_C008_I003",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Okonomiyaki"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D019",
+            "compositionId": "WP_C019",
+            "ingredientId": "WP_C019_I005",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Congee"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D031",
+            "compositionId": "WP_C031",
+            "ingredientId": "WP_C031_I006",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Khao_soi"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D034",
+            "compositionId": "WP_C034",
+            "ingredientId": "WP_C034_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Rendang"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D035",
+            "compositionId": "WP_C035",
+            "ingredientId": "WP_C035_I002",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Soto_(food)"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D057",
+            "compositionId": "WP_C057",
+            "ingredientId": "WP_C057_I002",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Cassoulet"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D073",
+            "compositionId": "WP_C073",
+            "ingredientId": "WP_C073_I011",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Fasolada"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D076",
+            "compositionId": "WP_C076",
+            "ingredientId": "WP_C076_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Bigos"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D080",
+            "compositionId": "WP_C080",
+            "ingredientId": "WP_C080_I008",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Borscht"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D090",
+            "compositionId": "WP_C090",
+            "ingredientId": "WP_C090_I002",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Khinkali"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D091",
+            "compositionId": "WP_C091",
+            "ingredientId": "WP_C091_I011",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Lobio"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D097",
+            "compositionId": "WP_C097",
+            "ingredientId": "WP_C097_I002",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ghormeh_sabzi"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D099",
+            "compositionId": "WP_C099",
+            "ingredientId": "WP_C099_I011",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Aush_reshteh"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D100",
+            "compositionId": "WP_C100",
+            "ingredientId": "WP_C100_I005",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Tahchin"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D105",
+            "compositionId": "WP_C105",
+            "ingredientId": "WP_C105_I008",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Shiro_(food)"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D123",
+            "compositionId": "WP_C123",
+            "ingredientId": "WP_C123_I004",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Bunny_chow"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D126",
+            "compositionId": "WP_C126",
+            "ingredientId": "WP_C126_I004",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Tamale"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D147",
+            "compositionId": "WP_C147",
+            "ingredientId": "WP_C147_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Meat_pie_(Australia_and_New_Zealand)"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D152",
+            "compositionId": "WP_C152",
+            "ingredientId": "WP_C152_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Bulgogi"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D153",
+            "compositionId": "WP_C153",
+            "ingredientId": "WP_C153_I006",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Japchae"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D154",
+            "compositionId": "WP_C154",
+            "ingredientId": "WP_C154_I005",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Gimbap"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D158",
+            "compositionId": "WP_C158",
+            "ingredientId": "WP_C158_I004",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Doenjang-jjigae"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D159",
+            "compositionId": "WP_C159",
+            "ingredientId": "WP_C159_I005",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Sundubu-jjigae"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D172",
+            "compositionId": "WP_C172",
+            "ingredientId": "WP_C172_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Nikujaga"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D173",
+            "compositionId": "WP_C173",
+            "ingredientId": "WP_C173_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Sukiyaki"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D177",
+            "compositionId": "WP_C177",
+            "ingredientId": "WP_C177_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Shabu-shabu"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D181",
+            "compositionId": "WP_C181",
+            "ingredientId": "WP_C181_I003",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ba-wan"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D195",
+            "compositionId": "WP_C195",
+            "ingredientId": "WP_C195_I002",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Hujiao_bing"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D207",
+            "compositionId": "WP_C207",
+            "ingredientId": "WP_C207_I005",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Douhua"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D213",
+            "compositionId": "WP_C213",
+            "ingredientId": "WP_C213_I005",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/B%C3%A1nh_m%C3%AC"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D222",
+            "compositionId": "WP_C222",
+            "ingredientId": "WP_C222_I005",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Phat_kaphrao"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D229",
+            "compositionId": "WP_C229",
+            "ingredientId": "WP_C229_I004",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Larb"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D232",
+            "compositionId": "WP_C232",
+            "ingredientId": "WP_C232_I001",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Satay"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D234",
+            "compositionId": "WP_C234",
+            "ingredientId": "WP_C234_I008",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Mie_goreng"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D259",
+            "compositionId": "WP_C259",
+            "ingredientId": "WP_C259_I010",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Samosa"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D270",
+            "compositionId": "WP_C270",
+            "ingredientId": "WP_C270_I002",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Hyderabadi_biryani"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D282",
+            "compositionId": "WP_C282",
+            "ingredientId": "WP_C282_I001",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Cacciatore"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D283",
+            "compositionId": "WP_C283",
+            "ingredientId": "WP_C283_I011",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Minestrone"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D291",
+            "compositionId": "WP_C291",
+            "ingredientId": "WP_C291_I005",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Quiche"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D318",
+            "compositionId": "WP_C318",
+            "ingredientId": "WP_C318_I002",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Cozido_%C3%A0_portuguesa"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D347",
+            "compositionId": "WP_C347",
+            "ingredientId": "WP_C347_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Souvlaki"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D348",
+            "compositionId": "WP_C348",
+            "ingredientId": "WP_C348_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Gyros"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D357",
+            "compositionId": "WP_C357",
+            "ingredientId": "WP_C357_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Kleftiko"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D365",
+            "compositionId": "WP_C365",
+            "ingredientId": "WP_C365_I008",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Krupnik_(soup)"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D444",
+            "compositionId": "WP_C444",
+            "ingredientId": "WP_C444_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Tanjia"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D461",
+            "compositionId": "WP_C461",
+            "ingredientId": "WP_C461_I002",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Tihlo"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D464",
+            "compositionId": "WP_C464",
+            "ingredientId": "WP_C464_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ethiopian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D478",
+            "compositionId": "WP_C478",
+            "ingredientId": "WP_C478_I004",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Egusi_soup"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D479",
+            "compositionId": "WP_C479",
+            "ingredientId": "WP_C479_I003",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Efo_riro"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D487",
+            "compositionId": "WP_C487",
+            "ingredientId": "WP_C487_I002",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Banga_soup"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D508",
+            "compositionId": "WP_C508",
+            "ingredientId": "WP_C508_I003",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Torly"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D513",
+            "compositionId": "WP_C513",
+            "ingredientId": "WP_C513_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Boerewors"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D515",
+            "compositionId": "WP_C515",
+            "ingredientId": "WP_C515_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Potjiekos"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D516",
+            "compositionId": "WP_C516",
+            "ingredientId": "WP_C516_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Sosatie"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D524",
+            "compositionId": "WP_C524",
+            "ingredientId": "WP_C524_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Waterblommetjiebredie"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D535",
+            "compositionId": "WP_C535",
+            "ingredientId": "WP_C535_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Birria"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D537",
+            "compositionId": "WP_C537",
+            "ingredientId": "WP_C537_I006",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Tlayuda"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D558",
+            "compositionId": "WP_C558",
+            "ingredientId": "WP_C558_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Escondidinho"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D561",
+            "compositionId": "WP_C561",
+            "ingredientId": "WP_C561_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Anticucho"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D567",
+            "compositionId": "WP_C567",
+            "ingredientId": "WP_C567_I003",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Juane"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D569",
+            "compositionId": "WP_C569",
+            "ingredientId": "WP_C569_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Pachamanca"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D580",
+            "compositionId": "WP_C580",
+            "ingredientId": "WP_C580_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Puchero"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D586",
+            "compositionId": "WP_C586",
+            "ingredientId": "WP_C586_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://es.wikipedia.org/wiki/Carbonada"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D646",
+            "compositionId": "WP_C646",
+            "ingredientId": "WP_C646_I006",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Takikomi_gohan"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D665",
+            "compositionId": "WP_C665",
+            "ingredientId": "WP_C665_I003",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Stinky_tofu"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D673",
+            "compositionId": "WP_C673",
+            "ingredientId": "WP_C673_I002",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Taiwanese_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D766",
+            "compositionId": "WP_C766",
+            "ingredientId": "WP_C766_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Garbure"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D769",
+            "compositionId": "WP_C769",
+            "ingredientId": "WP_C769_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Kig_ha_farz"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D770",
+            "compositionId": "WP_C770",
+            "ingredientId": "WP_C770_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Pot-au-feu"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D801",
+            "compositionId": "WP_C801",
+            "ingredientId": "WP_C801_I002",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D802",
+            "compositionId": "WP_C802",
+            "ingredientId": "WP_C802_I003",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D805",
+            "compositionId": "WP_C805",
+            "ingredientId": "WP_C805_I003",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D808",
+            "compositionId": "WP_C808",
+            "ingredientId": "WP_C808_I004",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D815",
+            "compositionId": "WP_C815",
+            "ingredientId": "WP_C815_I003",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Lebanese_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D851",
+            "compositionId": "WP_C851",
+            "ingredientId": "WP_C851_I004",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Pyzy_(dish)"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D858",
+            "compositionId": "WP_C858",
+            "ingredientId": "WP_C858_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Tantuni"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D887",
+            "compositionId": "WP_C887",
+            "ingredientId": "WP_C887_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Polish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D908",
+            "compositionId": "WP_C908",
+            "ingredientId": "WP_C908_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Escudella_i_carn_d'olla"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D909",
+            "compositionId": "WP_C909",
+            "ingredientId": "WP_C909_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Olla_podrida"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D913",
+            "compositionId": "WP_C913",
+            "ingredientId": "WP_C913_I004",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Cabidela"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D927",
+            "compositionId": "WP_C927",
+            "ingredientId": "WP_C927_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Khlea"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D948",
+            "compositionId": "WP_C948",
+            "ingredientId": "WP_C948_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Nigerian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D950",
+            "compositionId": "WP_C950",
+            "ingredientId": "WP_C950_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Nigerian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D952",
+            "compositionId": "WP_C952",
+            "ingredientId": "WP_C952_I005",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Nigerian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D954",
+            "compositionId": "WP_C954",
+            "ingredientId": "WP_C954_I004",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Nigerian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1008",
+            "compositionId": "WP_C1008",
+            "ingredientId": "WP_C1008_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Mixiote"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1027",
+            "compositionId": "WP_C1027",
+            "ingredientId": "WP_C1027_I006",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Shambar"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1029",
+            "compositionId": "WP_C1029",
+            "ingredientId": "WP_C1029_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Seco_(food)"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1050",
+            "compositionId": "WP_C1050",
+            "ingredientId": "WP_C1050_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://es.wikipedia.org/wiki/Guiso_carrero"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1056",
+            "compositionId": "WP_C1056",
+            "ingredientId": "WP_C1056_I002",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Brunswick_stew"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1057",
+            "compositionId": "WP_C1057",
+            "ingredientId": "WP_C1057_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Burgoo"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1127",
+            "compositionId": "WP_C1127",
+            "ingredientId": "WP_C1127_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Khua_kling"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1209",
+            "compositionId": "WP_C1209",
+            "ingredientId": "WP_C1209_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Polish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1252",
+            "compositionId": "WP_C1252",
+            "ingredientId": "WP_C1252_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Iranian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1253",
+            "compositionId": "WP_C1253",
+            "ingredientId": "WP_C1253_I003",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Iranian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1254",
+            "compositionId": "WP_C1254",
+            "ingredientId": "WP_C1254_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Iranian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1255",
+            "compositionId": "WP_C1255",
+            "ingredientId": "WP_C1255_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Iranian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_AS_037",
+            "compositionId": "WP5_AS_C037",
+            "ingredientId": "WP5_AS_C037_I006",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Nasi_kandar"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_EU_004",
+            "compositionId": "WP5_EU_C004",
+            "ingredientId": "WP5_EU_I0021",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Lasagna"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_EU_006",
+            "compositionId": "WP5_EU_C006",
+            "ingredientId": "WP5_EU_I0032",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/French_tacos"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_EU_008",
+            "compositionId": "WP5_EU_C008",
+            "ingredientId": "WP5_EU_I0037",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Bratwurst"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_EU_009",
+            "compositionId": "WP5_EU_C009",
+            "ingredientId": "WP5_EU_I0041",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Doner_kebab"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_EU_011",
+            "compositionId": "WP5_EU_C011",
+            "ingredientId": "WP5_EU_I0056",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Doner_kebab"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_EU_013",
+            "compositionId": "WP5_EU_C013",
+            "ingredientId": "WP5_EU_I0065",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Varenyky",
+              "https://en.wikipedia.org/wiki/Pierogi",
+              "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_EU_018",
+            "compositionId": "WP5_EU_C018",
+            "ingredientId": "WP5_EU_I0087",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Georgian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_OT_013",
+            "compositionId": "WP5_OT_C013",
+            "ingredientId": "WP5_OT_I0038",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Brazilian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_ASX_007",
+            "compositionId": "WP5_ASX_C007",
+            "ingredientId": "WP5_ASX_C007_I006",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Philippine_adobo"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_ASX_008",
+            "compositionId": "WP5_ASX_C008",
+            "ingredientId": "WP5_ASX_C008_I004",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Sinigang"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_ASX_030",
+            "compositionId": "WP5_ASX_C030",
+            "ingredientId": "WP5_ASX_C030_I007",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Thukpa"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_ASX_034",
+            "compositionId": "WP5_ASX_C034",
+            "ingredientId": "WP5_ASX_C034_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Aloo_gosht"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_ASX_040",
+            "compositionId": "WP5_ASX_C040",
+            "ingredientId": "WP5_ASX_C040_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Tsuivan"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_EUX_025",
+            "compositionId": "WP5_EUX_C025",
+            "ingredientId": "WP5_EUX_I0099",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Shawarma"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_EUX_045",
+            "compositionId": "WP5_EUX_C045",
+            "ingredientId": "WP5_EUX_I0191",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Börek"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_EUX_046",
+            "compositionId": "WP5_EUX_C046",
+            "ingredientId": "WP5_EUX_I0192",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_OTX_016",
+            "compositionId": "WP5_OTX_C016",
+            "ingredientId": "WP5_OTX_I0089",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_OTX_036",
+            "compositionId": "WP5_OTX_C036",
+            "ingredientId": "WP5_OTX_I0173",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Maqluba",
+              "https://en.wikipedia.org/wiki/Emirati_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP6_OT_001",
+            "compositionId": "WP6_OT_C001",
+            "ingredientId": "WP6_OT_001_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Culture_of_Oman",
+              "https://en.wikipedia.org/wiki/Omani_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP6_OT_002",
+            "compositionId": "WP6_OT_C002",
+            "ingredientId": "WP6_OT_002_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Culture_of_Oman",
+              "https://en.wikipedia.org/wiki/Omani_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP6_OT_005",
+            "compositionId": "WP6_OT_C005",
+            "ingredientId": "WP6_OT_005_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Colombian_cuisine",
+              "https://en.wikipedia.org/wiki/Sancocho"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP6_OT_006",
+            "compositionId": "WP6_OT_C006",
+            "ingredientId": "WP6_OT_006_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Saudi_Arabian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_012",
+            "compositionId": "WP7_AS_C012",
+            "ingredientId": "WP7_AS_C012_I004",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Jordanian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_021",
+            "compositionId": "WP7_AS_C021",
+            "ingredientId": "WP7_AS_C021_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Japanese_regional_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_055",
+            "compositionId": "WP7_AS_C055",
+            "ingredientId": "WP7_AS_C055_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Uyghur_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_070",
+            "compositionId": "WP7_AS_C070",
+            "ingredientId": "WP7_AS_C070_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_124",
+            "compositionId": "WP7_AS_C124",
+            "ingredientId": "WP7_AS_C124_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Pakistani_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_128",
+            "compositionId": "WP7_AS_C128",
+            "ingredientId": "WP7_AS_C128_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Mongolian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_129",
+            "compositionId": "WP7_AS_C129",
+            "ingredientId": "WP7_AS_C129_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Mongolian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_136",
+            "compositionId": "WP7_AS_C136",
+            "ingredientId": "WP7_AS_C136_I003",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Lao_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_138",
+            "compositionId": "WP7_AS_C138",
+            "ingredientId": "WP7_AS_C138_I003",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Lao_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_142",
+            "compositionId": "WP7_AS_C142",
+            "ingredientId": "WP7_AS_C142_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Chha_kroeung"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_147",
+            "compositionId": "WP7_AS_C147",
+            "ingredientId": "WP7_AS_C147_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Iranian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_152",
+            "compositionId": "WP7_AS_C152",
+            "ingredientId": "WP7_AS_C152_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Saudi_Arabian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_166",
+            "compositionId": "WP7_AS_C166",
+            "ingredientId": "WP7_AS_C166_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Bengali_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_003",
+            "compositionId": "WP7_EU_003_C",
+            "ingredientId": "WP7_EU_003_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Swedish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_005",
+            "compositionId": "WP7_EU_005_C",
+            "ingredientId": "WP7_EU_005_I003",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Swedish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_006",
+            "compositionId": "WP7_EU_006_C",
+            "ingredientId": "WP7_EU_006_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Swedish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_042",
+            "compositionId": "WP7_EU_042_C",
+            "ingredientId": "WP7_EU_042_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Neapolitan_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_057",
+            "compositionId": "WP7_EU_057_C",
+            "ingredientId": "WP7_EU_057_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/List_of_German_dishes"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_060",
+            "compositionId": "WP7_EU_060_C",
+            "ingredientId": "WP7_EU_060_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/List_of_German_dishes"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_115",
+            "compositionId": "WP7_EU_115_C",
+            "ingredientId": "WP7_EU_115_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Portuguese_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_141",
+            "compositionId": "WP7_EU_141_C",
+            "ingredientId": "WP7_EU_141_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Serbian_cuisine",
+              "https://en.wikipedia.org/wiki/Ra%C5%BEnji%C4%87i"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_148",
+            "compositionId": "WP7_EU_148_C",
+            "ingredientId": "WP7_EU_148_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Hungarian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_152",
+            "compositionId": "WP7_EU_152_C",
+            "ingredientId": "WP7_EU_152_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Hungarian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_154",
+            "compositionId": "WP7_EU_154_C",
+            "ingredientId": "WP7_EU_154_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Hungarian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_157",
+            "compositionId": "WP7_EU_157_C",
+            "ingredientId": "WP7_EU_157_I003",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Belgian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_164",
+            "compositionId": "WP7_EU_164_C",
+            "ingredientId": "WP7_EU_164_I004",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ukrainian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_183",
+            "compositionId": "WP7_EU_183_C",
+            "ingredientId": "WP7_EU_183_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Turkish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_184",
+            "compositionId": "WP7_EU_184_C",
+            "ingredientId": "WP7_EU_184_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Turkish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_186",
+            "compositionId": "WP7_EU_186_C",
+            "ingredientId": "WP7_EU_186_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Turkish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_188",
+            "compositionId": "WP7_EU_188_C",
+            "ingredientId": "WP7_EU_188_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Turkish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_192",
+            "compositionId": "WP7_EU_192_C",
+            "ingredientId": "WP7_EU_192_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Turkish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_200",
+            "compositionId": "WP7_EU_200_C",
+            "ingredientId": "WP7_EU_200_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/American_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_204",
+            "compositionId": "WP7_EU_204_C",
+            "ingredientId": "WP7_EU_204_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/American_Chinese_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_248",
+            "compositionId": "WP7_EU_248_C",
+            "ingredientId": "WP7_EU_248_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Czech_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_256",
+            "compositionId": "WP7_EU_256_C",
+            "ingredientId": "WP7_EU_256_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Polish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_258",
+            "compositionId": "WP7_EU_258_C",
+            "ingredientId": "WP7_EU_258_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Polish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_260",
+            "compositionId": "WP7_EU_260_C",
+            "ingredientId": "WP7_EU_260_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Polish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_276",
+            "compositionId": "WP7_EU_276_C",
+            "ingredientId": "WP7_EU_276_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Scotch_pie"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_EU_290",
+            "compositionId": "WP7_EU_290_C",
+            "ingredientId": "WP7_EU_290_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Greek_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_021",
+            "compositionId": "WP7_OT_C021",
+            "ingredientId": "WP7_OT_021_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Culture_of_Tanzania"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_024",
+            "compositionId": "WP7_OT_C024",
+            "ingredientId": "WP7_OT_024_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Senegalese_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_027",
+            "compositionId": "WP7_OT_C027",
+            "ingredientId": "WP7_OT_C027_R37A_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Dibi_(food)"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_054",
+            "compositionId": "WP7_OT_C054",
+            "ingredientId": "WP7_OT_054_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Brazilian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_063",
+            "compositionId": "WP7_OT_C063",
+            "ingredientId": "WP7_OT_063_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Australian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_074",
+            "compositionId": "WP7_OT_C074",
+            "ingredientId": "WP7_OT_074_I004",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://pt.wikipedia.org/wiki/Arrumadinho"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_081",
+            "compositionId": "WP7_OT_C081",
+            "ingredientId": "WP7_OT_081_I004",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Costa_Rica"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_086",
+            "compositionId": "WP7_OT_C086",
+            "ingredientId": "WP7_OT_086_I007",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://es.wikipedia.org/wiki/Sopa_de_man%C3%AD_(Bolivia)"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_093",
+            "compositionId": "WP7_OT_C093",
+            "ingredientId": "WP7_OT_093_I003",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_tunisienne"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_094",
+            "compositionId": "WP7_OT_C094",
+            "ingredientId": "WP7_OT_094_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_tunisienne"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_096",
+            "compositionId": "WP7_OT_C096",
+            "ingredientId": "WP7_OT_096_I003",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_097",
+            "compositionId": "WP7_OT_C097",
+            "ingredientId": "WP7_OT_097_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_098",
+            "compositionId": "WP7_OT_C098",
+            "ingredientId": "WP7_OT_098_I004",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_121",
+            "compositionId": "WP7_OT_C121",
+            "ingredientId": "WP7_OT_121_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Poc_chuc"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_125",
+            "compositionId": "WP7_OT_C125",
+            "ingredientId": "WP7_OT_125_I007",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Puebla"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_128",
+            "compositionId": "WP7_OT_C128",
+            "ingredientId": "WP7_OT_128_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Mtori"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_129",
+            "compositionId": "WP7_OT_C129",
+            "ingredientId": "WP7_OT_129_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ofe_akw%E1%BB%A5"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_130",
+            "compositionId": "WP7_OT_C130",
+            "ingredientId": "WP7_OT_130_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ofe_Ujuju"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_132",
+            "compositionId": "WP7_OT_C132",
+            "ingredientId": "WP7_OT_132_I004",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Otong_soup"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_133",
+            "compositionId": "WP7_OT_C133",
+            "ingredientId": "WP7_OT_133_I003",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://es.wikipedia.org/wiki/Tallar%C3%ADn_saltado"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_142",
+            "compositionId": "WP7_OT_C142",
+            "ingredientId": "WP7_OT_142_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://es.wikipedia.org/wiki/Minestrone"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP8_GLOBAL_001",
+            "compositionId": "WP8_GLOBAL_C001",
+            "ingredientId": "WP8_GLOBAL_C001_I006",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Sushi"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP9_AS_002",
+            "compositionId": "WP9_AS_C002",
+            "ingredientId": "WP9_AS_C002_I003",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Biryani"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP9_AS_013",
+            "compositionId": "WP9_AS_C013",
+            "ingredientId": "WP9_AS_C013_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Harees"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP9_EU_010",
+            "compositionId": "WP9_EU_C010",
+            "ingredientId": "WP9_EU_C010_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Bosnian_pot"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP9_OT_015",
+            "compositionId": "WP9_OT_C015",
+            "ingredientId": "WP9_OT_015_I007",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Peanut_stew"
+            ],
+            "supportedForGuard": true
+          }
+        ]
+      },
+      "seafood": {
+        "literal": "en:seafood",
+        "matchingFoods": 31,
+        "matchingAssertions": 31,
+        "supportedAssertions": 31,
+        "presenceCounts": {
+          "typical": 6,
+          "optional": 7,
+          "variant_only": 9,
+          "core": 9
+        },
+        "matches": [
+          {
+            "foodId": "WP_D008",
+            "compositionId": "WP_C008",
+            "ingredientId": "WP_C008_I004",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Okonomiyaki"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D017",
+            "compositionId": "WP_C017",
+            "ingredientId": "WP_C017_I004",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Buddha's_delight"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D154",
+            "compositionId": "WP_C154",
+            "ingredientId": "WP_C154_I004",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Gimbap"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D158",
+            "compositionId": "WP_C158",
+            "ingredientId": "WP_C158_I003",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Doenjang-jjigae"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D159",
+            "compositionId": "WP_C159",
+            "ingredientId": "WP_C159_I004",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Sundubu-jjigae"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D175",
+            "compositionId": "WP_C175",
+            "ingredientId": "WP_C175_I005",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Tempura"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D183",
+            "compositionId": "WP_C183",
+            "ingredientId": "WP_C183_I004",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Coffin_bread"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D222",
+            "compositionId": "WP_C222",
+            "ingredientId": "WP_C222_I006",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Phat_kaphrao"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D232",
+            "compositionId": "WP_C232",
+            "ingredientId": "WP_C232_I002",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Satay"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D291",
+            "compositionId": "WP_C291",
+            "ingredientId": "WP_C291_I006",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Quiche"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D301",
+            "compositionId": "WP_C301",
+            "ingredientId": "WP_C301_I005",
+            "status": "supported",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Paella"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D322",
+            "compositionId": "WP_C322",
+            "ingredientId": "WP_C322_I002",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Arroz_de_marisco"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D529",
+            "compositionId": "WP_C529",
+            "ingredientId": "WP_C529_R37A_I003",
+            "status": "supported",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Enchilada"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D970",
+            "compositionId": "WP_C970",
+            "ingredientId": "WP_C970_I003",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Aprapransa"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1002",
+            "compositionId": "WP_C1002",
+            "ingredientId": "WP_C1002_I001",
+            "status": "supported",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Aguachile"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1089",
+            "compositionId": "WP_C1089",
+            "ingredientId": "WP_C1089_I005",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Kimchi-buchimgae"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D1140",
+            "compositionId": "WP_C1140",
+            "ingredientId": "WP_C1140_I007",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Pasembur"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_AS_037",
+            "compositionId": "WP5_AS_C037",
+            "ingredientId": "WP5_AS_C037_I005",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Nasi_kandar"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_ASX_007",
+            "compositionId": "WP5_ASX_C007",
+            "ingredientId": "WP5_ASX_C007_I007",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Philippine_adobo"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_ASX_008",
+            "compositionId": "WP5_ASX_C008",
+            "ingredientId": "WP5_ASX_C008_I005",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Sinigang"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_EUX_003",
+            "compositionId": "WP5_EUX_C003",
+            "ingredientId": "WP5_EUX_I0006",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Irish_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_039",
+            "compositionId": "WP7_AS_C039",
+            "ingredientId": "WP7_AS_C039_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/List_of_Japanese_dishes"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_086",
+            "compositionId": "WP7_AS_C086",
+            "ingredientId": "WP7_AS_C086_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Vietnamese_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_102",
+            "compositionId": "WP7_AS_C102",
+            "ingredientId": "WP7_AS_C102_I004",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_083",
+            "compositionId": "WP7_OT_C083",
+            "ingredientId": "WP7_OT_083_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Costa_Rica"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_084",
+            "compositionId": "WP7_OT_C084",
+            "ingredientId": "WP7_OT_084_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Costa_Rica"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_105",
+            "compositionId": "WP7_OT_C105",
+            "ingredientId": "WP7_OT_105_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://es.wikipedia.org/wiki/Parihuela_(sopa)"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_106",
+            "compositionId": "WP7_OT_C106",
+            "ingredientId": "WP7_OT_106_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://es.wikipedia.org/wiki/Arroz_con_mariscos"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_OT_107",
+            "compositionId": "WP7_OT_C107",
+            "ingredientId": "WP7_OT_107_I003",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Jalea"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP8_GLOBAL_001",
+            "compositionId": "WP8_GLOBAL_C001",
+            "ingredientId": "WP8_GLOBAL_C001_I004",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "optional",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Sushi"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP9_AS_002",
+            "compositionId": "WP9_AS_C002",
+            "ingredientId": "WP9_AS_C002_I004",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Biryani"
+            ],
+            "supportedForGuard": true
+          }
+        ]
+      },
+      "meat broth": {
+        "literal": "en:meat broth",
+        "matchingFoods": 7,
+        "matchingAssertions": 7,
+        "supportedAssertions": 7,
+        "presenceCounts": {
+          "typical": 3,
+          "variant_only": 2,
+          "core": 2
+        },
+        "matches": [
+          {
+            "foodId": "WP_D280",
+            "compositionId": "WP_C280",
+            "ingredientId": "WP_C280_I003",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ossobuco"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP_D364",
+            "compositionId": "WP_C364",
+            "ingredientId": "WP_C364_I001",
+            "status": "supported",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ros%C3%B3%C5%82"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_AS_024",
+            "compositionId": "WP5_AS_C024",
+            "ingredientId": "WP5_AS_C024_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Ramen"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP5_OTX_041",
+            "compositionId": "WP5_OTX_C041",
+            "ingredientId": "WP5_OTX_I0196",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Saleeg"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_004",
+            "compositionId": "WP7_AS_C004",
+            "ingredientId": "WP7_AS_C004_I003",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "typical",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Milmyeon"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP7_AS_080",
+            "compositionId": "WP7_AS_C080",
+            "ingredientId": "WP7_AS_C080_I001",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Soto_Padang"
+            ],
+            "supportedForGuard": true
+          },
+          {
+            "foodId": "WP9_AS_014",
+            "compositionId": "WP9_AS_C014",
+            "ingredientId": "WP9_AS_C014_I004",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "variant_only",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Tharid"
+            ],
+            "supportedForGuard": true
+          }
+        ]
+      },
+      "fishcake": {
+        "literal": "en:fishcake",
+        "matchingFoods": 1,
+        "matchingAssertions": 1,
+        "supportedAssertions": 1,
+        "presenceCounts": {
+          "core": 1
+        },
+        "matches": [
+          {
+            "foodId": "WP7_AS_083",
+            "compositionId": "WP7_AS_C083",
+            "ingredientId": "WP7_AS_C083_I002",
+            "status": "new_source_supported_not_independently_reaudited",
+            "presence": "core",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Vietnamese_cuisine",
+              "https://en.wikipedia.org/wiki/Fishcake"
+            ],
+            "supportedForGuard": true
+          }
+        ]
+      }
+    }
+  },
+  "targetedRetainedRecordExamples": [
+    {
+      "foodId": "WP_D158",
+      "compositionId": "WP_C158",
+      "nameEn": "Doenjang-jjigae",
+      "foodSourceUrls": [
+        "https://en.wikipedia.org/wiki/Doenjang-jjigae"
+      ],
+      "foodScope": "Wikipedia described composition; partial; not every variant or restaurant",
+      "foodAssertionNewlyReread": false,
+      "matchingIngredientSnapshots": [
+        {
+          "id": "WP_C158_I003",
+          "termId": "QA_TERM_1266",
+          "nameKo": "해산물",
+          "nameEn": "seafood",
+          "raw": "seafood",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "form": "as described in source; further processing not resolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Doenjang-jjigae"
+          ]
+        },
+        {
+          "id": "WP_C158_I004",
+          "termId": "QA_TERM_0839",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "form": "as described in source; further processing not resolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Doenjang-jjigae"
+          ]
+        }
+      ],
+      "existingFalseOptionIds": [],
+      "note": "Historical frozen runtime record only; parent must bind applicability to the current full ingredient and composition snapshots and honor current food-specific corrections."
+    },
+    {
+      "foodId": "WP7_AS_004",
+      "compositionId": "WP7_AS_C004",
+      "nameEn": "Milmyeon",
+      "foodSourceUrls": [
+        "https://en.wikipedia.org/wiki/Milmyeon"
+      ],
+      "foodScope": "Wikipedia의 명명된 부분 구성이며 모든 업소·레시피를 대표하지 않음.",
+      "foodAssertionNewlyReread": false,
+      "matchingIngredientSnapshots": [
+        {
+          "id": "WP7_AS_C004_I003",
+          "termId": "QA_TERM_0844",
+          "raw": "meat broth",
+          "nameEn": "meat broth",
+          "nameKo": "",
+          "language": "en",
+          "derivedTranslation": false,
+          "presence": "typical",
+          "role": "component",
+          "form": "명명된 부분 구성; 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Milmyeon"
+          ],
+          "researchTermId": "WP7_AS_T0009"
+        }
+      ],
+      "existingFalseOptionIds": [],
+      "note": "Historical frozen runtime record only; parent must bind applicability to the current full ingredient and composition snapshots and honor current food-specific corrections."
+    },
+    {
+      "foodId": "WP7_AS_083",
+      "compositionId": "WP7_AS_C083",
+      "nameEn": "Bún chả cá",
+      "foodSourceUrls": [
+        "https://en.wikipedia.org/wiki/Vietnamese_cuisine"
+      ],
+      "foodScope": "Wikipedia의 명명된 부분 구성이며 모든 업소·레시피를 대표하지 않음.",
+      "foodAssertionNewlyReread": false,
+      "matchingIngredientSnapshots": [
+        {
+          "id": "WP7_AS_C083_I002",
+          "termId": "WP7_AS_T0177",
+          "raw": "fishcake",
+          "nameEn": "fishcake",
+          "nameKo": "",
+          "language": "en",
+          "derivedTranslation": false,
+          "presence": "core",
+          "role": "component",
+          "form": "명명된 부분 구성; 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Vietnamese_cuisine",
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ],
+          "compositionBasisKo": "정의 본문이 다진 생선살·어육 성분을 명시. 다른 전분·달걀 등의 일반 변형은 상속하지 않음."
+        }
+      ],
+      "existingFalseOptionIds": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "P003"
+      ],
+      "note": "Historical frozen runtime record only; parent must bind applicability to the current full ingredient and composition snapshots and honor current food-specific corrections."
+    }
+  ],
+  "unmappedByThisAmendment": [
+    {
+      "literal": "broth / stock",
+      "reason": "Unqualified liquids may be animal, seafood or vegetable; no exact new rule or meat inference."
+    },
+    {
+      "literal": "vegetable broth / vegetable stock",
+      "reason": "No meat origin is inferred from vegetable-qualified liquids."
+    },
+    {
+      "literal": "meat substitute / plant-based meat / vegan fishcake",
+      "reason": "Qualified substitute terms are not these exact literals and no substring rule is introduced."
+    },
+    {
+      "case": "Samgye-tang missing chicken assertion",
+      "reason": "An absent ingredient assertion cannot be repaired by defining an ingredient term. No new food-source reread or food-specific correction is made."
+    }
+  ],
+  "validation": {
+    "finiteExactRules": 4,
+    "newUniqueExactLanguageRawPairs": 4,
+    "newSources": 0,
+    "originalSources": 72,
+    "originalRules": 77,
+    "proposedMergedRules": 81,
+    "notAnAccuracyEstimate": true,
+    "baseShaPreserved": true,
+    "checksPassed": [
+      "four exact English literals absent in original rules",
+      "every sourceId resolves to an existing read source",
+      "every literal has a source-linked semantic justification",
+      "no specific species or land-only inference for generic meat/broth",
+      "no regional egg inference for fishcake",
+      "no substring or regex applicability",
+      "UNKNOWN only and food-specific/valid FALSE precedence",
+      "original rule file SHA unchanged"
+    ]
+  },
+  "frozenRulesSha256": "d2fe87b4fe0a96a7901a513731246e06dd5a840309cf856184adddee47a79377",
+  "newSourceReads": 0
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-04",
+  "frozenRulesSha256": "d2fe87b4fe0a96a7901a513731246e06dd5a840309cf856184adddee47a79377",
+  "frozenRulesUnchanged": true,
+  "additionalConservativeExposureFoodIds": [
+    "WP7_AS_083"
+  ],
+  "reason": "Final exposure scan includes ingredient.sourceUrls as well as food.sourceUrls. This additional food has a direct read-definition URL in an ingredient assertion. This is conservative source exposure, not a new food-specific source adjudication.",
+  "details": [
+    {
+      "foodId": "WP7_AS_083",
+      "nameEn": "Bún chả cá",
+      "ingredientSourceMatches": [
+        {
+          "ingredientId": "WP7_AS_C083_I002",
+          "rawName": "fishcake",
+          "matchedUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        }
+      ]
+    }
+  ],
+  "actualNewFoodSourceAdjudications": 0,
+  "totalConservativeDefinitionPageOverlapFoods": 53
+}

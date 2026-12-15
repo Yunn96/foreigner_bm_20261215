@@ -1,0 +1,52 @@
+- alert
+- banner:
+  - link "Rondinello":
+    - /url: /
+    - generic: Rondinello
+  - navigation:
+    - link "About":
+      - /url: /about
+    - link "Free Resources":
+      - /url: /free-resources
+    - link "Explore":
+      - /url: /explore
+  - button "Language EN":
+    - generic: language
+    - generic: Language
+    - generic: 🇬🇧
+    - text: EN
+    - generic: expand_more
+  - link "Plan for free":
+    - /url: /create
+    - generic: Plan for free
+- main:
+  - generic: F
+  - generic: F
+  - paragraph: 2 friends have already shared their vibes!
+  - heading "The Basics" [level=1]
+  - paragraph: Who & How Much
+  - generic: Step 1 of 3
+  - link "Skip to Dashboard":
+    - /url: /room/C2KYVQ/dashboard
+    - text: Skip to Dashboard
+    - generic: arrow_forward
+  - generic: Your Name / Family Name*
+  - textbox "Your Name / Family Name*":
+    - /placeholder: e.g. The Smith Family
+  - heading "Budget Range Per Person" [level=3]:
+    - text: Budget Range
+    - generic: Per Person
+  - paragraph: Excluding flights
+  - generic: $1,200 - $3,500
+  - generic: Budget currency
+  - combobox "Budget currency":
+    - option "USD" [selected]
+    - option "EUR"
+    - option "TRY"
+    - option "CZK"
+    - option "GBP"
+  - generic: Min Price
+  - spinbutton "Min Price": "1200"
+  - generic: Max Price
+  - spinbutton "Max Price": "3500"
+  - button "Next Step" [disabled]

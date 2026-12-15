@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-21",
+  "evidenceRecord": "2026-11-21-expanded-source-evidence.json",
+  "authorizationRecord": "2026-11-21-expanded-source-policy.json",
+  "before": {
+    "recordedScopeChecked": 2231,
+    "partial": 13
+  },
+  "after": {
+    "foods": 2244,
+    "countries": 83,
+    "recordedScopeReviewsClosed": 2235,
+    "partialReviews": 9,
+    "remainingToStart": 0,
+    "reviewedDecisions": 16049,
+    "newBlocks": 7296,
+    "previousBlockedPreserved": 8817,
+    "optionPairs": 20196,
+    "noFilterComparisons": 166,
+    "poolChecksIncludingCombinations": 684360,
+    "inScopeChecksIncludingCombinations": 559620,
+    "liveInputHashesChecked": 56
+  },
+  "closedFoodIds": [
+    "WP7_OT_053",
+    "WP9_AS_017",
+    "WP_D1266",
+    "WP7_AS_145"
+  ],
+  "partiallySupplementedFoodIds": [
+    "WP_D1251"
+  ],
+  "newIngredientAssertions": 45,
+  "newAssertionsByFood": {
+    "WP7_OT_053": 3,
+    "WP9_AS_017": 14,
+    "WP_D1266": 1,
+    "WP_D1251": 8,
+    "WP7_AS_145": 19
+  },
+  "incrementalOptionChanges": [
+    {
+      "id": "WP_D1251",
+      "option": "E001",
+      "before": "unknown",
+      "after": "hold"
+    },
+    {
+      "id": "WP_D1251",
+      "option": "E003",
+      "before": "unknown",
+      "after": "hold"
+    },
+    {
+      "id": "WP_D1251",
+      "option": "E004",
+      "before": "unknown",
+      "after": "hold"
+    },
+    {
+      "id": "WP7_AS_145",
+      "option": "P008",
+      "before": "unknown",
+      "after": "hold"
+    },
+    {
+      "id": "WP9_AS_017",
+      "option": "P008",
+      "before": "unknown",
+      "after": "hold"
+    }
+  ],
+  "newTrue": 0,
+  "newFalse": 0,
+  "priorChangedPairsPreserved": 8586,
+  "reviewInputHashesChecked": 186,
+  "unchangedPriorReviewInputs": 178,
+  "modifiedPriorReviewInputs": [
+    "readings/catalog-gt.mjs",
+    "readings/catalog-iran-final-meals.mjs",
+    "readings/catalog-lebanon-regional.mjs",
+    "readings/catalog-morocco-final.mjs",
+    "readings/catalog-pk-local-meals.mjs"
+  ],
+  "addedReviewInputs": [
+    "readings/catalog-partial-deleh-final.mjs",
+    "readings/catalog-partial-expanded-source-final.mjs",
+    "readings/catalog-partial-limun-final.mjs"
+  ],
+  "remainingFoodIds": [
+    "WP_D785",
+    "WP_D1237",
+    "WP_D1245",
+    "WP_D1248",
+    "WP_D1251",
+    "WP_D1288",
+    "WP7_AS_130",
+    "WP7_OT_073",
+    "WP9_OT_014"
+  ],
+  "foodStatusAndOptions": [
+    {
+      "foodId": "WP7_OT_053",
+      "nameEn": "Tukun-ik",
+      "reviewStatus": "recorded_scope_checked",
+      "candidateOptionResults": {
+        "E001": "exclude",
+        "E002": "unknown",
+        "E003": "exclude",
+        "E004": "unknown",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "unknown"
+      }
+    },
+    {
+      "foodId": "WP9_AS_017",
+      "nameEn": "Pakistani chicken with lime",
+      "reviewStatus": "recorded_scope_checked",
+      "candidateOptionResults": {
+        "E001": "exclude",
+        "E002": "exclude",
+        "E003": "exclude",
+        "E004": "exclude",
+        "E005": "exclude",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "hold"
+      }
+    },
+    {
+      "foodId": "WP_D1266",
+      "nameEn": "Limun bel-Qerfa",
+      "reviewStatus": "recorded_scope_checked",
+      "candidateOptionResults": {
+        "E001": "hold",
+        "E002": "hold",
+        "E003": "hold",
+        "E004": "hold",
+        "E005": "hold",
+        "P001": "hold",
+        "P002": "hold",
+        "P003": "hold",
+        "P008": "hold"
+      }
+    },
+    {
+      "foodId": "WP7_AS_145",
+      "nameEn": "Deleh mehshi",
+      "reviewStatus": "recorded_scope_checked",
+      "candidateOptionResults": {
+        "E001": "exclude",
+        "E002": "exclude",
+        "E003": "exclude",
+        "E004": "exclude",
+        "E005": "exclude",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "hold"
+      }
+    },
+    {
+      "foodId": "WP_D1251",
+      "nameEn": "Dampokhtak",
+      "reviewStatus": "partial_source_review",
+      "candidateOptionResults": {
+        "E001": "hold",
+        "E002": "unknown",
+        "E003": "hold",
+        "E004": "hold",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "hold"
+      }
+    }
+  ],
+  "artifacts": {
+    "validation.json": "019a723fb0773c8738cd70445963832da727dc7825a66593b790e6cc7aacc7d0",
+    "food-register.json": "a196af7511b84a44503e14113aa3d6bfbb67b65e920fb7bd222bf404c7e35632",
+    "verified-foods.md": "5c7958074ca2efa9e997eb0e8fb696930bd2bd3743e3fef53780f0eaf93eae82"
+  },
+  "application": "review copy only",
+  "dietaryReliabilityGate": "failed; unchanged",
+  "limitations": [
+    "기록 조리형 검수 진행률99.60%는 정확도 수치가 아님.",
+    "새 독립 표본을 검수하거나 업소 전 배합·안전성·완전 레시피를 인증하지 않음.",
+    "사용자 앱·동결 입력56개 보존; 배포·커밋·push 없음."
+  ],
+  "ingredientAssertionCountsCheckedAgainstBuiltRegister": {
+    "WP7_OT_053": 3,
+    "WP9_AS_017": 14,
+    "WP_D1266": 1,
+    "WP_D1251": 8,
+    "WP7_AS_145": 19
+  }
+}

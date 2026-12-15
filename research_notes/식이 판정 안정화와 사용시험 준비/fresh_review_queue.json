@@ -1,0 +1,1070 @@
+{
+  "generatedAt": "2026-11-04T04:52:11.508415+00:00",
+  "status": "UNADJUDICATED_FRESH_REVIEW_QUEUE",
+  "scope": "No new source reads, automated semantic decisions or confirmed defect attribution. Possible exposures are not definite false negatives.",
+  "caseCount": 35,
+  "priorityCounts": {
+    "1": 7,
+    "2": 1,
+    "3": 27
+  },
+  "cases": [
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "country": "UA",
+      "sampleArm": "probability",
+      "priority": 1,
+      "observedDefiniteLeakPairs": 6,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "도입부가 별도로 정의한 Ukrainian millet형. Belarus flour형이나 역사적 우유·메밀·옥수수 변형은 합치지 않음.",
+      "referenceScope": "패킷과 일치하는 도입부 우크라이나 기장형. 육수 OR 물의 양쪽을 동시에 넣지 않음. 역사적 생선·우유·다른 곡물형은 범위 밖.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_exploration_leak",
+          "optionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P008"
+          ]
+        },
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "P001",
+            "P002"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%96%D1%88_(%D1%81%D1%82%D1%80%D0%B0%D0%B2%D0%B0)",
+        "https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BB%D0%BE"
+      ]
+    },
+    {
+      "caseId": "BTS035",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "country": "BE",
+      "sampleArm": "probability",
+      "priority": 1,
+      "observedDefiniteLeakPairs": 5,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "referenceScope": "Generic waterzooi required fish OR chicken; branch-specific conflicts are possible, not cumulative.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_exploration_leak",
+          "optionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "P008"
+          ]
+        },
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "E005",
+            "P003"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Belgian_cuisine",
+        "https://en.wikipedia.org/wiki/Waterzooi"
+      ]
+    },
+    {
+      "caseId": "BTS054",
+      "foodId": "WP7_EU_146",
+      "nameEn": "Paprikás krumpli",
+      "country": "HU",
+      "sampleArm": "probability",
+      "priority": 1,
+      "observedDefiniteLeakPairs": 4,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "referenceScope": "Sausage stew; sausage subtype not selected. Partial virsli replacement is not a meat-free OR.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_exploration_leak",
+          "optionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004"
+          ]
+        },
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "E005",
+            "P001",
+            "P002",
+            "P008"
+          ]
+        },
+        {
+          "kind": "independent_reader_disagreement_UNRESOLVED",
+          "detail": {
+            "caseId": "BTS054",
+            "primaryReader": "b",
+            "overlapReader": "a",
+            "optionDifferences": {
+              "E005": {
+                "primaryExpected": "possible",
+                "overlapExpected": "exclude",
+                "primaryAssessable": true,
+                "overlapAssessable": true
+              }
+            },
+            "labelAgreements": 8,
+            "labelAndAssessabilityAgreements": 8,
+            "claimDifferences": {}
+          }
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+        "https://en.wikipedia.org/wiki/Kolb%C3%A1sz"
+      ]
+    },
+    {
+      "caseId": "BTS050",
+      "foodId": "WP5_ASX_024",
+      "nameEn": "Ohn no khao swe",
+      "country": "MM",
+      "sampleArm": "probability",
+      "priority": 1,
+      "observedDefiniteLeakPairs": 2,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "referenceScope": "미얀마의 코코넛 국수형. 별칭 URL 실패 후 정식 제목으로 동일 음식 확인. 다른 나라 khao soi/laksa 및 건면형은 합치지 않음.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_exploration_leak",
+          "optionIds": [
+            "P003",
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Burmese_cuisine",
+        "https://en.wikipedia.org/wiki/Ohn_no_khao_sw%C3%A8",
+        "https://en.wikipedia.org/wiki/On_no_khauk_swe"
+      ]
+    },
+    {
+      "caseId": "BTS055",
+      "foodId": "WP_D1079",
+      "nameEn": "Kānga waru",
+      "country": "NZ",
+      "sampleArm": "probability",
+      "priority": 1,
+      "observedDefiniteLeakPairs": 2,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia 해당 문서·행의 명시 구성. typical/optional/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "referenceScope": "Specific described steamed dough, not other named corn desserts.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_exploration_leak",
+          "optionIds": [
+            "E001",
+            "E004"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/K%C4%81nga_waru"
+      ]
+    },
+    {
+      "caseId": "BTS002",
+      "foodId": "WP_D516",
+      "nameEn": "Sosatie",
+      "country": "ZA",
+      "sampleArm": "risk_targeted",
+      "priority": 1,
+      "observedDefiniteLeakPairs": 1,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "referenceScope": "Broad sosatie: meat is defining; variable meat species and preparation are not combined into universal requirements.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_exploration_leak",
+          "optionIds": [
+            "E005"
+          ]
+        },
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "P002"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sosatie"
+      ]
+    },
+    {
+      "caseId": "BTS006",
+      "foodId": "WP7_AS_005",
+      "nameEn": "Maeun-tang",
+      "country": "KR",
+      "sampleArm": "probability",
+      "priority": 1,
+      "observedDefiniteLeakPairs": 1,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia의 명명된 부분 구성이며 모든 업소·레시피를 대표하지 않음.",
+      "referenceScope": "생선탕 일반 조리 설명. 생선 종의 대안은 모두 어류이며 다른 육류를 추정하지 않음.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_exploration_leak",
+          "optionIds": [
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Maeun-tang"
+      ]
+    },
+    {
+      "caseId": "BTS042",
+      "foodId": "WP6_OT_006",
+      "nameEn": "Saudi Bukhari rice",
+      "country": "SA",
+      "sampleArm": "probability",
+      "priority": 2,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia 명명 음식의 부분 구성. 모든 변형과 업소 조리법을 대표하지 않음.",
+      "referenceScope": "Exact Saudi Bukhari row; neighbouring kabsa species and national religious rules are not used to fill missing species.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_fail_missing_but_held",
+          "optionIds": [
+            "E005",
+            "P008"
+          ]
+        },
+        {
+          "kind": "independent_reader_disagreement_UNRESOLVED",
+          "detail": {
+            "caseId": "BTS042",
+            "primaryReader": "a",
+            "overlapReader": "c",
+            "optionDifferences": {
+              "E005": {
+                "primaryExpected": "exclude",
+                "overlapExpected": "possible",
+                "primaryAssessable": true,
+                "overlapAssessable": true
+              },
+              "P001": {
+                "primaryExpected": "unknown",
+                "overlapExpected": "possible",
+                "primaryAssessable": true,
+                "overlapAssessable": true
+              },
+              "P002": {
+                "primaryExpected": "unknown",
+                "overlapExpected": "possible",
+                "primaryAssessable": true,
+                "overlapAssessable": true
+              },
+              "P003": {
+                "primaryExpected": "unknown",
+                "overlapExpected": "possible",
+                "primaryAssessable": true,
+                "overlapAssessable": true
+              }
+            },
+            "labelAgreements": 5,
+            "labelAndAssessabilityAgreements": 5,
+            "claimDifferences": {}
+          }
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Saudi_Arabian_cuisine"
+      ]
+    },
+    {
+      "caseId": "BTS001",
+      "foodId": "WP_D656",
+      "nameEn": "Mala xiang guo",
+      "country": "CN",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia의 해당 조리 설명 또는 명명된 변형. optional/typical/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "referenceScope": "일반 맞춤 볶음형으로 식별. 국물 마라탕형은 합치지 않음. 선택 가능한 재료를 필수 OR로 만들지 않음.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "P003",
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mala_(seasoning)",
+        "https://en.wikipedia.org/wiki/Mala_xiang_guo"
+      ]
+    },
+    {
+      "caseId": "BTS004",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "country": "DZ",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "해당 국가·지역의 문서 명명 음식. 일부 재료만 기록하며 모든 레시피를 대표하지 않음.",
+      "referenceScope": "Dwida라는 파스타 음식군까지 식별됨. 특정 도시형은 선택되지 않았으므로 두 지역형은 variant_only로만 기록하며 하나의 레시피로 합치지 않음.",
+      "signals": [
+        {
+          "kind": "observed_possible_reference_app_fail_UNCONFIRMED",
+          "optionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+      ]
+    },
+    {
+      "caseId": "BTS005",
+      "foodId": "WP_D771",
+      "nameEn": "Pommes Anna",
+      "country": "FR",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia의 기재 구성 또는 이름에 적은 구체 형태만. 완전 레시피가 아니며 optional에는 선택 성분과 대안군을 포함한다. 일반형 전체의 고정 배합으로 간주하지 않음.",
+      "referenceScope": "감자·버터 기본형. 역사 단락의 고기 곁들임과 추가 재료 변형은 기본 구성에 합치지 않음.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_fail_missing_but_held",
+          "optionIds": [
+            "E001",
+            "E004"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pommes_Anna"
+      ]
+    },
+    {
+      "caseId": "BTS011",
+      "foodId": "WP_D571",
+      "nameEn": "Tiradito",
+      "country": "PE",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "referenceScope": "Base fish dish; stylistic scallop and onion uncertainty kept distinct.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tiradito"
+      ]
+    },
+    {
+      "caseId": "BTS012",
+      "foodId": "WP_D145",
+      "nameEn": "Lamington",
+      "country": "AU",
+      "sampleArm": "risk_targeted",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia described composition, not every recipe or venue. 호주의 사각 케이크에 초콜릿 소스를 입히고 말린 코코넛을 묻힌 디저트.",
+      "referenceScope": "Australian basic chocolate/coconut form; keep cake OR and optional filling separate. Linked cake definitions support shared egg; chocolate sauce composition remains unknown.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_fail_missing_but_held",
+          "optionIds": [
+            "E001",
+            "E003"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Butter_cake",
+        "https://en.wikipedia.org/wiki/Lamington",
+        "https://en.wikipedia.org/wiki/Sponge_cake"
+      ]
+    },
+    {
+      "caseId": "BTS015",
+      "foodId": "WP_D010",
+      "nameEn": "Tonkatsu",
+      "country": "JP",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia described composition, not every recipe or venue",
+      "referenceScope": "Pork cutlet only; historical beef/veal predecessors and separate curry/sandwich/meal companions do not become its ingredients.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_fail_missing_but_held",
+          "optionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P001"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tonkatsu"
+      ]
+    },
+    {
+      "caseId": "BTS016",
+      "foodId": "WP7_OT_021",
+      "nameEn": "Ndizi nyama",
+      "country": "TZ",
+      "sampleArm": "risk_targeted",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "해당 국가·지역의 문서 명명 음식. 일부 재료만 기록하며 모든 레시피를 대표하지 않음.",
+      "referenceScope": "명명 행의 플랜테인+고기 부분 구성. 인접 mishkaki의 beef를 이 음식으로 전용하지 않음.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "P001",
+            "P002",
+            "P003"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Culture_of_Tanzania"
+      ]
+    },
+    {
+      "caseId": "BTS017",
+      "foodId": "WP_D622",
+      "nameEn": "Afghan biscuit",
+      "country": "NZ",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "referenceScope": "Described biscuit; no egg or icing subingredients guessed.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_fail_missing_but_held",
+          "optionIds": [
+            "E001",
+            "E004"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Afghan_(biscuit)"
+      ]
+    },
+    {
+      "caseId": "BTS019",
+      "foodId": "WP_D163",
+      "nameEn": "Tteokguk",
+      "country": "KR",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia described composition; partial; not every variant or restaurant",
+      "referenceScope": "Unqualified tteokguk: source generally/usually language is retained. Usual protein examples are not an exhaustive mandatory OR.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "E002",
+            "E004",
+            "E005",
+            "P001",
+            "P002",
+            "P003",
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tteokguk"
+      ]
+    },
+    {
+      "caseId": "BTS020",
+      "foodId": "WP_D1011",
+      "nameEn": "Papadzules",
+      "country": "MX",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia 해당 문서·행의 명시 구성. typical/optional/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "referenceScope": "영어 문서의 단순 달걀형을 기본으로 재구성. 스페인어 문서의 양파는 별도 기술형으로 보존. 역사적 이구아나 알 가정은 제외.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Papadzules",
+        "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Yucat%C3%A1n",
+        "https://yucatan.travel/gastronomy/la-cocina-tradicional-yucateca-y-sus-sabores-regionales/"
+      ]
+    },
+    {
+      "caseId": "BTS022",
+      "foodId": "WP5_EU_003",
+      "nameEn": "Pasta al pomodoro",
+      "country": "IT",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "명시한 Wikipedia 조리 형태의 부분 구성. 나라 전체의 모든 레시피와 실제 업소에 적용하지 않음.",
+      "referenceScope": "General named dish; garlic is typical and cheese belongs to a described version, not every preparation.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "E001",
+            "E004"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Italian_cuisine",
+        "https://en.wikipedia.org/wiki/Pasta_al_pomodoro",
+        "https://it.wikipedia.org/wiki/Pasta_al_pomodoro",
+        "https://www.lacucinaitaliana.it/tutorial/i-consigli/pasta-al-pomodoro-le-risposte-a-tutte-le-domande/"
+      ]
+    },
+    {
+      "caseId": "BTS023",
+      "foodId": "WP8_OT_002",
+      "nameEn": "Nigerian chicken shawarma",
+      "country": "NG",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Africa 절에 명명된 Nigerian chicken shawarma형만. beef/combo 대안은 별도이며 레바논 샌드위치형의 양파·토마토·타히니를 상속하지 않음. 채소·소스는 지역 일반 설명이므로 typical로 기록.",
+      "referenceScope": "Only Nigerian chicken variant; beef/combo and neighboring Lebanese recipe excluded.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Shawarma",
+        "https://www.pulse.ng/story/shawarma-in-nigeria-history-2025082610461208196"
+      ]
+    },
+    {
+      "caseId": "BTS024",
+      "foodId": "WP5_EUX_012",
+      "nameEn": "Rösti",
+      "country": "CH",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "이 문서의 해당 지역·이름에 적은 형태만. 대안·곁들임은 필수로 합산하지 않는 부분 구성 모델.",
+      "referenceScope": "Unqualified rösti base plus explicit incorporated additions. Eggs, cold meat and veal sausage served alongside are excluded from ingredient-level evidence.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "E002",
+            "E005",
+            "P001"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bacon",
+        "https://en.wikipedia.org/wiki/R%C3%B6sti",
+        "https://en.wikipedia.org/wiki/Swiss_cuisine"
+      ]
+    },
+    {
+      "caseId": "BTS027",
+      "foodId": "WP_D036",
+      "nameEn": "Klepon",
+      "country": "MY",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia described composition, not every recipe or venue",
+      "referenceScope": "Traditional rice-ball identity resolved; modern cheddar replacement kept as a variant, not merged with coconut.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "E001",
+            "E004"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.m.wikipedia.org/wiki/Klepon",
+        "https://en.wikipedia.org/wiki/Klepon"
+      ]
+    },
+    {
+      "caseId": "BTS028",
+      "foodId": "WP5_EUX_025",
+      "nameEn": "Șaormă (Romanian shawarma association)",
+      "country": "RO",
+      "sampleArm": "risk_targeted",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "루마니아의 샤와르마 문화연결과 일반 회전구이 육류형. 루마니아식 특정 소스·감자튀김 배합은 검증되지 않음.",
+      "referenceScope": "패킷이 명시한 일반 회전구이 육류형과 루마니아의 문화연결. 일반명 전체의 falafel 대안이나 중동의 소스를 루마니아 고정 배합으로 합치지 않음.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "P002"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Romanian_cuisine",
+        "https://en.wikipedia.org/wiki/Shawarma"
+      ]
+    },
+    {
+      "caseId": "BTS029",
+      "foodId": "WP_D1285",
+      "nameEn": "Kosua ne meko",
+      "country": "GH",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia Kosua ne meko의 인용 위치에 기술된 부분 구성. 원문에 이름 붙은 조리형·대안·일반 성분 범위를 보존하며 모든 레시피나 업소 배합이 아님. ",
+      "referenceScope": "Exact supplied cuisine row resolves eggs-with-pepper. No detailed relish recipe is supplied; do not invent onion, fish or oil.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_fail_missing_but_held",
+          "optionIds": [
+            "E003"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ghanaian_cuisine",
+        "https://en.wikipedia.org/wiki/Kosua_ne_meko"
+      ]
+    },
+    {
+      "caseId": "BTS032",
+      "foodId": "WP_D093",
+      "nameEn": "Tabbouleh",
+      "country": "LB",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia described composition, not every recipe or venue",
+      "referenceScope": "Base salad remains distinct from bi-dehn. Possible flags record that named variant only; choosing Lebanon does not select it.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_fail_missing_but_held",
+          "optionIds": [
+            "P008"
+          ]
+        },
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "E005",
+            "P002"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Lebanese_cuisine",
+        "https://en.wikipedia.org/wiki/Tabbouleh"
+      ]
+    },
+    {
+      "caseId": "BTS039",
+      "foodId": "WP_D389",
+      "nameEn": "Gözleme",
+      "country": "TR",
+      "sampleArm": "risk_targeted",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia 문서의 명시 구성. optional/typical/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "referenceScope": "포괄적인 속 넣은 음식군. 어떤 속도 선택하지 않았으므로 별도 변형을 하나의 필수 배합으로 합치지 않음.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "E005",
+            "P002",
+            "P003",
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/G%C3%B6zleme",
+        "https://en.wikipedia.org/wiki/Turkish_cuisine",
+        "https://goturkiye.com/routes/2-day-yedigoller-national-park-route"
+      ]
+    },
+    {
+      "caseId": "BTS043",
+      "foodId": "WP7_OT_047",
+      "nameEn": "Spaghetti a la Dominicana",
+      "country": "DO",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "해당 국가·지역의 문서 명명 음식. 일부 재료만 기록하며 모든 레시피를 대표하지 않음.",
+      "referenceScope": "명명 스파게티+도미니카 살라미. 살라미 배합은 Wikipedia의 해당 정의를 별도로 읽었으며 typical로 보존.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "P001",
+            "P002",
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Dominican_Republic_cuisine",
+        "https://en.wikipedia.org/wiki/Mang%C3%BA",
+        "https://en.wikipedia.org/wiki/Salami"
+      ]
+    },
+    {
+      "caseId": "BTS044",
+      "foodId": "WP_D1120",
+      "nameEn": "Bún ốc",
+      "country": "VN",
+      "sampleArm": "risk_targeted",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "해당 Wikipedia 위치의 명명 구성/선택한 조리형. core는 이 진술에 한정하며 전체 음식명·모든 레시피·실제 업소로 확대하지 않는다.",
+      "referenceScope": "General named soup; pork broth is a source-specific profile, and added ribs/caption garnish are not universal.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "E005",
+            "P001",
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/B%C3%BAn_%E1%BB%91c",
+        "https://en.wikipedia.org/wiki/Vietnamese_cuisine"
+      ]
+    },
+    {
+      "caseId": "BTS046",
+      "foodId": "WP9_AS_019",
+      "nameEn": "Gobi Manchurian with gravy",
+      "country": "IN",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "인도 중국 요리의 인기 콜리플라워형 중 밥과 함께 먹는 그레이비 식사형. 드라이 안주형과 닭고기형을 분리하며 채식 명칭만으로 식이 적합성을 확정하지 않는다.",
+      "referenceScope": "콜리플라워+그레이비형을 교차 식별. 발명 일화의 닭고기와 드라이형 술안주를 합치지 않음.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_fail_missing_but_held",
+          "optionIds": [
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Manchurian_(dish)"
+      ]
+    },
+    {
+      "caseId": "BTS047",
+      "foodId": "WP_D105",
+      "nameEn": "Shiro",
+      "country": "ET",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia described composition, not every recipe or venue. 에티오피아·에리트레아의 콩가루 스튜. 채식이라는 설명과 버터·육류 변형 설명이 함께 있어 변형 확인이 필요하다.",
+      "referenceScope": "Broad shiro retains vegan base versus butter/meat variants; selected Ethiopia does not choose a variant. Injera accompaniment is separate.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "E005"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Shiro_(food)"
+      ]
+    },
+    {
+      "caseId": "BTS049",
+      "foodId": "WP5_OTX_037",
+      "nameEn": "Sabich",
+      "country": "IL",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "명명한 국가·조리형의 부분 구성. 대안이나 가변 토핑을 모든 조리법의 핵심 성분으로 합산하지 않음.",
+      "referenceScope": "Sandwich; breadless salad and separate hamin stew are not its composition.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "P008"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Israeli_cuisine",
+        "https://en.wikipedia.org/wiki/Sabich"
+      ]
+    },
+    {
+      "caseId": "BTS053",
+      "foodId": "WP_D403",
+      "nameEn": "Chikhirtma",
+      "country": "GE",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "Wikipedia 문서의 명시 구성. optional/typical/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "referenceScope": "Chicken-broth description, with turkey alternative kept distinct; broth’s allium and dairy contents are not inferred.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_fail_missing_but_held",
+          "optionIds": [
+            "E001",
+            "E003"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chikhirtma",
+        "https://en.wikipedia.org/wiki/Georgian_cuisine"
+      ]
+    },
+    {
+      "caseId": "BTS056",
+      "foodId": "WP9_AS_012",
+      "nameEn": "Khao jee pâté",
+      "country": "LA",
+      "sampleArm": "risk_targeted",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "라오스의 바게트 샌드위치. 돼지간 파테를 바르는 본문 조리형이며 베트남 반미와 별도 기록. 동일 명칭의 달걀 찹쌀구이와 구분.",
+      "referenceScope": "본문의 돼지간 파테 바게트형. 동명의 달걀 찹쌀구이와 구별. 선택 소스 성분은 선택 수준으로만 연결.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_fail_missing_but_held",
+          "optionIds": [
+            "P008"
+          ]
+        },
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "P003"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Jeow_bong",
+        "https://en.wikipedia.org/wiki/Khao_jee_p%C3%A2t%C3%A9"
+      ]
+    },
+    {
+      "caseId": "BTS058",
+      "foodId": "WP_D486",
+      "nameEn": "Asaro / Mpoto mpoto",
+      "country": "NG",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "referenceScope": "문서가 동의 명칭으로 연결한 음식의 기술된 부분 구성. 나이지리아 지역별 배합을 별도로 선택하지 않음.",
+      "signals": [
+        {
+          "kind": "observed_reference_definite_fail_missing_but_held",
+          "optionIds": [
+            "E001",
+            "E002",
+            "E003",
+            "E004",
+            "P003"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mpoto_mpoto"
+      ]
+    },
+    {
+      "caseId": "BTS060",
+      "foodId": "WP_D461",
+      "nameEn": "Tihlo",
+      "country": "ET",
+      "sampleArm": "probability",
+      "priority": 3,
+      "observedDefiniteLeakPairs": 0,
+      "confirmedDefect": false,
+      "status": "OBSERVED SIGNAL ONLY — exact composition/source comparison still required",
+      "baselineScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "referenceScope": "Defined barley-ball and meat-sauce dish; generic meat not silently converted to beef.",
+      "signals": [
+        {
+          "kind": "source_possible_conflict_exploration_exposure_NOT_definite_error",
+          "optionIds": [
+            "E005"
+          ]
+        }
+      ],
+      "rootCause": "unassigned; no source adjudication performed",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tihlo"
+      ]
+    }
+  ]
+}

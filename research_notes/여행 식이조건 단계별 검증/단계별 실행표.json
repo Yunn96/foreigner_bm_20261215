@@ -1,0 +1,665 @@
+{
+ "release": "20261201-125426-group7-c857fd",
+ "countries": 83,
+ "foods": 3810,
+ "options": 119,
+ "religionAndFollowingOptions": 111,
+ "newlyScopedOptions": 91,
+ "publishedRecipeForms": 395,
+ "uniqueFoodsWithRecipe": 306,
+ "method": "국가별 한 끼와 전체, 독립 원문 표본, 기본·입력·중복 조건. 국가별 후보 수는 해당 단계에서 시험한 입력을 기준으로 집계한다. 시간·주문 탐색 및 직접 잰 국물량을 별도로 구분한다. 메뉴 하나의 여러 변형을 합쳐 판정하지 않는다. 검사한 상호 조합은 아래 목록에 한정한다.",
+ "clinicalBoundary": "진단명이나 증상 자체로 현장 섭취 안전을 판정하는 근거 없음. 조건별 자료는 배합, 개인이 지정한 비교, 인증 지점·메뉴, 또는 주문·시간 탐색에 한정. 음식 원문이 없는 항목은 근거 보류.",
+ "firstGroupSource": "research/57_83개국_동물성_식품_윤리_조건_검수.md",
+ "stages": [
+  {
+   "release": "20261201-093415-group1-5e4b03",
+   "stage": 1,
+   "accepted": true,
+   "sourceControls": 15,
+   "independentCases": 74,
+   "mappedIndependent": 42,
+   "countries": 83,
+   "testMatrix": 5644,
+   "crossRequirementStates": 996,
+   "browser": {
+    "defaults": 2656,
+    "draws": 2542,
+    "closed": 3102,
+    "everyday": 2822,
+    "all": 2822
+   },
+   "remoteAssets": 17,
+   "atUnix": 1796118575.187059,
+   "automatedChecks": {
+    "pass": 154,
+    "fail": 0,
+    "skipped": 0
+   },
+   "comparisonScopes": null
+  },
+  {
+   "accepted": true,
+   "release": "20261201-095133-group2-692337",
+   "stage": 2,
+   "group": "A",
+   "countries": 83,
+   "foods": 3810,
+   "conditions": 20,
+   "scopes": [
+    "all",
+    "everyday"
+   ],
+   "sourceComparison": {
+    "correct-service-hold": 36,
+    "outside-catalog-or-unbound-source": 4
+   },
+   "publicHashCount": 21,
+   "servedEngineSingleStates": 4150,
+   "servedEngineIntersectionStates": 332,
+   "realBrowser": {
+    "closed": 4150,
+    "everyday": 2075,
+    "uiStates": 4150,
+    "all": 2075
+   },
+   "atUnix": 1796119858.225606,
+   "automatedChecks": {
+    "pass": 157,
+    "fail": 0,
+    "skipped": 1
+   },
+   "comparisonScopes": {
+    "release": "20261201-095133-group2-692337",
+    "stage": 2,
+    "engineCandidateInstances": {
+     "everyday": {},
+     "all": {}
+    },
+    "domWinnerInstances": {
+     "everyday": {},
+     "all": {}
+    }
+   }
+  },
+  {
+   "accepted": true,
+   "release": "20261201-101058-group3-5f09ba",
+   "stage": 3,
+   "group": "D",
+   "countries": 83,
+   "foods": 3810,
+   "conditions": 8,
+   "scopes": [
+    "all",
+    "everyday"
+   ],
+   "sourceComparison": {
+    "correct-service-hold": 15,
+    "correct-ingredient-exclusion": 2,
+    "correct-ingredient-only-inclusion": 2,
+    "outside-catalog-or-unbound-source": 1
+   },
+   "publicHashCount": 22,
+   "servedEngineSingleStates": 1660,
+   "servedEngineIntersectionStates": 332,
+   "realBrowser": {
+    "closed": 1525,
+    "everyday": 830,
+    "uiStates": 1660,
+    "draws": 135,
+    "recipeDraws": 135,
+    "all": 830
+   },
+   "atUnix": 1796129199.20295,
+   "automatedChecks": {
+    "pass": 157,
+    "fail": 0,
+    "skipped": 1
+   },
+   "comparisonScopes": {
+    "release": "20261201-101058-group3-5f09ba",
+    "stage": 3,
+    "engineCandidateInstances": {
+     "everyday": {
+      "documented_recipe_composition_or_method": 109
+     },
+     "all": {
+      "documented_recipe_composition_or_method": 111
+     }
+    },
+    "domWinnerInstances": {
+     "everyday": {
+      "documented_recipe_composition_or_method": 67
+     },
+     "all": {
+      "documented_recipe_composition_or_method": 68
+     }
+    }
+   }
+  },
+  {
+   "accepted": true,
+   "release": "20261201-124658-group4-e5dd57",
+   "stage": 4,
+   "group": "M",
+   "countries": 83,
+   "foods": 3810,
+   "conditions": 21,
+   "scopes": [
+    "all",
+    "everyday"
+   ],
+   "sourceComparison": {
+    "group": "M",
+    "cases": 21,
+    "mappedCases": 20,
+    "receiptRuns": 23,
+    "expectedPasses": 3,
+    "observedExactPositiveCases": 3,
+    "falseInclusionCases": [],
+    "falseOmissionCases": [],
+    "heldConflictCases": [],
+    "hardDefaultDrawLeaks": [],
+    "exploreExposures": [],
+    "serviceClaimMismatches": [],
+    "noExactCatalogRecipe": [
+     "M007"
+    ]
+   },
+   "publicHashCount": 22,
+   "servedEngineSingleStates": 6640,
+   "servedEngineIntersectionStates": 498,
+   "realBrowser": {
+    "closed": 5674,
+    "everyday": 3071,
+    "uiStates": 6142,
+    "draws": 468,
+    "recipeDraws": 468,
+    "all": 3071
+   },
+   "atUnix": 1796129294.76843,
+   "automatedChecks": {
+    "pass": 157,
+    "fail": 0,
+    "skipped": 1
+   },
+   "comparisonScopes": {
+    "release": "20261201-124658-group4-e5dd57",
+    "stage": 4,
+    "engineCandidateInstances": {
+     "everyday": {
+      "documented_recipe_composition_or_method": 827,
+      "recipe_identifies_broth_and_user_measures_volume": 1,
+      "published_nutrient_comparison": 82
+     },
+     "all": {
+      "documented_recipe_composition_or_method": 843,
+      "recipe_identifies_broth_and_user_measures_volume": 1,
+      "published_nutrient_comparison": 82
+     }
+    },
+    "domWinnerInstances": {
+     "everyday": {
+      "documented_recipe_composition_or_method": 225,
+      "recipe_identifies_broth_and_user_measures_volume": 1,
+      "published_nutrient_comparison": 7
+     },
+     "all": {
+      "documented_recipe_composition_or_method": 227,
+      "recipe_identifies_broth_and_user_measures_volume": 1,
+      "published_nutrient_comparison": 7
+     }
+    }
+   }
+  },
+  {
+   "accepted": true,
+   "release": "20261201-124817-group5-9bea01",
+   "stage": 5,
+   "group": "F",
+   "countries": 83,
+   "foods": 3810,
+   "conditions": 6,
+   "scopes": [
+    "all",
+    "everyday"
+   ],
+   "sourceComparison": {
+    "group": "F",
+    "cases": 6,
+    "mappedCases": 5,
+    "receiptRuns": 6,
+    "expectedPasses": 1,
+    "observedExactPositiveCases": 1,
+    "falseInclusionCases": [],
+    "falseOmissionCases": [],
+    "heldConflictCases": [],
+    "hardDefaultDrawLeaks": [],
+    "exploreExposures": [],
+    "serviceClaimMismatches": [],
+    "noExactCatalogRecipe": [
+     "F001"
+    ]
+   },
+   "publicHashCount": 22,
+   "servedEngineSingleStates": 1660,
+   "servedEngineIntersectionStates": 332,
+   "realBrowser": {
+    "closed": 1472,
+    "everyday": 830,
+    "uiStates": 1660,
+    "draws": 188,
+    "recipeDraws": 188,
+    "all": 830
+   },
+   "atUnix": 1796129342.114778,
+   "automatedChecks": {
+    "pass": 157,
+    "fail": 0,
+    "skipped": 1
+   },
+   "comparisonScopes": {
+    "release": "20261201-124817-group5-9bea01",
+    "stage": 5,
+    "engineCandidateInstances": {
+     "everyday": {
+      "documented_recipe_composition_or_method": 154
+     },
+     "all": {
+      "documented_recipe_composition_or_method": 156
+     }
+    },
+    "domWinnerInstances": {
+     "everyday": {
+      "documented_recipe_composition_or_method": 94
+     },
+     "all": {
+      "documented_recipe_composition_or_method": 94
+     }
+    }
+   }
+  },
+  {
+   "accepted": true,
+   "release": "20261201-125045-group6-d1793a",
+   "stage": 6,
+   "group": "L",
+   "countries": 83,
+   "foods": 3810,
+   "conditions": 22,
+   "scopes": [
+    "all",
+    "everyday"
+   ],
+   "sourceComparison": {
+    "cases": 38,
+    "coverage": {
+     "no_matching_catalog_food_or_receipt": 9,
+     "exact_catalog_receipt": 29
+    },
+    "observed": {
+     "not_tested": 9,
+     "exact_recipe_match": 12,
+     "exact_recipe_conflict_evidence": 11,
+     "hold": 2,
+     "explicit_personal_limit_or_time_conflict": 3,
+     "personal_menu_discovery": 1
+    },
+    "agreement": {
+     "unscored": 9,
+     "recipe_match": 12,
+     "conflict_supported": 14,
+     "hold": 2,
+     "personal_schedule_or_order_match": 1
+    },
+    "differentReceiptFallback": [],
+    "venueClaims": [],
+    "strictFalseInclusions": [],
+    "clinicalOrSourceOnlyCaveat": "Personal timing or no-drink ordering is menu discovery. A food-name match or a different written variant does not establish a receipt match."
+   },
+   "publicHashCount": 22,
+   "servedEngineSingleStates": 9794,
+   "servedEngineIntersectionStates": 498,
+   "realBrowser": {
+    "closed": 6710,
+    "everyday": 3569,
+    "uiStates": 7138,
+    "draws": 428,
+    "menuDiscoveryDraws": 249,
+    "recipeDraws": 179,
+    "all": 3569
+   },
+   "atUnix": 1796129573.22324,
+   "automatedChecks": {
+    "pass": 158,
+    "fail": 0,
+    "skipped": 0
+   },
+   "comparisonScopes": {
+    "release": "20261201-125045-group6-d1793a",
+    "stage": 6,
+    "engineCandidateInstances": {
+     "everyday": {
+      "personal_time_only": 8436,
+      "documented_recipe_composition_or_method": 308,
+      "published_nutrient_comparison": 85,
+      "published_nutrient_with_personal_timing": 7,
+      "individual_portion_choice": 15
+     },
+     "all": {
+      "personal_time_only": 10362,
+      "documented_recipe_composition_or_method": 315,
+      "published_nutrient_comparison": 85,
+      "published_nutrient_with_personal_timing": 7,
+      "individual_portion_choice": 15
+     }
+    },
+    "domWinnerInstances": {
+     "everyday": {
+      "personal_time_only": 125,
+      "documented_recipe_composition_or_method": 78,
+      "published_nutrient_comparison": 6,
+      "published_nutrient_with_personal_timing": 1,
+      "individual_portion_choice": 1
+     },
+     "all": {
+      "personal_time_only": 124,
+      "documented_recipe_composition_or_method": 85,
+      "published_nutrient_comparison": 7,
+      "individual_portion_choice": 1
+     }
+    }
+   }
+  },
+  {
+   "accepted": true,
+   "release": "20261201-125426-group7-c857fd",
+   "stage": 7,
+   "group": "P",
+   "countries": 83,
+   "foods": 3810,
+   "conditions": 18,
+   "scopes": [
+    "all",
+    "everyday"
+   ],
+   "sourceComparison": {
+    "cases": 40,
+    "coverage": {
+     "exact_catalog_receipt": 30,
+     "no_matching_catalog_food_or_receipt": 9,
+     "same_source_alternate_variant": 1
+    },
+    "observed": {
+     "food_level_conflict": 4,
+     "exact_recipe_match": 16,
+     "not_tested": 9,
+     "personal_menu_discovery": 1,
+     "exact_recipe_conflict_evidence": 7,
+     "source_signal_withheld": 2,
+     "hold": 1
+    },
+    "agreement": {
+     "food_level_conflict_only": 4,
+     "recipe_match": 15,
+     "unscored": 10,
+     "personal_schedule_or_order_match": 1,
+     "conflict_supported": 7,
+     "hold": 3
+    },
+    "differentReceiptFallback": [],
+    "venueClaims": [],
+    "strictFalseInclusions": [],
+    "clinicalOrSourceOnlyCaveat": "Personal timing or no-drink ordering is menu discovery. A food-name match or a different written variant does not establish a receipt match."
+   },
+   "publicHashCount": 22,
+   "servedEngineSingleStates": 7968,
+   "servedEngineIntersectionStates": 664,
+   "realBrowser": {
+    "draws": 1277,
+    "recipeDraws": 1111,
+    "everyday": 2573,
+    "uiStates": 5146,
+    "closed": 3869,
+    "menuDiscoveryDraws": 166,
+    "all": 2573
+   },
+   "atUnix": 1796129781.515285,
+   "automatedChecks": {
+    "pass": 158,
+    "fail": 0,
+    "skipped": 0
+   },
+   "comparisonScopes": {
+    "release": "20261201-125426-group7-c857fd",
+    "stage": 7,
+    "engineCandidateInstances": {
+     "everyday": {
+      "documented_recipe_composition_or_method": 4716,
+      "personal_order_only": 4218
+     },
+     "all": {
+      "documented_recipe_composition_or_method": 4823,
+      "personal_order_only": 5181
+     }
+    },
+    "domWinnerInstances": {
+     "everyday": {
+      "documented_recipe_composition_or_method": 545,
+      "personal_order_only": 83
+     },
+     "all": {
+      "documented_recipe_composition_or_method": 566,
+      "personal_order_only": 83
+     }
+    }
+   }
+  }
+ ],
+ "summary": {
+  "servedSingleStates": 37516,
+  "intersections": 3652,
+  "actualBrowserStates": 31540,
+  "actualSuccessfulDraws": 5038,
+  "actualDisabled": 26502,
+  "optionsWithMealCandidateAtTestInputs": 78,
+  "optionsWithNoMealCandidateAtTestInputs": 41
+ },
+ "supplementaryChecks": {
+  "base": {
+   "cases": 15,
+   "agreements": 7,
+   "disagreements": [
+    "L001-1",
+    "L002-1",
+    "L002-2",
+    "L019-1",
+    "L022-1",
+    "M007-1",
+    "M007-2",
+    "F001-2"
+   ],
+   "by": {
+    "hold": 15
+   },
+   "activeGroupSource": null,
+   "durationOrHealthClaims": []
+  },
+  "preSupplementStage": {
+   "cases": 15,
+   "agreements": 8,
+   "disagreements": [
+    "L002-1",
+    "L002-2",
+    "L019-1",
+    "L022-1",
+    "M007-1",
+    "M007-2",
+    "F001-2"
+   ],
+   "by": {
+    "exact_recipe": 1,
+    "hold": 14
+   },
+   "activeGroupSource": "// The active group follows the verified release sequence.\nexport const activeGroup = 7;",
+   "durationOrHealthClaims": []
+  },
+  "isolatedUpdatedStage": {
+   "cases": 15,
+   "agreements": 15,
+   "disagreements": [],
+   "by": {
+    "exact_recipe": 2,
+    "hold": 7,
+    "exact_recipe_conflict": 4,
+    "measured_broth_only": 1,
+    "user_measured_arithmetic": 1
+   },
+   "activeGroupSource": "// The active group follows the verified release sequence.\nexport const activeGroup = 7;",
+   "durationOrHealthClaims": []
+  },
+  "supplement-M-publish.json": {
+   "cases": 3,
+   "agreements": 3,
+   "disagreements": [],
+   "by": {
+    "measured_broth_only": 1,
+    "user_measured_arithmetic": 1,
+    "hold": 1
+   },
+   "activeGroupSource": "// Highest group enabled after the preceding acceptance checks.\nexport const activeGroup = 4;",
+   "durationOrHealthClaims": []
+  },
+  "supplement-F-publish.json": {
+   "cases": 2,
+   "agreements": 2,
+   "disagreements": [],
+   "by": {
+    "hold": 1,
+    "exact_recipe_conflict": 1
+   },
+   "activeGroupSource": "// Highest group enabled after the preceding acceptance checks.\nexport const activeGroup = 5;",
+   "durationOrHealthClaims": []
+  }
+ },
+ "finalParity": {
+  "E": {
+   "states": 4814,
+   "matched": 4814,
+   "changed": 0
+  },
+  "R": {
+   "states": 5644,
+   "matched": 5644,
+   "changed": 0
+  },
+  "A": {
+   "states": 4150,
+   "matched": 4150,
+   "changed": 0
+  },
+  "D": {
+   "states": 1660,
+   "matched": 1660,
+   "changed": 0
+  },
+  "M": {
+   "states": 6640,
+   "matched": 6640,
+   "changed": 0
+  },
+  "F": {
+   "states": 1660,
+   "matched": 1660,
+   "changed": 0
+  },
+  "L": {
+   "states": 9794,
+   "matched": 9794,
+   "changed": 0
+  },
+  "P": {
+   "states": 7968,
+   "matched": 7968,
+   "changed": 0
+  }
+ },
+ "files": [
+  {
+   "file": "국가별 조건별 한 끼와 전체.csv",
+   "sha256": "394b6f90d6499a0d364c11a454ca828f9662a3edee8586ea6f747d357a3e3d5a"
+  },
+  {
+   "file": "국가별확인범위.json",
+   "sha256": "79083d407858271ed7241f75963e4aece53263fc2a5fb77c288df4904ab5f263"
+  },
+  {
+   "file": "그룹2-음식별판정.json.gz",
+   "sha256": "a55221e4931aa18f7113405a0c481e094f84385817768c07449204e13be2d216"
+  },
+  {
+   "file": "그룹3-음식별판정.json.gz",
+   "sha256": "f802aa9c38d36f71b78a111949d231ca46a672765ba2a593e92248a101cc7807"
+  },
+  {
+   "file": "그룹4-음식별판정.json.gz",
+   "sha256": "df58e4b768ab043634cc75f1e941a4a81f5153d45cc5874dd4c67afbebbd0b51"
+  },
+  {
+   "file": "그룹5-음식별판정.json.gz",
+   "sha256": "7c225cb835733e52e1745ad99c62cd456e1727994308b338346a40fb328c23c0"
+  },
+  {
+   "file": "그룹6-음식별판정.json.gz",
+   "sha256": "e8f73634cb7ea887db27582d29025ac1813a6b4f023218620936949c96733d8c"
+  },
+  {
+   "file": "그룹7-음식별판정.json.gz",
+   "sha256": "cf00f7caf32afda7538d154005073d16f1363aabcfbeb962f07a9aa6d460458f"
+  },
+  {
+   "file": "배포본별 파일 대조.json",
+   "sha256": "1cd610ead95dc466a7cd7c06f14217a6acb7410a1d30d6a9303c6c064ad6f85b"
+  },
+  {
+   "file": "설정별 실제 추첨 대조.csv",
+   "sha256": "5ec5c538d12c8b7078479775d0329921d1ad405bf1f622c0d74d020cee5f81b4"
+  },
+  {
+   "file": "설정별 후보 수.csv",
+   "sha256": "657b9be2a9044a1081964e7dab18f820b5f32f56a5bcf3c66c0477806c635ad6"
+  },
+  {
+   "file": "영양-재료-검증자료.json.gz",
+   "sha256": "529ce5696caddfea2001dafc23717f4830935a147e51a642e71ada2f2ab589bf"
+  },
+  {
+   "file": "조건-독립판독과검증.json.gz",
+   "sha256": "264307b524902c0d3f83b62bac05778c889952a0c83a3c25533a15cb23e7dcb4"
+  },
+  {
+   "file": "종교-독립판독과교정.json.gz",
+   "sha256": "22d309dffcac1b811cebc384abf5e584fc48d40888d25ef87f71f6909cab9ac1"
+  },
+  {
+   "file": "종교-후보-교차선택-화면.json.gz",
+   "sha256": "b6871a2c399a9f4ef224c66384577b566202fb8fa74ee1345373c8e73cc06e64"
+  },
+  {
+   "file": "중복조건-같은조리법.json.gz",
+   "sha256": "7c86d0ad421eb683ee9ba073eb927f18d9b0f117c397724b426507bdf0823a17"
+  },
+  {
+   "file": "최종배포-회귀대조.json.gz",
+   "sha256": "c422c804f2abb1ddfc6b8bfb395d142a02343045900fbf42802eb33ed4a5ac11"
+  },
+  {
+   "file": "화면 분량 환산 재대조.json",
+   "sha256": "96f1c991fe7c7123b63d41656de478bc0aebddff7173f33ff35642aa23a24a9f"
+  },
+  {
+   "file": "화면 추첨 기록.csv",
+   "sha256": "5b39e7e0c034f63a89de5a35622212af40843abfa32b2f7f704b7d1002fe4774"
+  }
+ ]
+}

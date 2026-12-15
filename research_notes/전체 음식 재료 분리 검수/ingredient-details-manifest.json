@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "inputHashes": {
+    "mvp/food-roulette/public/data/catalog.json": "63e1a2ed194a7c6f88143a370bad67ec48738f1aa32e1344a2c7836f1a29801c",
+    "mvp/food-roulette/public/data/meal-scope-country.json": "0e162c795d483b4a110cec1f255c805edbaf304f899a3e7d90a1043f181dec5f",
+    "mvp/food-roulette/public/data/dining-scope-census.json": "e547cf180a109c8b57a45e46907dea45b05b05d2fc6886dd4e0c32379987e3fd",
+    "mvp/food-roulette/public/data/dietary-corrections.json": "27b8c39a3691d95502cabc198ef3b6d0ea085f48683811ebbc18c2b08d92a14a",
+    "mvp/food-roulette/public/data/ingredient-guards.json": "cbad53dc5b2269205db38079c35aeeb192251bb764d3e1c64d644d40651b4c15"
+  },
+  "evidenceHashes": {
+    "gap_review_additions.json": "fb022ce20e4f784c02fcc9f97c34e3f121401ee9f1f14d258ca270f3c9cd8fcb",
+    "gap_review_supplement.json": "d5f41ba0e705e6e273d3072ccdd8d041f093d7595a9cfd7ad88b455048904938",
+    "inventory_review.json": "29a7bac89134f4a8e25da35e91992f3c1283837d2ff812b1e9d954a444430e8c",
+    "expression_review_a.json": "32f838f37bac6c8a694872d1bca9121fe3678d8574a40c877a463ce519f6e750",
+    "expression_review_b.json": "d021e5deb036c5d09008b94da5f9ff968d8633813205a906ced1d86eaf0136ed",
+    "component_definitions.json": "980de1983908a776a21c76cb6c4f14142cac8a52b01a7dfc77bfffdbfcf22580",
+    "ingredient-recipe-source-policy.json": "526ee7456ed1bf64f641bd186f8558f104166bb13fde5ebdc029f2d283eecac0",
+    "ingredient-current-notes.json": "f8a7770dfaf1b7cfd1eca42072875124134c97993e10d8037f0b1cfd7fabef69",
+    "expression_review_a_cases.json": "b2a86436fa0aae2ec622828bcae9ef72aa8e460309bbc505f1011844add9ef83",
+    "expression_review_b_cases.json": "a0d4229ef75a95611024dce1c74090214ef7ab319117f8b104404eb62703ca1c",
+    "source-retrieval-ledger.json": "969209d3baf49fb2aa21a3f72dfb428140eb23e9206770bc76ce1c01c1721c4b",
+    "gap_review_before_peer_qc.json": "2da852e5d5f38765c45bbde880c92daf2f21fa434df8aa27f82b6dfffb035d5a",
+    "gap_review_peer_qc_receipt.json": "d0af0e702a27787778a8b35554c5e6f0b90e78821379c8808cf718298779f50d"
+  },
+  "outputPath": "mvp/food-roulette/public/data/ingredient-details.json",
+  "outputSha256": "3ccbc7ab20ae15a0099dc07ce21f7f9d0ccabce21a7f4e4f9b3c4e112682bfd3",
+  "snapshotSha256": "988f66b12962b5ad5540740c33c78f3a08bbae7b11e79c7b58c3177671ff0b01",
+  "meta": {
+    "foodCount": 2244,
+    "countryCount": 83,
+    "historicalAssertionCount": 9770,
+    "assertionCount": 10959,
+    "newReviewedAssertionCount": 1189,
+    "nonemptyFoods": 2241,
+    "emptyFoods": 3,
+    "newlyReviewedFoods": 282,
+    "compoundDefinitionCount": 48,
+    "linkedCompoundAssertions": 1017,
+    "sourceCount": 1557,
+    "sourceRetrievalCounts": {
+      "retrieved": 10,
+      "unresolved": 157,
+      "unavailable": 80,
+      "not_attempted_host_block": 1221
+    },
+    "sourceReviewScope": "New specific sections and inherited prior review receipts are distinguished from fresh machine retrieval. Full 2244-food semantic re-audit is not complete.",
+    "recipeCompleteness": "not_established_for_all_foods",
+    "automaticDietaryOptionEffect": "existing_exact_rules_direct_holds_only",
+    "exactIngredientEffect": "source_reviewed_direct_holds_only",
+    "allPreservedAssertionAuditFlagCounts": {
+      "compound_definition_unresolved": 975,
+      "compound_definition_linked": 718,
+      "generic_ingredient_identity": 1209,
+      "unresolved_textual_alternative": 172,
+      "previously_unresolved_alternatives": 130,
+      "no_historical_ingredient_assertions": 57,
+      "term_name_or_language_differs": 19,
+      "translation_pending": 39,
+      "missing_nameKo": 499
+    },
+    "auditScope": "All original and new assertions, including superseded display rows. Automated flags are candidates, not confirmed defects or unresolved semantic-case counts.",
+    "activeAssertionAuditFlagCounts": {
+      "compound_definition_unresolved": 922,
+      "compound_definition_linked": 718,
+      "generic_ingredient_identity": 1209,
+      "unresolved_textual_alternative": 10,
+      "previously_unresolved_alternatives": 12,
+      "term_name_or_language_differs": 19,
+      "translation_pending": 39,
+      "missing_nameKo": 474
+    },
+    "historicalAssertionAuditFlagCounts": {
+      "compound_definition_unresolved": 883,
+      "compound_definition_linked": 674,
+      "generic_ingredient_identity": 1102,
+      "unresolved_textual_alternative": 172,
+      "previously_unresolved_alternatives": 127,
+      "term_name_or_language_differs": 19,
+      "translation_pending": 39,
+      "missing_nameKo": 499
+    },
+    "activeDisplayAssertionCount": 10703,
+    "supersededHistoricalAssertionCount": 256,
+    "newDirectAssertionFoods": 266,
+    "focusedReviewFoodCount": 282,
+    "focusedReviewFoodCountScope": "Foods with a recorded review disposition; includes inaccessible, name-only, unchanged and unresolved cases. Not a count of fully source-supported recipes.",
+    "newFoodSourceReadReceiptCount": 317,
+    "newFoodSourceReadUniqueUrlCount": 281,
+    "newDefinitionSourceReadUniqueUrlCount": 45,
+    "newAllSourceReadUniqueUrlCount": 326,
+    "newSourceReadScope": "Exact URL union of read receipts for specific sections. Some receipts concern names or unresolved composition; this is not full article verification or all-food completeness.",
+    "expressionReview": {
+      "foodCount": 214,
+      "caseCount": 275,
+      "dispositions": {
+        "split": 255,
+        "unchanged": 17,
+        "unresolved": 3
+      },
+      "unresolvedCases": [
+        {
+          "foodId": "WP_D072",
+          "assertionId": "WP_C072_I002",
+          "reasonKo": "현재 Savory spinach pie의 재료절에서 시금치와 치즈·양파류는 직접 확인되지만 spinach or leafy greens라는 일반 대안 전체는 확인되지 않았다. 대체 잎채소 종류·조리형을 추정해서 추가하지 않는다.",
+          "sourceRead": true
+        },
+        {
+          "foodId": "WP_D081",
+          "assertionId": "WP_C081_I003",
+          "reasonKo": "Kutia 원문을 sugar·honey 위치로 두 번 열었으나 모두 timeout이었다. 기존 honey or sugar를 새 원문 확인 완료로 세지 않는다.",
+          "sourceRead": false
+        },
+        {
+          "foodId": "WP_D418",
+          "assertionId": "WP_C418_I002",
+          "reasonKo": "세 이름은 양념 문장에 명시되지만 yogurt and lemon juice or tomato puree의 괄호 범위는 불명확함. 각각 가능한 양념으로만 보강하고 필수·완전한 OR 가지는 보류함.",
+          "sourceRead": true
+        }
+      ],
+      "scope": "All 275 detected historical grouped-expression assertions, not all ingredient sentences or all recipe variants."
+    },
+    "remainingEmptyFoods": [
+      {
+        "foodId": "WP_D967",
+        "nameEn": "Maasa",
+        "nameKo": "마아사"
+      },
+      {
+        "foodId": "WP9_OT_008",
+        "nameEn": "Costa Rican chop suey",
+        "nameKo": "코스타리카식 찹수이"
+      },
+      {
+        "foodId": "WP9_OT_014",
+        "nameEn": "Khanz u-bnin",
+        "nameKo": "칸즈 우브닌 샌드위치"
+      }
+    ],
+    "machineContextCandidateCount": 8,
+    "approvedIngredientSourceUrls": [
+      "https://www.gobatumi.com/en/news/rogor-gavertot-qobuletshi-plajs-mighma-%E2%80%93-turistuli-gzamkvlevi",
+      "https://www.visitgreece.gr/en/experiences/gastronomy/greek-wines/traditional-wintertime-dishes"
+    ],
+    "approvedIngredientSourceHosts": [
+      "www.gobatumi.com",
+      "www.visitgreece.gr"
+    ]
+  }
+}

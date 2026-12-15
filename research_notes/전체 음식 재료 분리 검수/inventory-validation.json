@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-05",
+  "command": "node --test mvp/food-roulette/tests/ingredient-details-data.test.js",
+  "tests": 10,
+  "passed": 10,
+  "failed": 0,
+  "outputSha256": "3ccbc7ab20ae15a0099dc07ce21f7f9d0ccabce21a7f4e4f9b3c4e112682bfd3",
+  "inputHashes": {
+    "mvp/food-roulette/public/data/catalog.json": "63e1a2ed194a7c6f88143a370bad67ec48738f1aa32e1344a2c7836f1a29801c",
+    "mvp/food-roulette/public/data/meal-scope-country.json": "0e162c795d483b4a110cec1f255c805edbaf304f899a3e7d90a1043f181dec5f",
+    "mvp/food-roulette/public/data/dining-scope-census.json": "e547cf180a109c8b57a45e46907dea45b05b05d2fc6886dd4e0c32379987e3fd",
+    "mvp/food-roulette/public/data/dietary-corrections.json": "27b8c39a3691d95502cabc198ef3b6d0ea085f48683811ebbc18c2b08d92a14a",
+    "mvp/food-roulette/public/data/ingredient-guards.json": "cbad53dc5b2269205db38079c35aeeb192251bb764d3e1c64d644d40651b4c15"
+  },
+  "scope": [
+    "2244 IDs and 83 countries exact coverage",
+    "original 9770 assertion objects and five source files byte-preserved",
+    "exact term and source receipt integrity",
+    "275 grouped expressions with complete disposition ledger",
+    "shared modifiers and nested AND-within-OR",
+    "noninheritance of compound definition children",
+    "honest retrieval and recipe completeness limits",
+    "current country coverage counts"
+  ],
+  "excludedClaims": [
+    "all-food semantic accuracy",
+    "complete recipes",
+    "restaurant safety",
+    "actual user usability validation"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-22",
+  "foodIds": [
+    "WP7_AS_130",
+    "WP_D1288"
+  ],
+  "policy": "2026-11-21-expanded-source-policy.json",
+  "previousTurnAssessment": {
+    "classification": "progress_in_source_elimination_only",
+    "record": "2026-11-22-lebanon-source-followup.json",
+    "reason": "새 아랍어 간행물의 재인용·조리자 공백을 실제 읽어 미채택 근거를 보존했다. 음식 완료·실행 재료 변경은 없으며 같은 상세 근거 공백은 지속된다."
+  },
+  "sources": [
+    {
+      "foodId": "WP7_AS_130",
+      "url": "https://www.telegraphindia.com/my-kolkata/food/zow-shungo-to-ema-datshi-ara-to-ngaja-traditional-dishes-you-must-try-on-your-next-trip-to-bhutan/cid/2046904",
+      "status": "기존 기사 원문 재확인",
+      "readRange": "저자84행·가이드105–106행·다른 조리사의 별도 음식122–123행",
+      "finding": "기자 Kalpana Sunder·가이드 Sithup·다른 음식 조리사 Tshering Phuntsho의 귀속은 구별해야 한다. 목표 조리자·조리유 미확인.",
+      "runtimeAdopted": false,
+      "newIndependentSource": false
+    },
+    {
+      "foodId": "WP7_AS_130",
+      "url": "https://library.sce.edu.bt/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=16469",
+      "title": "Authentic Bhutanese cookbook",
+      "status": "Samtse College of Education 도서관 서지 원문 직접 확인",
+      "readRange": "13–20행 및 운영주체45행",
+      "finding": "Punap Ugyen Wangchuk, Jomo Publications, 2014, 83쪽, ISBN9789993668343. 조리책 존재는 확인되나 Zow shungo 수록 여부·해당 페이지·배합은 없다. Normal view 연결은 Cache miss.",
+      "runtimeAdopted": false
+    },
+    {
+      "foodId": "WP7_AS_130",
+      "url": "https://inspiredbybhutan.com/products/authentic-bhutanese-cookbook",
+      "status": "판매처 책 소개 원문 직접 확인",
+      "readRange": "8–10행·샘플 이미지 연결22–31행",
+      "finding": "2024판·저자·27레시피 소개는 읽었으나 목표 수록 확인은 아니다. 공개 샘플 이미지 링크는 width 미치환404/Cache miss, 정상 크기 경로도 웹 도구에서 접근 불가. 이미지나 목차를 읽었다고 기록하지 않는다. 구매·장바구니·문의 없음.",
+      "runtimeAdopted": false
+    },
+    {
+      "foodId": "WP_D1288",
+      "url": "https://bestofvegan.com/ghanaian-cuisine/",
+      "title": "Culture Tuesday: An Exploration of Ghanaian Cuisine",
+      "status": "기사 원문 직접 확인",
+      "readRange": "필자16·57행, 간식 목록45행, 다른 레시피47–55행",
+      "finding": "필자는 Samantha Onyemenam. Emo dokonu는 쌀떡이라는 목록 소개뿐이다. Afia Amoako가 귀속된 상세 레시피는 오크라 스튜이며 목표 음식의 배합이 아니다. 비건 매체의 소개를 음식 일반의 모든 성분 부재나 식이 통과로 바꾸지 않는다.",
+      "runtimeAdopted": false
+    }
+  ],
+  "searchOnlyLeads": [
+    {
+      "url": "https://listserv.linguistlist.org/pipermail/ads-l/2004-January/035751.html",
+      "finding": "기존1995년 요리책의 Emo Dokon16쪽 목차 기록 재등장. 상세 본문은 이번에도 미확보."
+    },
+    {
+      "url": "https://www.marymartin.com/web/selectedCatalog?catalogno=1559",
+      "finding": "Foods of the Kingdom of Bhutan 서지·판매 안내가 재등장. 목표 레시피나 요리책 본문을 확인한 것으로 세지 않음."
+    },
+    {
+      "url": "https://www.scribd.com/document/710209502/Taste-of-Bhutan",
+      "finding": "기존 이용자 업로드 자료가 검색에 재등장. 검색에서 Magic Media ApS·Dechen Wangmo 표기가 보였으나 허가 재수록·조리자 이력·전문 원 발행본을 확인하지 못해 채택하지 않음. 다른 동명이인과 연결하지 않음. 본문 원문 열람으로 세지 않음."
+    },
+    {
+      "url": "https://colemanpublication.com/wp-content/uploads/2023/09/CULTURAL_LANDSCAPES_AND_FOOD_PRODUCTION_IN_GHANA-FULL-NOTES.pdf",
+      "finding": "쌀떡 소개 목록 검색 단서. 목표 상세 배합 미확보; 이번 원문 열람 아님."
+    },
+    {
+      "url": "https://yalealumniservicecorps.org/sites/default/files/files/Ghana%20Newsletter/newsletter5.pdf",
+      "finding": "쌀떡 소개 목록 검색 단서. 대학 관련 호스팅을 전문 조리 배합의 증거로 전용하지 않음; 이번 원문 열람 아님."
+    }
+  ],
+  "searchScope": [
+    "Emo dokon / Emo dokonu / emo dokono / omo dokon 및 rice kenkey 조리법",
+    "Zow shungo의 실명 조리자·gov.bt·교육/기관 도메인",
+    "Foods of the Kingdom of Bhutan 저자·출판사·공개 본문",
+    "Authentic Bhutanese Cookbook의 저자·도서관·목표 수록 여부"
+  ],
+  "result": {
+    "recordedScopeReviewsClosed": 2235,
+    "partialReviews": 9,
+    "remainingToStart": 0,
+    "newCompletedReviews": 0,
+    "newIngredientAssertions": 0,
+    "newOptionChanges": 0
+  },
+  "freshResumeAudit": {
+    "priorBlockedAudit": "2026-11-21-third-resume-impasse-audit.json",
+    "precedingTurn": "2026-11-22-lebanon-source-followup.json",
+    "historicalBlockedTurnCountCarriedForward": false,
+    "consecutiveResumedTurnsWithSameBlocker": 2,
+    "status": "active; threshold not reached",
+    "sameCondition": "남은9개 음식의 허용 상세 배합 또는 이름·조리형 관계 해명 근거 부족"
+  },
+  "integrity": {
+    "reviewInputsChecked": 186,
+    "liveInputsChecked": 56,
+    "outputs": {
+      "validation.json": "09df161c0f12496f719bde0e37e885e3b472f2383a7539f7400c57971abbb04a",
+      "food-register.json": "82bb9d4998adc3c659678f851765b0a659a8f0ca674b70cdbcb7630595f65f58",
+      "verified-foods.md": "4e1630aa3dc2982668b40f70c11b58bd451fa10735c806c4707e7cea0a6609df"
+    }
+  },
+  "newCandidateExecutions": 0,
+  "dietaryReliabilityGate": "failed; unchanged",
+  "liveApplicationChanged": false,
+  "externalContactPurchaseDeployCommitPush": false
+}

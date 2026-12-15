@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-21",
+  "scope": [
+    "WP_D785",
+    "WP_D1237"
+  ],
+  "purpose": "재개 후 조지아 명칭·채소 용어 확인. 새로운 기관 교재 본문을 확보했으나 미확인 음식 대응을 자동 채택하지 않음.",
+  "completionClaim": false,
+  "sources": [
+    {
+      "url": "https://serviceajara.ge/Textbook/1160/",
+      "publisher": "Department of Tourism and Resorts of Ajara / Tourism Product Development Agency",
+      "title": "კულინარიული მოგზაურობა აჭარაში",
+      "yearOnOfficialPage": 2022,
+      "status": "official page and its public linked PDF directly read",
+      "acquisition": "공개 교재 소개의 다운로드 링크를 일반 GET으로 취득. 검색 도구가 application/octet-stream을 지원하지 않아 정상 공개 다운로드로 읽음. 접근 제한 우회 없음. 임시 다운로드 Key는 기록하지 않음.",
+      "pdfPages": 189,
+      "bytes": 50181167,
+      "sha256": "9373a0415a95b7249111b476369a67f2b13f6772546f4c35266e320f501883ef",
+      "localFile": "artifacts/resume/2026-11-21-ajara-2022/culinary-trip-ajara-2022.pdf",
+      "readRange": "기관 안내38–46행; PDF1 표지·2–3 목차; PDF32/인쇄34 Kapshia taghanei; PDF50/인쇄52 Malakhto; PDF62/인쇄64 Luqu Dudei; PDF186–189/인쇄188–191 용어풀이",
+      "findings": [
+        "2024년252쪽판·2026년161쪽판과 파일·페이지·배합이 다른 공개189쪽 교재다. 소개의2022년과 PDF 생성연도를 확인했고 책 자체의 별도 ISBN은 확인하지 못했다.",
+        "인쇄34의 멸치요리 재료표는 Sotolie를 괄호 안에서 비트의 mkhali로 설명한다. 인쇄190 용어표는 pkhali=mkhali를 병기한다. 식물 재료 의미를 뒷받침하는 기관 원문이지만 해당 멸치요리의 다른 재료는 Lu Dudey에 옮기지 않는다.",
+        "인쇄64의 Sarpi Luqu Dudei는 kejera mkhali·호두·버터·고수·소금·고추와 조리용 물을 명시한다. 조리절에서 부푼 부분과 잎을 구별한다. 콩은 해당 재료표에 기재되지 않는다. 기존 Wiki Lu Dudey의 콩·red pkhali형과 동일 배합으로 합치지 않는다.",
+        "인쇄52의 Malakhto는 깍지콩·호두·마늘·고추·고수·소금·리크·미숙포도즙과 조리절의 정제버터·토마토·물, 건조 깍지콩 겨울형을 명시한다. 이미 반영한 기관2026형과 같은 종류의 구성으로 새 중복 진술을 만들지 않았다. GNTA 치즈 설명의 정정 근거는 아니다."
+      ],
+      "limit": "선정 페이지 직접 판독이며189쪽 전체의 음식 검수가 아니다. 모든 동명 음식·전 레시피·부재·업소 적합성 보증이 아니다."
+    },
+    {
+      "url": "https://agronews.ge/lazuri-kulinaria-_-qaphshia-taghanai-lududei-lazuru-bureghi-mukhlama/",
+      "publisher": "AgroNews",
+      "author": "Keti Kvichidze",
+      "namedCook": "Nazimi",
+      "readRange": "62–68·81·86행",
+      "status": "previously adopted source reopened for lexical bridge",
+      "finding": "64행의 Sotolie(red pkhali)는 멸치요리 문맥에 나온다.68행 Lu Dudey는 콩과 greens를 설명하고81행은 pkhali-lobio로 풀이한다. 기관2022 교재의 Sotolie 풀이와 대조할 수 있지만 원문이 Lu Dudey의 red pkhali를 직접 특정한 문장은 아니다."
+    },
+    {
+      "url": "https://culinaryexpeditiongeorgia.wordpress.com/2022/07/25/გემრიელი-აჭარა-3/",
+      "actualReadUrl": "https://culinaryexpeditiongeorgia.wordpress.com/",
+      "publisher": "Keti Kvichidze personal culinary expedition blog",
+      "author": "Keti Kvichidze",
+      "namedCooks": [
+        "Marina Numanishvili",
+        "Irakli Todadze"
+      ],
+      "readRange": "루트의2022-07-25 기사7–34·46–52행",
+      "status": "root article directly read; permalink tool cache miss",
+      "finding": "Sarpi 실습 취재의 Luqu Dudei 계량표와 조리자를 확인했다. 설명에는 콩이 등장하지만 재료표에는 없다. 버터와 복부 지방이 함께 기재되고 기관2022/2024 배합과 양·지방 구성이 다르다. 기관 행사와 같은 장소/인물이더라도 개인 글의 모든 재료를 기관 발행물로 취급하지 않는다.",
+      "runtimeAdopted": false
+    },
+    {
+      "url": "https://www.ambebi.ge/article/291529-rogor-mzaddeba-iaxni-baklava-burme-borano-da-ach/",
+      "publisher": "Ambebi.GE",
+      "interviewee": "Keti Kvichidze",
+      "authorAttribution": "개별 기자 미표시; 공개 HTML NewsArticle의 author는 Organization AMBEBI.GE",
+      "readRange": "39·44·83–88행 및 공개 HTML 저자 메타데이터",
+      "status": "directly read; not accepted as a newly qualified recipe source",
+      "finding": "Sotolie를 붉은 비트잎으로 풀이하고 Luqu Dudei의 단어 뜻과 Arhavi 체험을 설명한다. 기존 허용 범위의 실명 저자·실제 조리자 명명 배합을 충족했다고 주장하지 않는다. 이 인터뷰만으로 기존 음식명 대응·식물종을 확정하지 않았다.",
+      "runtimeAdopted": false
+    },
+    {
+      "url": "https://serviceajara.ge/Training/1069/",
+      "publisher": "Department of Tourism and Resorts of Ajara",
+      "readRange": "79–94행",
+      "finding": "2022-07-17 Sarpi Numanishvili 가정·Irakli Todadze의 Luqu Dudei 실습을 재확인했다. 강좌 존재는 확인되지만 일정은 재료표가 아니다."
+    }
+  ],
+  "lexicalAssessment": {
+    "newEvidence": "공공 교재에서 Sotolie=비트의 mkhali, pkhali=mkhali를 직접 읽음. 기존 채택 AgroNews의 Sotolie=red pkhali와 이어지는 용어 해석 단서를 확보했다.",
+    "inferenceLabel": "검수자의 문헌 간 용어 대응이며 현재 Lu Dudey 재료 문장에서 확인한 직접 정의는 아님.",
+    "unresolved": "현재 Wiki red pkhali의 정확한 기재 대상과 Lu Dudey/Luqu Dudei/Lukududei의 조리형 대응. kejera를 비트잎으로 치환하지 않음.",
+    "whyNoFilterChange": "다른 요리의 용어 풀이에서 출발한 연결을 음식별 확정 재료나 식이 적합성으로 확대하지 않음."
+  },
+  "result": {
+    "newCompletedReviews": 0,
+    "newIngredientAssertions": 0,
+    "newOptionChanges": 0,
+    "newPrimaryBookBodyRead": true,
+    "reviewStatuses": {
+      "recorded_scope_checked": 2235,
+      "partial_source_review": 9
+    }
+  },
+  "integrity": {
+    "reviewInputHashesChecked": 186,
+    "liveInputHashesChecked": 56,
+    "artifactsPreserved": {
+      "validation.json": "09df161c0f12496f719bde0e37e885e3b472f2383a7539f7400c57971abbb04a",
+      "food-register.json": "82bb9d4998adc3c659678f851765b0a659a8f0ca674b70cdbcb7630595f65f58",
+      "verified-foods.md": "4e1630aa3dc2982668b40f70c11b58bd451fa10735c806c4707e7cea0a6609df"
+    },
+    "newCandidateExecutions": 0
+  },
+  "resumeAudit": {
+    "freshAuditAfterUserResume": true,
+    "historicalCountCarriedForward": false,
+    "historicalBlockedRecord": "2026-11-21-second-resume-impasse-audit.json",
+    "consecutiveResumedGoalTurnsWithoutClosure": 1,
+    "meaningfulProgress": "이전에는 소개만 읽은2022 기관 교재의 실제 본문과 용어표를 새 확보",
+    "status": "active; no blocked determination this turn"
+  },
+  "dietaryReliabilityGate": "failed; unchanged",
+  "liveApplicationChanged": false,
+  "externalContactOrPurchase": false,
+  "remoteDeployCommitPush": false
+}

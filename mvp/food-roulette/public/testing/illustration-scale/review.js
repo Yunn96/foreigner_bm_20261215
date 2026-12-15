@@ -1,0 +1,1 @@
+document.querySelector('button').addEventListener('click',event=>{const shown=document.body.classList.toggle('show-names');event.currentTarget.setAttribute('aria-pressed',String(shown));event.currentTarget.textContent=shown?'음식 이름 숨기기':'음식 이름 보기';});

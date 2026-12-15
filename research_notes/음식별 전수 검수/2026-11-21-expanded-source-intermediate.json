@@ -1,0 +1,170 @@
+{
+  "date": "2026-11-21",
+  "evidenceRecord": "2026-11-21-expanded-source-evidence.json",
+  "authorizationRecord": "2026-11-21-expanded-source-policy.json",
+  "before": {
+    "recordedScopeChecked": 2231,
+    "partial": 13
+  },
+  "after": {
+    "foods": 2244,
+    "countries": 83,
+    "recordedScopeReviewsClosed": 2234,
+    "partialReviews": 10,
+    "remainingToStart": 0,
+    "reviewedDecisions": 16048,
+    "newBlocks": 7295,
+    "previousBlockedPreserved": 8817,
+    "optionPairs": 20196,
+    "noFilterComparisons": 166,
+    "poolChecksIncludingCombinations": 684324,
+    "inScopeChecksIncludingCombinations": 559584,
+    "liveInputHashesChecked": 56
+  },
+  "closedFoodIds": [
+    "WP7_OT_053",
+    "WP9_AS_017",
+    "WP_D1266"
+  ],
+  "partiallySupplementedFoodIds": [
+    "WP_D1251"
+  ],
+  "newIngredientAssertions": 26,
+  "newAssertionsByFood": {
+    "WP7_OT_053": 3,
+    "WP9_AS_017": 14,
+    "WP_D1266": 1,
+    "WP_D1251": 8
+  },
+  "incrementalOptionChanges": [
+    {
+      "id": "WP_D1251",
+      "option": "E001",
+      "before": "unknown",
+      "after": "hold"
+    },
+    {
+      "id": "WP_D1251",
+      "option": "E003",
+      "before": "unknown",
+      "after": "hold"
+    },
+    {
+      "id": "WP_D1251",
+      "option": "E004",
+      "before": "unknown",
+      "after": "hold"
+    },
+    {
+      "id": "WP9_AS_017",
+      "option": "P008",
+      "before": "unknown",
+      "after": "hold"
+    }
+  ],
+  "newTrue": 0,
+  "newFalse": 0,
+  "priorChangedPairsPreserved": 8586,
+  "reviewInputHashesChecked": 185,
+  "unchangedPriorReviewInputs": 179,
+  "modifiedPriorReviewInputs": [
+    "readings/catalog-gt.mjs",
+    "readings/catalog-iran-final-meals.mjs",
+    "readings/catalog-morocco-final.mjs",
+    "readings/catalog-pk-local-meals.mjs"
+  ],
+  "addedReviewInputs": [
+    "readings/catalog-partial-expanded-source-final.mjs",
+    "readings/catalog-partial-limun-final.mjs"
+  ],
+  "remainingFoodIds": [
+    "WP_D785",
+    "WP_D1237",
+    "WP_D1245",
+    "WP_D1248",
+    "WP_D1251",
+    "WP_D1288",
+    "WP7_AS_130",
+    "WP7_AS_145",
+    "WP7_OT_073",
+    "WP9_OT_014"
+  ],
+  "foodStatusAndOptions": [
+    {
+      "foodId": "WP7_OT_053",
+      "nameEn": "Tukun-ik",
+      "reviewStatus": "recorded_scope_checked",
+      "candidateOptionResults": {
+        "E001": "exclude",
+        "E002": "unknown",
+        "E003": "exclude",
+        "E004": "unknown",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "unknown"
+      }
+    },
+    {
+      "foodId": "WP9_AS_017",
+      "nameEn": "Pakistani chicken with lime",
+      "reviewStatus": "recorded_scope_checked",
+      "candidateOptionResults": {
+        "E001": "exclude",
+        "E002": "exclude",
+        "E003": "exclude",
+        "E004": "exclude",
+        "E005": "exclude",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "hold"
+      }
+    },
+    {
+      "foodId": "WP_D1266",
+      "nameEn": "Limun bel-Qerfa",
+      "reviewStatus": "recorded_scope_checked",
+      "candidateOptionResults": {
+        "E001": "hold",
+        "E002": "hold",
+        "E003": "hold",
+        "E004": "hold",
+        "E005": "hold",
+        "P001": "hold",
+        "P002": "hold",
+        "P003": "hold",
+        "P008": "hold"
+      }
+    },
+    {
+      "foodId": "WP_D1251",
+      "nameEn": "Dampokhtak",
+      "reviewStatus": "partial_source_review",
+      "candidateOptionResults": {
+        "E001": "hold",
+        "E002": "unknown",
+        "E003": "hold",
+        "E004": "hold",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "hold"
+      }
+    }
+  ],
+  "artifacts": {
+    "validation.json": "25da6c675d6e9796b445e213123ef995fe4ee4288023e96aa48232591f1ea4b5",
+    "food-register.json": "bd01f235189cd968809da44f3041cf3d09b34ca755b3211bec43aea5cec59499",
+    "verified-foods.md": "8fd7107dd283507615609225ab3020180e664853141c972774e27bc28d9b9234"
+  },
+  "application": "review copy only",
+  "dietaryReliabilityGate": "failed; unchanged",
+  "limitations": [
+    "기록 조리형 검수 진행률99.55%는 정확도 수치가 아님.",
+    "새 독립 표본을 검수하거나 업소 전 배합·안전성·완전 레시피를 인증하지 않음.",
+    "사용자 앱·동결 입력56개 보존; 배포·커밋·push 없음."
+  ]
+}

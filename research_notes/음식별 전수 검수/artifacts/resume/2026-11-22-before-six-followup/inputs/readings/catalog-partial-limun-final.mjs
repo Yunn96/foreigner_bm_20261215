@@ -1,0 +1,6 @@
+import {makeFood} from'./record.mjs';
+export const sources={
+ limun28Wiki:['https://en.wikipedia.org/wiki/List_of_Moroccan_dishes','en','Desserts178','오렌지·계피 설명과 당근명을 포함한 혼합 표제. 기존 원문 결함을 보존한다.','Wikipedia contributors','2026-11-21'],
+ limun28Helou:['https://www.theguardian.com/lifeandstyle/2007/jul/21/features.weekend5','en','137–144; byline48–50','Anissa Helou 명명 배합: laymün bel-qerfa. 오렌지·계피·오렌지꽃수.','Anissa Helou / The Guardian, 2007-07-21','2026-11-21']
+};
+export const foods=[makeFood({id:'WP_D1266',name:'Limun bel-Qerfa',readDate:'2026-11-21',scope:'현재 Limun bel-Qerfa ID를 오렌지·계피 디저트 범위로 전향적으로 명확화',country:'기존 모로코 음식 목록의 해당 ID와 새 명명 자료를 대조했다. Limun/Laymün 표기 대응은 검수자의 이름·구성 대조 해석이며 전역 동의어 규칙으로 만들지 않는다.',limits:'사용자 2026-11-21 잔여13개 보완 출처 승인을 적용했다. 새 독립 명명 근거로 현재 ID의 음식 범위를 명확히 했으며, 기존 혼합 표제를 올바른 동의명이라고 인정한 것이 아니다. khayezzou mahekouk의 정체나 원문 편집 의도를 이 음식에서 확정하지 않고 당근 재료·다른 음식의 양념을 합치지 않는다. 기존 37단계9개 정체성 UNKNOWN 보류는 불변이며 재료표의 비언급을 성분 부재 또는 안전/적합으로 바꾸지 않는다. 모든 레시피·업소 배합을 확인한 것은 아니다.',groups:[['limun28Wiki','178',['oranges','cinnamon']],['limun28Helou','142',[['orange blossom water','오렌지꽃수','variant_only']]]],predicates:[['E001 E002 E003 E004 E005 P001 P002 P003 P008','prior_unresolved','oranges']],unknown:''})];

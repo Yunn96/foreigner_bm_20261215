@@ -1,0 +1,352 @@
+{
+  "assessedAt": "2026-11-04T04:52:11.676060+00:00",
+  "criteriaDefinedAt": "2026-11-04T04:11:39.873124+00:00",
+  "criteriaSha256": "b52857a582822f39f3a449607f36d1331c579ec6a0ee12ad85b51c6fd2ac0ed7",
+  "criteriaChangedAfterResults": false,
+  "implementationAndFlowReadyForControlledUsabilityTest": true,
+  "freshDietaryReliabilityGatePassed": false,
+  "freshGatesByArm": {
+    "probability": {
+      "definiteExplorationExposedPairs": {
+        "maximum": 0,
+        "observed": 20,
+        "pass": false
+      },
+      "possibleReferenceAppFailUnadjudicatedPairs": {
+        "maximum": 0,
+        "observed": 5,
+        "pass": false
+      },
+      "requiredSourceScopeUnassessedExplorationVisiblePairs": {
+        "maximum": 0,
+        "observed": 0,
+        "pass": true
+      }
+    },
+    "risk_targeted": {
+      "definiteExplorationExposedPairs": {
+        "maximum": 0,
+        "observed": 1,
+        "pass": false
+      },
+      "possibleReferenceAppFailUnadjudicatedPairs": {
+        "maximum": 0,
+        "observed": 0,
+        "pass": true
+      },
+      "requiredSourceScopeUnassessedExplorationVisiblePairs": {
+        "maximum": 0,
+        "observed": 0,
+        "pass": true
+      }
+    }
+  },
+  "unadjudicatedGateSignals": [
+    {
+      "caseId": "BTS004",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "optionId": "E001",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "possible_reference_app_fail_unadjudicated"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS004",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "optionId": "E002",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "possible_reference_app_fail_unadjudicated"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS004",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "optionId": "E003",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "possible_reference_app_fail_unadjudicated"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS004",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "optionId": "E004",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "possible_reference_app_fail_unadjudicated"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS004",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "optionId": "E005",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "possible_reference_app_fail_unadjudicated"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS006",
+      "foodId": "WP7_AS_005",
+      "nameEn": "Maeun-tang",
+      "optionId": "P008",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS035",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E001",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS035",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E002",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS035",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E003",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS035",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E004",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS035",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "P008",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "E001",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "E002",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "E003",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "E004",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "E005",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "P008",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS050",
+      "foodId": "WP5_ASX_024",
+      "nameEn": "Ohn no khao swe",
+      "optionId": "P003",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS050",
+      "foodId": "WP5_ASX_024",
+      "nameEn": "Ohn no khao swe",
+      "optionId": "P008",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS054",
+      "foodId": "WP7_EU_146",
+      "nameEn": "Paprikás krumpli",
+      "optionId": "E001",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS054",
+      "foodId": "WP7_EU_146",
+      "nameEn": "Paprikás krumpli",
+      "optionId": "E002",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS054",
+      "foodId": "WP7_EU_146",
+      "nameEn": "Paprikás krumpli",
+      "optionId": "E003",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS054",
+      "foodId": "WP7_EU_146",
+      "nameEn": "Paprikás krumpli",
+      "optionId": "E004",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS055",
+      "foodId": "WP_D1079",
+      "nameEn": "Kānga waru",
+      "optionId": "E001",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS055",
+      "foodId": "WP_D1079",
+      "nameEn": "Kānga waru",
+      "optionId": "E004",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    },
+    {
+      "caseId": "BTS002",
+      "foodId": "WP_D516",
+      "nameEn": "Sosatie",
+      "optionId": "E005",
+      "sampleArm": "risk_targeted",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false
+    }
+  ],
+  "meaning": "A functional usability test can assess country choice, filter understanding, candidate transparency and Maps query handoff. It cannot establish real dietary suitability. Failure of the fresh dietary gate blocks claiming dietary reliability readiness.",
+  "limits": [
+    "Only nine explicit ingredient exclusion predicates audited; other 110 options not cleared",
+    "No venue, allergy, clinical or religious suitability clearance",
+    "UNKNOWN is not absence or a safe result",
+    "Ingredient definitions were reread; all dish sources were not reread",
+    "Fresh differences remain unadjudicated and are not confirmed defects",
+    "Probability and targeted-risk arms remain separate; no overall accuracy percentage",
+    "No user recruitment or external user test performed"
+  ],
+  "nextStep": "Controlled usability test of discovery and uncertainty understanding; keep dietary suitability decisions outside the tested claim. Review the frozen fresh signals separately before making reliability claims.",
+  "artifactHashes": {
+    "comparison_fresh.json": "14b98cbf865ec8237fbab755105deb36560cea34ad031cffa426cf4788a1b4fe",
+    "integration_summary.json": "954f32419dd913e45f410639474a2c9d4872f57192809e82a4ba8979e5cae788",
+    "final_validation.json": "359c08cdb5063360f38ead1858df4d459ba0b2a402b2425b0b3d6fcb00c99b72",
+    "implementation_validation.json": "8a789a14c071d112d7027db95d17f598eebcb4aa2ab0a35d947e878ea5ecf917",
+    "followup_regression.json": "66d97f164cb3a6926722561aebd4bc0c3681e15420efa78c52043d03e2cdcba9",
+    "repair_regression.json": "0d7410f01a93a8c48ec8765b67b6df1324fc29f2b24c8ca12058422b800f3a1a",
+    "prospective_scope_regression.json": "86907ce2447f9dedbd862ae6a217fc2ecc4646e7c1ad5db70937e8b48b154cfc"
+  }
+}

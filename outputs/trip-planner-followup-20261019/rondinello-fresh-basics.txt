@@ -1,0 +1,114 @@
+- alert: Create Your Trip | Rondinello
+- banner:
+  - link "Rondinello":
+    - /url: /
+    - generic: Rondinello
+  - navigation:
+    - link "About":
+      - /url: /about
+    - link "Free Resources":
+      - /url: /free-resources
+    - link "Explore":
+      - /url: /explore
+  - button "Language EN":
+    - generic: language
+    - generic: Language
+    - generic: 🇬🇧
+    - text: EN
+    - generic: expand_more
+  - link "Plan for free":
+    - /url: /create
+    - generic: Plan for free
+- main:
+  - heading "Create Your Trip" [level=1]
+  - region "Already know the rough plan?":
+    - generic: auto_awesome
+    - text: Faster start
+    - heading "Already know the rough plan?" [level=2]
+    - paragraph: Describe it once. We’ll prefill the form. Nothing is created until you review every detail.
+    - button "Describe my trip":
+      - generic: auto_awesome
+      - text: Describe my trip
+  - paragraph: Trip Name (optional)
+  - textbox "Trip Name (optional)":
+    - /placeholder: Rome Adventure 2026
+    - text: Seoul two friends follow-up test 19 Oct
+  - generic: Destinations
+  - button "add_circle Add destination":
+    - generic: add_circle
+    - text: Add destination
+  - generic: location_on
+  - combobox "Destination 1": Seoul
+  - combobox "Days at destination 1":
+    - option "1 day" [selected]
+    - option "2 days"
+    - option "3 days"
+    - option "4 days"
+    - option "5 days"
+    - option "6 days"
+    - option "7 days"
+    - option "8 days"
+    - option "9 days"
+    - option "10 days"
+    - option "11 days"
+    - option "12 days"
+    - option "13 days"
+    - option "14 days"
+    - option "15 days"
+    - option "16 days"
+    - option "17 days"
+    - option "18 days"
+    - option "19 days"
+    - option "20 days"
+    - option "21 days"
+    - option "22 days"
+    - option "23 days"
+    - option "24 days"
+    - option "25 days"
+    - option "26 days"
+    - option "27 days"
+    - option "28 days"
+    - option "29 days"
+    - option "30 days"
+  - separator
+  - generic: Trip Language
+  - combobox "Trip Language":
+    - option "English" [selected]
+    - option "Türkçe"
+    - option "Italiano"
+    - option "Čeština"
+  - paragraph: Generated itinerary text and room screens will use this language.
+  - separator
+  - paragraph: Group Type
+  - button "family_restroom Families with Kids":
+    - generic: family_restroom
+    - generic: Families with Kids
+  - button "group Group of Friends":
+    - generic: group
+    - generic: Group of Friends
+  - button "celebration Bachelorette Party":
+    - generic: celebration
+    - generic: Bachelorette Party
+  - button "favorite Couples":
+    - generic: favorite
+    - generic: Couples
+  - button "person Solo Traveler":
+    - generic: person
+    - generic: Solo Traveler
+  - button "auto_awesome Dinner / Event Tonight":
+    - generic: auto_awesome
+    - generic: Dinner / Event Tonight
+  - separator
+  - paragraph: Travel Dates
+  - checkbox "We haven't decided on dates yet"
+  - generic: We haven't decided on dates yet
+  - paragraph: Start Date
+  - textbox "Start Date" [active]: 2026-10-23
+  - paragraph: End Date
+  - textbox "End Date Automatically calculated from destinations" [disabled]
+  - paragraph: Automatically calculated from destinations
+  - separator
+  - button "Cancel"
+  - button "arrow_forward Continue to preferences":
+    - generic: arrow_forward
+    - text: Continue to preferences

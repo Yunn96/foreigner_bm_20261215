@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-10",
+  "appUrl": "http://127.0.0.1:5194/",
+  "actualHumanParticipants": 0,
+  "scenarios": [
+    {
+      "id": "UI01",
+      "title": "한영 전환과 390px 기본 화면",
+      "status": "passed",
+      "observed": "한국 53 한 끼/전체 80 표시. 가로 넘침 없음. 첫 추첨 버튼은 390px 시험에서 문서상 약 1,302px 아래에 있어 사람의 발견성 관찰 대상.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI02",
+      "title": "대만 전체 후보 반영",
+      "status": "passed",
+      "observed": "대만 17 한 끼/전체 58. 전체 선택 시 후보 버튼 58개 확인. 기존의 47개는 현재 수량이 아님.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI03",
+      "title": "실제 추첨과 음식 이미지 연결",
+      "status": "passed",
+      "observed": "대만 Ramen 및 수정 후 한국 Tangsuyuk 추첨. 한국 전체 80개 표시, 직전 음식을 쉬게 해 다음 추첨 79개. Tangsuyuk WP5_AS_015가 112px/176px 양쪽에 동일하게 로드.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI04",
+      "title": "Google 지도 실제 새 탭 연결",
+      "status": "passed",
+      "observed": "Ramen + Taipei 검색 URL이 새 탭의 Google 지도 검색 결과로 이어짐. 음식점의 재료/적합성 검증은 아님.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI05",
+      "title": "음식 저장과 새로고침",
+      "status": "passed",
+      "observed": "Ramen 저장 후 새로고침으로 유지 확인, 시험용 저장 해제. 초기 데이터 로딩 완료 뒤 판독.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI06",
+      "title": "나라 변경 시 지도 도시 초기화",
+      "status": "passed",
+      "observed": "대만에서 한국으로 변경 뒤 Bibimbap의 도시가 비어 있고, 현지 이름 검색어 비빔밥 Bibimbap 확인.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI07",
+      "title": "320px 음식 상세 및 키보드 닫기",
+      "status": "passed",
+      "observed": "대화창 폭 282px, 좌19/우301, 이미지176px, 페이지폭320. Escape 후 Bibimbap 후보 버튼으로 초점 복귀.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI08",
+      "title": "식이 미확인 상태와 복수 조건",
+      "status": "passed",
+      "observed": "한국 전체에서 Vegan: 확인0/제외65/미확인15, 추첨 비활성. 미확인 탐색 후 No beef 추가 시 동의 초기화·추첨 비활성. 판정 원문 정확성 시험은 아님.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI09",
+      "title": "자동 판정 미지원 옵션",
+      "status": "passed_after_fix",
+      "observed": "Halal만 선택 시 확인0/제외0/미확인80. 영문 1 option lacks automatic assessment로 단수 문법 수정·UI 확인.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI10",
+      "title": "재료 이름 직접 선택",
+      "status": "passed",
+      "observed": "taro / taro leaves / taro root 별도 선택 항목 확인. 한국에 정확한 taro 선택 시 제외0/미확인80. 다른 음식의 배제 정확성까지 검증한 것은 아님.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI11",
+      "title": "이미지 실패 시 동작",
+      "status": "passed_after_fix",
+      "observed": "WP_D001 PNG 요청만 차단해 재현. 이전 깨진 그림 아이콘에서 한영 대체 안내로 수정. 음식명·재료·지도 링크 유지. 차단 해제 후 같은 이미지1254px 로드 확인.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI12",
+      "title": "느린 이미지 로딩",
+      "status": "partial",
+      "observed": "150ms 지연/64,000 bytes/s 다운로드 조건에서 Image loading의 한국어 안내와 고정 공간 확인. 제한 시간 안에 완료 확인은 못했으며 연결 복원 뒤 냉면 이미지 정상 표시. 느린 연결 전체 완료 시간은 미측정.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI13",
+      "title": "320px 옵션 창과 1280px 결과",
+      "status": "passed",
+      "observed": "옵션창282px·페이지320px, 데스크톱 페이지폭1280px. 냉면 상세 이미지 정상 표시. 실제 휴대폰 시험은 아님.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    },
+    {
+      "id": "UI14",
+      "title": "전체 기존 자동검사",
+      "status": "passed",
+      "observed": "npm test 111/111 통과(15.55초), node --check src/app.js 통과. 이미지 연결/실파일 해시 기존 검사 포함.",
+      "observer": "Codex browser/automated checks, not a human participant"
+    }
+  ],
+  "automated": {
+    "passed": 111,
+    "failed": 0,
+    "log": "automated-tests.log"
+  },
+  "scopeLimits": [
+    "No physical phone test",
+    "No measured slow-network completion",
+    "No new source-level dietary audit",
+    "No whole-catalog small-size visual inspection",
+    "No deployment or external recruitment"
+  ]
+}

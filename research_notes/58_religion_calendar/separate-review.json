@@ -1,0 +1,208 @@
+{
+ "method": "Separate source reading by the same reviewer. Deterministic SHA-256 ordering of untagged single-country preparations with at most seven named parts, one per country. Checked cooking form and independent references before looking up the outcome. This is not an estimate of overall accuracy.",
+ "seed": "R58-holdout-v1:",
+ "cases": [
+  {
+   "country": "KE",
+   "food": "WP46_KE_RMUT",
+   "recipe": "V55_d2f8851530d450bed4",
+   "condition": "R010",
+   "choice": "temple",
+   "expected": false,
+   "actual": null,
+   "agreement": true,
+   "note": "FAO 142쪽의 붉은양파와 식물성 유지.",
+   "url": "https://www.fao.org/4/i9056en/I9056EN.pdf#page=142",
+   "components": [],
+   "exactRecipe": null
+  },
+  {
+   "country": "KE",
+   "food": "WP46_KE_RMUT",
+   "recipe": "V55_d2f8851530d450bed4",
+   "condition": "R014",
+   "choice": "vegan",
+   "expected": true,
+   "actual": "V55_d2f8851530d450bed4",
+   "agreement": true,
+   "note": "탈피 옥수수·강낭콩과 식물성 유지로 조리한 배합.",
+   "url": "https://www.fao.org/4/i9056en/I9056EN.pdf#page=142",
+   "components": [],
+   "exactRecipe": "V55_d2f8851530d450bed4"
+  },
+  {
+   "country": "FR",
+   "food": "WP_D058",
+   "recipe": "A56_FR_WP_D058",
+   "condition": "R013",
+   "choice": "dry",
+   "expected": false,
+   "actual": null,
+   "agreement": true,
+   "note": "모르비앙 관광기관 조리형의 버터·염소치즈·꿀.",
+   "url": "https://morbihan.com/decouvrir/gastronomie-bretonne/carnet-des-recettes/recette-de-la-galette-bretonne/",
+   "components": [
+    {
+     "label": "Myriam El. · 염소치즈와 꿀 속재료",
+     "url": "https://www.supertoinette.com/recette/5427/galettes-de-sarrasin-au-chevre-et-miel.html"
+    }
+   ],
+   "exactRecipe": null
+  },
+  {
+   "country": "JO",
+   "food": "WP7_AS_006",
+   "recipe": "V55_74794ffa1c2e64e295",
+   "condition": "R014",
+   "choice": "vegan",
+   "expected": true,
+   "actual": "V55_74794ffa1c2e64e295",
+   "agreement": true,
+   "note": "저자 조리법의 토마토·올리브유, 선택한 양파 배합과 기록된 비건 피타.",
+   "url": "https://littlesunnykitchen.com/galayet-bandora/",
+   "components": [
+    {
+     "label": "The Mediterranean Dish · 직접 만드는 피타",
+     "url": "https://www.themediterraneandish.com/homemade-pita-bread-recipe/"
+    }
+   ],
+   "exactRecipe": "V55_74794ffa1c2e64e295"
+  },
+  {
+   "country": "JO",
+   "food": "WP7_AS_006",
+   "recipe": "V55_74794ffa1c2e64e295",
+   "condition": "R008",
+   "choice": "plant",
+   "expected": false,
+   "actual": null,
+   "agreement": true,
+   "note": "양파를 사용하는 명시적 형태. 본문에는 다른 형태도 있음.",
+   "url": "https://littlesunnykitchen.com/galayet-bandora/",
+   "components": [
+    {
+     "label": "The Mediterranean Dish · 직접 만드는 피타",
+     "url": "https://www.themediterraneandish.com/homemade-pita-bread-recipe/"
+    }
+   ],
+   "exactRecipe": null
+  },
+  {
+   "country": "JM",
+   "food": "WP46_JM_RRYF",
+   "recipe": "A56_JM_WP46_JM_RRYF",
+   "condition": "R014",
+   "choice": "vegan",
+   "expected": false,
+   "actual": null,
+   "agreement": true,
+   "note": "지난 직접 취재 보존본의 구운 얌과 소금에 절인 생선.",
+   "url": "https://www.jamaicaobserver.com/2021/11/13/watch-yam-boss-roasting-with-pride/",
+   "components": [
+    {
+     "label": "Sr. Bacalhau · 염장 대구 원재료",
+     "url": "https://www.atlantico.co.uk/en/cod-fish-dry-salted-chunk-sr-bacalhau-ref-4110102001-600g"
+    }
+   ],
+   "exactRecipe": null
+  },
+  {
+   "country": "KH",
+   "food": "WP46_KH_RVCTF",
+   "recipe": "R48_HH_2168",
+   "condition": "R014",
+   "choice": "vegan",
+   "expected": false,
+   "actual": null,
+   "agreement": true,
+   "note": "대학 가구조사 원문표 2168행의 메기.",
+   "url": "https://openresearch.newcastle.edu.au/articles/dataset/Khmer_mixed_dish_recipes/29033393?file=54435443",
+   "components": [],
+   "exactRecipe": null
+  },
+  {
+   "country": "NG",
+   "food": "WP_D475",
+   "recipe": "V55_b0e7e02d682b1c5389",
+   "condition": "R013",
+   "choice": "dry",
+   "expected": false,
+   "actual": null,
+   "agreement": true,
+   "note": "레시피의 팜유로 양파·고추 소스를 볶음.",
+   "url": "https://unescoref.org/flavour-and-voices/recipes/ewa-agoyin/",
+   "components": [],
+   "exactRecipe": null
+  },
+  {
+   "country": "NG",
+   "food": "WP_D475",
+   "recipe": "V55_b0e7e02d682b1c5389",
+   "condition": "R014",
+   "choice": "vegan",
+   "expected": true,
+   "actual": "V55_b0e7e02d682b1c5389",
+   "agreement": true,
+   "note": "올로인콩·햇고추 대신 말린 고추·양파·팜유와 선택한 플랜틴 조합.",
+   "url": "https://unescoref.org/flavour-and-voices/recipes/ewa-agoyin/",
+   "components": [],
+   "exactRecipe": "V55_b0e7e02d682b1c5389"
+  },
+  {
+   "country": "CH",
+   "food": "WP5_EUX_012",
+   "recipe": "R48_b85fdc0fd4cc8ae7",
+   "condition": "R008",
+   "choice": "plant",
+   "expected": false,
+   "actual": null,
+   "agreement": true,
+   "note": "Swissmilk의 감자와 버터.",
+   "url": "https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/SM2024_DIVE_74/roesti/",
+   "components": [],
+   "exactRecipe": null
+  },
+  {
+   "country": "CU",
+   "food": "WP46_CU_RHUF",
+   "recipe": "A56_CU_WP46_CU_RHUF",
+   "condition": "R014",
+   "choice": "vegan",
+   "expected": false,
+   "actual": null,
+   "agreement": true,
+   "note": "아부엘라스 카운터의 쌀·프라이한 달걀.",
+   "url": "https://abuelascounter.com/huevos-fritos/",
+   "components": [
+    {
+     "label": "Abuela’s Cuban Counter · 흰쌀밥 배합",
+     "url": "https://abuelascounter.com/the-perfect-cuban-white-rice/"
+    }
+   ],
+   "exactRecipe": null
+  }
+ ],
+ "earlierCorrections": [
+  {
+   "country": "MN",
+   "food": "WP5_ASX_037",
+   "condition": "R005",
+   "before": null,
+   "after": "R48_ab153ae9c5df7f7f"
+  },
+  {
+   "country": "MN",
+   "food": "WP5_ASX_037",
+   "condition": "R015",
+   "before": null,
+   "after": "R48_ab153ae9c5df7f7f"
+  },
+  {
+   "country": "ES",
+   "food": "WP_D061",
+   "condition": "R015",
+   "before": null,
+   "after": "A56_ES_WP_D061"
+  }
+ ]
+}

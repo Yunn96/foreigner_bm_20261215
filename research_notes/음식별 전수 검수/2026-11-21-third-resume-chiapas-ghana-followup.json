@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-21",
+  "purpose": "가나 목표 요리책 공개 접근 재탐색 및 이전에 검색 단서만 확보한 치아파스 공립대학 연구의 실제 본문 판독",
+  "scope": [
+    "WP_D1288",
+    "WP7_OT_073"
+  ],
+  "previousGoalTurnClassification": {
+    "classification": "progress",
+    "reason": "이전에는 소개만 읽었던2022 아자리아 교재 본문을 새 확보하고 기관 용어 정의를 직접 확인하여 후속 명칭 대조에 필요한 근거가 늘어남. 새 음식 완료로 계산하지는 않음."
+  },
+  "sources": [
+    {
+      "foodId": "WP7_OT_073",
+      "url": "https://publicacionescientificas.fadu.uba.ar/index.php/RLFD/es/article/download/2966/3074/9275",
+      "landingUrl": "https://publicacionescientificas.fadu.uba.ar/index.php/RLFD/es/article/view/2966",
+      "title": "Elaboración del Sispolá a través de la tradición oral de maestras comideras",
+      "authors": [
+        "Paulina Ayvar Ramos",
+        "Susana del Carmen Bolom Martínez",
+        "Mariana Mendoza Espinosa"
+      ],
+      "authorInstitution": "Universidad de Ciencias y Artes de Chiapas",
+      "publisher": "Revista Latinoamericana de Food Design, Universidad de Buenos Aires FADU; Año2024, No5",
+      "status": "previous search-only lead now read in original PDF text and selected page images",
+      "access": "소개 URL은 웹 도구 redirect loop이나 공개 PDF URL 일반 GET은 정상 완료. 제한 우회·로그인·구매 없음.",
+      "readRange": "PDF2 발행/라이선스·PDF8/인쇄169 저자와 방법·PDF19–20/인쇄180–181 명명 배합과 곁들임·PDF22/인쇄183 지역 차이·PDF24/인쇄185 참고문헌",
+      "localFile": "artifacts/resume/2026-11-21-chiapas-fieldwork/sispola-fieldwork-2024.pdf",
+      "pdfPages": 26,
+      "bytes": 1856176,
+      "sha256": "0ed8e8bc5ea87191979950e147780b63cdd3c4f8f76d2ed7564df6d71ba4eefc",
+      "licenseAsPrinted": "CC BY-NC-ND 2.5 AR",
+      "method": "참여관찰과 심층인터뷰를 통한 조리 관행 연구. 해당 페이지의 배합은 여러 comideras가 공유한 근사 배합이며 단일 식당의 인증 레시피가 아님.",
+      "namedForms": [
+        {
+          "place": "Tuxtla Gutiérrez / Copoya",
+          "name": "Sispolá",
+          "coreAsDescribed": [
+            "black beans",
+            "beef ribs",
+            "cebolla de cola",
+            "salt",
+            "water"
+          ],
+          "separateServing": "chirmol(토마토·흰고추·고수·조리수)와 canané blanco(옥수수 반죽 곁들임)를 본체와 구분"
+        },
+        {
+          "place": "Ocozocoautla de Espinosa",
+          "name": "Sispolá",
+          "asDescribed": [
+            "beef broth",
+            "carrots",
+            "potatoes",
+            "chayotes",
+            "plantains/bananas as plátanos",
+            "cabbage",
+            "tomatoes",
+            "onions"
+          ],
+          "limit": "183쪽의 지역 비교 설명이며 전 조리법·소금/지방 부재를 확정하는 목록이 아님"
+        }
+      ],
+      "finding": "논문은 두 지역의 Sispolá가 서로 다르다고 직접 설명한다. 현재 Chispola와 같은 철자라고 쓰거나 Chispola↔Shishpolá 동의명을 명시하지 않는다. 따라서 Tuxtla의 검은콩형 또는 Ocozocoautla의 채소형 재료를 현재 Chispola 판정에 자동 연결하지 않았다.",
+      "runtimeAdopted": false
+    },
+    {
+      "foodId": "WP7_OT_073",
+      "url": "https://turismochiapas.gob.mx/storage/uploads/sectur/rutas-espiritu/descargas/ruta-tuxtla-gutierrez.pdf",
+      "publisher": "Secretaría de Turismo de Chiapas",
+      "status": "public PDF text directly read; page image unavailable this turn",
+      "readRange": "PDF2,361–375행 Gastronomía;396–419행 관광기관 안내",
+      "finding": "Tuxtla 안내에서 Sispolá를 쇠고기·병아리콩 삶은 음식으로 명명한다. 대학 연구의 Tuxtla 검은콩형과 재료 범위가 같지 않다. 이 안내만으로 학술 연구나 다른 조리형을 오류로 판정하지 않으며 Chispola와의 동의명도 확정하지 않는다.",
+      "visualLimit": "웹 도구 screenshot은 cache miss, 정상 다운로드는 DNS 해석 실패. 페이지 이미지 판독을 했다고 세지 않는다.",
+      "runtimeAdopted": false
+    }
+  ],
+  "ghanaFollowup": {
+    "foodId": "WP_D1288",
+    "status": "no newly read target recipe",
+    "searchOnlyLeads": [
+      {
+        "url": "https://collections.si.edu/search/results.htm?q=%22Cooking%2C+Ghanaian%22",
+        "finding": "1969 Alice Dede 서지와 다른 가나 요리책 소장 기록. 검색 결과만 확인했으며 목표 조리법을 읽지 않음."
+      },
+      {
+        "url": "https://www.foodanddrink.amdigital.co.uk/Documents/Preview",
+        "finding": "이전 확인한 구독 자료 목록 재등장. 접근 제한 우회·본문 재열람 없음."
+      }
+    ],
+    "unresolved": "1995판 Emo Dokon16쪽 실제 조리법 또는 대응되는 허용 명명 배합. 쌀로 만든다는 기존 정보 외의 재료를 추정하지 않음.",
+    "failedDetailAccess": "https://collections.si.edu/search/detail/edanmdm:siris_sil_294381 은 웹 도구에서 접근 불가. 소장 기록을 원문 배합으로 승격하지 않음."
+  },
+  "result": {
+    "newCompletedReviews": 0,
+    "newIngredientAssertions": 0,
+    "newOptionChanges": 0,
+    "recordedScopeReviewsClosed": 2235,
+    "partialReviews": 9,
+    "newPrimaryArticleBodyRead": true
+  },
+  "nextEvidenceNeeded": "Chispola 자체의 상세 조리표 또는 기존 명명/지역 범위를 특정 Sispolá·Shishpolá형에 직접 연결할 근거. 이번 지역 차이 연구가 다른 철자의 자동 동일시를 허용하는 것은 아님.",
+  "integrity": {
+    "reviewInputHashesChecked": 186,
+    "liveInputHashesChecked": 56,
+    "artifactsPreserved": {
+      "validation.json": "09df161c0f12496f719bde0e37e885e3b472f2383a7539f7400c57971abbb04a",
+      "food-register.json": "82bb9d4998adc3c659678f851765b0a659a8f0ca674b70cdbcb7630595f65f58",
+      "verified-foods.md": "4e1630aa3dc2982668b40f70c11b58bd451fa10735c806c4707e7cea0a6609df"
+    },
+    "newCandidateExecutions": 0
+  },
+  "resumeAudit": {
+    "freshAuditAfterUserResume": true,
+    "historicalCountCarriedForward": false,
+    "consecutiveResumedGoalTurnsWithoutClosure": 2,
+    "sameRemainingCondition": "잔여9개 명명/배합 연결의 직접 근거 부족",
+    "status": "active; no blocked determination this turn"
+  },
+  "dietaryReliabilityGate": "failed; unchanged",
+  "liveApplicationChanged": false,
+  "externalContactOrPurchase": false,
+  "remoteDeployCommitPush": false
+}

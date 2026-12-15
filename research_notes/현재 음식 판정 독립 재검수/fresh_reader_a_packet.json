@@ -1,0 +1,763 @@
+{
+  "auditId": "food-audit42-fresh-2026-11-10-v1",
+  "packet": "a",
+  "options": [
+    {
+      "optionId": "E001",
+      "definitionEn": "Exclude animal body ingredients, eggs, dairy and honey. The complete composition remains unverified.",
+      "definitionKo": "동물 몸에서 나온 재료·달걀·유제품·꿀을 제외합니다. 원료가 모두 확인됐다는 뜻은 아닙니다."
+    },
+    {
+      "optionId": "E002",
+      "definitionEn": "Exclude animal flesh and slaughter-derived ingredients. Eggs and dairy are outside this ingredient exclusion.",
+      "definitionKo": "동물의 살·도축 유래 재료를 제외합니다. 달걀·유제품은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "optionId": "E003",
+      "definitionEn": "Exclude animal flesh, slaughter-derived ingredients and eggs. Dairy is outside this ingredient exclusion.",
+      "definitionKo": "동물의 살·도축 유래 재료와 달걀을 제외합니다. 유제품은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "optionId": "E004",
+      "definitionEn": "Exclude animal flesh, slaughter-derived ingredients and dairy. Eggs are outside this ingredient exclusion.",
+      "definitionKo": "동물의 살·도축 유래 재료와 유제품을 제외합니다. 달걀은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "optionId": "E005",
+      "definitionEn": "Exclude land-animal flesh and body ingredients. Personal permissions for seafood, eggs and dairy remain unset.",
+      "definitionKo": "육상 동물의 고기·몸에서 나온 재료를 제외합니다. 해산물·달걀·유제품 등의 개인 허용 범위는 미설정입니다."
+    },
+    {
+      "optionId": "P001",
+      "definitionEn": "Exclude pork and explicit pig body ingredients, including offal, bones, fat and stock. This is not halal assessment.",
+      "definitionKo": "돼지고기·돼지 내장·뼈·지방·육수처럼 돼지 몸에서 나온 재료를 제외합니다. 할랄 판정은 아닙니다."
+    },
+    {
+      "optionId": "P002",
+      "definitionEn": "Exclude beef and explicit cattle body ingredients, including offal, bones, fat and stock. Milk is outside this exclusion.",
+      "definitionKo": "소고기·소 내장·뼈·지방·육수처럼 소 몸에서 나온 재료를 제외합니다. 우유는 이 조건에 포함하지 않습니다."
+    },
+    {
+      "optionId": "P003",
+      "definitionEn": "Exclude fish, crustacean and mollusc ingredients. Seaweed is outside this exclusion. Allergy suitability is not assessed.",
+      "definitionKo": "어류·갑각류·연체동물에서 나온 재료를 제외합니다. 해조류는 제외하지 않으며 알레르기 적합 판정은 아닙니다."
+    },
+    {
+      "optionId": "P008",
+      "definitionEn": "Exclude explicitly named garlic, onion, scallion, leek, shallot and chive parts. Unspecified seasonings and flavoured oils remain unknown.",
+      "definitionKo": "마늘·양파·파·리크·샬롯·차이브의 명시된 부분을 제외합니다. 복합 조미료·향미유 내부는 미확인입니다."
+    }
+  ],
+  "instructionsFiles": [
+    "protocol_blind.md",
+    "fresh_sampling_plan.md",
+    "fresh_scope_protocol_amendment.md"
+  ],
+  "outputSchema": "reference_schema.json",
+  "cases": [
+    {
+      "caseId": "F42_001",
+      "foodId": "WP7_EU_298",
+      "nameEn": "Cachon en su tinta",
+      "nameKo": "Cachon en su tinta",
+      "localNames": [
+        {
+          "text": "Cachon en su tinta",
+          "language": "und"
+        }
+      ],
+      "country": "ES",
+      "countryName": "Spain",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Cantabrian_cuisine"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Cantabrian_cuisine"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_003",
+      "foodId": "WP_D1156",
+      "nameEn": "Love cake",
+      "nameKo": "러브케이크",
+      "localNames": [],
+      "country": "LK",
+      "countryName": "Sri Lanka",
+      "assignmentRole": "overlap_quality_check",
+      "verbatimOperationalScope": "해당 Wikipedia 위치의 명명 구성/선택한 조리형. core는 이 진술에 한정하며 전체 음식명·모든 레시피·실제 업소로 확대하지 않는다.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Love_cake"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Love_cake"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_004",
+      "foodId": "WP_D1096",
+      "nameEn": "Hiyashi chūka",
+      "nameKo": "히야시추카",
+      "localNames": [
+        {
+          "text": "冷やし中華",
+          "language": "ja"
+        }
+      ],
+      "country": "JP",
+      "countryName": "Japan",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "해당 Wikipedia 위치의 명명 구성/선택한 조리형. core는 이 진술에 한정하며 전체 음식명·모든 레시피·실제 업소로 확대하지 않는다.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Hiyashi_chūka"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Hiyashi_chūka"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_005",
+      "foodId": "WP5_OTX_007",
+      "nameEn": "Encebollado",
+      "nameKo": "엔세보야도",
+      "localNames": [],
+      "country": "EC",
+      "countryName": "Ecuador",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "명명한 국가·조리형의 부분 구성. 대안이나 가변 토핑을 모든 조리법의 핵심 성분으로 합산하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Encebollado"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Encebollado"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_006",
+      "foodId": "WP7_EU_279",
+      "nameEn": "Truffade",
+      "nameKo": "Truffade",
+      "localNames": [
+        {
+          "text": "Truffade",
+          "language": "und"
+        }
+      ],
+      "country": "FR",
+      "countryName": "France",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Truffade"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Truffade"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_009",
+      "foodId": "WP_D1190",
+      "nameEn": "Bifes de cebolada",
+      "nameKo": "비프스 드 세볼라다",
+      "localNames": [],
+      "country": "PT",
+      "countryName": "Portugal",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Bifes de cebolada의 Dishes with cebolada L119–120 명명 구성. 기재된 부분 배합만이며 모든 조리법·업소의 고정 레시피가 아님.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Cebolada"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Cebolada"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_013",
+      "foodId": "WP7_EU_221",
+      "nameEn": "Ostropel",
+      "nameKo": "Ostropel",
+      "localNames": [
+        {
+          "text": "Ostropel",
+          "language": "und"
+        }
+      ],
+      "country": "RO",
+      "countryName": "Romania",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ostropel"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Ostropel"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_018",
+      "foodId": "WP5_ASX_021",
+      "nameEn": "Pork kyay oh",
+      "nameKo": "돼지고기 쩨오",
+      "localNames": [],
+      "country": "MM",
+      "countryName": "Myanmar",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "돼지고기 국물형 쩨오. 닭·생선·비빔형 제외.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kyay_oh"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Kyay_oh"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_019",
+      "foodId": "WP_D1124",
+      "nameEn": "Nam phrik ong",
+      "nameKo": "남프릭옹",
+      "localNames": [
+        {
+          "text": "น้ำพริกอ่อง",
+          "language": "th"
+        }
+      ],
+      "country": "TH",
+      "countryName": "Thailand",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "해당 Wikipedia 위치의 명명 구성/선택한 조리형. core는 이 진술에 한정하며 전체 음식명·모든 레시피·실제 업소로 확대하지 않는다.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nam_phrik_ong"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Nam_phrik_ong"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_020",
+      "foodId": "WP_D1106",
+      "nameEn": "Laziji",
+      "nameKo": "라쯔지",
+      "localNames": [
+        {
+          "text": "辣子鸡",
+          "language": "zh"
+        }
+      ],
+      "country": "CN",
+      "countryName": "China",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "해당 Wikipedia 위치의 명명 구성/선택한 조리형. core는 이 진술에 한정하며 전체 음식명·모든 레시피·실제 업소로 확대하지 않는다.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Laziji"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Laziji"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_024",
+      "foodId": "WP5_EU_008",
+      "nameEn": "Bratwurst",
+      "nameKo": "브라트부르스트",
+      "localNames": [
+        {
+          "text": "Bratwurst",
+          "language": "de"
+        }
+      ],
+      "country": "DE",
+      "countryName": "Germany",
+      "assignmentRole": "overlap_quality_check",
+      "verbatimOperationalScope": "명시한 Wikipedia 조리 형태의 부분 구성. 나라 전체의 모든 레시피와 실제 업소에 적용하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bratwurst"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Bratwurst"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_025",
+      "foodId": "WP9_OT_011",
+      "nameEn": "Tunisian chapati",
+      "nameKo": "튀니지 차파티 샌드위치",
+      "localNames": [
+        "chapati tunisien"
+      ],
+      "country": "TN",
+      "countryName": "Tunisia",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "북부/classic Tunisian chapati의 부분 구성. 일반 Indian chapati와 구분. Mahdia variant의 다른 반죽은 합치지 않음. generally filling은 typical.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Chapati_tunisien"
+      ],
+      "allowedSourceUrls": [
+        "https://fr.wikipedia.org/wiki/Chapati_tunisien"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_026",
+      "foodId": "WP_D1219",
+      "nameEn": "Knysh (Boyko filled bread)",
+      "nameKo": "크니시 보이코 속빵",
+      "localNames": [
+        {
+          "text": "книш",
+          "language": "uk"
+        }
+      ],
+      "country": "UA",
+      "countryName": "Ukraine",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "L154의 우크라이나 발효빵 설명과 L159의 Boyko 속빵 구성. 속 없는 의례빵 및 미국 knish 배합을 합치지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Knish"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Knish"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_027",
+      "foodId": "WP_D1187",
+      "nameEn": "Milho frito",
+      "nameKo": "밀류 프리투",
+      "localNames": [],
+      "country": "PT",
+      "countryName": "Portugal",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Milho frito의 Infobox/lead L106–112 명명 구성. 기재된 부분 배합만이며 모든 조리법·업소의 고정 레시피가 아님.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Milho_frito"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Milho_frito"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_031",
+      "foodId": "WP7_EU_272",
+      "nameEn": "Schlutzkrapfen",
+      "nameKo": "Schlutzkrapfen",
+      "localNames": [
+        {
+          "text": "Schlutzkrapfen",
+          "language": "und"
+        }
+      ],
+      "country": "AT",
+      "countryName": "Austria",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Schlutzkrapfen"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Schlutzkrapfen"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_032",
+      "foodId": "WP7_OT_135",
+      "nameEn": "Aeropuerto peruano",
+      "nameKo": "페루 아에로푸에르토",
+      "localNames": [],
+      "country": "PE",
+      "countryName": "Peru",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "현지 독립 메뉴명 Aeropuerto로 주문되는 차우파와 타야린 살타도 조합. 기존 WP_D570 차우파 자체나 WP_D133 로모 살타도와 같은 음식으로 합치지 않음. 기록한 재료는 쌀·면·숙주의 최소 구성뿐.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Aeropuerto_(comida)"
+      ],
+      "allowedSourceUrls": [
+        "https://es.wikipedia.org/wiki/Aeropuerto_(comida)"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_033",
+      "foodId": "WP_D1347",
+      "nameEn": "Sagamité",
+      "nameKo": "사가미테",
+      "localNames": [],
+      "country": "US",
+      "countryName": "United States",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia Sagamité의 인용 위치에 기술된 부분 구성. 원문에 이름 붙은 조리형·대안·일반 성분 범위를 보존하며 모든 레시피나 업소 배합이 아님. ",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sagamite"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Sagamite"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_040",
+      "foodId": "WP5_ASX_013",
+      "nameEn": "Num banhchok",
+      "nameKo": "놈반쪽",
+      "localNames": [],
+      "country": "KH",
+      "countryName": "Cambodia",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Num_banhchok"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Num_banhchok"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_041",
+      "foodId": "WP7_EU_038",
+      "nameEn": "Coda alla vaccinara",
+      "nameKo": "Coda alla vaccinara",
+      "localNames": [
+        {
+          "text": "Coda alla vaccinara",
+          "language": "und"
+        }
+      ],
+      "country": "IT",
+      "countryName": "Italy",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Oxtail"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Oxtail"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_042",
+      "foodId": "WP7_AS_104",
+      "nameEn": "Butter chicken",
+      "nameKo": "버터치킨",
+      "localNames": [],
+      "country": "NZ",
+      "countryName": "New Zealand",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia의 명명된 부분 구성이며 모든 업소·레시피를 대표하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Butter_chicken"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Butter_chicken"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_043",
+      "foodId": "WP5_OTX_025",
+      "nameEn": "Algerian mahdjouba",
+      "nameKo": "알제리 마흐주바",
+      "localNames": [],
+      "country": "DZ",
+      "countryName": "Algeria",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "세몰리나 속채운 빵 음식군. 채소 소가 전형적이지만 고기·치즈 지역형도 있어 모든 재료를 핵심으로 고정하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mahdjouba"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Mahdjouba"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_044",
+      "foodId": "WP_D1342",
+      "nameEn": "Mbeju",
+      "nameKo": "음베주",
+      "localNames": [],
+      "country": "AR",
+      "countryName": "Argentina",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia Mbeju의 인용 위치에 기술된 부분 구성. 원문에 이름 붙은 조리형·대안·일반 성분 범위를 보존하며 모든 레시피나 업소 배합이 아님. 아르헨티나 제공 연결과 일반 음식 문서의 구성은 별도 주장; 아르헨티나 고유 배합 미확인.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mbeju"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Mbeju"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_046",
+      "foodId": "WP_D1311",
+      "nameEn": "Hokey pokey ice cream",
+      "nameKo": "호키포키 아이스크림",
+      "localNames": [],
+      "country": "NZ",
+      "countryName": "New Zealand",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia Hokey pokey ice cream의 인용 위치에 기술된 부분 구성. 원문에 이름 붙은 조리형·대안·일반 성분 범위를 보존하며 모든 레시피나 업소 배합이 아님. ",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Hokey_pokey_(ice_cream)"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Hokey_pokey_(ice_cream)"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_047",
+      "foodId": "WP7_OT_102",
+      "nameEn": "Encocado",
+      "nameKo": "엔코카도",
+      "localNames": [],
+      "country": "EC",
+      "countryName": "Ecuador",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "해당 국가·지역의 문서 명명 음식. 일부 재료만 기록하며 모든 레시피를 대표하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Encocado"
+      ],
+      "allowedSourceUrls": [
+        "https://es.wikipedia.org/wiki/Encocado"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_048",
+      "foodId": "WP7_AS_186",
+      "nameEn": "Biangbiang noodles",
+      "nameKo": "뱡뱡면",
+      "localNames": [],
+      "country": "CN",
+      "countryName": "China",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia의 명명된 부분 구성이며 모든 업소·레시피를 대표하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Biangbiang_noodles"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Biangbiang_noodles"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_049",
+      "foodId": "WP5_AS_037",
+      "nameEn": "Nasi kandar",
+      "nameKo": "나시칸다르",
+      "localNames": [],
+      "country": "MY",
+      "countryName": "Malaysia",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia의 명명된 부분 구성. 모든 레시피·업소·메뉴 변형을 대표하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nasi_kandar"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Nasi_kandar"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_050",
+      "foodId": "WP7_EU_211",
+      "nameEn": "Chicken parmesan",
+      "nameKo": "Chicken parmesan",
+      "localNames": [
+        {
+          "text": "Chicken parmesan",
+          "language": "und"
+        }
+      ],
+      "country": "US",
+      "countryName": "United States",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Italian-American_cuisine"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Italian-American_cuisine"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_052",
+      "foodId": "WP5_EUX_032",
+      "nameEn": "Fiskesuppe (Norwegian milk-based fish soup)",
+      "nameKo": "피스케수페",
+      "localNames": [
+        {
+          "text": "Fiskesuppe",
+          "language": "no"
+        }
+      ],
+      "country": "NO",
+      "countryName": "Norway",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "이 문서의 해당 지역·이름에 적은 형태만. 대안·곁들임은 필수로 합산하지 않는 부분 구성 모델.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_053",
+      "foodId": "WP5_EUX_021",
+      "nameEn": "Smažený sýr",
+      "nameKo": "스마제니 시르",
+      "localNames": [
+        {
+          "text": "Smažený sýr",
+          "language": "cs"
+        }
+      ],
+      "country": "CZ",
+      "countryName": "Czechia",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "이 문서의 해당 지역·이름에 적은 형태만. 대안·곁들임은 필수로 합산하지 않는 부분 구성 모델.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Smažený_sýr"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Smažený_sýr"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_054",
+      "foodId": "WP_D1360",
+      "nameEn": "Sopa tarasca",
+      "nameKo": "소파 타라스카",
+      "localNames": [
+        {
+          "text": "sopa tarasca",
+          "language": "es"
+        }
+      ],
+      "country": "MX",
+      "countryName": "Mexico",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "Wikipedia Sopa tarasca의 인용 위치에 기술된 부분 구성. 원문에 이름 붙은 조리형·대안·일반 성분 범위를 보존하며 모든 레시피나 업소 배합이 아님. ",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Sopa_tarasca"
+      ],
+      "allowedSourceUrls": [
+        "https://es.wikipedia.org/wiki/Sopa_tarasca"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_056",
+      "foodId": "WP7_OT_131",
+      "nameEn": "Goat meat pepper soup",
+      "nameKo": "Goat meat pepper soup",
+      "localNames": [],
+      "country": "NG",
+      "countryName": "Nigeria",
+      "assignmentRole": "overlap_quality_check",
+      "verbatimOperationalScope": "해당 국가·지역의 문서 명명 음식. 일부 재료만 기록하며 모든 레시피를 대표하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Goat_meat_pepper_soup"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Goat_meat_pepper_soup"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_059",
+      "foodId": "WP7_OT_087",
+      "nameEn": "Trancapecho",
+      "nameKo": "Trancapecho",
+      "localNames": [],
+      "country": "BO",
+      "countryName": "Bolivia",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "해당 국가·지역의 문서 명명 음식. 일부 재료만 기록하며 모든 레시피를 대표하지 않음.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Trancapecho"
+      ],
+      "allowedSourceUrls": [
+        "https://es.wikipedia.org/wiki/Trancapecho"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    },
+    {
+      "caseId": "F42_060",
+      "foodId": "WP_D1150",
+      "nameEn": "Thepla",
+      "nameKo": "테플라",
+      "localNames": [
+        {
+          "text": "થેપલા",
+          "language": "gu"
+        }
+      ],
+      "country": "IN",
+      "countryName": "India",
+      "assignmentRole": "primary",
+      "verbatimOperationalScope": "해당 Wikipedia 위치의 명명 구성/선택한 조리형. core는 이 진술에 한정하며 전체 음식명·모든 레시피·실제 업소로 확대하지 않는다.",
+      "namedScope": "Exact named dish and any name qualifier; country context does not select an unlabelled recipe variant. Keep alternatives and optional/typical components separate.",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Thepla"
+      ],
+      "allowedSourceUrls": [
+        "https://en.wikipedia.org/wiki/Thepla"
+      ],
+      "sourcePolicy": "Use these distinct food-source passages. Do not use other cuisine/list pages. New ingredient-definition reads must be logged separately and never convert typical composition into required. If a different dish source is needed, request a source-identity check before using it. Source overlap discovered later invalidates the selected case without replacement."
+    }
+  ]
+}

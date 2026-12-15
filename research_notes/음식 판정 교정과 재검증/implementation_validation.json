@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-04",
+  "application": "mvp/food-roulette",
+  "tests": { "command": "npm test", "passed": 72, "failed": 0, "log": "app_tests.log" },
+  "appSyntaxCheck": "node --check src/app.js passed after the presentation-only scope-copy adjustment",
+  "reproducibilityCheck": {
+    "command": "npm run data:corrections -- --check",
+    "result": "PASS: source-reviewed proposal export exactly matches the frozen applied JSON; no output file written",
+    "exportGuard": "Rebuild rejects source food facts changed since the pre-repair audit instead of stamping changed inputs as newly reviewed.",
+    "timing": "Exporter-only guard and read-only check added after runtime freeze; frozen app, data, references and metrics unchanged."
+  },
+  "correctionLayer": { "foods": 39, "decisions": 141, "newFoodIds": 0, "countryLinksChanged": 0 },
+  "regressionCoverage": [
+    "18 confirmed source-adjudicated defects produce fail and leave actual exploration pools",
+    "required OR groups need every reviewed branch and a source-scoped mandatory group",
+    "individual species alternatives and optional meat never become mandatory by group inheritance",
+    "changed composition, ingredient contents, sources or policy version cannot retain reviewed FALSE",
+    "33 former scope holds match prospective explicit-scope decisions without changing historical audit",
+    "old catalog inputs, evaluations, country/meal links and held identities remain intact",
+    "unsupported predicates, malformed proofs and stale inputs cannot be admitted"
+  ],
+  "browser": {
+    "url": "http://127.0.0.1:5190/",
+    "method": "Codex in-app browser through cua_repl",
+    "observations": [
+      "Final correction layer loads successfully; 83 countries and 2244 foods remain displayed",
+      "Chirbuli detail displays omelette, walnut, tomato and newly documented egg with scoped composition explanation",
+      "Georgia meal scope: 28 total; vegan strict 0 visible, 17 excluded, 11 unknown",
+      "Explicit unknown exploration displays 11 candidates; Chirbuli is absent",
+      "Google Maps link remains Chirbuli and does not include dietary selections",
+      "Screenshot visually checked: modal, composition note, ingredients and map controls visible without clipping",
+      "Restored Korea, everyday meals, no dietary filters: 53 candidates; saved 0 and existing history preserved"
+    ],
+    "screenshot": "교정된 음식 상세.png",
+    "limits": "No real venue recipe check, physical-phone Maps handoff or fresh responsive-device test in this change."
+  },
+  "deployment": "local preview only; no remote deployment, commit or push"
+}

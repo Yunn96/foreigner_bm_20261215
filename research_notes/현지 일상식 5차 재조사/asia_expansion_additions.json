@@ -1,0 +1,6134 @@
+{
+  "region": "asia_expansion",
+  "foods": [
+    {
+      "id": "WP5_ASX_001",
+      "compositionId": "WP5_ASX_C001",
+      "nameKo": "싱가포르식 바쿠테",
+      "nameEn": "Singapore Teochew bak kut teh",
+      "localNames": [],
+      "countries": [
+        "SG"
+      ],
+      "categories": [
+        "soup",
+        "meat"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C001_I001",
+          "termId": "WP5_AS_T032",
+          "nameKo": "돼지갈비",
+          "nameEn": "pork ribs",
+          "raw": "pork ribs",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C001_I002",
+          "termId": "QA_TERM_0166",
+          "nameKo": "육수",
+          "nameEn": "broth",
+          "raw": "broth",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C001_I003",
+          "termId": "QA_TERM_1024",
+          "nameKo": "후추",
+          "nameEn": "pepper",
+          "raw": "pepper",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C001_I004",
+          "termId": "WP5_ASX_T001",
+          "nameKo": "중국 허브·향신료",
+          "nameEn": "Chinese herbs and spices",
+          "raw": "Chinese herbs and spices",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+      ],
+      "mapQuery": "Singapore Teochew bak kut teh Singapore",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_AS_038",
+      "relationshipIds": [
+        "ASX5_R001"
+      ],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C001_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C001_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C001_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C001_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C001_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "ingredientIds": [
+            "WP5_ASX_C001_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_002",
+      "compositionId": "WP5_ASX_C002",
+      "nameKo": "소고기 꿰띠아오",
+      "nameEn": "Beef kway teow",
+      "localNames": [],
+      "countries": [
+        "SG"
+      ],
+      "categories": [
+        "noodles",
+        "meat"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C002_I001",
+          "termId": "WP5_ASX_T002",
+          "nameKo": "납작 쌀국수",
+          "nameEn": "flat rice noodles",
+          "raw": "flat rice noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C002_I002",
+          "termId": "QA_TERM_0081",
+          "nameKo": "소고기",
+          "nameEn": "beef",
+          "raw": "beef",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+      ],
+      "mapQuery": "Beef kway teow Singapore",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_002",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C002_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C002_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C002_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C002_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C002_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "ingredientIds": [
+            "WP5_ASX_C002_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_003",
+      "compositionId": "WP5_ASX_C003",
+      "nameKo": "박초미",
+      "nameEn": "Bak chor mee",
+      "localNames": [],
+      "countries": [
+        "SG"
+      ],
+      "categories": [
+        "noodles"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C003_I001",
+          "termId": "QA_TERM_0463",
+          "nameKo": "달걀 국수",
+          "nameEn": "egg noodles",
+          "raw": "egg noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C003_I002",
+          "termId": "QA_TERM_0868",
+          "nameKo": "다진 돼지고기",
+          "nameEn": "minced pork",
+          "raw": "minced pork",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C003_I003",
+          "termId": "WP5_ASX_T003",
+          "nameKo": "졸인 버섯",
+          "nameEn": "braised mushroom",
+          "raw": "braised mushroom",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C003_I004",
+          "termId": "WP5_ASX_T004",
+          "nameKo": "돼지고기 완자",
+          "nameEn": "pork meatball",
+          "raw": "pork meatball",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+      ],
+      "mapQuery": "Bak chor mee Singapore",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_003",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C003_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C003_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C003_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C003_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C003_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "ingredientIds": [
+            "WP5_ASX_C003_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_004",
+      "compositionId": "WP5_ASX_C004",
+      "nameKo": "반미엔",
+      "nameEn": "Ban mian",
+      "localNames": [],
+      "countries": [
+        "SG"
+      ],
+      "categories": [
+        "noodles",
+        "soup"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C004_I001",
+          "termId": "WP5_ASX_T005",
+          "nameKo": "수제 납작 국수",
+          "nameEn": "hand-made flat noodles",
+          "raw": "hand-made flat noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C004_I002",
+          "termId": "WP5_ASX_T006",
+          "nameKo": "멸치 기반 국물",
+          "nameEn": "anchovy-based soup",
+          "raw": "anchovy-based soup",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C004_I003",
+          "termId": "QA_TERM_1495",
+          "nameKo": "채소",
+          "nameEn": "vegetables",
+          "raw": "vegetables",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C004_I004",
+          "termId": "QA_TERM_0867",
+          "nameKo": "다진 고기",
+          "nameEn": "minced meat",
+          "raw": "minced meat",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C004_I005",
+          "termId": "QA_TERM_0901",
+          "nameKo": "버섯",
+          "nameEn": "mushrooms",
+          "raw": "mushrooms",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C004_I006",
+          "termId": "QA_TERM_0459",
+          "nameKo": "달걀",
+          "nameEn": "egg",
+          "raw": "egg",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+      ],
+      "mapQuery": "Ban mian Singapore",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_004",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C004_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C004_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C004_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C004_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "ingredientIds": [
+            "WP5_ASX_C004_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_005",
+      "compositionId": "WP5_ASX_C005",
+      "nameKo": "싱가포르 차퀘이탸오",
+      "nameEn": "Singapore char kway teow",
+      "localNames": [],
+      "countries": [
+        "SG"
+      ],
+      "categories": [
+        "noodles"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C005_I001",
+          "termId": "WP5_ASX_T002",
+          "nameKo": "납작 쌀국수",
+          "nameEn": "flat rice noodles",
+          "raw": "flat rice noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C005_I002",
+          "termId": "QA_TERM_0404",
+          "nameKo": "진한 간장",
+          "nameEn": "dark soy sauce",
+          "raw": "dark soy sauce",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C005_I003",
+          "termId": "QA_TERM_1306",
+          "nameKo": "새우",
+          "nameEn": "shrimp",
+          "raw": "shrimp",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C005_I004",
+          "termId": "QA_TERM_0479",
+          "nameKo": "달걀",
+          "nameEn": "eggs",
+          "raw": "eggs",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C005_I005",
+          "termId": "WP5_ASX_T007",
+          "nameKo": "콩나물",
+          "nameEn": "beansprouts",
+          "raw": "beansprouts",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C005_I006",
+          "termId": "QA_TERM_0519",
+          "nameKo": "어묵",
+          "nameEn": "fish cake",
+          "raw": "fish cake",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C005_I007",
+          "termId": "WP5_ASX_T008",
+          "nameKo": "새조개",
+          "nameEn": "cockles",
+          "raw": "cockles",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C005_I008",
+          "termId": "QA_TERM_0283",
+          "nameKo": "중국 소시지",
+          "nameEn": "Chinese sausage",
+          "raw": "Chinese sausage",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C005_I009",
+          "termId": "QA_TERM_0762",
+          "nameKo": "라드",
+          "nameEn": "lard",
+          "raw": "lard",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+      ],
+      "mapQuery": "Singapore char kway teow Singapore",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_005",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_006",
+      "compositionId": "WP5_ASX_C006",
+      "nameKo": "싱가포르 호키엔미",
+      "nameEn": "Singapore Hokkien mee",
+      "localNames": [],
+      "countries": [
+        "SG"
+      ],
+      "categories": [
+        "noodles"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C006_I001",
+          "termId": "QA_TERM_0463",
+          "nameKo": "달걀 국수",
+          "nameEn": "egg noodles",
+          "raw": "egg noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C006_I002",
+          "termId": "QA_TERM_1188",
+          "nameKo": "쌀국수",
+          "nameEn": "rice noodles",
+          "raw": "rice noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C006_I003",
+          "termId": "QA_TERM_0459",
+          "nameKo": "달걀",
+          "nameEn": "egg",
+          "raw": "egg",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C006_I004",
+          "termId": "QA_TERM_1076",
+          "nameKo": "돼지고기",
+          "nameEn": "pork",
+          "raw": "pork",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C006_I005",
+          "termId": "QA_TERM_1114",
+          "nameKo": "새우",
+          "nameEn": "prawns",
+          "raw": "prawns",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C006_I006",
+          "termId": "QA_TERM_1363",
+          "nameKo": "오징어",
+          "nameEn": "squid",
+          "raw": "squid",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C006_I007",
+          "termId": "QA_TERM_0762",
+          "nameKo": "라드",
+          "nameEn": "lard",
+          "raw": "lard",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Singaporean_cuisine"
+      ],
+      "mapQuery": "Singapore Hokkien mee Singapore",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_006",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_007",
+      "compositionId": "WP5_ASX_C007",
+      "nameKo": "필리핀 아도보",
+      "nameEn": "Filipino adobo",
+      "localNames": [],
+      "countries": [
+        "PH"
+      ],
+      "categories": [
+        "stew"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C007_I001",
+          "termId": "QA_TERM_1503",
+          "nameKo": "식초",
+          "nameEn": "vinegar",
+          "raw": "vinegar",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Philippine_adobo"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C007_I002",
+          "termId": "QA_TERM_0576",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Philippine_adobo"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C007_I003",
+          "termId": "QA_TERM_0933",
+          "nameKo": "기름",
+          "nameEn": "oil",
+          "raw": "oil",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Philippine_adobo"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C007_I004",
+          "termId": "QA_TERM_1234",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Philippine_adobo"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C007_I005",
+          "termId": "QA_TERM_1338",
+          "nameKo": "간장",
+          "nameEn": "soy sauce",
+          "raw": "soy sauce",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Philippine_adobo"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C007_I006",
+          "termId": "QA_TERM_0839",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Philippine_adobo"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C007_I007",
+          "termId": "QA_TERM_1266",
+          "nameKo": "해산물",
+          "nameEn": "seafood",
+          "raw": "seafood",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Philippine_adobo"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C007_I008",
+          "termId": "QA_TERM_1495",
+          "nameKo": "채소",
+          "nameEn": "vegetables",
+          "raw": "vegetables",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Philippine_adobo"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Philippine_adobo"
+      ],
+      "mapQuery": "Filipino adobo Philippines",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_007",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_008",
+      "compositionId": "WP5_ASX_C008",
+      "nameKo": "시니강",
+      "nameEn": "Sinigang",
+      "localNames": [],
+      "countries": [
+        "PH"
+      ],
+      "categories": [
+        "soup",
+        "stew"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C008_I001",
+          "termId": "WP5_ASX_T009",
+          "nameKo": "신맛 국물",
+          "nameEn": "sour broth",
+          "raw": "sour broth",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sinigang"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C008_I002",
+          "termId": "QA_TERM_1414",
+          "nameKo": "타마린드",
+          "nameEn": "tamarind",
+          "raw": "tamarind",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sinigang"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C008_I003",
+          "termId": "QA_TERM_0526",
+          "nameKo": "피시소스",
+          "nameEn": "fish sauce",
+          "raw": "fish sauce",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sinigang"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C008_I004",
+          "termId": "QA_TERM_0839",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sinigang"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C008_I005",
+          "termId": "QA_TERM_1266",
+          "nameKo": "해산물",
+          "nameEn": "seafood",
+          "raw": "seafood",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sinigang"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sinigang"
+      ],
+      "mapQuery": "Sinigang Philippines",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_008",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_009",
+      "compositionId": "WP5_ASX_C009",
+      "nameKo": "비프 파레스",
+      "nameEn": "Beef pares",
+      "localNames": [],
+      "countries": [
+        "PH"
+      ],
+      "categories": [
+        "rice",
+        "meat",
+        "meal_set"
+      ],
+      "scope": "소고기 조림·마늘 볶음밥·맑은 국의 기본 파레스 세트. 다른 비안드 및 overload 변형 제외.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C009_I001",
+          "termId": "WP5_ASX_T010",
+          "nameKo": "소고기 조림",
+          "nameEn": "braised beef stew",
+          "raw": "braised beef stew",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pares_(food)"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C009_I002",
+          "termId": "WP5_ASX_T011",
+          "nameKo": "마늘 볶음밥",
+          "nameEn": "garlic fried rice",
+          "raw": "garlic fried rice",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pares_(food)"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C009_I003",
+          "termId": "WP5_ASX_T012",
+          "nameKo": "맑은 국",
+          "nameEn": "clear soup",
+          "raw": "clear soup",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pares_(food)"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pares_(food)"
+      ],
+      "mapQuery": "Beef pares Philippines",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_009",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C009_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C009_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C009_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C009_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C009_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "ingredientIds": [
+            "WP5_ASX_C009_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_010",
+      "compositionId": "WP5_ASX_C010",
+      "nameKo": "돼지고기 시식",
+      "nameEn": "Pork sisig",
+      "localNames": [],
+      "countries": [
+        "PH"
+      ],
+      "categories": [
+        "meat"
+      ],
+      "scope": "돼지 턱살·귀를 쓰는 현대 팜팡가 시식. 닭·참치·두부 시식 제외.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C010_I001",
+          "termId": "WP5_ASX_T013",
+          "nameKo": "돼지 턱살",
+          "nameEn": "pork jowl",
+          "raw": "pork jowl",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sisig"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C010_I002",
+          "termId": "WP5_ASX_T014",
+          "nameKo": "돼지 귀",
+          "nameEn": "pork ears",
+          "raw": "pork ears",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sisig"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C010_I003",
+          "termId": "WP5_ASX_T015",
+          "nameKo": "칼라만시",
+          "nameEn": "calamansi",
+          "raw": "calamansi",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sisig"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C010_I004",
+          "termId": "QA_TERM_0953",
+          "nameKo": "양파",
+          "nameEn": "onions",
+          "raw": "onions",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sisig"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C010_I005",
+          "termId": "QA_TERM_0271",
+          "nameKo": "고추",
+          "nameEn": "chili peppers",
+          "raw": "chili peppers",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sisig"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sisig"
+      ],
+      "mapQuery": "Pork sisig Philippines",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_010",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C010_I001",
+            "WP5_ASX_C010_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C010_I001",
+            "WP5_ASX_C010_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C010_I001",
+            "WP5_ASX_C010_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C010_I001",
+            "WP5_ASX_C010_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C010_I001",
+            "WP5_ASX_C010_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "ingredientIds": [
+            "WP5_ASX_C010_I001",
+            "WP5_ASX_C010_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_011",
+      "compositionId": "WP5_ASX_C011",
+      "nameKo": "닭고기 티놀라",
+      "nameEn": "Chicken tinola",
+      "localNames": [],
+      "countries": [
+        "PH"
+      ],
+      "categories": [
+        "soup"
+      ],
+      "scope": "닭고기 티놀라. 생선·돼지고기 대체형 제외.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C011_I001",
+          "termId": "QA_TERM_0242",
+          "nameKo": "닭고기",
+          "nameEn": "chicken",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tinola"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C011_I002",
+          "termId": "WP5_ASX_T016",
+          "nameKo": "풋파파야",
+          "nameEn": "green papaya",
+          "raw": "green papaya",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tinola"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C011_I003",
+          "termId": "QA_TERM_0230",
+          "nameKo": "차요테",
+          "nameEn": "chayote",
+          "raw": "chayote",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tinola"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C011_I004",
+          "termId": "WP5_ASX_T017",
+          "nameKo": "고추 잎",
+          "nameEn": "chili pepper leaves",
+          "raw": "chili pepper leaves",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tinola"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C011_I005",
+          "termId": "QA_TERM_0586",
+          "nameKo": "생강",
+          "nameEn": "ginger",
+          "raw": "ginger",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tinola"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C011_I006",
+          "termId": "QA_TERM_0953",
+          "nameKo": "양파",
+          "nameEn": "onions",
+          "raw": "onions",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tinola"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C011_I007",
+          "termId": "QA_TERM_0526",
+          "nameKo": "피시소스",
+          "nameEn": "fish sauce",
+          "raw": "fish sauce",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tinola"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tinola"
+      ],
+      "mapQuery": "Chicken tinola Philippines",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_011",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C011_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C011_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C011_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C011_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C011_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_012",
+      "compositionId": "WP5_ASX_C012",
+      "nameKo": "생선 아목",
+      "nameEn": "Fish amok",
+      "localNames": [],
+      "countries": [
+        "KH"
+      ],
+      "categories": [
+        "curry",
+        "fish"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C012_I001",
+          "termId": "QA_TERM_0516",
+          "nameKo": "생선",
+          "nameEn": "fish",
+          "raw": "fish",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fish_amok"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C012_I002",
+          "termId": "QA_TERM_0479",
+          "nameKo": "달걀",
+          "nameEn": "eggs",
+          "raw": "eggs",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fish_amok"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C012_I003",
+          "termId": "WP5_ASX_T018",
+          "nameKo": "노란 크릉",
+          "nameEn": "yellow kroeung",
+          "raw": "yellow kroeung",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fish_amok"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C012_I004",
+          "termId": "WP5_ASX_T019",
+          "nameKo": "초록 크릉",
+          "nameEn": "green kroeung",
+          "raw": "green kroeung",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fish_amok"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C012_I005",
+          "termId": "QA_TERM_0317",
+          "nameKo": "코코넛 크림",
+          "nameEn": "coconut cream",
+          "raw": "coconut cream",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fish_amok"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C012_I006",
+          "termId": "QA_TERM_0321",
+          "nameKo": "코코넛 밀크",
+          "nameEn": "coconut milk",
+          "raw": "coconut milk",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fish_amok"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Fish_amok",
+        "https://en.wikipedia.org/wiki/Cambodian_cuisine"
+      ],
+      "mapQuery": "Fish amok Cambodia",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_012",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C012_I001",
+            "WP5_ASX_C012_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C012_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C012_I001",
+            "WP5_ASX_C012_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C012_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "ingredientIds": [
+            "WP5_ASX_C012_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_013",
+      "compositionId": "WP5_ASX_C013",
+      "nameKo": "놈반쪽",
+      "nameEn": "Num banhchok",
+      "localNames": [],
+      "countries": [
+        "KH"
+      ],
+      "categories": [
+        "noodles"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C013_I001",
+          "termId": "QA_TERM_1188",
+          "nameKo": "쌀국수",
+          "nameEn": "rice noodles",
+          "raw": "rice noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Num_banhchok"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C013_I002",
+          "termId": "WP5_ASX_T020",
+          "nameKo": "프라혹",
+          "nameEn": "prahok",
+          "raw": "prahok",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Num_banhchok"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C013_I003",
+          "termId": "WP5_ASX_T021",
+          "nameKo": "크릉",
+          "nameEn": "kroeung",
+          "raw": "kroeung",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Num_banhchok"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C013_I004",
+          "termId": "QA_TERM_0516",
+          "nameKo": "생선",
+          "nameEn": "fish",
+          "raw": "fish",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Num_banhchok"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C013_I005",
+          "termId": "QA_TERM_0321",
+          "nameKo": "코코넛 밀크",
+          "nameEn": "coconut milk",
+          "raw": "coconut milk",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Num_banhchok"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Num_banhchok",
+        "https://en.wikipedia.org/wiki/Cambodian_cuisine"
+      ],
+      "mapQuery": "Num banhchok Cambodia",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_013",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_014",
+      "compositionId": "WP5_ASX_C014",
+      "nameKo": "카리사치모안",
+      "nameEn": "Kari sach moan",
+      "localNames": [],
+      "countries": [
+        "KH"
+      ],
+      "categories": [
+        "curry",
+        "poultry"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C014_I001",
+          "termId": "QA_TERM_0242",
+          "nameKo": "닭고기",
+          "nameEn": "chicken",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_curry"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C014_I002",
+          "termId": "QA_TERM_0321",
+          "nameKo": "코코넛 밀크",
+          "nameEn": "coconut milk",
+          "raw": "coconut milk",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_curry"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C014_I003",
+          "termId": "QA_TERM_0394",
+          "nameKo": "커리 페이스트",
+          "nameEn": "curry paste",
+          "raw": "curry paste",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_curry"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chicken_curry",
+        "https://en.wikipedia.org/wiki/Cambodian_cuisine"
+      ],
+      "mapQuery": "Kari sach moan Cambodia",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_014",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C014_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C014_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C014_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C014_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C014_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_015",
+      "compositionId": "WP5_ASX_C015",
+      "nameKo": "꾸이띠어우",
+      "nameEn": "Kuyteav",
+      "localNames": [],
+      "countries": [
+        "KH"
+      ],
+      "categories": [
+        "noodles",
+        "soup"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C015_I001",
+          "termId": "QA_TERM_1188",
+          "nameKo": "쌀국수",
+          "nameEn": "rice noodles",
+          "raw": "rice noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kuyteav"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C015_I002",
+          "termId": "QA_TERM_1096",
+          "nameKo": "돼지고기 육수",
+          "nameEn": "pork stock",
+          "raw": "pork stock",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kuyteav"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C015_I003",
+          "termId": "QA_TERM_0673",
+          "nameKo": "허브",
+          "nameEn": "herbs",
+          "raw": "herbs",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kuyteav"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C015_I004",
+          "termId": "QA_TERM_0042",
+          "nameKo": "향채",
+          "nameEn": "aromatics",
+          "raw": "aromatics",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kuyteav"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kuyteav"
+      ],
+      "mapQuery": "Kuyteav Cambodia",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_015",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C015_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C015_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C015_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C015_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C015_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "ingredientIds": [
+            "WP5_ASX_C015_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_016",
+      "compositionId": "WP5_ASX_C016",
+      "nameKo": "카오푼",
+      "nameEn": "Khao poon",
+      "localNames": [],
+      "countries": [
+        "LA"
+      ],
+      "categories": [
+        "noodles",
+        "soup"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C016_I001",
+          "termId": "QA_TERM_1196",
+          "nameKo": "쌀 소면",
+          "nameEn": "rice vermicelli",
+          "raw": "rice vermicelli",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khao_poon"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C016_I002",
+          "termId": "QA_TERM_0242",
+          "nameKo": "닭고기",
+          "nameEn": "chicken",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khao_poon"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C016_I003",
+          "termId": "QA_TERM_0516",
+          "nameKo": "생선",
+          "nameEn": "fish",
+          "raw": "fish",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khao_poon"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C016_I004",
+          "termId": "QA_TERM_1076",
+          "nameKo": "돼지고기",
+          "nameEn": "pork",
+          "raw": "pork",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khao_poon"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C016_I005",
+          "termId": "QA_TERM_0526",
+          "nameKo": "피시소스",
+          "nameEn": "fish sauce",
+          "raw": "fish sauce",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khao_poon"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C016_I006",
+          "termId": "WP5_ASX_T022",
+          "nameKo": "파댁",
+          "nameEn": "padaek",
+          "raw": "padaek",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khao_poon"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C016_I007",
+          "termId": "QA_TERM_0321",
+          "nameKo": "코코넛 밀크",
+          "nameEn": "coconut milk",
+          "raw": "coconut milk",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khao_poon"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Khao_poon"
+      ],
+      "mapQuery": "Khao poon Laos",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_016",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_017",
+      "compositionId": "WP5_ASX_C017",
+      "nameKo": "오람",
+      "nameEn": "Or lam",
+      "localNames": [],
+      "countries": [
+        "LA"
+      ],
+      "categories": [
+        "stew"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C017_I001",
+          "termId": "QA_TERM_0781",
+          "nameKo": "레몬그라스",
+          "nameEn": "lemongrass",
+          "raw": "lemongrass",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Or_lam"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C017_I002",
+          "termId": "QA_TERM_0274",
+          "nameKo": "고추",
+          "nameEn": "chilies",
+          "raw": "chilies",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Or_lam"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C017_I003",
+          "termId": "WP5_ASX_T023",
+          "nameKo": "라오 고추나무",
+          "nameEn": "Lao chili wood",
+          "raw": "Lao chili wood",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Or_lam"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C017_I004",
+          "termId": "QA_TERM_1374",
+          "nameKo": "찹쌀",
+          "nameEn": "sticky rice",
+          "raw": "sticky rice",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Or_lam"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C017_I005",
+          "termId": "QA_TERM_0576",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Or_lam"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C017_I006",
+          "termId": "QA_TERM_0415",
+          "nameKo": "딜",
+          "nameEn": "dill",
+          "raw": "dill",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Or_lam"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C017_I007",
+          "termId": "QA_TERM_0953",
+          "nameKo": "양파",
+          "nameEn": "onions",
+          "raw": "onions",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Or_lam"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C017_I008",
+          "termId": "QA_TERM_0081",
+          "nameKo": "소고기",
+          "nameEn": "beef",
+          "raw": "beef",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Or_lam"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C017_I009",
+          "termId": "QA_TERM_0242",
+          "nameKo": "닭고기",
+          "nameEn": "chicken",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Or_lam"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C017_I010",
+          "termId": "WP5_ASX_T024",
+          "nameKo": "말린 물소 껍질",
+          "nameEn": "dried buffalo skin",
+          "raw": "dried buffalo skin",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Or_lam"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Or_lam"
+      ],
+      "mapQuery": "Or lam Laos",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_017",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_018",
+      "compositionId": "WP5_ASX_C018",
+      "nameKo": "카오삐악센",
+      "nameEn": "Khao piak sen",
+      "localNames": [],
+      "countries": [
+        "LA"
+      ],
+      "categories": [
+        "noodles",
+        "soup"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C018_I001",
+          "termId": "WP5_ASX_T025",
+          "nameKo": "생 쌀국수",
+          "nameEn": "fresh rice noodles",
+          "raw": "fresh rice noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khao_piak_sen"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C018_I002",
+          "termId": "QA_TERM_0246",
+          "nameKo": "닭 육수",
+          "nameEn": "chicken broth",
+          "raw": "chicken broth",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khao_piak_sen"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Khao_piak_sen"
+      ],
+      "mapQuery": "Khao piak sen Laos",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_018",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_019",
+      "compositionId": "WP5_ASX_C019",
+      "nameKo": "핑신남똑",
+      "nameEn": "Ping sin nam tok",
+      "localNames": [],
+      "countries": [
+        "LA"
+      ],
+      "categories": [
+        "meat",
+        "shared_meal"
+      ],
+      "scope": "얇게 썬 구운 돼지고기 또는 소고기를 쓰는 라오스 남똑. 다진 라프와 별도 구성.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C019_I001",
+          "termId": "WP5_ASX_T026",
+          "nameKo": "구운 돼지고기",
+          "nameEn": "barbecued pork",
+          "raw": "barbecued pork",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Larb"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C019_I002",
+          "termId": "WP5_ASX_T027",
+          "nameKo": "구운 소고기",
+          "nameEn": "barbecued beef",
+          "raw": "barbecued beef",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Larb"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C019_I003",
+          "termId": "QA_TERM_1375",
+          "nameKo": "육수",
+          "nameEn": "stock",
+          "raw": "stock",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Larb"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C019_I004",
+          "termId": "QA_TERM_1291",
+          "nameKo": "샬롯",
+          "nameEn": "shallots",
+          "raw": "shallots",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Larb"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C019_I005",
+          "termId": "QA_TERM_1207",
+          "nameKo": "볶아 빻은 쌀",
+          "nameEn": "roasted ground rice",
+          "raw": "roasted ground rice",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Larb"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C019_I006",
+          "termId": "QA_TERM_0272",
+          "nameKo": "고춧가루",
+          "nameEn": "chili powder",
+          "raw": "chili powder",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Larb"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C019_I007",
+          "termId": "QA_TERM_0792",
+          "nameKo": "라임즙",
+          "nameEn": "lime juice",
+          "raw": "lime juice",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Larb"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C019_I008",
+          "termId": "QA_TERM_0526",
+          "nameKo": "피시소스",
+          "nameEn": "fish sauce",
+          "raw": "fish sauce",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Larb"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Larb"
+      ],
+      "mapQuery": "Ping sin nam tok Laos",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP_D229",
+      "relationshipIds": [
+        "ASX5_R002"
+      ],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_020",
+      "compositionId": "WP5_ASX_C020",
+      "nameKo": "라카인 몬디",
+      "nameEn": "Rakhine mont di",
+      "localNames": [],
+      "countries": [
+        "MM"
+      ],
+      "categories": [
+        "noodles"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C020_I001",
+          "termId": "QA_TERM_1196",
+          "nameKo": "쌀 소면",
+          "nameEn": "rice vermicelli",
+          "raw": "rice vermicelli",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mont_di"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C020_I002",
+          "termId": "WP5_ASX_T028",
+          "nameKo": "흰살생선",
+          "nameEn": "white fish",
+          "raw": "white fish",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mont_di"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C020_I003",
+          "termId": "WP5_ASX_T029",
+          "nameKo": "응아피",
+          "nameEn": "ngapi",
+          "raw": "ngapi",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mont_di"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C020_I004",
+          "termId": "QA_TERM_0781",
+          "nameKo": "레몬그라스",
+          "nameEn": "lemongrass",
+          "raw": "lemongrass",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mont_di"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C020_I005",
+          "termId": "QA_TERM_0576",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mont_di"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C020_I006",
+          "termId": "QA_TERM_0340",
+          "nameKo": "고수",
+          "nameEn": "coriander",
+          "raw": "coriander",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mont_di"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mont_di"
+      ],
+      "mapQuery": "Rakhine mont di Myanmar",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_020",
+      "relationshipIds": [
+        "ASX5_R003"
+      ],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C020_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C020_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C020_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C020_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "ingredientIds": [
+            "WP5_ASX_C020_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_021",
+      "compositionId": "WP5_ASX_C021",
+      "nameKo": "돼지고기 쩨오",
+      "nameEn": "Pork kyay oh",
+      "localNames": [],
+      "countries": [
+        "MM"
+      ],
+      "categories": [
+        "noodles",
+        "soup"
+      ],
+      "scope": "돼지고기 국물형 쩨오. 닭·생선·비빔형 제외.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C021_I001",
+          "termId": "QA_TERM_1188",
+          "nameKo": "쌀국수",
+          "nameEn": "rice noodles",
+          "raw": "rice noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kyay_oh"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C021_I002",
+          "termId": "WP5_AS_T013",
+          "nameKo": "돼지고기 육수",
+          "nameEn": "pork broth",
+          "raw": "pork broth",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kyay_oh"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C021_I003",
+          "termId": "QA_TERM_0459",
+          "nameKo": "달걀",
+          "nameEn": "egg",
+          "raw": "egg",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kyay_oh"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C021_I004",
+          "termId": "QA_TERM_1079",
+          "nameKo": "돼지 뼈",
+          "nameEn": "pork bones",
+          "raw": "pork bones",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kyay_oh"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C021_I005",
+          "termId": "WP5_ASX_T030",
+          "nameKo": "돼지 내장",
+          "nameEn": "pork intestine",
+          "raw": "pork intestine",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kyay_oh"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C021_I006",
+          "termId": "WP5_ASX_T031",
+          "nameKo": "양념 완자",
+          "nameEn": "marinated meatballs",
+          "raw": "marinated meatballs",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kyay_oh"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kyay_oh"
+      ],
+      "mapQuery": "Pork kyay oh Myanmar",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_021",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C021_I002",
+            "WP5_ASX_C021_I003"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C021_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C021_I002",
+            "WP5_ASX_C021_I003"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C021_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C021_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "ingredientIds": [
+            "WP5_ASX_C021_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_022",
+      "compositionId": "WP5_ASX_C022",
+      "nameKo": "미얀마 돼지고기 시뱐",
+      "nameEn": "Burmese pork sibyan",
+      "localNames": [],
+      "countries": [
+        "MM"
+      ],
+      "categories": [
+        "curry"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C022_I001",
+          "termId": "WP5_ASX_T032",
+          "nameKo": "지방 많은 돼지고기 부위",
+          "nameEn": "fatty cuts of pork",
+          "raw": "fatty cuts of pork",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Burmese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C022_I002",
+          "termId": "QA_TERM_0042",
+          "nameKo": "향채",
+          "nameEn": "aromatics",
+          "raw": "aromatics",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Burmese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C022_I003",
+          "termId": "QA_TERM_0933",
+          "nameKo": "기름",
+          "nameEn": "oil",
+          "raw": "oil",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Burmese_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Burmese_cuisine"
+      ],
+      "mapQuery": "Burmese pork sibyan Myanmar",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_022",
+      "relationshipIds": [
+        "ASX5_R004"
+      ],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C022_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C022_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C022_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C022_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C022_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "ingredientIds": [
+            "WP5_ASX_C022_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_023",
+      "compositionId": "WP5_ASX_C023",
+      "nameKo": "미얀마 닭고기 시뱐",
+      "nameEn": "Burmese chicken sibyan",
+      "localNames": [],
+      "countries": [
+        "MM"
+      ],
+      "categories": [
+        "curry"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C023_I001",
+          "termId": "QA_TERM_0242",
+          "nameKo": "닭고기",
+          "nameEn": "chicken",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Burmese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C023_I002",
+          "termId": "WP5_ASX_T033",
+          "nameKo": "향채 그레이비",
+          "nameEn": "gravy of aromatics",
+          "raw": "gravy of aromatics",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Burmese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C023_I003",
+          "termId": "QA_TERM_0933",
+          "nameKo": "기름",
+          "nameEn": "oil",
+          "raw": "oil",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Burmese_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Burmese_cuisine"
+      ],
+      "mapQuery": "Burmese chicken sibyan Myanmar",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_022",
+      "relationshipIds": [
+        "ASX5_R004"
+      ],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C023_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C023_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C023_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C023_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C023_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_024",
+      "compositionId": "WP5_ASX_C024",
+      "nameKo": "오노카우스웨",
+      "nameEn": "Ohn no khao swe",
+      "localNames": [],
+      "countries": [
+        "MM"
+      ],
+      "categories": [
+        "noodles",
+        "soup"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C024_I001",
+          "termId": "WP5_ASX_T034",
+          "nameKo": "커리 닭고기",
+          "nameEn": "curried chicken",
+          "raw": "curried chicken",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Burmese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C024_I002",
+          "termId": "QA_TERM_1535",
+          "nameKo": "밀 국수",
+          "nameEn": "wheat noodles",
+          "raw": "wheat noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Burmese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C024_I003",
+          "termId": "WP5_ASX_T035",
+          "nameKo": "코코넛 밀크 국물",
+          "nameEn": "coconut milk broth",
+          "raw": "coconut milk broth",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Burmese_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Burmese_cuisine"
+      ],
+      "mapQuery": "Ohn no khao swe Myanmar",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_024",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C024_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C024_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C024_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C024_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C024_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_025",
+      "compositionId": "WP5_ASX_C025",
+      "nameKo": "모힝가",
+      "nameEn": "Mohinga",
+      "localNames": [],
+      "countries": [
+        "MM"
+      ],
+      "categories": [
+        "noodles",
+        "soup"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C025_I001",
+          "termId": "QA_TERM_1196",
+          "nameKo": "쌀 소면",
+          "nameEn": "rice vermicelli",
+          "raw": "rice vermicelli",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mohinga"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C025_I002",
+          "termId": "QA_TERM_0217",
+          "nameKo": "메기",
+          "nameEn": "catfish",
+          "raw": "catfish",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mohinga"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C025_I003",
+          "termId": "QA_TERM_0526",
+          "nameKo": "피시소스",
+          "nameEn": "fish sauce",
+          "raw": "fish sauce",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mohinga"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C025_I004",
+          "termId": "QA_TERM_0524",
+          "nameKo": "생선 페이스트",
+          "nameEn": "fish paste",
+          "raw": "fish paste",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mohinga"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C025_I005",
+          "termId": "QA_TERM_0586",
+          "nameKo": "생강",
+          "nameEn": "ginger",
+          "raw": "ginger",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mohinga"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C025_I006",
+          "termId": "WP5_ASX_T036",
+          "nameKo": "바나나 줄기",
+          "nameEn": "banana stem",
+          "raw": "banana stem",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mohinga"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mohinga"
+      ],
+      "mapQuery": "Mohinga Myanmar",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_025",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C025_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C025_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C025_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C025_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "ingredientIds": [
+            "WP5_ASX_C025_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_026",
+      "compositionId": "WP5_ASX_C026",
+      "nameKo": "난지또욱",
+      "nameEn": "Nan gyi thoke",
+      "localNames": [],
+      "countries": [
+        "MM"
+      ],
+      "categories": [
+        "noodles"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C026_I001",
+          "termId": "QA_TERM_1434",
+          "nameKo": "굵은 쌀국수",
+          "nameEn": "thick rice noodles",
+          "raw": "thick rice noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C026_I002",
+          "termId": "WP5_AS_T034",
+          "nameKo": "치킨 커리",
+          "nameEn": "chicken curry",
+          "raw": "chicken curry",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C026_I003",
+          "termId": "QA_TERM_0267",
+          "nameKo": "고추기름",
+          "nameEn": "chili oil",
+          "raw": "chili oil",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C026_I004",
+          "termId": "WP5_ASX_T037",
+          "nameKo": "볶은 병아리콩 가루",
+          "nameEn": "toasted chickpea flour",
+          "raw": "toasted chickpea flour",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C026_I005",
+          "termId": "QA_TERM_0664",
+          "nameKo": "삶은 달걀",
+          "nameEn": "hard-boiled egg",
+          "raw": "hard-boiled egg",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C026_I006",
+          "termId": "QA_TERM_0519",
+          "nameKo": "어묵",
+          "nameEn": "fish cake",
+          "raw": "fish cake",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+      ],
+      "mapQuery": "Nan gyi thoke Myanmar",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_020",
+      "relationshipIds": [
+        "ASX5_R003"
+      ],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C026_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C026_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C026_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C026_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C026_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_027",
+      "compositionId": "WP5_ASX_C027",
+      "nameKo": "달밧",
+      "nameEn": "Dal bhat",
+      "localNames": [],
+      "countries": [
+        "NP"
+      ],
+      "categories": [
+        "rice",
+        "meal_set"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C027_I001",
+          "termId": "QA_TERM_0337",
+          "nameKo": "쌀밥",
+          "nameEn": "cooked rice",
+          "raw": "cooked rice",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dal_bhat"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C027_I002",
+          "termId": "QA_TERM_1723",
+          "nameKo": "달 렌틸콩 수프",
+          "nameEn": "dal",
+          "raw": "dal",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dal_bhat"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C027_I003",
+          "termId": "WP5_ASX_T038",
+          "nameKo": "채소 커리",
+          "nameEn": "tarkari",
+          "raw": "tarkari",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dal_bhat"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C027_I004",
+          "termId": "WP5_ASX_T039",
+          "nameKo": "아차르",
+          "nameEn": "achar",
+          "raw": "achar",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dal_bhat"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Dal_bhat"
+      ],
+      "mapQuery": "Dal bhat Nepal",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_027",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_028",
+      "compositionId": "WP5_ASX_C028",
+      "nameKo": "모모",
+      "nameEn": "Momo",
+      "localNames": [],
+      "countries": [
+        "NP"
+      ],
+      "categories": [
+        "dumplings"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C028_I001",
+          "termId": "WP5_ASX_T040",
+          "nameKo": "흰 밀가루와 물 반죽",
+          "nameEn": "white-flour-and-water dough",
+          "raw": "white-flour-and-water dough",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Momo_(food)"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C028_I002",
+          "termId": "QA_TERM_0867",
+          "nameKo": "다진 고기",
+          "nameEn": "minced meat",
+          "raw": "minced meat",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Momo_(food)"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C028_I003",
+          "termId": "QA_TERM_1495",
+          "nameKo": "채소",
+          "nameEn": "vegetables",
+          "raw": "vegetables",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Momo_(food)"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C028_I004",
+          "termId": "QA_TERM_0231",
+          "nameKo": "치즈",
+          "nameEn": "cheese",
+          "raw": "cheese",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Momo_(food)"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Momo_(food)",
+        "https://en.wikipedia.org/wiki/Nepalese_cuisine"
+      ],
+      "mapQuery": "Momo Nepal",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_028",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_029",
+      "compositionId": "WP5_ASX_C029",
+      "nameKo": "딘도 식사",
+      "nameEn": "Dhindo meal",
+      "localNames": [],
+      "countries": [
+        "NP"
+      ],
+      "categories": [
+        "meal_set",
+        "staple"
+      ],
+      "scope": "곡물가루를 끓여 만든 딘도 식사. 가루의 종·곁들임 고정 및 밀 부재를 주장하지 않는다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C029_I001",
+          "termId": "QA_TERM_0533",
+          "nameKo": "곡물가루",
+          "nameEn": "flour",
+          "raw": "flour",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dhindo"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C029_I002",
+          "termId": "QA_TERM_1513",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dhindo"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C029_I003",
+          "termId": "QA_TERM_1495",
+          "nameKo": "채소",
+          "nameEn": "vegetables",
+          "raw": "vegetables",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dhindo"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Dhindo"
+      ],
+      "mapQuery": "Dhindo meal Nepal",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_029",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_030",
+      "compositionId": "WP5_ASX_C030",
+      "nameKo": "네팔식 툭파",
+      "nameEn": "Nepalese thukpa",
+      "localNames": [],
+      "countries": [
+        "NP"
+      ],
+      "categories": [
+        "noodles",
+        "soup"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C030_I001",
+          "termId": "QA_TERM_0921",
+          "nameKo": "국수",
+          "nameEn": "noodles",
+          "raw": "noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Thukpa"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C030_I002",
+          "termId": "WP5_ASX_T041",
+          "nameKo": "국물",
+          "nameEn": "soup",
+          "raw": "soup",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Thukpa"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C030_I003",
+          "termId": "QA_TERM_0079",
+          "nameKo": "콩",
+          "nameEn": "beans",
+          "raw": "beans",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Thukpa"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C030_I004",
+          "termId": "QA_TERM_0264",
+          "nameKo": "병아리콩",
+          "nameEn": "chickpeas",
+          "raw": "chickpeas",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Thukpa"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C030_I005",
+          "termId": "QA_TERM_0730",
+          "nameKo": "강낭콩",
+          "nameEn": "kidney beans",
+          "raw": "kidney beans",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Thukpa"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C030_I006",
+          "termId": "QA_TERM_0459",
+          "nameKo": "달걀",
+          "nameEn": "egg",
+          "raw": "egg",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Thukpa"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C030_I007",
+          "termId": "QA_TERM_0839",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Thukpa"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C030_I008",
+          "termId": "WP5_ASX_T042",
+          "nameKo": "고수 잎",
+          "nameEn": "coriander leaves",
+          "raw": "coriander leaves",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Thukpa"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Thukpa"
+      ],
+      "mapQuery": "Nepalese thukpa Nepal",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_030",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_031",
+      "compositionId": "WP5_ASX_C031",
+      "nameKo": "쇼르셰 일리시",
+      "nameEn": "Shorshe ilish",
+      "localNames": [],
+      "countries": [
+        "BD"
+      ],
+      "categories": [
+        "fish",
+        "curry"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C031_I001",
+          "termId": "WP5_ASX_T043",
+          "nameKo": "힐사 생선",
+          "nameEn": "hilsa",
+          "raw": "hilsa",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shorshe_ilish"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C031_I002",
+          "termId": "WP5_ASX_T044",
+          "nameKo": "겨자 페이스트",
+          "nameEn": "mustard paste",
+          "raw": "mustard paste",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shorshe_ilish"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C031_I003",
+          "termId": "QA_TERM_1464",
+          "nameKo": "강황",
+          "nameEn": "turmeric",
+          "raw": "turmeric",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shorshe_ilish"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C031_I004",
+          "termId": "QA_TERM_1234",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shorshe_ilish"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Shorshe_ilish"
+      ],
+      "mapQuery": "Shorshe ilish Bangladesh",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_031",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C031_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C031_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C031_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C031_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "ingredientIds": [
+            "WP5_ASX_C031_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_032",
+      "compositionId": "WP5_ASX_C032",
+      "nameKo": "마체르 졸",
+      "nameEn": "Machher jhol",
+      "localNames": [],
+      "countries": [
+        "BD"
+      ],
+      "categories": [
+        "fish",
+        "curry"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C032_I001",
+          "termId": "QA_TERM_0516",
+          "nameKo": "생선",
+          "nameEn": "fish",
+          "raw": "fish",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Machher_jhol"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C032_I002",
+          "termId": "QA_TERM_1101",
+          "nameKo": "감자",
+          "nameEn": "potato",
+          "raw": "potato",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Machher_jhol"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C032_I003",
+          "termId": "QA_TERM_1443",
+          "nameKo": "토마토",
+          "nameEn": "tomato",
+          "raw": "tomato",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Machher_jhol"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C032_I004",
+          "termId": "QA_TERM_0576",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Machher_jhol"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C032_I005",
+          "termId": "QA_TERM_0586",
+          "nameKo": "생강",
+          "nameEn": "ginger",
+          "raw": "ginger",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Machher_jhol"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C032_I006",
+          "termId": "QA_TERM_0949",
+          "nameKo": "양파",
+          "nameEn": "onion",
+          "raw": "onion",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Machher_jhol"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C032_I007",
+          "termId": "QA_TERM_1346",
+          "nameKo": "향신료",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Machher_jhol"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Machher_jhol"
+      ],
+      "mapQuery": "Machher jhol Bangladesh",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_032",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C032_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C032_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C032_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C032_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "ingredientIds": [
+            "WP5_ASX_C032_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_033",
+      "compositionId": "WP5_ASX_C033",
+      "nameKo": "판타밧",
+      "nameEn": "Panta bhat",
+      "localNames": [],
+      "countries": [
+        "BD"
+      ],
+      "categories": [
+        "rice"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C033_I001",
+          "termId": "QA_TERM_0337",
+          "nameKo": "밥",
+          "nameEn": "cooked rice",
+          "raw": "cooked rice",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Panta_bhat"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C033_I002",
+          "termId": "QA_TERM_1513",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Panta_bhat"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C033_I003",
+          "termId": "QA_TERM_1234",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Panta_bhat"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C033_I004",
+          "termId": "QA_TERM_0949",
+          "nameKo": "양파",
+          "nameEn": "onion",
+          "raw": "onion",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Panta_bhat"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C033_I005",
+          "termId": "QA_TERM_0265",
+          "nameKo": "고추",
+          "nameEn": "chili",
+          "raw": "chili",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Panta_bhat"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Panta_bhat"
+      ],
+      "mapQuery": "Panta bhat Bangladesh",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_033",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_034",
+      "compositionId": "WP5_ASX_C034",
+      "nameKo": "알루고슈트",
+      "nameEn": "Aloo gosht",
+      "localNames": [],
+      "countries": [
+        "PK"
+      ],
+      "categories": [
+        "meat",
+        "stew"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C034_I001",
+          "termId": "QA_TERM_0839",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Aloo_gosht"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C034_I002",
+          "termId": "QA_TERM_1101",
+          "nameKo": "감자",
+          "nameEn": "potato",
+          "raw": "potato",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Aloo_gosht"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C034_I003",
+          "termId": "QA_TERM_1346",
+          "nameKo": "향신료",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Aloo_gosht"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Aloo_gosht",
+        "https://en.wikipedia.org/wiki/Pakistani_cuisine"
+      ],
+      "mapQuery": "Aloo gosht Pakistan",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_034",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C034_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C034_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C034_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C034_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C034_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다.",
+          "scopeEvidenceKo": "Aloo gosht 본문은 lamb/mutton 또는 beef를 일반형으로, chicken을 대체형으로 명시한다. 이 육류형 범위의 대안은 육상동물이며 특정 종 하나를 필수 재료로 확정하지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_035",
+      "compositionId": "WP5_ASX_C035",
+      "nameKo": "파키스탄 코르마",
+      "nameEn": "Pakistani chicken or mutton korma",
+      "localNames": [],
+      "countries": [
+        "PK"
+      ],
+      "categories": [
+        "curry"
+      ],
+      "scope": "파키스탄 본문이 명명한 닭고기 또는 양고기 코르마. 소스 세부 구성은 이번 원문 범위에서 미확인.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C035_I001",
+          "termId": "QA_TERM_0242",
+          "nameKo": "닭고기",
+          "nameEn": "chicken",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pakistani_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C035_I002",
+          "termId": "QA_TERM_0911",
+          "nameKo": "양고기",
+          "nameEn": "mutton",
+          "raw": "mutton",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pakistani_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C035_I003",
+          "termId": "WP5_ASX_T045",
+          "nameKo": "난",
+          "nameEn": "naan",
+          "raw": "naan",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pakistani_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pakistani_cuisine"
+      ],
+      "mapQuery": "Pakistani chicken or mutton korma Pakistan",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_035",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_036",
+      "compositionId": "WP5_ASX_C036",
+      "nameKo": "차나 풀라오",
+      "nameEn": "Chana pulao",
+      "localNames": [],
+      "countries": [
+        "PK"
+      ],
+      "categories": [
+        "rice",
+        "legume"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C036_I001",
+          "termId": "QA_TERM_1181",
+          "nameKo": "쌀",
+          "nameEn": "rice",
+          "raw": "rice",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pakistani_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C036_I002",
+          "termId": "QA_TERM_0264",
+          "nameKo": "병아리콩",
+          "nameEn": "chickpeas",
+          "raw": "chickpeas",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pakistani_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pakistani_cuisine"
+      ],
+      "mapQuery": "Chana pulao Pakistan",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_036",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_037",
+      "compositionId": "WP5_ASX_C037",
+      "nameKo": "몽골식 삶은 양고기",
+      "nameEn": "Mongolian boiled mutton",
+      "localNames": [],
+      "countries": [
+        "MN"
+      ],
+      "categories": [
+        "meat",
+        "shared_meal"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C037_I001",
+          "termId": "QA_TERM_0911",
+          "nameKo": "양고기",
+          "nameEn": "mutton",
+          "raw": "mutton",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mongolian_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C037_I002",
+          "termId": "QA_TERM_1106",
+          "nameKo": "감자",
+          "nameEn": "potatoes",
+          "raw": "potatoes",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mongolian_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C037_I003",
+          "termId": "QA_TERM_0207",
+          "nameKo": "당근",
+          "nameEn": "carrots",
+          "raw": "carrots",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mongolian_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mongolian_cuisine"
+      ],
+      "mapQuery": "Mongolian boiled mutton Mongolia",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_037",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C037_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C037_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C037_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C037_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C037_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_038",
+      "compositionId": "WP5_ASX_C038",
+      "nameKo": "보즈",
+      "nameEn": "Buuz",
+      "localNames": [],
+      "countries": [
+        "MN"
+      ],
+      "categories": [
+        "dumplings"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C038_I001",
+          "termId": "QA_TERM_0423",
+          "nameKo": "반죽",
+          "nameEn": "dough",
+          "raw": "dough",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Buuz"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C038_I002",
+          "termId": "QA_TERM_0911",
+          "nameKo": "양고기",
+          "nameEn": "mutton",
+          "raw": "mutton",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Buuz"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C038_I003",
+          "termId": "QA_TERM_0081",
+          "nameKo": "소고기",
+          "nameEn": "beef",
+          "raw": "beef",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Buuz"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C038_I004",
+          "termId": "QA_TERM_0949",
+          "nameKo": "양파",
+          "nameEn": "onion",
+          "raw": "onion",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Buuz"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C038_I005",
+          "termId": "QA_TERM_0576",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Buuz"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C038_I006",
+          "termId": "WP5_ASX_T046",
+          "nameKo": "캐러웨이 씨",
+          "nameEn": "caraway seeds",
+          "raw": "caraway seeds",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Buuz"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Buuz"
+      ],
+      "mapQuery": "Buuz Mongolia",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_038",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": []
+    },
+    {
+      "id": "WP5_ASX_039",
+      "compositionId": "WP5_ASX_C039",
+      "nameKo": "호쇼르",
+      "nameEn": "Khuushuur",
+      "localNames": [],
+      "countries": [
+        "MN"
+      ],
+      "categories": [
+        "dumplings",
+        "fried"
+      ],
+      "scope": "양고기 소를 넣는 기본 호쇼르. 채식 대체형과 동일한 구성으로 취급하지 않는다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C039_I001",
+          "termId": "QA_TERM_1528",
+          "nameKo": "밀가루",
+          "nameEn": "wheat flour",
+          "raw": "wheat flour",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khuushuur"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C039_I002",
+          "termId": "QA_TERM_1513",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khuushuur"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C039_I003",
+          "termId": "WP5_ASX_T047",
+          "nameKo": "다진 양고기",
+          "nameEn": "mutton mince",
+          "raw": "mutton mince",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khuushuur"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C039_I004",
+          "termId": "QA_TERM_0949",
+          "nameKo": "양파",
+          "nameEn": "onion",
+          "raw": "onion",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khuushuur"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C039_I005",
+          "termId": "QA_TERM_0576",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khuushuur"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C039_I006",
+          "termId": "QA_TERM_0125",
+          "nameKo": "후추",
+          "nameEn": "black pepper",
+          "raw": "black pepper",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Khuushuur"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Khuushuur"
+      ],
+      "mapQuery": "Khuushuur Mongolia",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_039",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C039_I003"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C039_I003"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C039_I003"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C039_I003"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C039_I003"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_040",
+      "compositionId": "WP5_ASX_C040",
+      "nameKo": "초이왕",
+      "nameEn": "Tsuivan",
+      "localNames": [],
+      "countries": [
+        "MN"
+      ],
+      "categories": [
+        "noodles"
+      ],
+      "scope": "고기·채소를 넣는 수제 국수. 문서의 모호한 white butter 표현은 확정 유제품 재료로 전환하지 않았다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C040_I001",
+          "termId": "QA_TERM_0921",
+          "nameKo": "국수",
+          "nameEn": "noodles",
+          "raw": "noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tsuivan"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C040_I002",
+          "termId": "QA_TERM_0839",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tsuivan"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C040_I003",
+          "termId": "QA_TERM_1495",
+          "nameKo": "채소",
+          "nameEn": "vegetables",
+          "raw": "vegetables",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tsuivan"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tsuivan"
+      ],
+      "mapQuery": "Tsuivan Mongolia",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_040",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C040_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C040_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C040_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C040_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ],
+      "unresolvedNegativeFindings": [
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C040_I002"
+          ],
+          "reasonKo": "Tsuivan 본문은 meat만 명명하고 육상동물 대안을 명시하지 않는다. 육상동물만을 제외하는 E005 범위는 확인되지 않아 보류한다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_041",
+      "compositionId": "WP5_ASX_C041",
+      "nameKo": "에마다치",
+      "nameEn": "Ema datshi",
+      "localNames": [],
+      "countries": [
+        "BT"
+      ],
+      "categories": [
+        "stew",
+        "cheese"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C041_I001",
+          "termId": "QA_TERM_0271",
+          "nameKo": "고추",
+          "nameEn": "chili peppers",
+          "raw": "chili peppers",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ema_datshi"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C041_I002",
+          "termId": "QA_TERM_0231",
+          "nameKo": "치즈",
+          "nameEn": "cheese",
+          "raw": "cheese",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ema_datshi"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C041_I003",
+          "termId": "QA_TERM_1614",
+          "nameKo": "파",
+          "nameEn": "spring onions",
+          "raw": "spring onions",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ema_datshi"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C041_I004",
+          "termId": "QA_TERM_1492",
+          "nameKo": "식물성 기름",
+          "nameEn": "vegetable oil",
+          "raw": "vegetable oil",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ema_datshi"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C041_I005",
+          "termId": "QA_TERM_1234",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ema_datshi"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ema_datshi",
+        "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+      ],
+      "mapQuery": "Ema datshi Bhutan",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_041",
+      "relationshipIds": [
+        "ASX5_R005"
+      ],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C041_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C041_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_042",
+      "compositionId": "WP5_ASX_C042",
+      "nameKo": "자샤마루",
+      "nameEn": "Jasha maru",
+      "localNames": [],
+      "countries": [
+        "BT"
+      ],
+      "categories": [
+        "poultry"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C042_I001",
+          "termId": "QA_TERM_0242",
+          "nameKo": "닭고기",
+          "nameEn": "chicken",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C042_I002",
+          "termId": "QA_TERM_1451",
+          "nameKo": "토마토",
+          "nameEn": "tomatoes",
+          "raw": "tomatoes",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+      ],
+      "mapQuery": "Jasha maru Bhutan",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_042",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C042_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C042_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C042_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C042_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C042_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_043",
+      "compositionId": "WP5_ASX_C043",
+      "nameKo": "팍샤파",
+      "nameEn": "Phaksha paa",
+      "localNames": [],
+      "countries": [
+        "BT"
+      ],
+      "categories": [
+        "meat"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C043_I001",
+          "termId": "WP5_ASX_T048",
+          "nameKo": "말린 돼지고기",
+          "nameEn": "dried pork",
+          "raw": "dried pork",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C043_I002",
+          "termId": "QA_TERM_0271",
+          "nameKo": "고추",
+          "nameEn": "chili peppers",
+          "raw": "chili peppers",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C043_I003",
+          "termId": "QA_TERM_1346",
+          "nameKo": "향신료",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C043_I004",
+          "termId": "WP5_ASX_T049",
+          "nameKo": "순무",
+          "nameEn": "turnips",
+          "raw": "turnips",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C043_I005",
+          "termId": "QA_TERM_0632",
+          "nameKo": "잎채소",
+          "nameEn": "greens",
+          "raw": "greens",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C043_I006",
+          "termId": "WP5_ASX_T050",
+          "nameKo": "무",
+          "nameEn": "radishes",
+          "raw": "radishes",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bhutanese_cuisine"
+      ],
+      "mapQuery": "Phaksha paa Bhutan",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_043",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C043_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP5_ASX_C043_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP5_ASX_C043_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C043_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP5_ASX_C043_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "ingredientIds": [
+            "WP5_ASX_C043_I001"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_044",
+      "compositionId": "WP5_ASX_C044",
+      "nameKo": "케와다치",
+      "nameEn": "Kewa datshi",
+      "localNames": [],
+      "countries": [
+        "BT"
+      ],
+      "categories": [
+        "side",
+        "cheese"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C044_I001",
+          "termId": "QA_TERM_1106",
+          "nameKo": "감자",
+          "nameEn": "potatoes",
+          "raw": "potatoes",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ema_datshi"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C044_I002",
+          "termId": "WP5_ASX_T051",
+          "nameKo": "부탄 치즈",
+          "nameEn": "datshi",
+          "raw": "datshi",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ema_datshi"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ema_datshi"
+      ],
+      "mapQuery": "Kewa datshi Bhutan",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_041",
+      "relationshipIds": [
+        "ASX5_R005"
+      ],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C044_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C044_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    },
+    {
+      "id": "WP5_ASX_045",
+      "compositionId": "WP5_ASX_C045",
+      "nameKo": "샤무다치",
+      "nameEn": "Shamu datshi",
+      "localNames": [],
+      "countries": [
+        "BT"
+      ],
+      "categories": [
+        "cheese",
+        "stew"
+      ],
+      "scope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "ingredients": [
+        {
+          "id": "WP5_ASX_C045_I001",
+          "termId": "QA_TERM_0901",
+          "nameKo": "버섯",
+          "nameEn": "mushrooms",
+          "raw": "mushrooms",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ema_datshi"
+          ]
+        },
+        {
+          "id": "WP5_ASX_C045_I002",
+          "termId": "WP5_ASX_T051",
+          "nameKo": "부탄 치즈",
+          "nameEn": "datshi",
+          "raw": "datshi",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "원문에 명명된 범위. 배합·세부 가공 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ema_datshi"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "미기재 재료의 부재·식이 적합성·업소 교차접촉·인증을 추론하지 않는다.",
+        "복합 양념·육수·소스는 내부 재료를 임의 확장하지 않았다. 선택 재료는 모든 변형의 핵심 성분이 아니다."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ema_datshi"
+      ],
+      "mapQuery": "Shamu datshi Bhutan",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP5_ASX_041",
+      "relationshipIds": [
+        "ASX5_R005"
+      ],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP5_ASX_C045_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP5_ASX_C045_I002"
+          ],
+          "reasonKo": "명시적 핵심 재료가 해당 제외 범위와 충돌한다. 부재·안전·통과 판정은 만들지 않는다."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": "WP5_ASX_T001",
+      "nameKo": "중국 허브·향신료",
+      "nameEn": "Chinese herbs and spices",
+      "raw": "Chinese herbs and spices",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T002",
+      "nameKo": "납작 쌀국수",
+      "nameEn": "flat rice noodles",
+      "raw": "flat rice noodles",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T003",
+      "nameKo": "졸인 버섯",
+      "nameEn": "braised mushroom",
+      "raw": "braised mushroom",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T004",
+      "nameKo": "돼지고기 완자",
+      "nameEn": "pork meatball",
+      "raw": "pork meatball",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T005",
+      "nameKo": "수제 납작 국수",
+      "nameEn": "hand-made flat noodles",
+      "raw": "hand-made flat noodles",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T006",
+      "nameKo": "멸치 기반 국물",
+      "nameEn": "anchovy-based soup",
+      "raw": "anchovy-based soup",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T007",
+      "nameKo": "콩나물",
+      "nameEn": "beansprouts",
+      "raw": "beansprouts",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T008",
+      "nameKo": "새조개",
+      "nameEn": "cockles",
+      "raw": "cockles",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T009",
+      "nameKo": "신맛 국물",
+      "nameEn": "sour broth",
+      "raw": "sour broth",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T010",
+      "nameKo": "소고기 조림",
+      "nameEn": "braised beef stew",
+      "raw": "braised beef stew",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T011",
+      "nameKo": "마늘 볶음밥",
+      "nameEn": "garlic fried rice",
+      "raw": "garlic fried rice",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T012",
+      "nameKo": "맑은 국",
+      "nameEn": "clear soup",
+      "raw": "clear soup",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T013",
+      "nameKo": "돼지 턱살",
+      "nameEn": "pork jowl",
+      "raw": "pork jowl",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T014",
+      "nameKo": "돼지 귀",
+      "nameEn": "pork ears",
+      "raw": "pork ears",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T015",
+      "nameKo": "칼라만시",
+      "nameEn": "calamansi",
+      "raw": "calamansi",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T016",
+      "nameKo": "풋파파야",
+      "nameEn": "green papaya",
+      "raw": "green papaya",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T017",
+      "nameKo": "고추 잎",
+      "nameEn": "chili pepper leaves",
+      "raw": "chili pepper leaves",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T018",
+      "nameKo": "노란 크릉",
+      "nameEn": "yellow kroeung",
+      "raw": "yellow kroeung",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T019",
+      "nameKo": "초록 크릉",
+      "nameEn": "green kroeung",
+      "raw": "green kroeung",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T020",
+      "nameKo": "프라혹",
+      "nameEn": "prahok",
+      "raw": "prahok",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T021",
+      "nameKo": "크릉",
+      "nameEn": "kroeung",
+      "raw": "kroeung",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T022",
+      "nameKo": "파댁",
+      "nameEn": "padaek",
+      "raw": "padaek",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T023",
+      "nameKo": "라오 고추나무",
+      "nameEn": "Lao chili wood",
+      "raw": "Lao chili wood",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T024",
+      "nameKo": "말린 물소 껍질",
+      "nameEn": "dried buffalo skin",
+      "raw": "dried buffalo skin",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T025",
+      "nameKo": "생 쌀국수",
+      "nameEn": "fresh rice noodles",
+      "raw": "fresh rice noodles",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T026",
+      "nameKo": "구운 돼지고기",
+      "nameEn": "barbecued pork",
+      "raw": "barbecued pork",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T027",
+      "nameKo": "구운 소고기",
+      "nameEn": "barbecued beef",
+      "raw": "barbecued beef",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T028",
+      "nameKo": "흰살생선",
+      "nameEn": "white fish",
+      "raw": "white fish",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T029",
+      "nameKo": "응아피",
+      "nameEn": "ngapi",
+      "raw": "ngapi",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T030",
+      "nameKo": "돼지 내장",
+      "nameEn": "pork intestine",
+      "raw": "pork intestine",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T031",
+      "nameKo": "양념 완자",
+      "nameEn": "marinated meatballs",
+      "raw": "marinated meatballs",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T032",
+      "nameKo": "지방 많은 돼지고기 부위",
+      "nameEn": "fatty cuts of pork",
+      "raw": "fatty cuts of pork",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T033",
+      "nameKo": "향채 그레이비",
+      "nameEn": "gravy of aromatics",
+      "raw": "gravy of aromatics",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T034",
+      "nameKo": "커리 닭고기",
+      "nameEn": "curried chicken",
+      "raw": "curried chicken",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T035",
+      "nameKo": "코코넛 밀크 국물",
+      "nameEn": "coconut milk broth",
+      "raw": "coconut milk broth",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T036",
+      "nameKo": "바나나 줄기",
+      "nameEn": "banana stem",
+      "raw": "banana stem",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T037",
+      "nameKo": "볶은 병아리콩 가루",
+      "nameEn": "toasted chickpea flour",
+      "raw": "toasted chickpea flour",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T038",
+      "nameKo": "채소 커리",
+      "nameEn": "tarkari",
+      "raw": "tarkari",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T039",
+      "nameKo": "아차르",
+      "nameEn": "achar",
+      "raw": "achar",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T040",
+      "nameKo": "흰 밀가루와 물 반죽",
+      "nameEn": "white-flour-and-water dough",
+      "raw": "white-flour-and-water dough",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T041",
+      "nameKo": "국물",
+      "nameEn": "soup",
+      "raw": "soup",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T042",
+      "nameKo": "고수 잎",
+      "nameEn": "coriander leaves",
+      "raw": "coriander leaves",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T043",
+      "nameKo": "힐사 생선",
+      "nameEn": "hilsa",
+      "raw": "hilsa",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T044",
+      "nameKo": "겨자 페이스트",
+      "nameEn": "mustard paste",
+      "raw": "mustard paste",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T045",
+      "nameKo": "난",
+      "nameEn": "naan",
+      "raw": "naan",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T046",
+      "nameKo": "캐러웨이 씨",
+      "nameEn": "caraway seeds",
+      "raw": "caraway seeds",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T047",
+      "nameKo": "다진 양고기",
+      "nameEn": "mutton mince",
+      "raw": "mutton mince",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T048",
+      "nameKo": "말린 돼지고기",
+      "nameEn": "dried pork",
+      "raw": "dried pork",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T049",
+      "nameKo": "순무",
+      "nameEn": "turnips",
+      "raw": "turnips",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T050",
+      "nameKo": "무",
+      "nameEn": "radishes",
+      "raw": "radishes",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP5_ASX_T051",
+      "nameKo": "부탄 치즈",
+      "nameEn": "datshi",
+      "raw": "datshi",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    }
+  ]
+}

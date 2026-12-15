@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-21",
+  "purpose": "사용자 출처 확대 승인 후 음식명·조리형·발행자 재대조. 실행 반영은 최종 검증 결과와 별도 집계한다.",
+  "authorization": "2026-11-21-expanded-source-policy.json",
+  "closedCatalogs": [
+    "readings/catalog-partial-expanded-source-final.mjs",
+    "readings/catalog-partial-limun-final.mjs",
+    "readings/catalog-partial-deleh-final.mjs"
+  ],
+  "closedSourceEvidence": [
+    {
+      "foodId": "WP7_OT_053",
+      "url": "https://www.saveur.com/guatemala-food-ancient-traditions-comal/",
+      "status": "확인",
+      "publisher": "Saveur",
+      "author": "Christopher Bagley",
+      "cook": "Elena Hernandez Vasquez",
+      "published": "2017-05-17",
+      "scope": "San Juan La Laguna 현장41–46",
+      "finding": "기존 옥수수·달걀·고추 범위와 명명 조리형 대조. 새 아치오테·에파소테 줄기·물3개는 해당 조리형으로 한정한다. 인접 생선/칠면조 요리를 합치지 않는다."
+    },
+    {
+      "foodId": "WP9_AS_017",
+      "url": "https://masala.tv/chinese-lemon-chicken-recipe/",
+      "status": "확인",
+      "publisher": "Masala TV",
+      "cook": "Abida Baloch",
+      "published": "2020-08-06 방송 귀속",
+      "scope": "Chinese Lemon Chicken65–96, 뒤의 별도 fried rice 제외",
+      "finding": "기존 Pakistani Chinese 국가표의 lemon and/or lime 범위와 대조한 레몬형14진술. 닭 준비·소스·고명을 구별하고 인접 볶음밥의 버터/굴소스는 옮기지 않았다. P008 가능 보류1건."
+    },
+    {
+      "foodId": "WP_D1266",
+      "url": "https://www.theguardian.com/lifeandstyle/2007/jul/21/features.weekend5",
+      "status": "확인",
+      "publisher": "The Guardian",
+      "author": "Anissa Helou",
+      "published": "2007-07-21",
+      "scope": "137–144",
+      "findingReference": "readings/catalog-partial-limun-final.mjs의 짧은 명명 근거·재료 진술 참조",
+      "decision": "현재 ID 범위의 전향적 명확화. 과거 혼합 표제를 올바른 동의명으로 인증하거나 이전9보류를 해제하지 않음."
+    },
+    {
+      "foodId": "WP7_AS_145",
+      "url": "https://www.sbs.com.au/food/recipe/stuffed-rib-and-lamb-shoulder-delaah-mehshi/kt6s41miv",
+      "status": "확인",
+      "publisher": "SBS Food",
+      "authorAndCook": "Sue Dahman",
+      "published": "2015-06-25",
+      "scope": "Lebanese 이름67–78·재료107–119·시험/편집121·방법125–140·대체향신료142",
+      "finding": "기존 Wikipedia Lamb340의 속채운 양 갈비와 SBS가 명명한 갈비·가슴·어깨 조리형을 대조했다. 철자 대응은 검수자의 해석으로 한정하며 Broummana 고유 레시피 인증이 아니다. 속 재료·양념·명시 대체배합·곁들임19진술은 가능 구성이고 P008 가능 보류1개만 추가한다. 기존 양고기 확정 제외5개 유지.",
+      "scopeLimits": "일반 Cook’s Notes 달걀은 제외. 매체가 시험/편집했다고 명시한 사실과 우리가 독립 조리시험했다는 주장은 구별한다. 다른 양어깨 기사 속 쇠고기는 채택하지 않는다."
+    }
+  ],
+  "partialOperationalSupplement": {
+    "foodId": "WP_D1251",
+    "catalog": "readings/catalog-iran-final-meals.mjs",
+    "newAssertions": 8,
+    "newPossibleOptionHolds": [
+      "E001",
+      "E003",
+      "E004"
+    ],
+    "closed": false,
+    "recipeUrl": "https://www.hamisharafi.com/free-recipes/dam-pokhtak",
+    "readScope": "저자11·이름15·재료32–48·조리53–67·곁들임70",
+    "publisher": "Hami Sharafi / I Got It From My Maman",
+    "sourceClass": "private_professional_culinary_education_provider",
+    "authorityUrls": [
+      "https://www.hamisharafi.com/the-classic-cooking-course",
+      "https://www.chefspencil.com/hami-sharafi-persian-food-ambassador/"
+    ],
+    "authorityReadScope": "강좌8–70·발행자175 / 2020-08-07 실명 인터뷰85–98",
+    "authorityBasis": "동일 발행자의 실제 단계별 조리 강좌와 실명 조리자 인터뷰를 직접 대조했다. 민간 전문 조리교육 사업으로 분류한 검수자의 해석이며 인가·공립기관이나 요리책의 해당 페이지를 읽었다는 뜻이 아니다. 기존 2026-11-05 전문 요리기관 허용 범위를 적용했다.",
+    "boundary": "버터 본체와 선택 달걀/요거트 곁들임을 모든 배합 필수로 만들지 않는다. 쌀·잠두·양파·강황·소금·후추·물은 기존 진술을 보존하고 중복 추가하지 않는다. 리마콩과 잠두의 동일성·Wikipedia 정보상자 고기의 타당성은 여전히 미해결."
+  },
+  "unadoptedReadings": [
+    {
+      "foodId": "WP_D785",
+      "url": "https://sras.org/wp-content/uploads/2018/11/front-and-back-Georgian-Foodways-2019-malakhto-and-advert-for-web-and-email.pdf",
+      "status": "확인",
+      "scope": "PDF1 명명 배합 및 제공절·PDF2 Georgian Foodways2019 안내; 두 페이지 이미지 판독",
+      "finding": "SRAS의 콩·견과 배합과 별도 치즈/므차디 곁들임을 구별했다. PDF2에 Michael A. Denner/Stetson이 있으나 PDF1 조리법의 저자 귀속으로 자동 간주하지 않았다. GNTA의 치즈요리 설명과의 관계도 해결되지 않아 실행 미반영.",
+      "authorityChecks": [
+        "https://sras.org/georgia-why-study/",
+        "https://www2.stetson.edu/today/2019/03/highland-adventures/"
+      ],
+      "authorityScope": "각각101의 Denner 교육자 설명·80–88의2019 Georgian Foodways 공식 프로그램. 조리자 귀속은 확정하지 않음."
+    },
+    {
+      "foodId": "WP7_AS_145",
+      "url": "https://www.thedailymeal.com/eat/mother-and-son-collaboration-redefines-traditional-lebanese-cuisine-new-york-city-s-east-village/",
+      "status": "확인",
+      "author": "Helaina Hovitz",
+      "cook": "Tarik / Salwa Fallous",
+      "published": "2017-12-06",
+      "scope": "Au Za’atar 현장·Dalaa Mahshi89",
+      "finding": "명명 lamb shoulder형을 읽었지만 현재 Broummana lamb ribcage형과의 대응을 확인하지 못했다. 쌀/쇠고기/견과를 현재 ID에 옮기지 않고 미연결 조리형으로 보존."
+    },
+    {
+      "foodId": "WP7_OT_073",
+      "url": "https://repositorio.unicach.mx/bitstream/handle/20.500.12753/4385/ELABORACION%20DE%20TEXTO%20GASTRONOMIA%2C%20CULTURA%20Y%20TRADICIONES%20DE%20NUEVO%20MEXICO.pdf?isAllowed=y&sequence=1",
+      "status": "확인",
+      "scope": "PDF2 저자/학부·PDF24(인쇄15) Chispola 문단 텍스트",
+      "finding": "이전 residual-source-authority-followup에 이미 읽은 대학 논문의 재확인이다. 새 출처·새 배합·독립 검수 건수로 더하지 않는다. Shispola/Shishpolá 연결 근거는 여전히 없음.",
+      "access": "web502 뒤 동일 공개URL 정상 curl, 차단 우회 아님"
+    },
+    {
+      "foodId": "WP7_AS_130",
+      "url": "https://www.telegraphindia.com/my-kolkata/food/zow-shungo-to-ema-datshi-ara-to-ngaja-traditional-dishes-you-must-try-on-your-next-trip-to-bhutan/cid/2046904",
+      "status": "확인",
+      "scope": "84·105–106",
+      "note": "Kalpana Sunder; Sithup은 가이드. 조리자 귀속 미확인. 마늘·생강·향신료 단서는 실행 미반영."
+    },
+    {
+      "foodId": "WP7_AS_145",
+      "url": "https://www.theguardian.com/lifeandstyle/2010/nov/14/recipe-stuffed-breast-lamb-lebanese",
+      "status": "확인",
+      "scope": "66–99",
+      "note": "Anissa Helou 양 가슴 배합. 명명 대응 미확보로 미채택."
+    },
+    {
+      "foodId": "WP7_AS_145",
+      "url": "https://www.arabamerica.com/move-on-over-turkey-here-comes-stuffed-breast-of-lamb/",
+      "status": "확인",
+      "scope": "97–157",
+      "note": "Habeeb Salloum의 Dul’a Mahshee 배합과 별도 요거트 곁들임을 읽었다. 이번 실행은 SBS 배합으로 제한하고 두 자료를 합성하지 않았다."
+    }
+  ],
+  "searchOnlyFollowup": [
+    {
+      "foodIds": [
+        "WP_D1237"
+      ],
+      "finding": "Lu Dudey/Lukududei/원어 명명 탐색은 기존 사본·지역 연구를 다시 가리켰다. 현재 red Pkhali 대응을 새로 확인하지 못함."
+    },
+    {
+      "foodIds": [
+        "WP_D1245"
+      ],
+      "urls": [
+        "https://shoutabkhin.wassfat.com/ar/recipes/%D9%82%D9%84%D9%82%D8%A7%D8%B3-%D8%A7%D8%A8%D9%88-%D8%B4%D9%88%D8%B4%D8%A9-%D9%85%D8%B7%D8%A8%D9%88%D8%AE",
+        "https://s3-eu-west-1.amazonaws.com/deal-content/Hakaya.pdf"
+      ],
+      "finding": "실명 가정요리 기고와 메뉴 단서. 실제 전문 조리자/허용 명명 배합으로 확정하지 않아 현재 토란·렌틸형에 전파하지 않음."
+    },
+    {
+      "foodIds": [
+        "WP_D1248"
+      ],
+      "finding": "정확 이름·철자·양념 탐색에서도 기존 대학 연회 메뉴와 백과 복제 설명 외 전문 조리 원문 미확보. batata harra에서 재료 복사 안 함."
+    },
+    {
+      "foodIds": [
+        "WP_D1288"
+      ],
+      "url": "https://listserv.linguistlist.org/pipermail/ads-l/2004-January/035751.html",
+      "finding": "이전 Ghanaian Favourite Dishes1995의 Emo Dokon 목차 단서 재확인. 쌀떡 배합 본문 미확보. 옥수수 kenkey·다른 rice ball을 같은 음식으로 바꾸지 않음."
+    },
+    {
+      "foodIds": [
+        "WP9_OT_014"
+      ],
+      "urls": [
+        "https://scenenow.com/Styled/Morocco-Fashioned-Through-Photographer-Nassereddine-Anjar-s-Lens",
+        "https://www.viator.com/tours/Marrakech/The-Best-Cooking-Classes-in-Marrakech/d5408-128176P3"
+      ],
+      "finding": "사진작가 인터뷰·관광상품 메뉴는 전문 조리자의 실제 배합과 현재 원문 범위 연결을 제공하지 않았다. 익명 상세 레시피·광고는 채택하지 않음."
+    }
+  ],
+  "limitations": [
+    "4개 종료는 기록된 조리형 검수 범위이다. 전체 레시피·전 변형·식당 안전성의 완결 검증이 아니다.",
+    "새 표본 독립 정확도 측정은 이번에 하지 않았다. 기존 전체 식이 신뢰도 미달은 유지한다.",
+    "검수 사본의 institutionalRecipeUrls 필드명은 기존 검증기 구조다. 실제 출처 종류와 저자는 sources.json 및 본 파일을 따른다. 전문 매체를 공공기관으로 주장하지 않는다."
+  ],
+  "localEvidenceHashes": {
+    "masala-lemon26.html": {
+      "sha256": "c7f11de67509609f9d8a4fa186c52637c1fcefc2ca758664e34d8b6471b34e29",
+      "bytes": 148954
+    },
+    "malakhto-sras28.pdf": {
+      "sha256": "fb4fd033743451a8fbb80db65d5fca1685e14e0db5cecd05a3a063e1597322d6",
+      "bytes": 1695895
+    },
+    "chispola-unicach28.pdf": {
+      "sha256": "f2ecd4ec32373bdef0075b3898969e6fd9a1d3c280df0ba1f07c95185af7df97",
+      "bytes": 13064513
+    }
+  },
+  "finalSearchOnlyRecheck": {
+    "date": "2026-11-21",
+    "queries": [
+      "\"خنز وبنين\" وصفة شيف",
+      "\"أبو شوشة\" قلقاس عدس وصفة",
+      "\"barout\" \"batata\" recipe",
+      "\"Zow Shungo\" chef recipe",
+      "\"khanz\" \"bnin\" chef",
+      "\"khanze\" \"bnine\" sandwich",
+      "\"Emo Dokon\" recipe",
+      "\"abou shoushe\" recipe chef"
+    ],
+    "method": "검색 결과 재점검만 수행; 새 원문 판독·새 채택으로 세지 않음",
+    "leads": [
+      {
+        "url": "https://khaledghannam.com/wp-content/uploads/2023/09/%D9%85%D8%AC%D9%84%D8%A9-%D8%AA%D9%85%D8%B1%D8%A9-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%B1%D9%82%D9%85-23-.pdf",
+        "status": "search_only_not_adopted",
+        "reason": "검색 결과의 배합 출처가 Facebook으로 표시되며 실제 조리자·전문 출처 요건 미확인."
+      },
+      {
+        "url": "https://www.eatwith.com/fr/events/57648",
+        "status": "search_only_not_adopted",
+        "reason": "여행 식사 상품명만으로 상세 명명 배합·허용 출처 요건을 충족하지 못함."
+      },
+      {
+        "url": "https://listserv.linguistlist.org/pipermail/ads-l/2004-January/035751.html",
+        "status": "repeated_search_lead_not_new_evidence",
+        "reason": "이미 기록한 책 목차로, 목표 배합 본문은 미확보."
+      }
+    ],
+    "outcome": "대부분 기존 목차·여행상품·익명/자격 미확인 조리법·동명 비음식 검색으로 되돌아옴. 남은9개 상태와 실행 판정 불변."
+  }
+}

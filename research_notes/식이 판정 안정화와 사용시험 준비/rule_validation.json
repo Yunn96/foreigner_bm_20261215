@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "phase": "source_rules_frozen",
+  "date": "2026-11-04",
+  "sourceRulesSha256": "d2fe87b4fe0a96a7901a513731246e06dd5a840309cf856184adddee47a79377",
+  "summary": {
+    "readSources": 72,
+    "rules": 77,
+    "mappedExactRawLanguageNames": 334,
+    "lexicalNonmappingNames": 5,
+    "unresolvedNames": 18,
+    "candidatePairs": 2609,
+    "candidateFoods": 779,
+    "candidateMechanicalOutcomes": {
+      "reviewed_exact_mapping_supports_unknown_hold": 2363,
+      "already_held_or_failed_before_generic_guard": 73,
+      "food_specific_reviewed_override": 83,
+      "lexical_candidate_not_supported_by_reviewed_identity": 64,
+      "unresolved_no_exact_mapping_for_option": 26
+    },
+    "globalBaselineFoodsWithLiteralMatch": 1482,
+    "globalBaselineMatchedIngredientAssertions": 2709,
+    "newFoodSourceAdjudications": 0,
+    "conservativeDefinitionPageOverlapFoods": 52,
+    "checksPassed": 36,
+    "conservativeDefinitionPageOverlapFoodsAfterAmendment": 53
+  },
+  "checks": [
+    {
+      "test": "source IDs unique",
+      "pass": true
+    },
+    {
+      "test": "rule IDs unique",
+      "pass": true
+    },
+    {
+      "test": "every rule source read",
+      "pass": true
+    },
+    {
+      "test": "all sources Wikipedia HTTPS",
+      "pass": true
+    },
+    {
+      "test": "only supported option IDs",
+      "pass": true
+    },
+    {
+      "test": "every literal is inventory exact raw language",
+      "pass": true
+    },
+    {
+      "test": "each literal has individual justification",
+      "pass": true
+    },
+    {
+      "test": "all 2609 pairs triaged uniquely",
+      "pass": true
+    },
+    {
+      "test": "no food reread falsely claimed",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation coconut milk/E001",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation coconut cream/E004",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation soy milk/E004",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation rice milk/E001",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation bean curd/E004",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation eggplant/E003",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation nut milk/E004",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation vegetable broth/E005",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation fish sauce/E005",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation milk/P002",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation goat cheese/E005",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation chicken eggs/E005",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation meat or fish/P001",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation meat or fish/P002",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation meat or fish/E005",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation Bombay duck fish/E005",
+      "pass": true
+    },
+    {
+      "test": "no unreviewed propagation fish dipping sauce/E001",
+      "pass": true
+    },
+    {
+      "test": "exact reviewed mapping en:onion/P008",
+      "pass": true
+    },
+    {
+      "test": "exact reviewed mapping en:beef/P002",
+      "pass": true
+    },
+    {
+      "test": "exact reviewed mapping en:pork/P001",
+      "pass": true
+    },
+    {
+      "test": "exact reviewed mapping en:egg/E003",
+      "pass": true
+    },
+    {
+      "test": "exact reviewed mapping en:milk/E004",
+      "pass": true
+    },
+    {
+      "test": "exact reviewed mapping en:fish sauce/P003",
+      "pass": true
+    },
+    {
+      "test": "exact reviewed mapping en:chicken or pork/P001",
+      "pass": true
+    },
+    {
+      "test": "exact reviewed mapping ko:대파/P008",
+      "pass": true
+    },
+    {
+      "test": "exact reviewed mapping pt:toucinho/P001",
+      "pass": true
+    },
+    {
+      "test": "exact reviewed mapping en:Bombay duck fish/P003",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "All source checks are ingredient identity/definition checks; no new food recipe assertions were reread in this subtask.",
+    "Mechanical global applicability is not food-source exposure, number of app defects, final runtime holds or accuracy.",
+    "Parent measures final rule application after new food-specific corrections and valid original FALSE preservation.",
+    "No source-derived safe/absence/TRUE claims. Unmapped terms remain unknown.",
+    "Actual fresh holdout exclusion can conservatively include definition-page URL overlaps without claiming those food assertions newly adjudicated."
+  ],
+  "sourceExposureAmendment": {
+    "path": "research_notes/식이 판정 안정화와 사용시험 준비/source_exposure_amendment.json",
+    "sha256": "c5c70147526eeaeaa2241b042d988e4bce3d2cc3125b6eb56c685d761ca1a42e",
+    "additionalFoodIds": [
+      "WP7_AS_083"
+    ],
+    "totalConservativeExposureFoods": 53
+  }
+}

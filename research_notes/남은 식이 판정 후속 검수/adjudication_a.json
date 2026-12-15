@@ -1,0 +1,2436 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-04",
+  "counts": {
+    "cases": 21,
+    "optionAdjudications": 189,
+    "proposedDecisions": 110,
+    "byKind": {
+      "core": 30,
+      "possible": 55,
+      "required_any_of": 6,
+      "unknown": 19
+    },
+    "byClassification": {
+      "confirmed_defect": 35,
+      "unchanged_insufficient_evidence": 36,
+      "reference_overstatement": 8,
+      "prospective_hold": 47,
+      "unchanged_supported_fail": 43,
+      "prospective_scope_refinement": 1,
+      "unresolved_identity_hold": 18,
+      "unresolved_taxon_hold": 1
+    },
+    "confirmedDefectPairs": 35,
+    "confirmedDefectFoods": 11,
+    "newTerms": 3,
+    "newIngredientAssertions": 28
+  },
+  "cases": [
+    {
+      "caseId": "BTH028",
+      "foodId": "WP_D1197",
+      "nameEn": "Dibbelabbes",
+      "status": "adjudicated",
+      "sourceSummaryKo": "해당 row의 베이컨·리크와 기존 core 기록이 일치한다. 판정 연결 누락7쌍을 확인했다.",
+      "scopeAssessmentKo": "Saarland 표의 감자·베이컨·리크 구성만. 곁들임 사과소스는 필수 내부재료로 바꾸지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_German_dishes",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Saarland: Dibbelabbes row L401",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L200–211",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "명명 구성의 베이컨은 돼지고기다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "명명 구성의 베이컨은 돼지고기다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "명명 구성의 베이컨은 돼지고기다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "명명 구성의 베이컨은 돼지고기다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "명명 구성의 베이컨은 돼지고기다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "명명 구성의 베이컨은 돼지고기다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "명명 구성에 리크가 명시되어 있다.",
+          "confirmedDefect": true
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH055",
+      "foodId": "WP_D1226",
+      "nameEn": "Perde pilavı",
+      "status": "adjudicated",
+      "sourceSummaryKo": "닭고기와 양파가 이미 core인데 판정이 없어6쌍을 교정한다.",
+      "scopeAssessmentKo": "Perde pilavı 표의 닭고기·양파 배합. 다른 필라프 행의 재료를 합치지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Pilav and pasta: Perde pilavı row L550",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "해당 구성의 닭고기가 제외 대상이다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "해당 구성의 닭고기가 제외 대상이다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "해당 구성의 닭고기가 제외 대상이다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "해당 구성의 닭고기가 제외 대상이다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "해당 구성의 닭고기가 제외 대상이다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "해당 구성에 양파가 명시되어 있다.",
+          "confirmedDefect": true
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH003",
+      "foodId": "WP7_OT_027",
+      "nameEn": "Dibi",
+      "status": "adjudicated",
+      "sourceSummaryKo": "고기라는 정의의 누락4쌍은 확정하되 육상 동물 예시를 닫힌 필수 대안으로 바꾸지 않았다.",
+      "scopeAssessmentKo": "Dibi 일반형은 불에 구운 고기이며 양고기가 통상적이고 닭·소도 예시다. 예시 목록의 완전성은 추론하지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dibi_(food)",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L112–115",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Senegalese_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Meals: Dibi L159",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "정의에 고기가 명시되어 있다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "정의에 고기가 명시되어 있다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "정의에 고기가 명시되어 있다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "정의에 고기가 명시되어 있다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "possible",
+          "classification": "reference_overstatement",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "육상고기 예시는 있으나 완전한 필수 대안군은 아니다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "소고기는 가능한 형태이며 단독 필수가 아니다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "양파는 통상 곁들임으로 보류한다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH014",
+      "foodId": "WP7_EU_277",
+      "nameEn": "Cawl",
+      "status": "adjudicated",
+      "sourceSummaryKo": "기존 무재료 모델은 보강하되 참조의 확정 제외4쌍을 일반형에 적용할 근거는 부족하다.",
+      "scopeAssessmentKo": "역사적·통상형과 현대 Welsh의 넓은 soup 의미를 구분했다. 명칭을 임의로 좁히지 않았다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cawl",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead, History, Variations L128–142",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L200–211",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "possible",
+          "classification": "reference_overstatement",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "통상·역사적 변형을 일반형의 필수로 확정하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "possible",
+          "classification": "reference_overstatement",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "통상·역사적 변형을 일반형의 필수로 확정하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "possible",
+          "classification": "reference_overstatement",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "통상·역사적 변형을 일반형의 필수로 확정하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "possible",
+          "classification": "reference_overstatement",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "통상·역사적 변형을 일반형의 필수로 확정하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "양·소·돼지고기 변형 가능성이 있다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "역사적 베이컨 조리형의 가능성으로 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "소고기는 통상 변형이며 보편 필수가 아니다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "리크가 쓰이는 조리형을 일반형과 구분한다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH020",
+      "foodId": "WP_D1263",
+      "nameEn": "G'did",
+      "status": "adjudicated",
+      "sourceSummaryKo": "양고기 core가 E001·E002에만 연결되던 공백3쌍을 확인. 돼지고기라고 판정하지 않는다.",
+      "scopeAssessmentKo": "원문이 sheep bacon으로 설명한 G’did 구성만. 무수식 bacon의 돼지고기 정의를 전용하지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moroccan_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Main dishes: g’did L206",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "양고기가 명시된 구성이다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "양고기가 명시된 구성이다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "양고기가 명시된 구성이다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH004",
+      "foodId": "WP_D1084",
+      "nameEn": "Gamja-tang",
+      "status": "adjudicated",
+      "sourceSummaryKo": "돼지뼈6쌍의 확정 충돌 연결을 보완한다. 기존4쌍은 탐색에서도 이미 보류됐으므로 누출2쌍과 구별한다.",
+      "scopeAssessmentKo": "돼지 척추·목뼈가 명시된 감자탕. 자주 포함되는 파·마늘은 필수로 승격하지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gamja-tang",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox and lead L121–133",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "required_any_of",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "돼지 등뼈·목뼈의 어느 대안도 돼지 유래다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "required_any_of",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "돼지 등뼈·목뼈의 어느 대안도 돼지 유래다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "required_any_of",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "돼지 등뼈·목뼈의 어느 대안도 돼지 유래다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "required_any_of",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "돼지 등뼈·목뼈의 어느 대안도 돼지 유래다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "required_any_of",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "돼지 등뼈·목뼈의 어느 대안도 돼지 유래다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "required_any_of",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "돼지 등뼈·목뼈의 어느 대안도 돼지 유래다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "파는 often으로 기술되어 가능성으로 보류한다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH025",
+      "foodId": "WP_D750",
+      "nameEn": "Gnocco fritto",
+      "status": "adjudicated",
+      "sourceSummaryKo": "기존 라드 core와 돼지 정의에 근거한 연결 누락2쌍. 다른 선택 재료를 필수로 바꾸지 않음.",
+      "scopeAssessmentKo": "원문이 밀가루·물·라드를 주재료로 정의한 구성. 선택 우유·크래클링은 그대로 분리한다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gnocco_fritto",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L120–121",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lard",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Definition L201",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "라드는 돼지 지방으로 정의된다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "라드는 돼지 지방으로 정의된다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH038",
+      "foodId": "WP5_EUX_010",
+      "nameEn": "Kapsalon",
+      "status": "adjudicated",
+      "sourceSummaryKo": "기록된 복합재료의 정의로2쌍을 연결하며 소스의 미기재 부재·배합은 추론하지 않았다.",
+      "scopeAssessmentKo": "본문의 되네르 고기·치즈·마늘소스 구성만. 개별 고기 종류는 고정하지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kapsalon",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L128–131",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Doner_kebab",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox L173–180",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Garlic_sauce",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Definition L141",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "되네르 고기의 명시 종은 육상 동물이다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "되네르의 돼지·소고기 가능성을 구분한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "되네르의 돼지·소고기 가능성을 구분한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "마늘소스는 마늘을 주재료로 정의한다.",
+          "confirmedDefect": true
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH057",
+      "foodId": "WP7_AS_091",
+      "nameEn": "Lechon manok",
+      "status": "adjudicated",
+      "sourceSummaryKo": "닭고기만 있던 모델에 실제 양념을 추가해2쌍을 교정했다. 사르사를 필수 양념으로 합치지 않았다.",
+      "scopeAssessmentKo": "본문의 마늘·양파·피시소스 양념 닭. 돼지간 사르사는 별도 통상 곁들임이다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lechon_manok",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L114–121",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fish_sauce",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Definition L247 and Philippines L321",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Filipino_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lechon manok L397–398",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "돼지간 소스는 통상 곁들임으로 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "양념의 피시소스에 어류·갑각류 유래가 명시된다.",
+          "confirmedDefect": true
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "마늘·양파 양념이 명시되어 있다.",
+          "confirmedDefect": true
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH006",
+      "foodId": "WP_D492",
+      "nameEn": "Red red",
+      "status": "adjudicated",
+      "sourceSummaryKo": "양파의 확정 제외 신호를 가능성으로 낮추고 생선 포함형도 보류한다. 채식형 설명을 적합/부재 보증으로 사용하지 않는다.",
+      "scopeAssessmentKo": "Red red 일반형. 통상 양파·생선 및 특정 재료표를 모든 변형의 고정 배합으로 보지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_red",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead and ingredients L117–146",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "생선 포함형과 채식형을 구분한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "생선 포함형과 채식형을 구분한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "생선 포함형과 채식형을 구분한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "생선 포함형과 채식형을 구분한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "생선 포함형과 채식형을 구분한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "possible",
+          "classification": "reference_overstatement",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "본문의 typically를 보편 필수로 바꾸지 않는다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH015",
+      "foodId": "WP5_AS_006",
+      "nameEn": "Andong jjimdak",
+      "status": "adjudicated",
+      "sourceSummaryKo": "원문 준비 절과 연결해 조리 범위를 명시하고 P008을 교정한다. 기존 typical 기록을 좁은 원문 조리형으로 명확히 한 전향적 변경이므로 확정 기존 결함에 합산하지 않는다.",
+      "scopeAssessmentKo": "문서 Preparations 절에서 닭과 마늘·양파를 끓이는 조리 설명에 한정한 부분 구성. 다른 업소 배합을 보장하지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jjimdak",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Preparations L142–145",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "prospective_scope_refinement",
+          "expectedStatus": "fail",
+          "reasonKo": "명시된 조리 설명에서 마늘·양파를 함께 끓인다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH018",
+      "foodId": "WP6_EU_002",
+      "nameEn": "Ploughman's lunch",
+      "status": "adjudicated",
+      "sourceSummaryKo": "양파 형태차이는 양파 부재를 뜻하지 않는다. 양파 연결1쌍을 수정하고 선택 햄은 별도 보류한다.",
+      "scopeAssessmentKo": "빵·치즈·생 또는 절인 양파의 기본형. 햄·달걀은 추가 선택이다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ploughman's_lunch",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L122–125",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ham",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Definition L203",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "햄은 추가할 수 있는 선택 재료다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "햄은 추가할 수 있는 선택 재료다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "햄은 추가할 수 있는 선택 재료다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "햄은 추가할 수 있는 선택 재료다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "기본형에 생양파 또는 절인 양파가 명시된다.",
+          "confirmedDefect": true
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH019",
+      "foodId": "WP_D080",
+      "nameEn": "Borscht (Ukrainian beet form)",
+      "status": "adjudicated",
+      "sourceSummaryKo": "양파 확정 신호를 가능성으로 재판독했다. 고기 없는 채식 변형 때문에 육수·고기를 보편 필수로 처리하지 않는다.",
+      "scopeAssessmentKo": "우크라이나 비트형 가족의 부분 구성. 통상 양파, 고기·뼈 육수와 채식·생선 육수 변형을 분리한다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Borscht",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Ingredients and preparation L246–253",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "동물 육수·고기·생선 변형이 존재한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "동물 육수·고기·생선 변형이 존재한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "동물 육수·고기·생선 변형이 존재한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "동물 육수·고기·생선 변형이 존재한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "소·돼지 육수 변형이 존재한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "돼지고기는 통상 육수 선택지다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "소고기는 통상 육수 선택지다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "생선 육수 변형도 명시된다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "possible",
+          "classification": "reference_overstatement",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "양파는 most commonly이며 일반형 필수로 확정하지 않는다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH043",
+      "foodId": "WP7_AS_045",
+      "nameEn": "Toriten",
+      "status": "adjudicated",
+      "sourceSummaryKo": "마늘가루 누락1쌍을 수정한다. Oita 관광청 URL은 이번 접근에서502였으며 식사빈도 근거로 새로 확인했다고 하지 않는다.",
+      "scopeAssessmentKo": "문서의 간장·사케·마늘가루로 양념한 닭 튀김 구성. 튀김옷 내부는 추정하지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toriten",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L113",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "본문 양념에 마늘가루가 명시되어 있다.",
+          "confirmedDefect": true
+        }
+      ],
+      "mealUsageAdjudication": {
+        "status": "unresolved",
+        "reasonKo": "Wikipedia는 현지 인기·조리·서빙을 확인하지만 기존 다툼의 점심/저녁 친숙성 주장을 이번 관광청 원문 접근 실패로 독립 재확정하지 못함. 기존 meal flag 변경 없음.",
+        "unavailableUrl": "https://business.visit-oita.jp/topics/detail/e386fa71-cfb2-49f1-899e-bc54441132ba",
+        "failure": "502 Bad Gateway"
+      },
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH047",
+      "foodId": "WP5_EUX_024",
+      "nameEn": "Mititei (mici)",
+      "status": "adjudicated",
+      "sourceSummaryKo": "과거와 현재 배합을 혼합해 P001을 확정하지 않는다. 기존5개 동물성 제외는 유지한다.",
+      "scopeAssessmentKo": "Mititei 일반형에서 현재 돼지고기·소/양 혼합 설명과 역사적 변화를 구분한다. 모든 시대·변형의 단독 필수 종으로 만들지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mititei",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead and History L134–145",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "possible",
+          "classification": "reference_overstatement",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "현재 돼지고기 설명을 역사적 전체에 확장하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "소고기 혼합형을 가능한 변형으로 둔다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "마늘은 spices such as로 기술되어 보류한다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH049",
+      "foodId": "WP7_AS_143",
+      "nameEn": "Kampot pepper crab",
+      "status": "adjudicated",
+      "sourceSummaryKo": "재료 누락으로 인한 파류1쌍을 교정한다.",
+      "scopeAssessmentKo": "문서의 게·마늘·봄양파 볶음. 오징어·새우 변형을 게 배합에 더하지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kampot_pepper_crab",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L112–118",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "exclude",
+          "proposalKind": "core",
+          "classification": "confirmed_defect",
+          "expectedStatus": "fail",
+          "reasonKo": "명시된 마늘·봄양파가 누락되어 있었다.",
+          "confirmedDefect": true
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH027",
+      "foodId": "WP7_EU_014",
+      "nameEn": "Fazolová polévka",
+      "status": "adjudicated",
+      "sourceSummaryKo": "본문은 bean soup를 말하지만 해당 체코어 고유 명칭을 직접 지지하지 않는다. 검색도 새 근거를 확보하지 못했다.9조건 UNKNOWN보류.",
+      "scopeAssessmentKo": "identity와 country association의 기존 불확실성을 유지. 체코의 bean soup 일반 이용을 이름 검증으로 전용하지 않음.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Czech_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Soup L174–180",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "정확한 음식명·조리 범위 연결을 확인할 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "정확한 음식명·조리 범위 연결을 확인할 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "정확한 음식명·조리 범위 연결을 확인할 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "정확한 음식명·조리 범위 연결을 확인할 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "정확한 음식명·조리 범위 연결을 확인할 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "정확한 음식명·조리 범위 연결을 확인할 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "정확한 음식명·조리 범위 연결을 확인할 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "정확한 음식명·조리 범위 연결을 확인할 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "정확한 음식명·조리 범위 연결을 확인할 때까지 보류한다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "unresolved"
+    },
+    {
+      "caseId": "BTH046",
+      "foodId": "WP_D1266",
+      "nameEn": "Limun bel-Qerfa",
+      "status": "adjudicated",
+      "sourceSummaryKo": "오렌지·계피 표기는 확인하되 결합된 행 제목을 두 음식 중 하나로 단정하지 않는다.9조건 UNKNOWN보류.",
+      "scopeAssessmentKo": "국가표에 있다는 사실과 정확한 개별 음식 정체성·배합확정은 다르다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Moroccan_dishes",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Desserts table L178",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "혼합된 표 제목의 음식 정체성이 명확해질 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "혼합된 표 제목의 음식 정체성이 명확해질 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "혼합된 표 제목의 음식 정체성이 명확해질 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "혼합된 표 제목의 음식 정체성이 명확해질 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "혼합된 표 제목의 음식 정체성이 명확해질 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "혼합된 표 제목의 음식 정체성이 명확해질 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "혼합된 표 제목의 음식 정체성이 명확해질 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "혼합된 표 제목의 음식 정체성이 명확해질 때까지 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unknown",
+          "classification": "unresolved_identity_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "혼합된 표 제목의 음식 정체성이 명확해질 때까지 보류한다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "unresolved"
+    },
+    {
+      "caseId": "BTH002",
+      "foodId": "WP9_AS_001",
+      "nameEn": "Malatang",
+      "status": "adjudicated",
+      "sourceSummaryKo": "9조건 모두 선택·통상 재료의 가능성에 따른 보류다. 이미 확인한 확정 결함9건이라는 뜻은 아니다.",
+      "scopeAssessmentKo": "셀프 선택 마라탕 일반형. 선택 토핑·양념을 필수로 합산하지 않고 미상 육수 원료도 확정하지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Malatang",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Self-service and Ingredients L168–205",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "육류 토핑을 고를 수 있어 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "육류 토핑을 고를 수 있어 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "육류 토핑을 고를 수 있어 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "육류 토핑을 고를 수 있어 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "육류 토핑을 고를 수 있어 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "돼지간은 선택 토핑이다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "소고기는 선택 토핑이다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "생선 완자는 선택 토핑이다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "마늘은 가능한 마무리 양념이다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH008",
+      "foodId": "WP_D529",
+      "nameEn": "Enchilada",
+      "status": "adjudicated",
+      "sourceSummaryKo": "선택 고기 속과 양파 장식을 보완한다. seafood 단어만으로 P003의 정확한 분류를 확정하지 않는다.",
+      "scopeAssessmentKo": "멕시코 엔칠라다 일반형. 고기·치즈·채소 속과 장식은 선택 조합이며 다른 나라 명명 형태와 합산하지 않는다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Enchilada",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Fillings, toppings and garnishes L196",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "고기 속은 선택 조합이다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "고기 속은 선택 조합이다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "고기 속은 선택 조합이다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "고기 속은 선택 조합이다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "고기 속은 선택 조합이다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "돼지고기 속을 선택할 수 있다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "소고기 속을 선택할 수 있다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "unknown",
+          "classification": "unresolved_taxon_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "해산물 속의 세부 종 범위가 미확인이므로 보류한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "잘게 썬 양파는 통상 장식이다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    },
+    {
+      "caseId": "BTH009",
+      "foodId": "WP5_AS_003",
+      "nameEn": "Dwaeji galbi",
+      "status": "adjudicated",
+      "sourceSummaryKo": "돼지고기6조건 확정은 유지하며 파류를 보편 필수로 바꾸지 않는다.",
+      "scopeAssessmentKo": "돼지갈비 일반형. 양념 없는 돼지생갈비도 존재하며 마늘은 통상 양념·쌈 곁들임 가능성이다.",
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galbi",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Marination/Pork/serving L182–201",
+          "readScope": "지정 절·문단을 직접 열어 대조. 페이지 전체의 사실 검증은 아님."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E002",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E003",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E004",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "E005",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P001",
+          "beforeStatus": "fail",
+          "previousReference": "exclude",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_supported_fail",
+          "expectedStatus": "fail",
+          "reasonKo": "기존 확정 충돌은 유지한다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P002",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P003",
+          "beforeStatus": "unknown",
+          "previousReference": "unknown",
+          "proposalKind": "unchanged",
+          "classification": "unchanged_insufficient_evidence",
+          "expectedStatus": "unknown",
+          "reasonKo": "추가로 확정할 근거가 없어 기존 미확인을 유지하며 부재·적합을 추론하지 않는다.",
+          "confirmedDefect": false
+        },
+        {
+          "optionId": "P008",
+          "beforeStatus": "unknown",
+          "previousReference": "possible",
+          "proposalKind": "possible",
+          "classification": "prospective_hold",
+          "expectedStatus": "unknown_hold",
+          "reasonKo": "양념·쌈의 마늘 가능성을 필수와 구분한다.",
+          "confirmedDefect": false
+        }
+      ],
+      "mealUsageAdjudication": "unchanged; this ingredient review does not establish frequency",
+      "identityStatus": "supported within stated source scope"
+    }
+  ],
+  "limitations": [
+    "Same-model source adjudication, not external certification.",
+    "Confirmed defects, prospective scope refinement, reference overstatement and policy holds are separate.",
+    "No TRUE, absence, complete recipe or venue safety inference.",
+    "Previous audit/reference files remain unchanged."
+  ]
+}

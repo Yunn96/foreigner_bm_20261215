@@ -1,0 +1,192 @@
+{
+  "frozenAt": "2026-11-03T16:38:29.799Z",
+  "seed": "BiteTrip-repair-holdout-2026-11-04-v1",
+  "inputs": {
+    "mvp/food-roulette/public/data/catalog.json": {
+      "snapshot": "snapshot_private/catalog.json",
+      "sha256": "63e1a2ed194a7c6f88143a370bad67ec48738f1aa32e1344a2c7836f1a29801c",
+      "bytes": 4417319
+    },
+    "mvp/food-roulette/src/app.js": {
+      "snapshot": "snapshot_private/app.js",
+      "sha256": "26c9766b4f5815140efe7103863028622fdc3d6fe5e5cf2dc4ef0cb62123fe01",
+      "bytes": 55054
+    },
+    "mvp/food-roulette/src/catalog.js": {
+      "snapshot": "snapshot_private/catalog.js",
+      "sha256": "dea7c4103ec912242807d67dacfa36bd2d66b6719131f55f9bca6dffc76d2d92",
+      "bytes": 9954
+    },
+    "mvp/food-roulette/src/corrections.js": {
+      "snapshot": "snapshot_private/corrections.js",
+      "sha256": "0bf2d8fab9aa3566bba3c88f6d2f1a5ef63c11202c01c4310da753bd7c80f065",
+      "bytes": 7984
+    },
+    "mvp/food-roulette/src/engine.js": {
+      "snapshot": "snapshot_private/engine.js",
+      "sha256": "728be76ab46cb7b264698759e44530d83749bddfe068e2d7f8f0321715226d86",
+      "bytes": 18175
+    },
+    "mvp/food-roulette/src/policy.js": {
+      "snapshot": "snapshot_private/policy.js",
+      "sha256": "cbc5e2ccd884b9cfd524af145056e14d379a00eb6a4d6005c66a3c61d8ffad3e",
+      "bytes": 40712
+    },
+    "mvp/food-roulette/src/shuffle.js": {
+      "snapshot": "snapshot_private/shuffle.js",
+      "sha256": "08d6cb7c3692d154e6ec7469842510522c0ea852af21d3548051f34899174e6c",
+      "bytes": 859
+    },
+    "mvp/food-roulette/src/sources.js": {
+      "snapshot": "snapshot_private/sources.js",
+      "sha256": "53e3e394ff7eaf746e19188474f1bb8b99d6e1246f1b8cd7d561a03550185780",
+      "bytes": 1072
+    },
+    "mvp/food-roulette/public/data/meal-scope-country.json": {
+      "snapshot": "snapshot_private/meal-scope-country.json",
+      "sha256": "0e162c795d483b4a110cec1f255c805edbaf304f899a3e7d90a1043f181dec5f",
+      "bytes": 5935648
+    },
+    "mvp/food-roulette/public/data/dining-scope-census.json": {
+      "snapshot": "snapshot_private/dining-scope-census.json",
+      "sha256": "e547cf180a109c8b57a45e46907dea45b05b05d2fc6886dd4e0c32379987e3fd",
+      "bytes": 1763980
+    },
+    "mvp/food-roulette/public/data/dietary-corrections.json": {
+      "snapshot": "snapshot_private/dietary-corrections.json",
+      "sha256": "665c5485c9086ef1ffde8279d50649607103a603f55590b17d9e8e10c0703c76",
+      "bytes": 301390
+    },
+    "mvp/food-roulette/package.json": {
+      "snapshot": "snapshot_private/package.json",
+      "sha256": "d2cb49fd1bf38e22c3891537dff44096141a88c03aa1f6e023757ea057de2726",
+      "bytes": 1093
+    }
+  },
+  "request": {
+    "authorization": "FREEZE",
+    "sourceReadFoodIdsComplete": true,
+    "sourceReadFoodIds": [
+      "WP5_ASX_008",
+      "WP5_ASX_026",
+      "WP5_AS_039",
+      "WP7_AS_127",
+      "WP7_EU_154",
+      "WP7_EU_194",
+      "WP7_EU_264",
+      "WP7_EU_278",
+      "WP7_OT_034",
+      "WP7_OT_105",
+      "WP7_OT_107",
+      "WP8_OT_001",
+      "WP_D020",
+      "WP_D025",
+      "WP_D074",
+      "WP_D087",
+      "WP_D089",
+      "WP_D091",
+      "WP_D092",
+      "WP_D1028",
+      "WP_D1031",
+      "WP_D1138",
+      "WP_D1149",
+      "WP_D1200",
+      "WP_D1201",
+      "WP_D1202",
+      "WP_D1203",
+      "WP_D1204",
+      "WP_D1205",
+      "WP_D1206",
+      "WP_D1207",
+      "WP_D1234",
+      "WP_D1235",
+      "WP_D1236",
+      "WP_D1237",
+      "WP_D1238",
+      "WP_D1240",
+      "WP_D1241",
+      "WP_D1242",
+      "WP_D1325",
+      "WP_D1326",
+      "WP_D1327",
+      "WP_D1328",
+      "WP_D1329",
+      "WP_D1330",
+      "WP_D1331",
+      "WP_D1332",
+      "WP_D1333",
+      "WP_D1334",
+      "WP_D1335",
+      "WP_D1336",
+      "WP_D134",
+      "WP_D169",
+      "WP_D345",
+      "WP_D349",
+      "WP_D350",
+      "WP_D358",
+      "WP_D359",
+      "WP_D360",
+      "WP_D397",
+      "WP_D398",
+      "WP_D400",
+      "WP_D404",
+      "WP_D406",
+      "WP_D407",
+      "WP_D408",
+      "WP_D412",
+      "WP_D560",
+      "WP_D566",
+      "WP_D567",
+      "WP_D574",
+      "WP_D639",
+      "WP_D783",
+      "WP_D784",
+      "WP_D785",
+      "WP_D786",
+      "WP_D787",
+      "WP_D788",
+      "WP_D789",
+      "WP_D790",
+      "WP_D792",
+      "WP_D793",
+      "WP_D794",
+      "WP_D796",
+      "WP_D797",
+      "WP_D876",
+      "WP_D877",
+      "WP_D878"
+    ],
+    "changedScopeFoodIds": [
+      "WP_D1335",
+      "WP_D025",
+      "WP7_EU_154",
+      "WP7_AS_127",
+      "WP7_EU_264",
+      "WP_D360",
+      "WP_D087",
+      "WP_D345"
+    ],
+    "runtimePipeline": [
+      {
+        "module": "mvp/food-roulette/src/catalog.js",
+        "exportName": "applyMealScope",
+        "data": "mvp/food-roulette/public/data/meal-scope-country.json"
+      },
+      {
+        "module": "mvp/food-roulette/src/catalog.js",
+        "exportName": "applyDiningScope",
+        "data": "mvp/food-roulette/public/data/dining-scope-census.json"
+      },
+      {
+        "module": "mvp/food-roulette/src/corrections.js",
+        "exportName": "applyDietaryCorrections",
+        "data": "mvp/food-roulette/public/data/dietary-corrections.json"
+      }
+    ],
+    "additionalInputs": [
+      "mvp/food-roulette/package.json"
+    ],
+    "note": "Copy to freeze_request.json only after coordinator FREEZE, completed source-read ID list and finished repairs. Retain old120 automatically. New source review must not start before snapshot completes.",
+    "authorizationNote": "Parent explicit FREEZE after72 app tests and app syntax check. Source read81 plus scope8; metadata-only/same-page outside read set excluded from this list."
+  }
+}

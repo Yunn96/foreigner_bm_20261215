@@ -1,0 +1,486 @@
+{
+  "frozenAt": "2026-11-10T14:46:56.803Z",
+  "status": "Original fresh references frozen before comparison; no candidate change allowed",
+  "files": {
+    "reader_a/fresh_reference.json": "8f1e7a1daa32d55ad045c01c92444b2a4060d4410630f96fcec0c0bd10b11bd0",
+    "reader_a/fresh_source_ledger.json": "87a559b376fc567b02823c5bf19a3ffbbbc539e2beda44df9e63442d157395c9",
+    "reader_a/fresh_notes.md": "6e0d1d2cfcf28c9d798009348bbdcbebe6994a8f5411890d40896becf59eedfd",
+    "reader_a/fresh_freeze_manifest.json": "5bc0fee0b3af01402240a02cf28b92adf32613cafb0cccfe107ffb522adeaa97",
+    "reader_a/fresh_validation.json": "a96367a680f558a773dc6f10307dfd74053d19dc2cb573b905c485aec0fd5ae8",
+    "reader_b/fresh_reference.json": "92703a3a1c59f9f23371ab21c8ca8dad61c18fdba28e76ccc44c7fd9658fbdfa",
+    "reader_b/fresh_source_ledger.json": "f1093b1ee3fb3b112e4797be5843587e25ffa6ee33102b6a572734df5f59cd65",
+    "reader_b/fresh_notes.md": "e1a8cfb34b9013446060792a73c10d4f3ba7824a0d16cfee888ffce2898a913d",
+    "reader_b/fresh_freeze_manifest.json": "589303b531421716107740ca760c5db4c79ffa4fac1155cdae77a3ecdee6aca0",
+    "reader_b/fresh_validation.json": "92f2f3b781a6da6f8e0829f0c49844aec6d4767eef53887ab52b7f02bb8272de"
+  },
+  "validation": {
+    "readings": 66,
+    "primary": 60,
+    "overlap": 6,
+    "pairs": 594,
+    "cases": [
+      {
+        "reader": "a",
+        "caseId": "F42_001",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_003",
+        "role": "overlap_quality_check",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_004",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 2
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_005",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_006",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 3
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_009",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_013",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_018",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_019",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_020",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_024",
+        "role": "overlap_quality_check",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_025",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_026",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_027",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 2
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_031",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_032",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_033",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_040",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_041",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_042",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_043",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_044",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_046",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 4
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_047",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_048",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_049",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_050",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_052",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_053",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 2
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_054",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_056",
+        "role": "overlap_quality_check",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_059",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "a",
+        "caseId": "F42_060",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_001",
+        "role": "overlap_quality_check",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_002",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 0
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_003",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_007",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_008",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_010",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_011",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 2
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_012",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_014",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_015",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_016",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_017",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_020",
+        "role": "overlap_quality_check",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_021",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_022",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_023",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_024",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_026",
+        "role": "overlap_quality_check",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_028",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_029",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_030",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 2
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_034",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_035",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_036",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_037",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 2
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_038",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_039",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_045",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_051",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_055",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_056",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_057",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      },
+      {
+        "reader": "b",
+        "caseId": "F42_058",
+        "role": "primary",
+        "options": 9,
+        "directReadSources": 1
+      }
+    ]
+  }
+}

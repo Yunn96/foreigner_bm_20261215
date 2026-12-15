@@ -1,0 +1,65 @@
+{
+  "measuredAt": "2026-11-04T04:34:31.685Z",
+  "status": "PASS",
+  "previousResearchFilesPreserved": 220,
+  "adjudication": {
+    "cases": 47,
+    "optionDispositions": 423,
+    "confirmedDefectFoods": 13,
+    "confirmedDefectPairs": 47,
+    "priorDefiniteMissSignals": 50,
+    "referenceOverstatements": 3,
+    "newlyPatchedFoods": 46,
+    "newDecisions": 206,
+    "kinds": {
+      "core": 30,
+      "possible": 145,
+      "required_any_of": 17,
+      "unknown": 14
+    },
+    "totalPatchedFoods": 180,
+    "totalDecisions": 766
+  },
+  "remainingCandidateCensus": {
+    "denominator": 2609,
+    "foods": 779,
+    "beforeDisposition": {
+      "unknown_explore_exposed": 2528,
+      "unknown_held": 75,
+      "fail": 6
+    },
+    "afterDisposition": {
+      "unknown_held": 2497,
+      "fail": 27,
+      "unknown_explore_exposed": 85
+    },
+    "directlyDishReAdjudicatedPairs": 76,
+    "dishSourceNotRereadPairs": 2533,
+    "effectiveIngredientHolds": 2368,
+    "exactIngredientGuardRecordedPairs": 2441,
+    "newlyWithheldFromExplorationPairs": 2443,
+    "unchangedLexicalFalsePositiveCandidates": 58,
+    "stillExposedWithoutLexicalFalsePositiveFlag": 27,
+    "note": "Mechanical census and ingredient-definition mapping are not a direct reread of every dish source. New holdout outcomes are not deducted from this frozen denominator."
+  },
+  "ingredientGuardPopulation": {
+    "reviewDate": "2026-11-04",
+    "foods": 1473,
+    "rules": 81,
+    "optionGuards": 6645,
+    "sourceScope": "Ingredient identity review; existing dish assertions not newly reread; UNKNOWN holds only",
+    "effectiveHoldPairs": 2591,
+    "effectiveHoldFoods": 735,
+    "newlyWithheldPairs": 2591,
+    "actualPoolChecks": 13004
+  },
+  "noFilterCountryScopeChecks": 166,
+  "population": {
+    "foods": 2244,
+    "countries": 83,
+    "mealFoods": 1315,
+    "mealLinks": 1529
+  },
+  "noNewPositiveSuitability": true,
+  "priorExistingExclusionsPreservedByCommonRules": true
+}

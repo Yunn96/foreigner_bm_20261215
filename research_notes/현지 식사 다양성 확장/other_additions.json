@@ -1,0 +1,884 @@
+{
+  "foods": [
+    {
+      "id": "WP8_OT_001",
+      "compositionId": "WP8_OT_C001",
+      "nameEn": "Ghanaian fried rice",
+      "nameKo": "가나식 볶음밥",
+      "localNames": [],
+      "countries": [
+        "GH"
+      ],
+      "categories": [
+        "main"
+      ],
+      "scope": "Ghana 절의 달걀·채소 포함 볶음밥 구성. chicken/beef/shrimp는 선택 예시로 전부 동시 포함하지 않음. Check Check를 양저우 볶음밥 또는 태국 볶음밥과 동일 구성으로 취급하지 않음.",
+      "ingredients": [
+        {
+          "id": "WP8_OT_001_I001",
+          "termId": "WP8_OT_T001",
+          "raw": "rice",
+          "language": "en",
+          "nameEn": "rice",
+          "nameKo": "쌀",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_001_I002",
+          "termId": "WP8_OT_T002",
+          "raw": "vegetables",
+          "language": "en",
+          "nameEn": "vegetables",
+          "nameKo": "채소",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_001_I003",
+          "termId": "WP8_OT_T003",
+          "raw": "eggs",
+          "language": "en",
+          "nameEn": "eggs",
+          "nameKo": "달걀",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_001_I004",
+          "termId": "WP8_OT_T004",
+          "raw": "chicken",
+          "language": "en",
+          "nameEn": "chicken",
+          "nameKo": "닭고기",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역.",
+          "choiceGroupId": "WP8_OT_C001_OR01",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP8_OT_001_I005",
+          "termId": "WP8_OT_T005",
+          "raw": "beef",
+          "language": "en",
+          "nameEn": "beef",
+          "nameKo": "쇠고기",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역.",
+          "choiceGroupId": "WP8_OT_C001_OR01",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP8_OT_001_I006",
+          "termId": "WP8_OT_T006",
+          "raw": "shrimp",
+          "language": "en",
+          "nameEn": "shrimp",
+          "nameKo": "새우",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역.",
+          "choiceGroupId": "WP8_OT_C001_OR01",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP8_OT_001_I007",
+          "termId": "WP8_OT_T007",
+          "raw": "soy sauce",
+          "language": "en",
+          "nameEn": "soy sauce",
+          "nameKo": "간장",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_001_I008",
+          "termId": "WP8_OT_T008",
+          "raw": "chicken broth",
+          "language": "en",
+          "nameEn": "chicken broth",
+          "nameKo": "닭 육수",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_001_I009",
+          "termId": "WP8_OT_T009",
+          "raw": "shito",
+          "language": "en",
+          "nameEn": "shito",
+          "nameKo": "시토",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        }
+      ],
+      "uncertainties": [
+        "부분 구성: 미기재 재료의 부재를 뜻하지 않음.",
+        "소스·복합원료·육수·조리유·업소별 변형·교차접촉·인증은 미확인."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Fried_rice"
+      ],
+      "mapQuery": "Ghanaian fried rice",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP8_OT_001",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP8_OT_001_I003"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP8_OT_001_I003"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        }
+      ],
+      "unresolvedNegativeFindings": []
+    },
+    {
+      "id": "WP8_OT_002",
+      "compositionId": "WP8_OT_C002",
+      "nameEn": "Nigerian chicken shawarma",
+      "nameKo": "나이지리아식 치킨 샤와르마",
+      "localNames": [],
+      "countries": [
+        "NG"
+      ],
+      "categories": [
+        "main"
+      ],
+      "scope": "Africa 절에 명명된 Nigerian chicken shawarma형만. beef/combo 대안은 별도이며 레바논 샌드위치형의 양파·토마토·타히니를 상속하지 않음. 채소·소스는 지역 일반 설명이므로 typical로 기록.",
+      "ingredients": [
+        {
+          "id": "WP8_OT_002_I001",
+          "termId": "WP8_OT_T010",
+          "raw": "chicken",
+          "language": "en",
+          "nameEn": "chicken",
+          "nameKo": "닭고기",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shawarma"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_002_I002",
+          "termId": "WP8_OT_T011",
+          "raw": "shredded cabbage",
+          "language": "en",
+          "nameEn": "shredded cabbage",
+          "nameKo": "채 썬 양배추",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shawarma"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_002_I003",
+          "termId": "WP8_OT_T012",
+          "raw": "carrot",
+          "language": "en",
+          "nameEn": "carrot",
+          "nameKo": "당근",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shawarma"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_002_I004",
+          "termId": "WP8_OT_T013",
+          "raw": "sausage",
+          "language": "en",
+          "nameEn": "sausage",
+          "nameKo": "소시지",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shawarma"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_002_I005",
+          "termId": "WP8_OT_T014",
+          "raw": "mayonnaise",
+          "language": "en",
+          "nameEn": "mayonnaise",
+          "nameKo": "마요네즈",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shawarma"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_002_I006",
+          "termId": "WP8_OT_T015",
+          "raw": "ketchup",
+          "language": "en",
+          "nameEn": "ketchup",
+          "nameKo": "케첩",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shawarma"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_002_I007",
+          "termId": "WP8_OT_T016",
+          "raw": "salad cream",
+          "language": "en",
+          "nameEn": "salad cream",
+          "nameKo": "샐러드 크림",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shawarma"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_002_I008",
+          "termId": "WP8_OT_T017",
+          "raw": "spices",
+          "language": "en",
+          "nameEn": "spices",
+          "nameKo": "향신료",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shawarma"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        }
+      ],
+      "uncertainties": [
+        "부분 구성: 미기재 재료의 부재를 뜻하지 않음.",
+        "소스·복합원료·육수·조리유·업소별 변형·교차접촉·인증은 미확인."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Shawarma"
+      ],
+      "mapQuery": "Nigerian chicken shawarma",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP8_OT_002",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP8_OT_002_I001"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP8_OT_002_I001"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP8_OT_002_I001"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP8_OT_002_I001"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP8_OT_002_I001"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        }
+      ],
+      "unresolvedNegativeFindings": []
+    },
+    {
+      "id": "WP8_OT_003",
+      "compositionId": "WP8_OT_C003",
+      "nameEn": "Arroz frito cubano",
+      "nameKo": "쿠바식 볶음밥",
+      "localNames": [],
+      "countries": [
+        "CU"
+      ],
+      "categories": [
+        "main"
+      ],
+      "scope": "Fried rice 문서 Cuba 절의 ham·grilled pork·shrimp·chicken·egg 기재형. 모든 쿠바 볶음밥 업소의 고정 재료라는 뜻이 아니며 Dominican chofán/Ecuadorian chaulafán과 구분.",
+      "ingredients": [
+        {
+          "id": "WP8_OT_003_I001",
+          "termId": "WP8_OT_T018",
+          "raw": "cooked rice",
+          "language": "en",
+          "nameEn": "cooked rice",
+          "nameKo": "익힌 쌀밥",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_003_I002",
+          "termId": "WP8_OT_T019",
+          "raw": "ham",
+          "language": "en",
+          "nameEn": "ham",
+          "nameKo": "햄",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_003_I003",
+          "termId": "WP8_OT_T020",
+          "raw": "grilled pork",
+          "language": "en",
+          "nameEn": "grilled pork",
+          "nameKo": "구운 돼지고기",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_003_I004",
+          "termId": "WP8_OT_T021",
+          "raw": "shrimp",
+          "language": "en",
+          "nameEn": "shrimp",
+          "nameKo": "새우",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_003_I005",
+          "termId": "WP8_OT_T022",
+          "raw": "chicken",
+          "language": "en",
+          "nameEn": "chicken",
+          "nameKo": "닭고기",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_003_I006",
+          "termId": "WP8_OT_T023",
+          "raw": "eggs",
+          "language": "en",
+          "nameEn": "eggs",
+          "nameKo": "달걀",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_003_I007",
+          "termId": "WP8_OT_T024",
+          "raw": "vegetables",
+          "language": "en",
+          "nameEn": "vegetables",
+          "nameKo": "채소",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_003_I008",
+          "termId": "WP8_OT_T025",
+          "raw": "lobster tail",
+          "language": "en",
+          "nameEn": "lobster tail",
+          "nameKo": "랍스터 꼬리",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        },
+        {
+          "id": "WP8_OT_003_I009",
+          "termId": "WP8_OT_T026",
+          "raw": "crab",
+          "language": "en",
+          "nameEn": "crab",
+          "nameKo": "게",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "Wikipedia 기재 부분 구성; 제품·조리 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "sourceLanguage": "en",
+          "translationNoteKo": "한국어 이름은 원문 의미 번역."
+        }
+      ],
+      "uncertainties": [
+        "부분 구성: 미기재 재료의 부재를 뜻하지 않음.",
+        "소스·복합원료·육수·조리유·업소별 변형·교차접촉·인증은 미확인."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Fried_rice"
+      ],
+      "mapQuery": "Arroz frito cubano",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP8_OT_003",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP8_OT_003_I003",
+            "WP8_OT_003_I005"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP8_OT_003_I003",
+            "WP8_OT_003_I005"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP8_OT_003_I003",
+            "WP8_OT_003_I005"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP8_OT_003_I003",
+            "WP8_OT_003_I005"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP8_OT_003_I003",
+            "WP8_OT_003_I005"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        },
+        {
+          "optionId": "P001",
+          "ingredientIds": [
+            "WP8_OT_003_I003"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        },
+        {
+          "optionId": "P003",
+          "ingredientIds": [
+            "WP8_OT_003_I004"
+          ],
+          "reasonKo": "이 명명된 문서 구성의 핵심 재료와 식이 제외 범위의 충돌. 실제 업소 적합 판정이 아님."
+        }
+      ],
+      "unresolvedNegativeFindings": []
+    }
+  ],
+  "terms": [
+    {
+      "id": "WP8_OT_T001",
+      "raw": "rice",
+      "language": "en",
+      "nameEn": "rice",
+      "nameKo": "쌀",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T002",
+      "raw": "vegetables",
+      "language": "en",
+      "nameEn": "vegetables",
+      "nameKo": "채소",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T003",
+      "raw": "eggs",
+      "language": "en",
+      "nameEn": "eggs",
+      "nameKo": "달걀",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T004",
+      "raw": "chicken",
+      "language": "en",
+      "nameEn": "chicken",
+      "nameKo": "닭고기",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T005",
+      "raw": "beef",
+      "language": "en",
+      "nameEn": "beef",
+      "nameKo": "쇠고기",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T006",
+      "raw": "shrimp",
+      "language": "en",
+      "nameEn": "shrimp",
+      "nameKo": "새우",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T007",
+      "raw": "soy sauce",
+      "language": "en",
+      "nameEn": "soy sauce",
+      "nameKo": "간장",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T008",
+      "raw": "chicken broth",
+      "language": "en",
+      "nameEn": "chicken broth",
+      "nameKo": "닭 육수",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T009",
+      "raw": "shito",
+      "language": "en",
+      "nameEn": "shito",
+      "nameKo": "시토",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T010",
+      "raw": "chicken",
+      "language": "en",
+      "nameEn": "chicken",
+      "nameKo": "닭고기",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T011",
+      "raw": "shredded cabbage",
+      "language": "en",
+      "nameEn": "shredded cabbage",
+      "nameKo": "채 썬 양배추",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T012",
+      "raw": "carrot",
+      "language": "en",
+      "nameEn": "carrot",
+      "nameKo": "당근",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T013",
+      "raw": "sausage",
+      "language": "en",
+      "nameEn": "sausage",
+      "nameKo": "소시지",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T014",
+      "raw": "mayonnaise",
+      "language": "en",
+      "nameEn": "mayonnaise",
+      "nameKo": "마요네즈",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T015",
+      "raw": "ketchup",
+      "language": "en",
+      "nameEn": "ketchup",
+      "nameKo": "케첩",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T016",
+      "raw": "salad cream",
+      "language": "en",
+      "nameEn": "salad cream",
+      "nameKo": "샐러드 크림",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T017",
+      "raw": "spices",
+      "language": "en",
+      "nameEn": "spices",
+      "nameKo": "향신료",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T018",
+      "raw": "cooked rice",
+      "language": "en",
+      "nameEn": "cooked rice",
+      "nameKo": "익힌 쌀밥",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T019",
+      "raw": "ham",
+      "language": "en",
+      "nameEn": "ham",
+      "nameKo": "햄",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T020",
+      "raw": "grilled pork",
+      "language": "en",
+      "nameEn": "grilled pork",
+      "nameKo": "구운 돼지고기",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T021",
+      "raw": "shrimp",
+      "language": "en",
+      "nameEn": "shrimp",
+      "nameKo": "새우",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T022",
+      "raw": "chicken",
+      "language": "en",
+      "nameEn": "chicken",
+      "nameKo": "닭고기",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T023",
+      "raw": "eggs",
+      "language": "en",
+      "nameEn": "eggs",
+      "nameKo": "달걀",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T024",
+      "raw": "vegetables",
+      "language": "en",
+      "nameEn": "vegetables",
+      "nameKo": "채소",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T025",
+      "raw": "lobster tail",
+      "language": "en",
+      "nameEn": "lobster tail",
+      "nameKo": "랍스터 꼬리",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    },
+    {
+      "id": "WP8_OT_T026",
+      "raw": "crab",
+      "language": "en",
+      "nameEn": "crab",
+      "nameKo": "게",
+      "group": "unclassified",
+      "verifiedSynonyms": []
+    }
+  ]
+}

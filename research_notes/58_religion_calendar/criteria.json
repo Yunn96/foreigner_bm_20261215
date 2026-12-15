@@ -1,0 +1,294 @@
+{
+ "asOf": "2026-12-01",
+ "rules": {
+  "R001": {
+   "ko": "인증서의 지점 주소와 식사 메뉴가 일치하는 경우에만 뽑아요.",
+   "en": "Draws a dine-in menu at the address listed on its halal certificate.",
+   "source": "https://www.muis.gov.sg/halal/for-consumers/",
+   "choices": {}
+  },
+  "R002": {
+   "ko": "여행지의 일몰·새벽 시간표에서 직접 확인한 한 번의 식사 가능 시간을 입력해요.",
+   "en": "Enter one eating interval from your destination’s sunset and dawn timetable.",
+   "source": "https://islamic-relief.org/ramadan/iftar/",
+   "choices": {
+    "plan": {
+     "ko": "먹을 메뉴 미리 보기",
+     "en": "Plan a future menu",
+     "rule": "plan",
+     "timed": false
+    },
+    "window": {
+     "ko": "내가 확인한 식사 시간에만 추첨",
+     "en": "Draw only in my eating window",
+     "rule": "window",
+     "timed": true
+    }
+   }
+  },
+  "R003": {
+   "ko": "평상시 코셔 인증서에 명시된 지점과 실제 메뉴를 연결해요.",
+   "en": "Matches the exact establishment and menu to an ordinary kosher certificate.",
+   "source": "https://oukosher.org/the-kosher-primer/",
+   "choices": {}
+  },
+  "R004": {
+   "ko": "해당 유월절에 적용되는 지점·메뉴 인증이 필요해요. 현재 연결된 유월절 인증 메뉴는 0개예요.",
+   "en": "Requires a venue and menu certified for the applicable Passover. No matching Passover menu is currently documented.",
+   "source": "https://oukosher.org/passover/articles/foodservice-list-for-passover/",
+   "choices": {}
+  },
+  "R005": {
+   "ko": "OU 킷니요트 목록과 유래 재료를 대조한 배합만 보여줘요. 유월절 인증이 필요하면 그 조건도 선택해 주세요.",
+   "en": "Screens the written recipe against the OU kitniyot list and derivatives. Select Passover certification separately when required.",
+   "source": "https://oukosher.org/passover/guidelines/food-items/kitniyot-list/",
+   "choices": {
+    "kit": {
+     "ko": "OU 목록 기준으로 배합만 확인",
+     "en": "Screen recipe ingredients against the OU list",
+     "rule": "kit",
+     "timed": false
+    }
+   }
+  },
+  "R006": {
+   "ko": "소고기·내장·지방·사골 육수를 포함해 소 유래 고기 재료를 제외한 원문 조리법이에요. 유제품은 허용해요.",
+   "en": "Recipes exclude beef, offal, tallow, and beef stock. Dairy is allowed.",
+   "source": "https://www.hinduamerican.org/requesting-dietary-accommodations/",
+   "choices": {}
+  },
+  "R007": {
+   "ko": "개인별 실천 중 식물성 단순 배합만 다뤄요. 실제 조리 시점과 신선도는 주문할 때 확인해요.",
+   "en": "One personal ingredient practice. Confirm freshness and preparation time when ordering.",
+   "source": "https://learn.yoga.org/faq/is-there-a-specific-yogic-diet",
+   "choices": {
+    "simple": {
+     "ko": "자극성 향신료·파류·술·차·커피 없는 단순 식물식",
+     "en": "Plain plant ingredients without pungent spices, alliums, alcohol, tea or coffee",
+     "rule": "simple",
+     "timed": false
+    }
+   }
+  },
+  "R008": {
+   "ko": "뿌리·땅속줄기·꿀·버섯·발효 재료를 쓰지 않은 식물식 배합을 확인해요. 식사 시간은 따로 선택해요.",
+   "en": "Checks a specified plant recipe without underground parts, honey, mushrooms or fermented ingredients. Meal timing is separate.",
+   "source": "https://ambajogaijainmandir.com/dharma/jain-aahar",
+   "choices": {
+    "plant": {
+     "ko": "이 재료 범위를 이번 식사에 적용",
+     "en": "Use this ingredient practice for my meal",
+     "rule": "plant",
+     "timed": false
+    }
+   }
+  },
+  "R009": {
+   "ko": "여행지에서 직접 확인한 일출 이후·일몰 이전 한 번의 식사 가능 시간을 입력해요.",
+   "en": "Enter one daylight meal window using locally verified sunrise and sunset times.",
+   "source": "https://ambajogaijainmandir.com/dharma/jain-aahar",
+   "choices": {
+    "plan": {
+     "ko": "먹을 메뉴 미리 보기",
+     "en": "Plan a future menu",
+     "rule": "plan",
+     "timed": false
+    },
+    "window": {
+     "ko": "내가 확인한 식사 시간에만 추첨",
+     "en": "Draw only in my eating window",
+     "rule": "window",
+     "timed": true
+    }
+   }
+  },
+  "R010": {
+   "ko": "한국불교문화사업단의 한국어 목록인 파·마늘·부추·달래·흥거와 양파를 제외한 식물식 배합을 다뤄요.",
+   "en": "Plant recipes exclude green onion, garlic, chives, wild chives, asafoetida and onion.",
+   "source": "https://www.koreatemplefood.com/temple-food/feature/feature",
+   "choices": {
+    "temple": {
+     "ko": "오신채·양파 없는 식물식 배합",
+     "en": "Plant recipe without the five pungent vegetables or onions",
+     "rule": "temple",
+     "timed": false
+    }
+   }
+  },
+  "R011": {
+   "ko": "이번에 금육을 실천하는 기간을 입력하고 육상동물 고기·육수까지 제외하는 개인 기준을 선택해요.",
+   "en": "Enter your observance interval and select the personal rule that also excludes land-animal stocks.",
+   "source": "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/lent/catholic-information-on-lenten-fast-and-abstinence",
+   "choices": {
+    "fish": {
+     "ko": "육상동물 유래 제외 · 생선·달걀·유제품 허용",
+     "en": "Avoid land-animal flesh and stocks; allow fish, eggs and dairy",
+     "rule": "E005",
+     "timed": true
+    }
+   }
+  },
+  "R012": {
+   "ko": "식사량과 횟수는 직접 확인해요. 식사 가능 구간 또는 미리 보기를 고를 수 있어요.",
+   "en": "You check meal size and frequency yourself. Choose a personal interval or menu planning.",
+   "source": "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/lent/catholic-information-on-lenten-fast-and-abstinence",
+   "choices": {
+    "plan": {
+     "ko": "먹을 메뉴 미리 보기",
+     "en": "Plan a future menu",
+     "rule": "plan",
+     "timed": false
+    },
+    "window": {
+     "ko": "남은 식사량·횟수를 확인했어요 · 이번 시간만",
+     "en": "I checked my portion and meal allowance for this interval",
+     "rule": "window",
+     "timed": true
+    }
+   }
+  },
+  "R013": {
+   "ko": "실천일과 개인 기준을 함께 정해요. 엄격한 배합에서는 모든 첨가유·술까지 제외해요.",
+   "en": "Set the interval and personal rule. The stricter recipe screen excludes all added oil and alcoholic drinks.",
+   "source": "https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church",
+   "choices": {
+    "plant": {
+     "ko": "동물성 재료만 제외",
+     "en": "Exclude animal ingredients",
+     "rule": "E001",
+     "timed": true
+    },
+    "dry": {
+     "ko": "동물성 재료·첨가유·술 제외",
+     "en": "Exclude animal ingredients, added oils and alcoholic drinks",
+     "rule": "dry",
+     "timed": true
+    }
+   }
+  },
+  "R014": {
+   "ko": "이번 끼니에 실천할 식사 방식을 직접 골라요.",
+   "en": "Choose the ingredient practice you follow for this meal.",
+   "source": "https://gc.adventist.org/beliefs/",
+   "choices": {
+    "vegan": {
+     "ko": "동물성 재료 제외",
+     "en": "Exclude animal ingredients",
+     "rule": "E001",
+     "timed": false
+    },
+    "vegetarian": {
+     "ko": "고기·도축 유래 제외 · 달걀·유제품 허용",
+     "en": "Avoid flesh and slaughter-derived ingredients; allow eggs and dairy",
+     "rule": "E002",
+     "timed": false
+    }
+   }
+  },
+  "R015": {
+   "ko": "커피·차나무 잎과 추출물이 없는 배합을 확인해요. 함께 주문할 음료는 별도예요.",
+   "en": "Screens the recipe for coffee, tea leaves and their extracts. Check separately ordered drinks.",
+   "source": "https://faq.churchofjesuschrist.org/can-mormons-drink-coffee",
+   "choices": {}
+  },
+  "R016": {
+   "ko": "여행지와 적용 기간을 정한 뒤 이번 식사의 제한 재료를 선택해요.",
+   "en": "Set an interval at this destination and choose the ingredient rule for this meal.",
+   "source": "",
+   "choices": {
+    "pork": {
+     "ko": "돼지 유래 제외",
+     "en": "Avoid pork ingredients",
+     "rule": "P001",
+     "timed": true
+    },
+    "beef": {
+     "ko": "소고기 유래 제외",
+     "en": "Avoid beef ingredients",
+     "rule": "P002",
+     "timed": true
+    },
+    "plant": {
+     "ko": "동물성 재료 제외",
+     "en": "Avoid animal ingredients",
+     "rule": "E001",
+     "timed": true
+    }
+   }
+  }
+ },
+ "certificates": [
+  {
+   "rule": "halal",
+   "country": "SG",
+   "foodId": "WP5_ASX_006",
+   "issuer": "MUIS",
+   "reference": "EERN21040012298",
+   "venue": "Tang Tea House Hong Kong Cafe",
+   "address": "357 Bedok Road, Singapore 469545",
+   "menu": "R06 Hokkien Mee",
+   "start": "2025-07-02T00:00:00+08:00",
+   "end": "2027-07-01T00:00:00+08:00",
+   "through": "2027-06-30",
+   "url": "https://www.foodline.sg/PageImage/Caterer/Tang-Tea-House/Tang%20Tea%20House%2030.6.27.PDF#page=2",
+   "menuUrl": "https://www.foodpanda.sg/restaurant/y3ph/tang-tea-house-bedok-y3ph",
+   "directory": "https://www.muis.gov.sg/halal/for-consumers/"
+  },
+  {
+   "rule": "kosher",
+   "country": "US",
+   "foodId": "WP8_GLOBAL_002",
+   "issuer": "Chicago Rabbinical Council",
+   "reference": "E.J.’s Pizzeria – Skokie · Dairy / Cholov Yisroel",
+   "venue": "E.J.’s Pizzeria",
+   "address": "9149 North Gross Point Road, Skokie, IL 60077, USA",
+   "menu": "Classic Cheese Pizza",
+   "start": "2026-12-01T00:00:00-06:00",
+   "end": "2027-01-01T00:00:00-06:00",
+   "through": "2026-12-31",
+   "url": "https://www.crcweb.org/LOC/E.J.%27s%20Pizzeria.pdf",
+   "menuUrl": "https://www.ejspizzeria.com/menu?menu=menu",
+   "directory": "https://consumer.crckosher.org/"
+  }
+ ],
+ "certificationReview": [
+  {
+   "authority": "MUIS",
+   "country": "SG",
+   "checkedOn": "2026-12-01",
+   "documentSHA256": "e9ddf59b88fb4a73b30444f12557ed5f8a5f32e0d097a98d13dbf7b1f4f0a7a7",
+   "page": 2,
+   "certificate": "EERN21040012298",
+   "validThroughLocalDate": "2027-06-30",
+   "address": "357 Bedok Road, Singapore 469545",
+   "menuLocator": "Bedok-specific merchant menu, R06 Hokkien Mee. Broth and prawn noodle dish.",
+   "scope": "Dine in at the address printed on page 2. Page 1 covers 355 Bedok Road and cannot substitute. Certificate excludes catering.",
+   "registry": "https://halal.muis.gov.sg/halal/establishments",
+   "registryScope": "The search portal was opened. No machine-readable current row for this certificate was independently recovered. Eligibility references the published issuer document, not a real-time registry."
+  },
+  {
+   "authority": "Chicago Rabbinical Council",
+   "country": "US",
+   "checkedOn": "2026-12-01",
+   "documentSHA256": "e7e8876a79a46353db8167bb92f1cfe5987101e8cd365564f48305ae28251df1",
+   "page": 1,
+   "validThroughLocalDate": "2026-12-31",
+   "address": "9149 North Gross Point Road, Skokie, IL 60077",
+   "menuLocator": "E.J.’s menu, Classic Cheese, and cRc establishment directory row.",
+   "registry": "https://consumer.crckosher.org/kosher-establishments/",
+   "scope": "Kosher dairy, at the named address. The letter explicitly excludes Passover. No certificate number printed; identified by establishment, issuing body, date and file digest."
+  },
+  {
+   "condition": "R004",
+   "checkedOn": "2026-12-01",
+   "upcomingHoliday": "5787",
+   "calendar": "https://www.hebcal.com/holidays/pesach-2027",
+   "evidence": "https://oukosher.org/passover/articles/foodservice-list-for-passover/",
+   "scope": "Published 2026 service list is for a past observance. No verified future holiday period, branch certificate and matching catalogue menu in this evidence set. All destinations held."
+  }
+ ],
+ "nextReview": {
+  "certificates": "Recheck the issuer, branch address, menu and any revocation before renewal. A new date alone does not extend an existing proof. The runtime expires at midnight following the printed local date.",
+  "remainingCoverage": "Screens covered the entire catalogue against the available proof. Complete original recipe and certificate coverage is still open. Personal daily consumption, local timetables, denominational rules and ingredient changes in restaurants need traveler or venue confirmation."
+ }
+}

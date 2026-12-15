@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-03",
+  "scope": "Synthesis integrity checks against six final research parts and app overlay; not a fresh source audit",
+  "status": "passed",
+  "checks": {
+    "new_food_ids_unique": true,
+    "new_ids_do_not_collide_with_live_or_held_baseline": true,
+    "source_ids_unique": true,
+    "review_country_food_pairs_unique": true,
+    "all_food_references_resolve": true,
+    "all_positive_reviews_have_read_source_evidence": true,
+    "all_usage_evidence_source_references_resolve": true,
+    "all_ingredient_term_references_resolve": true,
+    "research_food_evaluations_empty": true,
+    "negative_findings_use_core_same_food_ingredients": true,
+    "overlay_input_hashes_current": true,
+    "baseline_original_research_hashes_preserved": true,
+    "baseline_country_pairs_all_have_review_rows": true,
+    "overlay_counts_match_research": true,
+    "country_counts_match_review_rows": true,
+    "no_held_baseline_food_appears_in_reviews": true,
+    "source_urls_are_wikipedia": true,
+    "app_added_false_count_matches": true,
+    "app_new_true_count_zero": true,
+    "app_term_aliases_match_exact_raw_and_language": true
+  },
+  "passedCount": 20,
+  "inputSha256": {
+    "mvp/food-roulette/public/data/catalog.json": "63e1a2ed194a7c6f88143a370bad67ec48738f1aa32e1344a2c7836f1a29801c",
+    "research_notes/현지 일상식 5차 재조사/asia_review.json": "5bae236bc251a2c1eec321f0665dfa7e7e11b7d8e76c2d3787af9cbd4882d222",
+    "research_notes/현지 일상식 5차 재조사/asia_additions.json": "1ffb6bcfd36aa9c2b4f6567882ef8cb7022898b1b6e34163452b71b219512cdf",
+    "research_notes/현지 일상식 5차 재조사/europe_review.json": "749a646896b5329803a9a6f919f2039cf40623efde5266d6643e6edfaf52418c",
+    "research_notes/현지 일상식 5차 재조사/europe_additions.json": "0913b36846837d357cea1ebd5401f343f8542339330ece1bf616bbd4a7c8d1eb",
+    "research_notes/현지 일상식 5차 재조사/other_review.json": "5323a7ab70ff8064b20d42a952509f38e5f7d48829146259bd5ace36a6cd0f0b",
+    "research_notes/현지 일상식 5차 재조사/other_additions.json": "50c22e21768b3d91a83a1324bccd5f0813754a8ecce266d38b869c9832dfb99c",
+    "research_notes/현지 일상식 5차 재조사/asia_expansion_review.json": "a56cb361994b3ab6063402e6fdf46ed44c8f707799e39f3ad500c98188afde5f",
+    "research_notes/현지 일상식 5차 재조사/asia_expansion_additions.json": "85e602bd032b3323a6b78f27aebee11ed8e429a2453ef8dac71b29ec803cd0d1",
+    "research_notes/현지 일상식 5차 재조사/europe_expansion_review.json": "e150d7afdacf6d926cc2fd5e058f07757e24b8d98e9e24c676d67a93374f9df8",
+    "research_notes/현지 일상식 5차 재조사/europe_expansion_additions.json": "d7096a19c9191dbffe272a00170a3923fc4ae19e4d1eaff9978e86070ed8ecf6",
+    "research_notes/현지 일상식 5차 재조사/other_expansion_review.json": "fdd4d4dcfb081d5eac60a849d8bc9b3afd28f34a4470c6788caa90406c17d8a9",
+    "research_notes/현지 일상식 5차 재조사/other_expansion_additions.json": "2bb935013b2311523145999c63ebe48b251a45060fb199025de47a10625ee134"
+  },
+  "researchFacts": "No external pages reopened in report synthesis; source read status inherited from researchers",
+  "appTests": "Root reported 38 passing app tests and browser checks for 83-country selection, Korean/Taiwan counts, diet filtering, full-pool draw, language switching, mobile 320/390px, and zero console errors/warnings. Report writer did not independently rerun browser tests. Maps query URL checked; actual restaurant availability and map app handoff unverified.",
+  "documentLinkChecks": {
+    "localTargetsExist": true,
+    "wikipediaCitationsMatchReadSourceRegister": true,
+    "linkCount": 91,
+    "uniqueWikipediaCitations": 34,
+    "newExternalNetworkChecks": 0
+  }
+}

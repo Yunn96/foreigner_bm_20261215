@@ -1,0 +1,200 @@
+{
+  "packet": "c",
+  "assignments": 44,
+  "valid": true,
+  "issues": [
+    {
+      "caseId": "BTI015",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI020",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI023",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "unresolved",
+      "basis": "Familiar local street/takeaway food is supported, but the food page calls it a snack; exact meal-role claim remains limited."
+    },
+    {
+      "caseId": "BTI027",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI037",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI038",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI043",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI047",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI052",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI053",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI065",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI073",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI076",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI081",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI083",
+      "packet": "c",
+      "kind": "source_not_read",
+      "sourceId": "BTI083-s2",
+      "status": "mismatch",
+      "url": "https://es.wikipedia.org/wiki/Departamento_de_Arequipa"
+    },
+    {
+      "caseId": "BTI083",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "unresolved",
+      "basis": "Exact Peruvian dish identified; supplied Arequipa locator does not establish familiar meal use."
+    },
+    {
+      "caseId": "BTI089",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI100",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    },
+    {
+      "caseId": "BTI117",
+      "packet": "c",
+      "kind": "source_not_read",
+      "sourceId": "BTI117-s1",
+      "status": "mismatch",
+      "url": "https://en.wikipedia.org/wiki/Colombian_cuisine"
+    },
+    {
+      "caseId": "BTI006",
+      "packet": "c",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "No meal-use claim requested."
+    }
+  ],
+  "integrity": {
+    "status": "verified",
+    "checkedCount": 26,
+    "files": [
+      "runtime_before.json",
+      "baseline_private.json",
+      "sample_manifest.json",
+      "audit_a_blind.json",
+      "audit_b_blind.json",
+      "audit_c_blind.json",
+      "generate_sample.mjs",
+      "protocol.md",
+      "protocol_blind.md",
+      "output_schema.json",
+      "snapshot_private/catalog.json",
+      "mvp/food-roulette/public/data/catalog.json",
+      "snapshot_private/meal-scope-country.json",
+      "mvp/food-roulette/public/data/meal-scope-country.json",
+      "snapshot_private/dining-scope-census.json",
+      "mvp/food-roulette/public/data/dining-scope-census.json",
+      "snapshot_private/catalog.js",
+      "mvp/food-roulette/src/catalog.js",
+      "snapshot_private/engine.js",
+      "mvp/food-roulette/src/engine.js",
+      "snapshot_private/policy.js",
+      "mvp/food-roulette/src/policy.js",
+      "snapshot_private/app.js",
+      "mvp/food-roulette/src/app.js",
+      "snapshot_private/census.test.js",
+      "mvp/food-roulette/tests/census.test.js"
+    ],
+    "frozenAt": "2026-11-03T14:09:46.849Z"
+  }
+}

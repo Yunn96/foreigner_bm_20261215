@@ -1,0 +1,71 @@
+{
+  "verifiedAt": "2026-11-10T14:51:46.578770+00:00",
+  "status": "PASS_INTEGRITY_NOT_DIETARY_READINESS",
+  "errors": [],
+  "checks": {
+    "liveAndSnapshotFilesEach": 56,
+    "historicalFiles": 830,
+    "prereference_protocol_freeze.json": 7,
+    "reference_freeze.json": 6,
+    "candidate_freeze.json": 13,
+    "fresh_freeze.json": 9,
+    "fresh_exposure_freeze.json": 4,
+    "fresh_reference_freeze.json": 10
+  },
+  "snapshotSymlinks": [],
+  "live5194InputsUnchanged": true,
+  "candidateUnchangedAfterFresh": true,
+  "original111Tests": "Passed on original frozen current app; candidate-specific tests reported separately",
+  "candidateValidation": {
+    "globalOptionPairs": 20196,
+    "oldBlocked": 8752,
+    "preservedBlocked": 8752,
+    "newBlocked": 65,
+    "newFail": 37,
+    "newTrue": 0,
+    "noFilterPools": 166,
+    "sourceProofChecks": 99,
+    "actualSingleSelectionChecks": 468,
+    "actualMultiselectionChecks": 3744,
+    "distinctActualPoolCalls": 3468,
+    "historicalFoodPatches": 180,
+    "historicalDecisions": 766
+  },
+  "freshSourceRecords": {
+    "allReadingSourceRecords": 76,
+    "allReadingSourceStatuses": {
+      "read": 74,
+      "unavailable": 2
+    },
+    "uniqueReadUrls": 68,
+    "foodAllowedSourceArticleOverlapCount": 0,
+    "sharedDefinitionUrls": [
+      "https://en.wikipedia.org/wiki/Ham",
+      "https://en.wikipedia.org/wiki/Ice_cream",
+      "https://en.wikipedia.org/wiki/Kimchi",
+      "https://en.wikipedia.org/wiki/Lard",
+      "https://en.wikipedia.org/wiki/Lardon"
+    ]
+  },
+  "freshReadings": 66,
+  "freshPrimaryPairs": 540,
+  "freshOverlapPairs": 54,
+  "strictCleanFoods": 49,
+  "contaminationCases": 11,
+  "readiness": {
+    "intentionToAudit": false,
+    "strictClean": false
+  },
+  "freshQueueFoods": 41,
+  "freshQueueCleanFoods": 34,
+  "boundary": "Candidate is audit-only; no live mutation, remote deployment, commit or push by this audit. User traveler testing ongoing; participant count/results not supplied. No human source review in this data audit.",
+  "files": {
+    "fresh_metrics.json": "1318045d3e9e80b484f3b304448276f768624215982df976aa8293c96a289dfa",
+    "fresh_metrics.md": "031630aeed647c0f847ad2b1690d52bfbc1384719c1eb214ee3ea84f3c9e3b88",
+    "next_review_queue.json": "8a6907bb66fc8e05e8a638a16a88cb5c891b7859e78902077d785e036d810744",
+    "fresh_reference_freeze.json": "e4cfd1c3fa0cf42bb08cfae426781fbe6c8316206fc946436c63754caa83b36d",
+    "fresh_source_overlap_postread_check.json": "e23de504715bed4312c657f2dc7e1930794d2eb9c624024a776da78ac14eb556",
+    "compare_fresh.mjs": "b6a3cf0f38c077198c44a9f8e362d74c7e5c449a95c2959a668340d9901dd11e",
+    "final_verify.py": "68013d2844a53c2b5cbf9613e4dfc1f12db24f5148d4504425aaba9474fcacf2"
+  }
+}

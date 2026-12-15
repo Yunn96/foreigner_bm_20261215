@@ -1,0 +1,4860 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-04",
+  "status": "source_reviewed_proposal_not_applied",
+  "counts": {
+    "cases": 24,
+    "optionAdjudications": 216,
+    "proposedFoods": 23,
+    "proposedDecisions": 95,
+    "byKind": {
+      "core": 21,
+      "possible": 66,
+      "required_any_of": 6,
+      "unknown": 2
+    },
+    "byAdjudicationClass": {
+      "confirmed_app_defect": 27,
+      "unresolved": 77,
+      "possible_conflict": 54,
+      "unchanged_supported_fail": 45,
+      "reference_overstatement": 2,
+      "prospective_scope_refinement": 11
+    },
+    "confirmedDefectFoods": 7,
+    "confirmedDefectPairs": 27,
+    "newTerms": 20,
+    "newIngredientAssertions": 33
+  },
+  "terms": [
+    {
+      "id": "R38A_TERM_BEEF",
+      "nameEn": "beef",
+      "nameKo": "소고기",
+      "raw": "beef",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_BACON",
+      "nameEn": "bacon",
+      "nameKo": "베이컨",
+      "raw": "bacon",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_EGGS",
+      "nameEn": "eggs",
+      "nameKo": "달걀",
+      "raw": "eggs",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_PORK",
+      "nameEn": "pork",
+      "nameKo": "돼지고기",
+      "raw": "pork",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_GARLIC",
+      "nameEn": "garlic",
+      "nameKo": "마늘",
+      "raw": "garlic",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_SCALLIONS",
+      "nameEn": "scallions",
+      "nameKo": "파",
+      "raw": "scallions",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_LAMB",
+      "nameEn": "lamb",
+      "nameKo": "양고기",
+      "raw": "lamb",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_CHICKEN",
+      "nameEn": "chicken",
+      "nameKo": "닭고기",
+      "raw": "chicken",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_BEEF_BONES",
+      "nameEn": "beef bones",
+      "nameKo": "소뼈",
+      "raw": "beef bones",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_CHICKEN_BONES",
+      "nameEn": "chicken bones",
+      "nameKo": "닭뼈",
+      "raw": "chicken bones",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_ONION",
+      "nameEn": "onion",
+      "nameKo": "양파",
+      "raw": "onion",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_HAM",
+      "nameEn": "ham",
+      "nameKo": "햄",
+      "raw": "ham",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_BEEF_IN_ROOKWORST",
+      "nameEn": "beef in rookworst",
+      "nameKo": "로크보르스트의 소고기",
+      "raw": "beef in rookworst",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_FISH",
+      "nameEn": "fish",
+      "nameKo": "생선",
+      "raw": "fish",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_FISH_SAUCE",
+      "nameEn": "fish sauce",
+      "nameKo": "생선소스",
+      "raw": "fish sauce",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_SHALLOTS",
+      "nameEn": "shallots",
+      "nameKo": "샬롯",
+      "raw": "shallots",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_SPANISH_CHORIZO",
+      "nameEn": "Spanish chorizo",
+      "nameKo": "스페인 초리소",
+      "raw": "Spanish chorizo",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_MILK",
+      "nameEn": "milk",
+      "nameKo": "우유",
+      "raw": "milk",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_BACON_DRIPPINGS",
+      "nameEn": "bacon drippings",
+      "nameKo": "베이컨 기름",
+      "raw": "bacon drippings",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R38A_TERM_PORK_CRACKLINGS",
+      "nameEn": "pork cracklings",
+      "nameKo": "돼지 껍질 튀김",
+      "raw": "pork cracklings",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    }
+  ],
+  "foods": [
+    {
+      "foodId": "WP7_EU_247",
+      "compositionId": "WP7_EU_247_C",
+      "nameEn": "Španělský ptáček",
+      "expectedNameEn": "Španělský ptáček",
+      "expectedIngredients": [],
+      "caseId": "BTF049",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "현재 체코 소고기 말이의 부분 구성. 역사상의 멸치형과 곁들임은 합산하지 않음.",
+      "scopeNoteEn": "Current Czech beef roll; historical anchovy recipes and sides remain separate.",
+      "ingredientPatches": [],
+      "addIngredients": [
+        {
+          "id": "WP7_EU_247_C_R38A_I001",
+          "termId": "R38A_TERM_BEEF",
+          "nameEn": "beef",
+          "nameKo": "소고기",
+          "raw": "beef",
+          "language": "en",
+          "presence": "core",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsk%C3%BD_pt%C3%A1%C4%8Dek"
+          ]
+        },
+        {
+          "id": "WP7_EU_247_C_R38A_I002",
+          "termId": "R38A_TERM_BACON",
+          "nameEn": "bacon",
+          "nameKo": "베이컨",
+          "raw": "bacon",
+          "language": "en",
+          "presence": "core",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsk%C3%BD_pt%C3%A1%C4%8Dek",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ]
+        },
+        {
+          "id": "WP7_EU_247_C_R38A_I003",
+          "termId": "R38A_TERM_EGGS",
+          "nameEn": "eggs",
+          "nameKo": "달걀",
+          "raw": "eggs",
+          "language": "en",
+          "presence": "core",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsk%C3%BD_pt%C3%A1%C4%8Dek"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_247_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsk%C3%BD_pt%C3%A1%C4%8Dek",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "현재 소고기 말이의 필수 소고기.",
+          "reasonEn": "Required beef in the current roll.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_247_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsk%C3%BD_pt%C3%A1%C4%8Dek",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "현재 소고기 말이의 필수 소고기.",
+          "reasonEn": "Required beef in the current roll.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_247_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsk%C3%BD_pt%C3%A1%C4%8Dek",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "현재 소고기 말이의 필수 소고기.",
+          "reasonEn": "Required beef in the current roll.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_247_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsk%C3%BD_pt%C3%A1%C4%8Dek",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "현재 소고기 말이의 필수 소고기.",
+          "reasonEn": "Required beef in the current roll.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E005",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_247_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsk%C3%BD_pt%C3%A1%C4%8Dek",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "현재 소고기 말이의 필수 소고기.",
+          "reasonEn": "Required beef in the current roll.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "P002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_247_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsk%C3%BD_pt%C3%A1%C4%8Dek",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "현재 소고기 말이의 필수 소고기.",
+          "reasonEn": "Required beef in the current roll.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "P001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_247_C_R38A_I002"
+          ],
+          "evidenceUrls": [
+            "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsk%C3%BD_pt%C3%A1%C4%8Dek",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "현재 속재료의 돼지고기 베이컨.",
+          "reasonEn": "Pork bacon in the current filling.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsk%C3%BD_pt%C3%A1%C4%8Dek",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox/lead/History L117–129",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "현재 소고기 말이 속에 베이컨·소시지·달걀·피클이 명시된다. 멸치는 역사 문맥이다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L200–211",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "기본 베이컨 정의는 돼지고기이며 다른 동물 대체품은 별도로 이름 붙는다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP7_EU_208",
+      "compositionId": "WP7_EU_208_C",
+      "nameEn": "Moo shu pork",
+      "expectedNameEn": "Moo shu pork",
+      "expectedIngredients": [],
+      "caseId": "BTF032",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "Moo shu pork의 명시 돼지고기·달걀 구성. 중국형 양념은 변형 가능성으로만 둠.",
+      "scopeNoteEn": "Named pork and egg composition; Chinese seasoning remains variant-specific.",
+      "ingredientPatches": [],
+      "addIngredients": [
+        {
+          "id": "WP7_EU_208_C_R38A_I001",
+          "termId": "R38A_TERM_PORK",
+          "nameEn": "pork",
+          "nameKo": "돼지고기",
+          "raw": "pork",
+          "language": "en",
+          "presence": "core",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Moo_shu_pork"
+          ]
+        },
+        {
+          "id": "WP7_EU_208_C_R38A_I002",
+          "termId": "R38A_TERM_EGGS",
+          "nameEn": "eggs",
+          "nameKo": "달걀",
+          "raw": "eggs",
+          "language": "en",
+          "presence": "core",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Moo_shu_pork"
+          ]
+        },
+        {
+          "id": "WP7_EU_208_C_R38A_I003",
+          "termId": "R38A_TERM_GARLIC",
+          "nameEn": "garlic",
+          "nameKo": "마늘",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Moo_shu_pork"
+          ]
+        },
+        {
+          "id": "WP7_EU_208_C_R38A_I004",
+          "termId": "R38A_TERM_SCALLIONS",
+          "nameEn": "scallions",
+          "nameKo": "파",
+          "raw": "scallions",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Moo_shu_pork"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_208_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/American_Chinese_cuisine",
+            "https://en.wikipedia.org/wiki/Moo_shu_pork"
+          ],
+          "reasonKo": "명명된 돼지고기형의 필수 돼지고기.",
+          "reasonEn": "Required pork in the named pork form.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_208_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/American_Chinese_cuisine",
+            "https://en.wikipedia.org/wiki/Moo_shu_pork"
+          ],
+          "reasonKo": "명명된 돼지고기형의 필수 돼지고기.",
+          "reasonEn": "Required pork in the named pork form.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_208_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/American_Chinese_cuisine",
+            "https://en.wikipedia.org/wiki/Moo_shu_pork"
+          ],
+          "reasonKo": "명명된 돼지고기형의 필수 돼지고기.",
+          "reasonEn": "Required pork in the named pork form.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_208_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/American_Chinese_cuisine",
+            "https://en.wikipedia.org/wiki/Moo_shu_pork"
+          ],
+          "reasonKo": "명명된 돼지고기형의 필수 돼지고기.",
+          "reasonEn": "Required pork in the named pork form.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E005",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_208_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/American_Chinese_cuisine",
+            "https://en.wikipedia.org/wiki/Moo_shu_pork"
+          ],
+          "reasonKo": "명명된 돼지고기형의 필수 돼지고기.",
+          "reasonEn": "Required pork in the named pork form.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "P001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP7_EU_208_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/American_Chinese_cuisine",
+            "https://en.wikipedia.org/wiki/Moo_shu_pork"
+          ],
+          "reasonKo": "명명된 돼지고기형의 필수 돼지고기.",
+          "reasonEn": "Required pork in the named pork form.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP7_EU_208_C_R38A_I003",
+            "WP7_EU_208_C_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/American_Chinese_cuisine",
+            "https://en.wikipedia.org/wiki/Moo_shu_pork"
+          ],
+          "reasonKo": "중국형 양념의 마늘·파 가능성.",
+          "reasonEn": "Garlic and scallions in the Chinese variant.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/American_Chinese_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Moo shu pork row L236",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "미국식과 원형의 차이를 설명하며 원형을 삭제하지 않는다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Moo_shu_pork",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/Chinese/American Chinese L131–146",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "두 설명 모두 돼지고기·달걀을 명시하고 중국형에는 마늘·파가 있다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP7_EU_222",
+      "compositionId": "WP7_EU_222_C",
+      "nameEn": "Tochitură",
+      "expectedNameEn": "Tochitură",
+      "expectedIngredients": [
+        {
+          "id": "WP7_EU_222_I001",
+          "termId": "QA_TERM_1450",
+          "nameKo": "tomato sauce",
+          "nameEn": "tomato sauce",
+          "raw": "tomato sauce",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "문서가 명시한 부분 구성; 가공 세부 구성 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "researchTermId": "WP7_EU_T0062"
+        }
+      ],
+      "caseId": "BTF047",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "일반 Tochitură의 문서상 돼지·소·양·닭 고기 대안. 토마토소스와 곁들임은 필수 아님.",
+      "scopeNoteEn": "Documented pork/beef/lamb/chicken alternatives; sauce and accompaniments are not universal.",
+      "ingredientPatches": [
+        {
+          "id": "WP7_EU_222_I001",
+          "presence": "optional",
+          "role": "with-tomato-sauce variety",
+          "status": "supported"
+        }
+      ],
+      "addIngredients": [
+        {
+          "id": "WP7_EU_222_C_R38A_I001",
+          "termId": "R38A_TERM_PORK",
+          "nameEn": "pork",
+          "nameKo": "돼지고기",
+          "raw": "pork",
+          "language": "en",
+          "presence": "core",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "choiceGroupId": "WP7_EU_222_R38A_MEAT",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP7_EU_222_C_R38A_I002",
+          "termId": "R38A_TERM_BEEF",
+          "nameEn": "beef",
+          "nameKo": "소고기",
+          "raw": "beef",
+          "language": "en",
+          "presence": "core",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "choiceGroupId": "WP7_EU_222_R38A_MEAT",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP7_EU_222_C_R38A_I003",
+          "termId": "R38A_TERM_LAMB",
+          "nameEn": "lamb",
+          "nameKo": "양고기",
+          "raw": "lamb",
+          "language": "en",
+          "presence": "core",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "choiceGroupId": "WP7_EU_222_R38A_MEAT",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP7_EU_222_C_R38A_I004",
+          "termId": "R38A_TERM_CHICKEN",
+          "nameEn": "chicken",
+          "nameKo": "닭고기",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "core",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "choiceGroupId": "WP7_EU_222_R38A_MEAT",
+          "choiceOperator": "OR"
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP7_EU_222_C_R38A_I001",
+            "WP7_EU_222_C_R38A_I002",
+            "WP7_EU_222_C_R38A_I003",
+            "WP7_EU_222_C_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "reasonKo": "문서상 필수 고기 대안 네 분기가 모두 충돌.",
+          "reasonEn": "All four documented required meat alternatives conflict.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect",
+          "choiceGroup": {
+            "id": "WP7_EU_222_R38A_MEAT",
+            "required": true,
+            "exhaustive": true,
+            "scope": "the four explicitly documented meat branches; not all real-world recipes",
+            "alternatives": [
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I001"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I002"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I003"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I004"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "optionId": "E002",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP7_EU_222_C_R38A_I001",
+            "WP7_EU_222_C_R38A_I002",
+            "WP7_EU_222_C_R38A_I003",
+            "WP7_EU_222_C_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "reasonKo": "문서상 필수 고기 대안 네 분기가 모두 충돌.",
+          "reasonEn": "All four documented required meat alternatives conflict.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect",
+          "choiceGroup": {
+            "id": "WP7_EU_222_R38A_MEAT",
+            "required": true,
+            "exhaustive": true,
+            "scope": "the four explicitly documented meat branches; not all real-world recipes",
+            "alternatives": [
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I001"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I002"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I003"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I004"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "optionId": "E003",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP7_EU_222_C_R38A_I001",
+            "WP7_EU_222_C_R38A_I002",
+            "WP7_EU_222_C_R38A_I003",
+            "WP7_EU_222_C_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "reasonKo": "문서상 필수 고기 대안 네 분기가 모두 충돌.",
+          "reasonEn": "All four documented required meat alternatives conflict.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect",
+          "choiceGroup": {
+            "id": "WP7_EU_222_R38A_MEAT",
+            "required": true,
+            "exhaustive": true,
+            "scope": "the four explicitly documented meat branches; not all real-world recipes",
+            "alternatives": [
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I001"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I002"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I003"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I004"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "optionId": "E004",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP7_EU_222_C_R38A_I001",
+            "WP7_EU_222_C_R38A_I002",
+            "WP7_EU_222_C_R38A_I003",
+            "WP7_EU_222_C_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "reasonKo": "문서상 필수 고기 대안 네 분기가 모두 충돌.",
+          "reasonEn": "All four documented required meat alternatives conflict.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect",
+          "choiceGroup": {
+            "id": "WP7_EU_222_R38A_MEAT",
+            "required": true,
+            "exhaustive": true,
+            "scope": "the four explicitly documented meat branches; not all real-world recipes",
+            "alternatives": [
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I001"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I002"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I003"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I004"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "optionId": "E005",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP7_EU_222_C_R38A_I001",
+            "WP7_EU_222_C_R38A_I002",
+            "WP7_EU_222_C_R38A_I003",
+            "WP7_EU_222_C_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "reasonKo": "문서상 필수 고기 대안 네 분기가 모두 충돌.",
+          "reasonEn": "All four documented required meat alternatives conflict.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect",
+          "choiceGroup": {
+            "id": "WP7_EU_222_R38A_MEAT",
+            "required": true,
+            "exhaustive": true,
+            "scope": "the four explicitly documented meat branches; not all real-world recipes",
+            "alternatives": [
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I001"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I002"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I003"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP7_EU_222_C_R38A_I004"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP7_EU_222_C_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "reasonKo": "돼지고기는 문서상 고기 대안 중 하나.",
+          "reasonEn": "Pork is one documented meat alternative.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP7_EU_222_C_R38A_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Tochitur%C4%83"
+          ],
+          "reasonKo": "소고기는 문서상 고기 대안 중 하나.",
+          "reasonEn": "Beef is one documented meat alternative.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tochitur%C4%83",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L117–120",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "돼지고기형과 소·양·닭 지역 대안을 명시하며 소스 유무 두 형태를 구별한다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1253",
+      "compositionId": "WP_C1253",
+      "nameEn": "Khoresh-e alu esfenaj",
+      "expectedNameEn": "Khoresh-e alu esfenaj",
+      "expectedIngredients": [
+        {
+          "id": "WP_C1253_I001",
+          "termId": "QA_TERM_1835",
+          "nameKo": "프룬",
+          "nameEn": "prunes",
+          "raw": "prunes",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "not_specified",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Iranian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1253_I002",
+          "termId": "QA_TERM_1349",
+          "nameKo": "시금치",
+          "nameEn": "spinach",
+          "raw": "spinach",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "not_specified",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Iranian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1253_I003",
+          "termId": "QA_TERM_0839",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "not_specified",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Iranian_cuisine"
+          ]
+        }
+      ],
+      "caseId": "BTF053",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "Khoresh-e alu esfenaj 행의 자두·시금치·고기. 축종과 인접 행 성분은 추정하지 않음.",
+      "scopeNoteEn": "Only the named prunes/spinach/meat row; animal species remains unresolved.",
+      "ingredientPatches": [],
+      "addIngredients": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1253_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Iranian_cuisine"
+          ],
+          "reasonKo": "해당 행의 필수 고기 성분.",
+          "reasonEn": "Required meat in the named row.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1253_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Iranian_cuisine"
+          ],
+          "reasonKo": "해당 행의 필수 고기 성분.",
+          "reasonEn": "Required meat in the named row.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1253_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Iranian_cuisine"
+          ],
+          "reasonKo": "해당 행의 필수 고기 성분.",
+          "reasonEn": "Required meat in the named row.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1253_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Iranian_cuisine"
+          ],
+          "reasonKo": "해당 행의 필수 고기 성분.",
+          "reasonEn": "Required meat in the named row.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "E005",
+          "kind": "unknown",
+          "ingredientIds": [
+            "WP_C1253_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Iranian_cuisine"
+          ],
+          "reasonKo": "고기 축종 미확인으로 육상동물 판정을 보류.",
+          "reasonEn": "Unspecified meat origin prevents a land-animal determination.",
+          "status": "source_reviewed",
+          "adjudicationClass": "unresolved",
+          "hold": true
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Iranian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Stew table L274–280",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "해당 행은 자두·시금치·고기이며 고기의 종을 명명하지 않는다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D836",
+      "compositionId": "WP_C836",
+      "nameEn": "Birnen, Bohnen und Speck",
+      "expectedNameEn": "Birnen, Bohnen und Speck",
+      "expectedIngredients": [
+        {
+          "id": "WP_C836_I001",
+          "termId": "QA_TERM_1017",
+          "nameKo": "배",
+          "nameEn": "pear",
+          "raw": "pear",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 별도 제품·종·하위 재료 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Birnen,_Bohnen_und_Speck"
+          ]
+        },
+        {
+          "id": "WP_C836_I002",
+          "termId": "QA_TERM_0079",
+          "nameKo": "콩",
+          "nameEn": "beans",
+          "raw": "beans",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 별도 제품·종·하위 재료 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Birnen,_Bohnen_und_Speck"
+          ]
+        },
+        {
+          "id": "WP_C836_I003",
+          "termId": "QA_TERM_0055",
+          "nameKo": "베이컨",
+          "nameEn": "bacon",
+          "raw": "bacon",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 별도 제품·종·하위 재료 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Birnen,_Bohnen_und_Speck"
+          ]
+        },
+        {
+          "id": "WP_C836_I004",
+          "termId": "QA_TERM_1101",
+          "nameKo": "감자",
+          "nameEn": "potato",
+          "raw": "potato",
+          "language": "en",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 별도 제품·종·하위 재료 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Birnen,_Bohnen_und_Speck"
+          ]
+        }
+      ],
+      "caseId": "BTF060",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "독일 배·콩·슈페크 스튜. 독일 슈페크의 돼지 지방/고기 정의만 결합.",
+      "scopeNoteEn": "German pear/bean/speck stew, linked to German pork speck.",
+      "ingredientPatches": [
+        {
+          "id": "WP_C836_I003",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Birnen,_Bohnen_und_Speck",
+            "https://en.wikipedia.org/wiki/Speck"
+          ]
+        }
+      ],
+      "addIngredients": [],
+      "decisions": [
+        {
+          "optionId": "E005",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C836_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Birnen,_Bohnen_und_Speck",
+            "https://en.wikipedia.org/wiki/Speck"
+          ],
+          "reasonKo": "독일 슈페크의 명시 돼지 유래.",
+          "reasonEn": "Explicit pork origin of German speck.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "P001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C836_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Birnen,_Bohnen_und_Speck",
+            "https://en.wikipedia.org/wiki/Speck"
+          ],
+          "reasonKo": "독일 슈페크의 명시 돼지 유래.",
+          "reasonEn": "Explicit pork origin of German speck.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Birnen,_Bohnen_und_Speck",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/Ingredients L122–131",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "배·콩·슈페크가 주재료인 독일 스튜다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Speck",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L120",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "독일의 슈페크는 돼지 지방이며 고기가 붙기도 한다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1105",
+      "compositionId": "WP_C1105",
+      "nameEn": "Luosifen",
+      "expectedNameEn": "Luosifen",
+      "expectedIngredients": [
+        {
+          "id": "WP_C1105_I001",
+          "termId": "QA_TERM_1188",
+          "nameKo": "쌀국수",
+          "nameEn": "rice noodles",
+          "raw": "rice noodles",
+          "language": "en",
+          "presence": "core",
+          "role": "main",
+          "form": "unspecified by source",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ]
+        },
+        {
+          "id": "WP_C1105_I002",
+          "termId": "QA_TERM_1635",
+          "nameKo": "민물고둥류",
+          "nameEn": "river snails",
+          "raw": "river snails",
+          "language": "en",
+          "presence": "core",
+          "role": "stock ingredient",
+          "form": "unspecified by source",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ]
+        },
+        {
+          "id": "WP_C1105_I003",
+          "termId": "QA_TERM_1079",
+          "nameKo": "돼지뼈",
+          "nameEn": "pork bones",
+          "raw": "pork bones",
+          "language": "en",
+          "presence": "core",
+          "role": "stock ingredient",
+          "form": "bones",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ]
+        },
+        {
+          "id": "WP_C1105_I004",
+          "termId": "QA_TERM_1346",
+          "nameKo": "향신료",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "core",
+          "role": "stock ingredient",
+          "form": "unspecified by source",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ]
+        },
+        {
+          "id": "WP_C1105_I005",
+          "termId": "QA_TERM_1636",
+          "nameKo": "절인 죽순",
+          "nameEn": "pickled bamboo shoots",
+          "raw": "pickled bamboo shoots",
+          "language": "en",
+          "presence": "typical",
+          "role": "topping",
+          "form": "pickled",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ]
+        },
+        {
+          "id": "WP_C1105_I006",
+          "termId": "QA_TERM_1015",
+          "nameKo": "땅콩",
+          "nameEn": "peanuts",
+          "raw": "peanuts",
+          "language": "en",
+          "presence": "typical",
+          "role": "topping",
+          "form": "unspecified by source",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ]
+        },
+        {
+          "id": "WP_C1105_I007",
+          "termId": "QA_TERM_1637",
+          "nameKo": "두부피",
+          "nameEn": "tofu skin",
+          "raw": "tofu skin",
+          "language": "en",
+          "presence": "typical",
+          "role": "topping",
+          "form": "composite",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ]
+        }
+      ],
+      "caseId": "BTF017",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "달팽이 국물과 문서상 돼지·소·닭 뼈 대안. 선택 토핑은 필수로 합산하지 않음.",
+      "scopeNoteEn": "Snail broth and documented pork/beef/chicken bone alternatives; toppings remain optional.",
+      "ingredientPatches": [
+        {
+          "id": "WP_C1105_I003",
+          "status": "supported",
+          "presence": "core",
+          "choiceGroupId": "WP_D1105_R38A_BONES",
+          "choiceOperator": "OR"
+        }
+      ],
+      "addIngredients": [
+        {
+          "id": "WP_C1105_R38A_I001",
+          "termId": "R38A_TERM_BEEF_BONES",
+          "nameEn": "beef bones",
+          "nameKo": "소뼈",
+          "raw": "beef bones",
+          "language": "en",
+          "presence": "core",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ],
+          "choiceGroupId": "WP_D1105_R38A_BONES",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP_C1105_R38A_I002",
+          "termId": "R38A_TERM_CHICKEN_BONES",
+          "nameEn": "chicken bones",
+          "nameKo": "닭뼈",
+          "raw": "chicken bones",
+          "language": "en",
+          "presence": "core",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ],
+          "choiceGroupId": "WP_D1105_R38A_BONES",
+          "choiceOperator": "OR"
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E005",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP_C1105_I003",
+            "WP_C1105_R38A_I001",
+            "WP_C1105_R38A_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ],
+          "reasonKo": "문서상 국물 뼈 대안은 모두 육상동물 유래.",
+          "reasonEn": "All documented broth-bone alternatives derive from land animals.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect",
+          "choiceGroup": {
+            "id": "WP_D1105_R38A_BONES",
+            "required": true,
+            "exhaustive": true,
+            "scope": "documented broth bone alternatives",
+            "alternatives": [
+              {
+                "ingredientIds": [
+                  "WP_C1105_I003"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP_C1105_R38A_I001"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP_C1105_R38A_I002"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1105_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ],
+          "reasonKo": "돼지뼈는 국물 뼈의 한 대안.",
+          "reasonEn": "Pork bones are one broth alternative.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1105_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Luosifen"
+          ],
+          "reasonKo": "소뼈는 국물 뼈의 한 대안.",
+          "reasonEn": "Beef bones are one broth alternative.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luosifen",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/Broth/Toppings L125–150",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "국물은 달팽이·돼지뼈이며 소·닭뼈도 사용할 수 있다. 토핑은 선택된다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D347",
+      "compositionId": "WP_C347",
+      "nameEn": "Souvlaki",
+      "expectedNameEn": "Souvlaki",
+      "expectedIngredients": [
+        {
+          "id": "WP_C347_I001",
+          "termId": "QA_TERM_0839",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Souvlaki"
+          ]
+        },
+        {
+          "id": "WP_C347_I002",
+          "termId": "QA_TERM_1076",
+          "nameKo": "돼지고기",
+          "nameEn": "pork",
+          "raw": "pork",
+          "language": "en",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Souvlaki"
+          ]
+        },
+        {
+          "id": "WP_C347_I003",
+          "termId": "QA_TERM_1489",
+          "nameKo": "채소",
+          "nameEn": "vegetable",
+          "raw": "vegetable",
+          "language": "en",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Souvlaki"
+          ]
+        },
+        {
+          "id": "WP_C347_I004",
+          "termId": "QA_TERM_1057",
+          "nameKo": "피타",
+          "nameEn": "pita",
+          "raw": "pita",
+          "language": "en",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Souvlaki"
+          ]
+        },
+        {
+          "id": "WP_C347_I005",
+          "termId": "QA_TERM_1249",
+          "nameKo": "소스",
+          "nameEn": "sauce",
+          "raw": "sauce",
+          "language": "en",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Souvlaki"
+          ]
+        }
+      ],
+      "caseId": "BTF035",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "일반 고기 꼬치. 통상 돼지고기와 접시형 닭·양 예시는 필수 대안 전부라고 단정하지 않음.",
+      "scopeNoteEn": "Generic meat skewer; usual pork and example chicken/lamb are not exhaustive alternatives.",
+      "ingredientPatches": [],
+      "addIngredients": [
+        {
+          "id": "WP_C347_R38A_I001",
+          "termId": "R38A_TERM_ONION",
+          "nameEn": "onion",
+          "nameKo": "양파",
+          "raw": "onion",
+          "language": "en",
+          "presence": "optional",
+          "role": "optional wrap/plate accompaniment",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Souvlaki"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E005",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C347_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Souvlaki"
+          ],
+          "reasonKo": "통상 돼지고기이나 예시 목록의 완전성은 미확인.",
+          "reasonEn": "Pork is usual; listed meat examples are not exhaustive.",
+          "status": "source_reviewed",
+          "adjudicationClass": "reference_overstatement"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C347_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Souvlaki"
+          ],
+          "reasonKo": "돼지고기는 통상적이며 모든 꼬치의 필수는 아님.",
+          "reasonEn": "Pork is usual, not mandatory for every skewer.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C347_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Souvlaki"
+          ],
+          "reasonKo": "일부 피타·접시형의 양파 곁들임.",
+          "reasonEn": "Onion accompanies some wrap and plate forms.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Souvlaki",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead and Variations L157–195",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "고기 꼬치 정의, 통상 돼지고기, 접시형의 닭·양 예시, 선택 양파를 구별했다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP5_OT_013",
+      "compositionId": "WP5_OT_C013",
+      "nameEn": "Bife à parmegiana",
+      "expectedNameEn": "Bife à parmegiana",
+      "expectedIngredients": [
+        {
+          "id": "WP5_OT_I0038",
+          "termId": "QA_TERM_0839",
+          "nameKo": "육류",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "기사에 명시된 수준; 미기재 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Brazilian_cuisine"
+          ],
+          "researchTermId": "WP5_OT_T032"
+        },
+        {
+          "id": "WP5_OT_I0039",
+          "termId": "QA_TERM_1528",
+          "nameKo": "밀가루",
+          "nameEn": "wheat flour",
+          "raw": "wheat flour",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "기사에 명시된 수준; 미기재 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Brazilian_cuisine"
+          ],
+          "researchTermId": "WP5_OT_T033"
+        },
+        {
+          "id": "WP5_OT_I0040",
+          "termId": "QA_TERM_0479",
+          "nameKo": "달걀",
+          "nameEn": "eggs",
+          "raw": "eggs",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "기사에 명시된 수준; 미기재 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Brazilian_cuisine"
+          ],
+          "researchTermId": "WP5_OT_T034"
+        },
+        {
+          "id": "WP5_OT_I0041",
+          "termId": "QA_TERM_0231",
+          "nameKo": "치즈",
+          "nameEn": "cheese",
+          "raw": "cheese",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "기사에 명시된 수준; 미기재 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Brazilian_cuisine"
+          ],
+          "researchTermId": "WP5_OT_T010"
+        },
+        {
+          "id": "WP5_OT_I0042",
+          "termId": "QA_TERM_1450",
+          "nameKo": "토마토 소스",
+          "nameEn": "tomato sauce",
+          "raw": "tomato sauce",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "기사에 명시된 수준; 미기재 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Brazilian_cuisine"
+          ],
+          "researchTermId": "WP5_OT_T017"
+        }
+      ],
+      "caseId": "BTF058",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "Bife à parmegiana라는 명명 소고기 스테이크형. 세부 문서의 햄은 가능 첨가형으로 분리.",
+      "scopeNoteEn": "Named beef-steak bife form; detailed-page ham is a possible addition.",
+      "ingredientPatches": [
+        {
+          "id": "WP5_OT_I0038",
+          "nameEn": "beef",
+          "nameKo": "소고기",
+          "termId": "R38A_TERM_BEEF",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Brazilian_cuisine",
+            "https://en.wikipedia.org/wiki/Parmigiana"
+          ],
+          "status": "supported"
+        }
+      ],
+      "addIngredients": [
+        {
+          "id": "WP5_OT_C013_R38A_I002",
+          "termId": "R38A_TERM_HAM",
+          "nameEn": "ham",
+          "nameKo": "햄",
+          "raw": "ham",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bife_%C3%A0_parmegiana",
+            "https://en.wikipedia.org/wiki/Ham"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E005",
+          "kind": "core",
+          "ingredientIds": [
+            "WP5_OT_I0038"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Brazilian_cuisine",
+            "https://en.wikipedia.org/wiki/Parmigiana",
+            "https://en.wikipedia.org/wiki/Bife_%C3%A0_parmegiana",
+            "https://en.wikipedia.org/wiki/Ham"
+          ],
+          "reasonKo": "명명 bife 스테이크형의 소고기 근거.",
+          "reasonEn": "Beef evidence for the named bife steak form.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "P002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP5_OT_I0038"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Brazilian_cuisine",
+            "https://en.wikipedia.org/wiki/Parmigiana",
+            "https://en.wikipedia.org/wiki/Bife_%C3%A0_parmegiana",
+            "https://en.wikipedia.org/wiki/Ham"
+          ],
+          "reasonKo": "명명 bife 스테이크형의 소고기 근거.",
+          "reasonEn": "Beef evidence for the named bife steak form.",
+          "status": "source_reviewed",
+          "adjudicationClass": "confirmed_app_defect"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP5_OT_C013_R38A_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Brazilian_cuisine",
+            "https://en.wikipedia.org/wiki/Parmigiana",
+            "https://en.wikipedia.org/wiki/Bife_%C3%A0_parmegiana",
+            "https://en.wikipedia.org/wiki/Ham"
+          ],
+          "reasonKo": "세부 문서의 햄 포함 조리형 가능성.",
+          "reasonEn": "Possible ham-containing detailed preparation.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brazilian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Popular dishes L271",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "고기·밀가루·달걀·치즈·토마토소스형을 설명한다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Parmigiana",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Outside Italy L166",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "브라질 소고기 스테이크형의 이름을 bife à parmegiana로 명시한다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bife_%C3%A0_parmegiana",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L110–112",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "세부 문서는 햄을 포함한 설명과 닭고기 사진을 가진다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ham",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L199–205",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "햄의 돼지고기 다리 유래를 확인했다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D508",
+      "compositionId": "WP_C508",
+      "nameEn": "Torly",
+      "expectedNameEn": "Torly",
+      "expectedIngredients": [
+        {
+          "id": "WP_C508_I001",
+          "termId": "QA_TERM_1495",
+          "nameKo": "채소",
+          "nameEn": "vegetables",
+          "raw": "vegetables",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "문서에 명시된 조리 재료; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ]
+        },
+        {
+          "id": "WP_C508_I002",
+          "termId": "QA_TERM_1443",
+          "nameKo": "토마토",
+          "nameEn": "tomato",
+          "raw": "tomato",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "문서에 명시된 조리 재료; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ]
+        },
+        {
+          "id": "WP_C508_I003",
+          "termId": "QA_TERM_0839",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "문서에 명시된 조리 재료; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ]
+        },
+        {
+          "id": "WP_C508_I004",
+          "termId": "QA_TERM_1101",
+          "nameKo": "감자",
+          "nameEn": "potato",
+          "raw": "potato",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "문서에 명시된 조리 재료; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ]
+        },
+        {
+          "id": "WP_C508_I005",
+          "termId": "QA_TERM_0206",
+          "nameKo": "당근",
+          "nameEn": "carrot",
+          "raw": "carrot",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "문서에 명시된 조리 재료; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ]
+        },
+        {
+          "id": "WP_C508_I006",
+          "termId": "QA_TERM_1591",
+          "nameKo": "주키니",
+          "nameEn": "zucchini",
+          "raw": "zucchini",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "문서에 명시된 조리 재료; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ]
+        },
+        {
+          "id": "WP_C508_I007",
+          "termId": "QA_TERM_0949",
+          "nameKo": "양파",
+          "nameEn": "onion",
+          "raw": "onion",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "문서에 명시된 조리 재료; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ]
+        }
+      ],
+      "caseId": "BTF057",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "일반 Torly 혼합 채소 캐서롤. 고기 포함 Preparation은 한 조리형으로 두고 가능 보류.",
+      "scopeNoteEn": "Generic mixed-vegetable Torly; meat-bearing Preparation is one possible form.",
+      "ingredientPatches": [],
+      "addIngredients": [
+        {
+          "id": "WP_C508_R38A_I001",
+          "termId": "R38A_TERM_BEEF",
+          "nameEn": "beef",
+          "nameKo": "소고기",
+          "raw": "beef",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ]
+        },
+        {
+          "id": "WP_C508_R38A_I002",
+          "termId": "R38A_TERM_GARLIC",
+          "nameEn": "garlic",
+          "nameKo": "마늘",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ]
+        },
+        {
+          "id": "WP_C508_R38A_I003",
+          "termId": "R38A_TERM_CHICKEN",
+          "nameEn": "chicken",
+          "nameKo": "닭고기",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ]
+        },
+        {
+          "id": "WP_C508_R38A_I004",
+          "termId": "R38A_TERM_LAMB",
+          "nameEn": "lamb",
+          "nameKo": "양고기",
+          "raw": "lamb",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C508_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ],
+          "reasonKo": "일반명에서 고기 포함형은 가능 조리형.",
+          "reasonEn": "Meat-bearing preparation is possible under the generic name.",
+          "status": "source_reviewed",
+          "adjudicationClass": "prospective_scope_refinement"
+        },
+        {
+          "optionId": "E002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C508_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ],
+          "reasonKo": "일반명에서 고기 포함형은 가능 조리형.",
+          "reasonEn": "Meat-bearing preparation is possible under the generic name.",
+          "status": "source_reviewed",
+          "adjudicationClass": "prospective_scope_refinement"
+        },
+        {
+          "optionId": "E003",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C508_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ],
+          "reasonKo": "일반명에서 고기 포함형은 가능 조리형.",
+          "reasonEn": "Meat-bearing preparation is possible under the generic name.",
+          "status": "source_reviewed",
+          "adjudicationClass": "prospective_scope_refinement"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C508_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ],
+          "reasonKo": "일반명에서 고기 포함형은 가능 조리형.",
+          "reasonEn": "Meat-bearing preparation is possible under the generic name.",
+          "status": "source_reviewed",
+          "adjudicationClass": "prospective_scope_refinement"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C508_R38A_I001",
+            "WP_C508_R38A_I003",
+            "WP_C508_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ],
+          "reasonKo": "명시 소·양·닭 조리형 가능성.",
+          "reasonEn": "Possible beef/lamb/chicken preparation.",
+          "status": "source_reviewed",
+          "adjudicationClass": "prospective_scope_refinement"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C508_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ],
+          "reasonKo": "고기 포함형 중 소고기 가능성.",
+          "reasonEn": "Beef is possible in a meat-bearing form.",
+          "status": "source_reviewed",
+          "adjudicationClass": "prospective_scope_refinement"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C508_I007",
+            "WP_C508_R38A_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Torly"
+          ],
+          "reasonKo": "양파·마늘은 기재된 조리형의 성분.",
+          "reasonEn": "Onion and garlic occur in the described preparation.",
+          "status": "source_reviewed",
+          "adjudicationClass": "prospective_scope_refinement"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Torly",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/Preparation L113–121",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "도입은 고기가 흔한 채소 캐서롤, Preparation은 소·양·닭과 양파·마늘 조리형이다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP6_EU_001",
+      "compositionId": "WP6_EU_C001",
+      "nameEn": "Chicken fillet roll",
+      "expectedNameEn": "Chicken fillet roll",
+      "expectedIngredients": [
+        {
+          "id": "WP6_EU_I0001",
+          "termId": "QA_TERM_0057",
+          "nameKo": "바게트",
+          "nameEn": "baguette",
+          "raw": "baguette",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "Wikipedia 명시 재료 또는 선택 요소. 가공 세부 원료 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_fillet_roll"
+          ]
+        },
+        {
+          "id": "WP6_EU_I0002",
+          "termId": "QA_TERM_0242",
+          "nameKo": "닭고기",
+          "nameEn": "chicken",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "Wikipedia 명시 재료 또는 선택 요소. 가공 세부 원료 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_fillet_roll"
+          ]
+        },
+        {
+          "id": "WP6_EU_I0003",
+          "termId": "QA_TERM_0178",
+          "nameKo": "버터",
+          "nameEn": "butter",
+          "raw": "butter",
+          "language": "en",
+          "presence": "optional",
+          "role": "ingredient",
+          "form": "Wikipedia 명시 재료 또는 선택 요소. 가공 세부 원료 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_fillet_roll"
+          ]
+        },
+        {
+          "id": "WP6_EU_I0004",
+          "termId": "QA_TERM_0838",
+          "nameKo": "마요네즈",
+          "nameEn": "mayonnaise",
+          "raw": "mayonnaise",
+          "language": "en",
+          "presence": "optional",
+          "role": "ingredient",
+          "form": "Wikipedia 명시 재료 또는 선택 요소. 가공 세부 원료 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_fillet_roll"
+          ]
+        },
+        {
+          "id": "WP6_EU_I0005",
+          "termId": "QA_TERM_0784",
+          "nameKo": "양상추",
+          "nameEn": "lettuce",
+          "raw": "lettuce",
+          "language": "en",
+          "presence": "optional",
+          "role": "ingredient",
+          "form": "Wikipedia 명시 재료 또는 선택 요소. 가공 세부 원료 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_fillet_roll"
+          ]
+        },
+        {
+          "id": "WP6_EU_I0006",
+          "termId": "QA_TERM_0949",
+          "nameKo": "양파",
+          "nameEn": "onion",
+          "raw": "onion",
+          "language": "en",
+          "presence": "optional",
+          "role": "ingredient",
+          "form": "Wikipedia 명시 재료 또는 선택 요소. 가공 세부 원료 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_fillet_roll"
+          ]
+        },
+        {
+          "id": "WP6_EU_I0007",
+          "termId": "QA_TERM_0231",
+          "nameKo": "치즈",
+          "nameEn": "cheese",
+          "raw": "cheese",
+          "language": "en",
+          "presence": "optional",
+          "role": "ingredient",
+          "form": "Wikipedia 명시 재료 또는 선택 요소. 가공 세부 원료 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_fillet_roll"
+          ]
+        },
+        {
+          "id": "WP6_EU_I0008",
+          "termId": "QA_TERM_1850",
+          "nameKo": "조미 소스",
+          "nameEn": "condiments",
+          "raw": "condiments",
+          "language": "en",
+          "presence": "optional",
+          "role": "ingredient",
+          "form": "Wikipedia 명시 재료 또는 선택 요소. 가공 세부 원료 미확인.",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_fillet_roll"
+          ]
+        }
+      ],
+      "caseId": "BTF003",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "닭고기를 이름으로 명시한 필렛 롤. 별도 vegan 대체품과 선택 양파를 구분.",
+      "scopeNoteEn": "Named chicken fillet roll; separate vegan substitutes and optional onion are distinguished.",
+      "ingredientPatches": [],
+      "addIngredients": [],
+      "decisions": [
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP6_EU_I0006"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_fillet_roll"
+          ],
+          "reasonKo": "양파는 롤의 선택 추가 재료.",
+          "reasonEn": "Onion is an optional roll ingredient.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chicken_fillet_roll",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/Variations L122–134",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "닭고기 필렛 롤 정의와 선택 양파를 확인했다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1359",
+      "compositionId": "WP_C1359",
+      "nameEn": "Uchepo",
+      "expectedNameEn": "Uchepo",
+      "expectedIngredients": [
+        {
+          "id": "WP_C1359_I001",
+          "termId": "QA_TERM_1922",
+          "nameKo": "어린 옥수수",
+          "nameEn": "tender maize",
+          "raw": "tender maize",
+          "language": "en",
+          "presence": "core",
+          "role": "main",
+          "form": "원문 기재 수준; 별도 형태·가공 단계 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Uchepo"
+          ]
+        },
+        {
+          "id": "WP_C1359_I002",
+          "termId": "QA_TERM_1923",
+          "nameKo": "초록 토마티요 살사",
+          "nameEn": "green tomatillo salsa",
+          "raw": "green tomatillo salsa",
+          "language": "en",
+          "presence": "optional",
+          "role": "accompaniment",
+          "form": "원문 기재 수준; 별도 형태·가공 단계 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Uchepo"
+          ],
+          "choiceGroupId": "WP_C1359_OR01",
+          "choiceGroupIds": [
+            "WP_C1359_OR01"
+          ],
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP_C1359_I003",
+          "termId": "QA_TERM_1924",
+          "nameKo": "익힌 토마토",
+          "nameEn": "cooked tomato",
+          "raw": "cooked tomato",
+          "language": "en",
+          "presence": "optional",
+          "role": "accompaniment",
+          "form": "cooked",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Uchepo"
+          ],
+          "choiceGroupId": "WP_C1359_OR01",
+          "choiceGroupIds": [
+            "WP_C1359_OR01"
+          ],
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP_C1359_I004",
+          "termId": "QA_TERM_0547",
+          "nameKo": "생치즈",
+          "nameEn": "fresh cheese",
+          "raw": "fresh cheese",
+          "language": "en",
+          "presence": "optional",
+          "role": "accompaniment",
+          "form": "원문 기재 수준; 별도 형태·가공 단계 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Uchepo"
+          ],
+          "choiceGroupId": "WP_C1359_OR02",
+          "choiceGroupIds": [
+            "WP_C1359_OR02"
+          ],
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP_C1359_I005",
+          "termId": "QA_TERM_1331",
+          "nameKo": "사워크림",
+          "nameEn": "sour cream",
+          "raw": "sour cream",
+          "language": "en",
+          "presence": "optional",
+          "role": "accompaniment",
+          "form": "원문 기재 수준; 별도 형태·가공 단계 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Uchepo"
+          ],
+          "choiceGroupId": "WP_C1359_OR02",
+          "choiceGroupIds": [
+            "WP_C1359_OR02"
+          ],
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP_C1359_I006",
+          "termId": "QA_TERM_1406",
+          "nameKo": "가당연유",
+          "nameEn": "sweetened condensed milk",
+          "raw": "sweetened condensed milk",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "garnish",
+          "form": "원문 기재 수준; 별도 형태·가공 단계 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Uchepo"
+          ]
+        }
+      ],
+      "caseId": "BTF006",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "어린 옥수수 tamal 기본형과 유제품 곁들임·디저트형을 분리.",
+      "scopeNoteEn": "Tender-maize tamal; dairy accompaniments and dessert form remain optional.",
+      "ingredientPatches": [],
+      "addIngredients": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1359_I004",
+            "WP_C1359_I005",
+            "WP_C1359_I006"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Uchepo"
+          ],
+          "reasonKo": "유제품은 곁들임 또는 디저트형 가능성.",
+          "reasonEn": "Dairy occurs in accompaniment or dessert forms.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1359_I004",
+            "WP_C1359_I005",
+            "WP_C1359_I006"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Uchepo"
+          ],
+          "reasonKo": "유제품은 곁들임 또는 디저트형 가능성.",
+          "reasonEn": "Dairy occurs in accompaniment or dessert forms.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uchepo",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L107–110",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "단독 제공, 치즈·사워크림 곁들임, 연유 디저트형을 구별한다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP6_OT_001",
+      "compositionId": "WP6_OT_C001",
+      "nameEn": "Omani harees",
+      "expectedNameEn": "Omani harees",
+      "expectedIngredients": [
+        {
+          "id": "WP6_OT_001_I001",
+          "termId": "QA_TERM_1523",
+          "nameKo": "밀",
+          "nameEn": "wheat",
+          "raw": "wheat",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "문서에 명시된 수준; 세부 배합·가공 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Culture_of_Oman",
+            "https://en.wikipedia.org/wiki/Omani_cuisine"
+          ],
+          "researchTermId": "WP6_OT_T001"
+        },
+        {
+          "id": "WP6_OT_001_I002",
+          "termId": "QA_TERM_0839",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "문서에 명시된 수준; 세부 배합·가공 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Culture_of_Oman",
+            "https://en.wikipedia.org/wiki/Omani_cuisine"
+          ],
+          "researchTermId": "WP6_OT_T002"
+        },
+        {
+          "id": "WP6_OT_001_I003",
+          "termId": "QA_TERM_0584",
+          "nameKo": "기",
+          "nameEn": "ghee",
+          "raw": "ghee",
+          "language": "en",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "문서에 명시된 수준; 세부 배합·가공 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Culture_of_Oman",
+            "https://en.wikipedia.org/wiki/Omani_cuisine"
+          ],
+          "researchTermId": "WP6_OT_T003"
+        }
+      ],
+      "caseId": "BTF009",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "오만 harees의 wheat + meat or chicken 구성. 미상 meat를 육상동물로 단정하지 않음.",
+      "scopeNoteEn": "Omani wheat with meat or chicken; unspecified meat is not presumed terrestrial.",
+      "ingredientPatches": [],
+      "addIngredients": [],
+      "decisions": [
+        {
+          "optionId": "E005",
+          "kind": "unknown",
+          "ingredientIds": [
+            "WP6_OT_001_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Culture_of_Oman",
+            "https://en.wikipedia.org/wiki/Omani_cuisine"
+          ],
+          "reasonKo": "meat or chicken의 미상 meat 분기가 남음.",
+          "reasonEn": "The meat-or-chicken wording leaves an unresolved meat branch.",
+          "status": "source_reviewed",
+          "adjudicationClass": "reference_overstatement",
+          "hold": true
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Culture_of_Oman",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Cuisine L138",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "harees를 밀·고기 요리로 설명한다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Omani_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Dishes L137",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "밀에 meat or chicken을 섞고 기를 곁들인다고 한다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D267",
+      "compositionId": "WP_C267",
+      "nameEn": "Indori poha",
+      "expectedNameEn": "Indori poha",
+      "expectedIngredients": [
+        {
+          "id": "WP_C267_I001",
+          "termId": "QA_TERM_0532",
+          "nameKo": "납작쌀",
+          "nameEn": "flattened rice",
+          "raw": "flattened rice",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "form": "as described in source; further processing not resolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Indori_poha"
+          ]
+        },
+        {
+          "id": "WP_C267_I002",
+          "termId": "QA_TERM_0949",
+          "nameKo": "양파",
+          "nameEn": "onion",
+          "raw": "onion",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "as described in source; further processing not resolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Indori_poha"
+          ]
+        },
+        {
+          "id": "WP_C267_I003",
+          "termId": "QA_TERM_1289",
+          "nameKo": "세브",
+          "nameEn": "sev",
+          "raw": "sev",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "as described in source; further processing not resolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Indori_poha"
+          ]
+        },
+        {
+          "id": "WP_C267_I004",
+          "termId": "QA_TERM_0495",
+          "nameKo": "회향",
+          "nameEn": "fennel",
+          "raw": "fennel",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "form": "as described in source; further processing not resolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Indori_poha"
+          ]
+        },
+        {
+          "id": "WP_C267_I005",
+          "termId": "QA_TERM_1018",
+          "nameKo": "완두",
+          "nameEn": "peas",
+          "raw": "peas",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "as described in source; further processing not resolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Indori_poha"
+          ]
+        },
+        {
+          "id": "WP_C267_I006",
+          "termId": "QA_TERM_1010",
+          "nameKo": "땅콩",
+          "nameEn": "peanut",
+          "raw": "peanut",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "form": "as described in source; further processing not resolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Indori_poha"
+          ]
+        },
+        {
+          "id": "WP_C267_I007",
+          "termId": "QA_TERM_0706",
+          "nameKo": "곁들이는 잘레비",
+          "nameEn": "jalebi accompaniment",
+          "raw": "jalebi accompaniment",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "form": "as described in source; further processing not resolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Indori_poha"
+          ]
+        }
+      ],
+      "caseId": "BTF014",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "찐 포하와 통상 양파 곁들임. 판매자별 조리 차이를 유지.",
+      "scopeNoteEn": "Steamed poha with usual onion accompaniment; vendor variation remains.",
+      "ingredientPatches": [],
+      "addIngredients": [],
+      "decisions": [
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C267_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Indori_poha"
+          ],
+          "reasonKo": "양파는 통상적 곁들임.",
+          "reasonEn": "Onion is a usual accompaniment.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indori_poha",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox/Lead/History L110–117",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "양파는 통상 곁들임이며 판매자마다 조리가 달라진다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1349",
+      "compositionId": "WP_C1349",
+      "nameEn": "Hash browns",
+      "expectedNameEn": "Hash browns",
+      "expectedIngredients": [
+        {
+          "id": "WP_C1349_I001",
+          "termId": "QA_TERM_1106",
+          "nameKo": "감자",
+          "nameEn": "potatoes",
+          "raw": "potatoes",
+          "language": "en",
+          "presence": "core",
+          "role": "main",
+          "form": "원문 기재 수준; 별도 형태·가공 단계 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Hash_browns"
+          ]
+        }
+      ],
+      "caseId": "BTF018",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "일반 감자 해시브라운의 일부 양파 조리형. 역사적 버터와 별개 팬케이크 재료를 합치지 않음.",
+      "scopeNoteEn": "Generic potato hash browns with some onion recipes; history and potato pancakes remain separate.",
+      "ingredientPatches": [],
+      "addIngredients": [
+        {
+          "id": "WP_C1349_R38A_I001",
+          "termId": "R38A_TERM_ONION",
+          "nameEn": "onion",
+          "nameKo": "양파",
+          "raw": "onion",
+          "language": "en",
+          "presence": "optional",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Hash_browns"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1349_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Hash_browns"
+          ],
+          "reasonKo": "일부 해시브라운 조리법의 양파.",
+          "reasonEn": "Onion in some hash-brown recipes.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hash_browns",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/History/Preparation L138–168",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "일부 조리법은 양파를 더하며 달걀 결착형은 potato pancake로 구별한다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1073",
+      "compositionId": "WP_C1073",
+      "nameEn": "Australian hamburger",
+      "expectedNameEn": "Australian hamburger",
+      "expectedIngredients": [
+        {
+          "id": "WP_C1073_I001",
+          "termId": "QA_TERM_0091",
+          "nameKo": "쇠고기 패티",
+          "nameEn": "beef patty",
+          "raw": "beef patty",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1073_I002",
+          "termId": "QA_TERM_0784",
+          "nameKo": "상추",
+          "nameEn": "lettuce",
+          "raw": "lettuce",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1073_I003",
+          "termId": "QA_TERM_1443",
+          "nameKo": "토마토",
+          "nameEn": "tomato",
+          "raw": "tomato",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1073_I004",
+          "termId": "QA_TERM_0157",
+          "nameKo": "빵 롤",
+          "nameEn": "bread roll",
+          "raw": "bread roll",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1073_I005",
+          "termId": "QA_TERM_1450",
+          "nameKo": "토마토 소스",
+          "nameEn": "tomato sauce",
+          "raw": "tomato sauce",
+          "language": "en",
+          "presence": "typical",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1073_I006",
+          "termId": "QA_TERM_0066",
+          "nameKo": "바비큐 소스",
+          "nameEn": "barbecue sauce",
+          "raw": "barbecue sauce",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1073_I007",
+          "termId": "QA_TERM_0055",
+          "nameKo": "베이컨",
+          "nameEn": "bacon",
+          "raw": "bacon",
+          "language": "en",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1073_I008",
+          "termId": "QA_TERM_0231",
+          "nameKo": "치즈",
+          "nameEn": "cheese",
+          "raw": "cheese",
+          "language": "en",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1073_I009",
+          "termId": "QA_TERM_0556",
+          "nameKo": "튀긴 양파",
+          "nameEn": "fried onion",
+          "raw": "fried onion",
+          "language": "en",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1073_I010",
+          "termId": "QA_TERM_0555",
+          "nameKo": "달걀 프라이",
+          "nameEn": "fried egg",
+          "raw": "fried egg",
+          "language": "en",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1073_I011",
+          "termId": "QA_TERM_0106",
+          "nameKo": "비트",
+          "nameEn": "beetroot",
+          "raw": "beetroot",
+          "language": "en",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C1073_I012",
+          "termId": "QA_TERM_1051",
+          "nameKo": "파인애플",
+          "nameEn": "pineapple",
+          "raw": "pineapple",
+          "language": "en",
+          "presence": "optional",
+          "role": "article-described component",
+          "form": "원문 기재 수준; 세부 형태 미확인",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine"
+          ]
+        }
+      ],
+      "caseId": "BTF020",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "호주식 소고기 버거와 선택 베이컨·양파.",
+      "scopeNoteEn": "Australian beef burger with optional bacon and onion.",
+      "ingredientPatches": [],
+      "addIngredients": [],
+      "decisions": [
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1073_I007"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "베이컨은 선택 추가 재료.",
+          "reasonEn": "Pork bacon is an optional addition.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1073_I009"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Australian_cuisine",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "튀긴 양파는 선택 추가 재료.",
+          "reasonEn": "Fried onion is an optional addition.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Australian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Take-away L344",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "소고기 패티 기본형과 베이컨·양파 추가 옵션을 구별한다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L200–211",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "기본 베이컨의 돼지 유래를 확인했다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP5_EUX_009",
+      "compositionId": "WP5_EUX_C009",
+      "nameEn": "Boerenkoolstamppot",
+      "expectedNameEn": "Boerenkoolstamppot",
+      "expectedIngredients": [
+        {
+          "id": "WP5_EUX_I0027",
+          "termId": "QA_TERM_1106",
+          "nameKo": "감자",
+          "nameEn": "potatoes",
+          "raw": "potatoes",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "출처에 명시된 형태; 완전 레시피 아님",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine"
+          ],
+          "researchTermId": "WP5_EUX_T006"
+        },
+        {
+          "id": "WP5_EUX_I0028",
+          "termId": "QA_TERM_0715",
+          "nameKo": "케일",
+          "nameEn": "kale",
+          "raw": "kale",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "출처에 명시된 형태; 완전 레시피 아님",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_EUX_I0029",
+          "termId": "QA_TERM_0055",
+          "nameKo": "베이컨",
+          "nameEn": "bacon",
+          "raw": "bacon",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "출처에 명시된 형태; 완전 레시피 아님",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine"
+          ],
+          "researchTermId": "WP5_EUX_T013"
+        },
+        {
+          "id": "WP5_EUX_I0030",
+          "termId": "WP5_EUX_T014",
+          "nameKo": "훈제 소시지",
+          "nameEn": "rookworst",
+          "raw": "rookworst",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "출처에 명시된 형태; 완전 레시피 아님",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine"
+          ]
+        },
+        {
+          "id": "WP5_EUX_I0031",
+          "termId": "QA_TERM_0616",
+          "nameKo": "그레이비",
+          "nameEn": "gravy",
+          "raw": "gravy",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "출처에 명시된 형태; 완전 레시피 아님",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine"
+          ]
+        }
+      ],
+      "caseId": "BTF024",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "케일·감자 stamppot와 통상 제공 고기를 분리. 소시지의 육종 변형은 가능성만 반영.",
+      "scopeNoteEn": "Kale/potato mash; served bacon/sausage and sausage-origin variants remain possible.",
+      "ingredientPatches": [],
+      "addIngredients": [
+        {
+          "id": "WP5_EUX_C009_R38A_I001",
+          "termId": "R38A_TERM_BEEF_IN_ROOKWORST",
+          "nameEn": "beef in rookworst",
+          "nameKo": "로크보르스트의 소고기",
+          "raw": "beef in rookworst",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "possible sausage accompaniment",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine",
+            "https://en.wikipedia.org/wiki/Rookworst"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP5_EUX_I0029"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine",
+            "https://en.wikipedia.org/wiki/Bacon",
+            "https://en.wikipedia.org/wiki/Rookworst"
+          ],
+          "reasonKo": "돼지 베이컨은 통상 제공 곁들임.",
+          "reasonEn": "Pork bacon is a usual accompaniment.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP5_EUX_I0029"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine",
+            "https://en.wikipedia.org/wiki/Bacon",
+            "https://en.wikipedia.org/wiki/Rookworst"
+          ],
+          "reasonKo": "돼지 베이컨은 통상 제공 곁들임.",
+          "reasonEn": "Pork bacon is a usual accompaniment.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E003",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP5_EUX_I0029"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine",
+            "https://en.wikipedia.org/wiki/Bacon",
+            "https://en.wikipedia.org/wiki/Rookworst"
+          ],
+          "reasonKo": "돼지 베이컨은 통상 제공 곁들임.",
+          "reasonEn": "Pork bacon is a usual accompaniment.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP5_EUX_I0029"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine",
+            "https://en.wikipedia.org/wiki/Bacon",
+            "https://en.wikipedia.org/wiki/Rookworst"
+          ],
+          "reasonKo": "돼지 베이컨은 통상 제공 곁들임.",
+          "reasonEn": "Pork bacon is a usual accompaniment.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP5_EUX_I0029"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine",
+            "https://en.wikipedia.org/wiki/Bacon",
+            "https://en.wikipedia.org/wiki/Rookworst"
+          ],
+          "reasonKo": "돼지 베이컨은 통상 제공 곁들임.",
+          "reasonEn": "Pork bacon is a usual accompaniment.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP5_EUX_I0029"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine",
+            "https://en.wikipedia.org/wiki/Bacon",
+            "https://en.wikipedia.org/wiki/Rookworst"
+          ],
+          "reasonKo": "돼지 베이컨은 통상 제공 곁들임.",
+          "reasonEn": "Pork bacon is a usual accompaniment.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP5_EUX_C009_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Dutch_cuisine",
+            "https://en.wikipedia.org/wiki/Bacon",
+            "https://en.wikipedia.org/wiki/Rookworst"
+          ],
+          "reasonKo": "소고기형 소시지 곁들임 가능성.",
+          "reasonEn": "A beef-sausage accompaniment is possible.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dutch_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Dinner/stamppot L459–461",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "케일·감자에 베이컨·그레이비·소시지를 곁들인다고 설명한다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L200–211",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "베이컨의 돼지 유래를 확인했다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rookworst",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/modern forms L125–132",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "전통 돼지 소시지와 현대 소·닭 대안을 구별한다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D052",
+      "compositionId": "WP_C052",
+      "nameEn": "Arancini",
+      "expectedNameEn": "Arancini",
+      "expectedIngredients": [
+        {
+          "id": "WP_C052_I001",
+          "termId": "QA_TERM_1181",
+          "nameKo": "쌀",
+          "nameEn": "rice",
+          "raw": "rice",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini"
+          ]
+        },
+        {
+          "id": "WP_C052_I002",
+          "termId": "QA_TERM_0159",
+          "nameKo": "빵가루",
+          "nameEn": "breadcrumbs",
+          "raw": "breadcrumbs",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini"
+          ]
+        },
+        {
+          "id": "WP_C052_I003",
+          "termId": "QA_TERM_1147",
+          "nameKo": "고기 라구",
+          "nameEn": "ragù",
+          "raw": "ragù",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini"
+          ]
+        },
+        {
+          "id": "WP_C052_I004",
+          "termId": "QA_TERM_0890",
+          "nameKo": "모차렐라 또는 카치오카발로",
+          "nameEn": "mozzarella or caciocavallo",
+          "raw": "mozzarella or caciocavallo",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini"
+          ],
+          "unresolvedAlternatives": true
+        },
+        {
+          "id": "WP_C052_I005",
+          "termId": "QA_TERM_1018",
+          "nameKo": "완두콩",
+          "nameEn": "peas",
+          "raw": "peas",
+          "language": "en",
+          "presence": "optional",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini"
+          ]
+        },
+        {
+          "id": "WP_C052_I006",
+          "termId": "QA_TERM_1118",
+          "nameKo": "프로슈토",
+          "nameEn": "prosciutto",
+          "raw": "prosciutto",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini"
+          ]
+        },
+        {
+          "id": "WP_C052_I007",
+          "termId": "QA_TERM_0187",
+          "nameKo": "베샤멜",
+          "nameEn": "béchamel",
+          "raw": "béchamel",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini"
+          ]
+        }
+      ],
+      "caseId": "BTF028",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "속재료가 다른 일반 아란치니. 라구·부로형은 전체의 필수 속이 아님.",
+      "scopeNoteEn": "Generic arancini with varied fillings; ragù and burro are not mandatory.",
+      "ingredientPatches": [],
+      "addIngredients": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C052_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini",
+            "https://en.wikipedia.org/wiki/Prosciutto",
+            "https://en.wikipedia.org/wiki/Ham"
+          ],
+          "reasonKo": "라구 고기 속은 통상 변형의 구성.",
+          "reasonEn": "Meat ragù is a common variant filling.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C052_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini",
+            "https://en.wikipedia.org/wiki/Prosciutto",
+            "https://en.wikipedia.org/wiki/Ham"
+          ],
+          "reasonKo": "라구 고기 속은 통상 변형의 구성.",
+          "reasonEn": "Meat ragù is a common variant filling.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E003",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C052_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini",
+            "https://en.wikipedia.org/wiki/Prosciutto",
+            "https://en.wikipedia.org/wiki/Ham"
+          ],
+          "reasonKo": "라구 고기 속은 통상 변형의 구성.",
+          "reasonEn": "Meat ragù is a common variant filling.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C052_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini",
+            "https://en.wikipedia.org/wiki/Prosciutto",
+            "https://en.wikipedia.org/wiki/Ham"
+          ],
+          "reasonKo": "라구 고기 속은 통상 변형의 구성.",
+          "reasonEn": "Meat ragù is a common variant filling.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C052_I006"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini",
+            "https://en.wikipedia.org/wiki/Prosciutto",
+            "https://en.wikipedia.org/wiki/Ham"
+          ],
+          "reasonKo": "프로슈토 속의 돼지 유래 가능성.",
+          "reasonEn": "Pork-derived prosciutto is a possible filling.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C052_I006"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Arancini",
+            "https://en.wikipedia.org/wiki/Prosciutto",
+            "https://en.wikipedia.org/wiki/Ham"
+          ],
+          "reasonKo": "프로슈토 속의 돼지 유래 가능성.",
+          "reasonEn": "Pork-derived prosciutto is a possible filling.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arancini",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/Ingredients and variations L157–159,183–185",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "고기·치즈·프로슈토 속과 채소형을 구별한다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Prosciutto",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Meaning/Manufacture L159,176",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "프로슈토는 햄이며 돼지·멧돼지 다리 제품을 설명한다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ham",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L199–205",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "햄의 돼지고기 정의를 확인했다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D024",
+      "compositionId": "WP_C024",
+      "nameEn": "Bánh xèo",
+      "expectedNameEn": "Bánh xèo",
+      "expectedIngredients": [
+        {
+          "id": "WP_C024_I001",
+          "termId": "QA_TERM_1186",
+          "nameKo": "쌀가루",
+          "nameEn": "rice flour",
+          "raw": "rice flour",
+          "language": "en",
+          "presence": "core",
+          "role": "main",
+          "form": "as named in article; further processing unspecified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ]
+        },
+        {
+          "id": "WP_C024_I002",
+          "termId": "QA_TERM_1513",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "core",
+          "role": "main",
+          "form": "as named in article; further processing unspecified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ]
+        },
+        {
+          "id": "WP_C024_I003",
+          "termId": "QA_TERM_1465",
+          "nameKo": "강황가루",
+          "nameEn": "turmeric powder",
+          "raw": "turmeric powder",
+          "language": "en",
+          "presence": "core",
+          "role": "main",
+          "form": "as named in article; further processing unspecified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ]
+        },
+        {
+          "id": "WP_C024_I004",
+          "termId": "QA_TERM_1076",
+          "nameKo": "돼지고기",
+          "nameEn": "pork",
+          "raw": "pork",
+          "language": "en",
+          "presence": "typical",
+          "role": "main",
+          "form": "as named in article; further processing unspecified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ]
+        },
+        {
+          "id": "WP_C024_I005",
+          "termId": "QA_TERM_1114",
+          "nameKo": "새우",
+          "nameEn": "prawns",
+          "raw": "prawns",
+          "language": "en",
+          "presence": "typical",
+          "role": "main",
+          "form": "as named in article; further processing unspecified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ]
+        },
+        {
+          "id": "WP_C024_I006",
+          "termId": "QA_TERM_0624",
+          "nameKo": "파",
+          "nameEn": "green onion",
+          "raw": "green onion",
+          "language": "en",
+          "presence": "typical",
+          "role": "main",
+          "form": "as named in article; further processing unspecified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ]
+        },
+        {
+          "id": "WP_C024_I007",
+          "termId": "QA_TERM_0895",
+          "nameKo": "녹두",
+          "nameEn": "mung bean",
+          "raw": "mung bean",
+          "language": "en",
+          "presence": "typical",
+          "role": "main",
+          "form": "as named in article; further processing unspecified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ]
+        },
+        {
+          "id": "WP_C024_I008",
+          "termId": "QA_TERM_0077",
+          "nameKo": "숙주",
+          "nameEn": "bean sprouts",
+          "raw": "bean sprouts",
+          "language": "en",
+          "presence": "typical",
+          "role": "main",
+          "form": "as named in article; further processing unspecified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ]
+        },
+        {
+          "id": "WP_C024_I009",
+          "termId": "QA_TERM_0928",
+          "nameKo": "느억쩜(피시소스 기반 찍는 소스)",
+          "nameEn": "nước chấm (fish sauce dip)",
+          "raw": "nước chấm (fish sauce dip)",
+          "language": "en",
+          "presence": "typical",
+          "role": "sauce",
+          "form": "as named in article; further processing unspecified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ]
+        }
+      ],
+      "caseId": "BTF030",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "일반 반쎄오와 통상·지역 속재료/소스. 별개 bánh khoái 재료는 상속하지 않음.",
+      "scopeNoteEn": "Generic bánh xèo with usual/regional fillings and dip; bánh khoái stays separate.",
+      "ingredientPatches": [],
+      "addIngredients": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C024_I004",
+            "WP_C024_I005"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ],
+          "reasonKo": "돼지고기·새우는 통상 속재료.",
+          "reasonEn": "Pork and prawns are common fillings.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C024_I004",
+            "WP_C024_I005"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ],
+          "reasonKo": "돼지고기·새우는 통상 속재료.",
+          "reasonEn": "Pork and prawns are common fillings.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E003",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C024_I004",
+            "WP_C024_I005"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ],
+          "reasonKo": "돼지고기·새우는 통상 속재료.",
+          "reasonEn": "Pork and prawns are common fillings.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C024_I004",
+            "WP_C024_I005"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ],
+          "reasonKo": "돼지고기·새우는 통상 속재료.",
+          "reasonEn": "Pork and prawns are common fillings.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C024_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ],
+          "reasonKo": "돼지고기는 통상 속재료.",
+          "reasonEn": "Pork is a common filling.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C024_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ],
+          "reasonKo": "돼지고기는 통상 속재료.",
+          "reasonEn": "Pork is a common filling.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P003",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C024_I005",
+            "WP_C024_I009"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ],
+          "reasonKo": "새우 속과 생선 소스 곁들임 가능성.",
+          "reasonEn": "Possible prawn filling and fish-sauce dip.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C024_I006"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+          ],
+          "reasonKo": "파는 통상·지역 속재료.",
+          "reasonEn": "Green onion is a common/regional filling.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/Variations L134–159",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "속의 돼지고기·새우·파는 통상 재료이며 지역 조리와 곁들임이 다르다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D056",
+      "compositionId": "WP_C056",
+      "nameEn": "Ratatouille",
+      "expectedNameEn": "Ratatouille",
+      "expectedIngredients": [
+        {
+          "id": "WP_C056_I001",
+          "termId": "QA_TERM_1267",
+          "nameKo": "제철 여름 채소",
+          "nameEn": "seasonal summer vegetables",
+          "raw": "seasonal summer vegetables",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ratatouille"
+          ]
+        },
+        {
+          "id": "WP_C056_I002",
+          "termId": "QA_TERM_0942",
+          "nameKo": "올리브유",
+          "nameEn": "olive oil",
+          "raw": "olive oil",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ratatouille"
+          ]
+        },
+        {
+          "id": "WP_C056_I003",
+          "termId": "QA_TERM_1451",
+          "nameKo": "토마토",
+          "nameEn": "tomatoes",
+          "raw": "tomatoes",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ratatouille"
+          ]
+        },
+        {
+          "id": "WP_C056_I004",
+          "termId": "QA_TERM_0953",
+          "nameKo": "양파",
+          "nameEn": "onions",
+          "raw": "onions",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ratatouille"
+          ]
+        },
+        {
+          "id": "WP_C056_I005",
+          "termId": "QA_TERM_0576",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ratatouille"
+          ]
+        },
+        {
+          "id": "WP_C056_I006",
+          "termId": "QA_TERM_0359",
+          "nameKo": "주키니",
+          "nameEn": "courgettes",
+          "raw": "courgettes",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ratatouille"
+          ]
+        },
+        {
+          "id": "WP_C056_I007",
+          "termId": "QA_TERM_0049",
+          "nameKo": "가지",
+          "nameEn": "aubergines",
+          "raw": "aubergines",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ratatouille"
+          ]
+        },
+        {
+          "id": "WP_C056_I008",
+          "termId": "QA_TERM_0109",
+          "nameKo": "피망",
+          "nameEn": "bell pepper",
+          "raw": "bell pepper",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ratatouille"
+          ]
+        },
+        {
+          "id": "WP_C056_I009",
+          "termId": "QA_TERM_1119",
+          "nameKo": "프로방스 허브",
+          "nameEn": "Provençal herbs",
+          "raw": "Provençal herbs",
+          "language": "en",
+          "presence": "typical",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ratatouille"
+          ]
+        }
+      ],
+      "caseId": "BTF037",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "일반 계절 채소 라타투이. 통상 양파·마늘과 사진 속 별도 크림소스를 구별.",
+      "scopeNoteEn": "Generic seasonal-vegetable ratatouille; usual alliums and pictured cream sauce remain distinct.",
+      "ingredientPatches": [],
+      "addIngredients": [],
+      "decisions": [
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C056_I004",
+            "WP_C056_I005"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Ratatouille"
+          ],
+          "reasonKo": "양파·마늘은 통상 배합.",
+          "reasonEn": "Onion and garlic are usual ingredients.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ratatouille",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/infobox L174–186",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "계절 채소 구성에 양파·마늘이 통상적이며 조리는 지역·가구별로 다르다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D095",
+      "compositionId": "WP_C095",
+      "nameEn": "Kibbeh",
+      "expectedNameEn": "Kibbeh",
+      "expectedIngredients": [
+        {
+          "id": "WP_C095_I001",
+          "termId": "QA_TERM_0769",
+          "nameKo": "기름기 적은 다진 육류",
+          "nameEn": "lean ground meat",
+          "raw": "lean ground meat",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ]
+        },
+        {
+          "id": "WP_C095_I002",
+          "termId": "QA_TERM_0176",
+          "nameKo": "불구르 밀",
+          "nameEn": "bulgur wheat",
+          "raw": "bulgur wheat",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ]
+        },
+        {
+          "id": "WP_C095_I003",
+          "termId": "QA_TERM_0785",
+          "nameKo": "레반트 향신료",
+          "nameEn": "Levantine spices",
+          "raw": "Levantine spices",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ]
+        }
+      ],
+      "caseId": "BTF041",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "일반 Kibbeh 음식군으로 전향적 범위를 명확히 함. 고기·생선·채소형을 동시에 필수로 두지 않음.",
+      "scopeNoteEn": "Prospectively clarified generic kibbeh family; meat/fish/meatless forms remain separate.",
+      "ingredientPatches": [
+        {
+          "id": "WP_C095_I001",
+          "presence": "typical",
+          "role": "meat-bearing kibbeh forms",
+          "status": "supported"
+        }
+      ],
+      "addIngredients": [
+        {
+          "id": "WP_C095_R38A_I001",
+          "termId": "R38A_TERM_BEEF",
+          "nameEn": "beef",
+          "nameKo": "소고기",
+          "raw": "beef",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ]
+        },
+        {
+          "id": "WP_C095_R38A_I002",
+          "termId": "R38A_TERM_LAMB",
+          "nameEn": "lamb",
+          "nameKo": "양고기",
+          "raw": "lamb",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ]
+        },
+        {
+          "id": "WP_C095_R38A_I003",
+          "termId": "R38A_TERM_FISH",
+          "nameEn": "fish",
+          "nameKo": "생선",
+          "raw": "fish",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ]
+        },
+        {
+          "id": "WP_C095_R38A_I004",
+          "termId": "R38A_TERM_ONION",
+          "nameEn": "onion",
+          "nameKo": "양파",
+          "raw": "onion",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C095_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ],
+          "reasonKo": "기존 도입 고기형에서 일반 음식군으로 범위 명확화.",
+          "reasonEn": "Scope clarified from the lead meat form to the generic family.",
+          "status": "source_reviewed",
+          "adjudicationClass": "prospective_scope_refinement"
+        },
+        {
+          "optionId": "E002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C095_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ],
+          "reasonKo": "기존 도입 고기형에서 일반 음식군으로 범위 명확화.",
+          "reasonEn": "Scope clarified from the lead meat form to the generic family.",
+          "status": "source_reviewed",
+          "adjudicationClass": "prospective_scope_refinement"
+        },
+        {
+          "optionId": "E003",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C095_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ],
+          "reasonKo": "기존 도입 고기형에서 일반 음식군으로 범위 명확화.",
+          "reasonEn": "Scope clarified from the lead meat form to the generic family.",
+          "status": "source_reviewed",
+          "adjudicationClass": "prospective_scope_refinement"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C095_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ],
+          "reasonKo": "기존 도입 고기형에서 일반 음식군으로 범위 명확화.",
+          "reasonEn": "Scope clarified from the lead meat form to the generic family.",
+          "status": "source_reviewed",
+          "adjudicationClass": "prospective_scope_refinement"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C095_R38A_I001",
+            "WP_C095_R38A_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ],
+          "reasonKo": "소·양고기형은 음식군의 일부.",
+          "reasonEn": "Beef and lamb forms are part of the family.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C095_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ],
+          "reasonKo": "소고기형 가능성.",
+          "reasonEn": "A beef form is possible.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P003",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C095_R38A_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ],
+          "reasonKo": "Kibbet samak의 생선형 가능성.",
+          "reasonEn": "The kibbet samak fish form is possible.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C095_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Kibbeh"
+          ],
+          "reasonKo": "무육형 속의 양파 가능성.",
+          "reasonEn": "Onion occurs in a meatless filling.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kibbeh",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/Levant/Lebanon L167–173,191–202",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "도입 고기형 외 레바논의 채소형·생선형과 요구르트형을 명시한다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP7_AS_085",
+      "compositionId": "WP7_AS_C085",
+      "nameEn": "Cháo lòng",
+      "expectedNameEn": "Cháo lòng",
+      "expectedIngredients": [
+        {
+          "id": "WP7_AS_C085_I001",
+          "termId": "QA_TERM_1181",
+          "raw": "rice",
+          "nameEn": "rice",
+          "nameKo": "",
+          "language": "en",
+          "derivedTranslation": false,
+          "presence": "core",
+          "role": "component",
+          "form": "명명된 부분 구성; 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Vietnamese_cuisine"
+          ],
+          "researchTermId": "WP7_AS_T0180"
+        },
+        {
+          "id": "WP7_AS_C085_I002",
+          "termId": "WP7_AS_T0181",
+          "raw": "pork offal",
+          "nameEn": "pork offal",
+          "nameKo": "",
+          "language": "en",
+          "derivedTranslation": false,
+          "presence": "core",
+          "role": "component",
+          "form": "명명된 부분 구성; 세부 배합 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Vietnamese_cuisine"
+          ]
+        }
+      ],
+      "caseId": "BTF046",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "돼지 내장 쌀죽과 선택 조미료. 이웃 일반 cháo의 축종은 합산하지 않음.",
+      "scopeNoteEn": "Pork-offal porridge and optional condiments; neighboring generic cháo stays separate.",
+      "ingredientPatches": [],
+      "addIngredients": [
+        {
+          "id": "WP7_AS_C085_R38A_I001",
+          "termId": "R38A_TERM_FISH_SAUCE",
+          "nameEn": "fish sauce",
+          "nameKo": "생선소스",
+          "raw": "fish sauce",
+          "language": "en",
+          "presence": "optional",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ch%C3%A1o_l%C3%B2ng",
+            "https://en.wikipedia.org/wiki/Fish_sauce"
+          ]
+        },
+        {
+          "id": "WP7_AS_C085_R38A_I002",
+          "termId": "R38A_TERM_SCALLIONS",
+          "nameEn": "scallions",
+          "nameKo": "파",
+          "raw": "scallions",
+          "language": "en",
+          "presence": "optional",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ch%C3%A1o_l%C3%B2ng"
+          ]
+        },
+        {
+          "id": "WP7_AS_C085_R38A_I003",
+          "termId": "R38A_TERM_SHALLOTS",
+          "nameEn": "shallots",
+          "nameKo": "샬롯",
+          "raw": "shallots",
+          "language": "en",
+          "presence": "optional",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ch%C3%A1o_l%C3%B2ng"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "P003",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP7_AS_C085_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Vietnamese_cuisine",
+            "https://en.wikipedia.org/wiki/Ch%C3%A1o_l%C3%B2ng",
+            "https://en.wikipedia.org/wiki/Fish_sauce"
+          ],
+          "reasonKo": "생선소스는 조절 가능한 조미료.",
+          "reasonEn": "Fish sauce is an adjustable condiment.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP7_AS_C085_R38A_I002",
+            "WP7_AS_C085_R38A_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Vietnamese_cuisine",
+            "https://en.wikipedia.org/wiki/Ch%C3%A1o_l%C3%B2ng",
+            "https://en.wikipedia.org/wiki/Fish_sauce"
+          ],
+          "reasonKo": "파·샬롯은 조미·고명 가능성.",
+          "reasonEn": "Scallions and shallots are possible seasoning/garnish.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vietnamese_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Soup/cháo table L635",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "해당 행은 쌀죽과 돼지 내장이다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ch%C3%A1o_l%C3%B2ng",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/Description/Ingredients L118–146",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "돼지 내장·육수와 선택 생선소스·파·샬롯을 구별한다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fish_sauce",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox L172–177",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "생선소스의 생선 원료를 확인했다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D061",
+      "compositionId": "WP_C061",
+      "nameEn": "Spanish omelette",
+      "expectedNameEn": "Spanish omelette",
+      "expectedIngredients": [
+        {
+          "id": "WP_C061_I001",
+          "termId": "QA_TERM_0479",
+          "nameKo": "달걀",
+          "nameEn": "eggs",
+          "raw": "eggs",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Spanish_omelette"
+          ]
+        },
+        {
+          "id": "WP_C061_I002",
+          "termId": "QA_TERM_1106",
+          "nameKo": "감자",
+          "nameEn": "potatoes",
+          "raw": "potatoes",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Spanish_omelette"
+          ]
+        },
+        {
+          "id": "WP_C061_I003",
+          "termId": "QA_TERM_1492",
+          "nameKo": "식물성 기름",
+          "nameEn": "vegetable oil",
+          "raw": "vegetable oil",
+          "language": "en",
+          "presence": "core",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Spanish_omelette"
+          ]
+        },
+        {
+          "id": "WP_C061_I004",
+          "termId": "QA_TERM_0949",
+          "nameKo": "양파",
+          "nameEn": "onion",
+          "raw": "onion",
+          "language": "en",
+          "presence": "optional",
+          "role": "ingredient",
+          "form": "as described in article; further processing detail unverified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Spanish_omelette"
+          ]
+        }
+      ],
+      "caseId": "BTF054",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "감자·달걀 일반형, 선택 양파와 갈리시아 초리소형을 분리.",
+      "scopeNoteEn": "Potato/egg base with optional onion and separate Galician chorizo variant.",
+      "ingredientPatches": [],
+      "addIngredients": [
+        {
+          "id": "WP_C061_R38A_I001",
+          "termId": "R38A_TERM_SPANISH_CHORIZO",
+          "nameEn": "Spanish chorizo",
+          "nameKo": "스페인 초리소",
+          "raw": "Spanish chorizo",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Spanish_omelette",
+            "https://en.wikipedia.org/wiki/Chorizo"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C061_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Spanish_omelette",
+            "https://en.wikipedia.org/wiki/Chorizo"
+          ],
+          "reasonKo": "갈리시아 초리소 첨가형의 돼지 유래 가능성.",
+          "reasonEn": "Possible pork origin in the Galician chorizo variant.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C061_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Spanish_omelette",
+            "https://en.wikipedia.org/wiki/Chorizo"
+          ],
+          "reasonKo": "갈리시아 초리소 첨가형의 돼지 유래 가능성.",
+          "reasonEn": "Possible pork origin in the Galician chorizo variant.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C061_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Spanish_omelette",
+            "https://en.wikipedia.org/wiki/Chorizo"
+          ],
+          "reasonKo": "갈리시아 초리소 첨가형의 돼지 유래 가능성.",
+          "reasonEn": "Possible pork origin in the Galician chorizo variant.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C061_R38A_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Spanish_omelette",
+            "https://en.wikipedia.org/wiki/Chorizo"
+          ],
+          "reasonKo": "갈리시아 초리소 첨가형의 돼지 유래 가능성.",
+          "reasonEn": "Possible pork origin in the Galician chorizo variant.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C061_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Spanish_omelette",
+            "https://en.wikipedia.org/wiki/Chorizo"
+          ],
+          "reasonKo": "양파 포함·미포함형을 모두 명시.",
+          "reasonEn": "Both onion and onion-free forms are explicit.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spanish_omelette",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead/Preparation L168–175,198–205",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "무양파형과 지역 초리소 첨가형을 명시한다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chorizo",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Spain L192–193",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "스페인 초리소는 대체로 돼지고기·지방·마늘을 사용한다.",
+          "accessFailureReason": null
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D144",
+      "compositionId": "WP_C144",
+      "nameEn": "Cornbread",
+      "expectedNameEn": "Cornbread",
+      "expectedIngredients": [
+        {
+          "id": "WP_C144_I001",
+          "termId": "QA_TERM_0355",
+          "nameKo": "옥수숫가루",
+          "nameEn": "cornmeal",
+          "raw": "cornmeal",
+          "language": "en",
+          "presence": "core",
+          "role": "described ingredient; optional side dishes remain optional",
+          "form": "문서상 명시된 형태 외 미상",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread"
+          ]
+        },
+        {
+          "id": "WP_C144_I002",
+          "termId": "QA_TERM_0059",
+          "nameKo": "베이킹파우더",
+          "nameEn": "baking powder",
+          "raw": "baking powder",
+          "language": "en",
+          "presence": "typical",
+          "role": "described ingredient; optional side dishes remain optional",
+          "form": "문서상 명시된 형태 외 미상",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread"
+          ]
+        }
+      ],
+      "caseId": "BTF056",
+      "phase": "prior_47_signal_adjudication",
+      "scopeNoteKo": "넓은 콘브레드군의 우유·달걀·돼지 성분은 조리형별 가능성. 과거 보류 원본은 보존.",
+      "scopeNoteEn": "Broad cornbread family: dairy/egg/pork possibilities by variant; historical holds remain intact.",
+      "ingredientPatches": [],
+      "addIngredients": [
+        {
+          "id": "WP_C144_R38A_I001",
+          "termId": "R38A_TERM_EGGS",
+          "nameEn": "eggs",
+          "nameKo": "달걀",
+          "raw": "eggs",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread"
+          ]
+        },
+        {
+          "id": "WP_C144_R38A_I002",
+          "termId": "R38A_TERM_MILK",
+          "nameEn": "milk",
+          "nameKo": "우유",
+          "raw": "milk",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread"
+          ]
+        },
+        {
+          "id": "WP_C144_R38A_I003",
+          "termId": "R38A_TERM_BACON_DRIPPINGS",
+          "nameEn": "bacon drippings",
+          "nameKo": "베이컨 기름",
+          "raw": "bacon drippings",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ]
+        },
+        {
+          "id": "WP_C144_R38A_I004",
+          "termId": "R38A_TERM_PORK_CRACKLINGS",
+          "nameEn": "pork cracklings",
+          "nameKo": "돼지 껍질 튀김",
+          "raw": "pork cracklings",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "source-described component",
+          "form": "source-described; further processing unresolved",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C144_R38A_I001",
+            "WP_C144_R38A_I002",
+            "WP_C144_R38A_I003",
+            "WP_C144_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "조리형별 달걀·우유·돼지 성분 가능성.",
+          "reasonEn": "Egg, milk and pork occur in some forms.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C144_R38A_I003",
+            "WP_C144_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "일부 조리형의 돼지 지방·껍질.",
+          "reasonEn": "Pork fat or cracklings occur in some forms.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C144_R38A_I003",
+            "WP_C144_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "일부 조리형의 돼지 지방·껍질.",
+          "reasonEn": "Pork fat or cracklings occur in some forms.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C144_R38A_I003",
+            "WP_C144_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "일부 조리형의 돼지 지방·껍질.",
+          "reasonEn": "Pork fat or cracklings occur in some forms.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E003",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C144_R38A_I001",
+            "WP_C144_R38A_I003",
+            "WP_C144_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "일부 조리형의 달걀 또는 돼지 성분.",
+          "reasonEn": "Egg or pork occurs in some forms.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C144_R38A_I002",
+            "WP_C144_R38A_I003",
+            "WP_C144_R38A_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Cornbread",
+            "https://en.wikipedia.org/wiki/Bacon"
+          ],
+          "reasonKo": "일부 조리형의 우유 또는 돼지 성분.",
+          "reasonEn": "Milk or pork occurs in some forms.",
+          "status": "source_reviewed",
+          "adjudicationClass": "possible_conflict"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cornbread",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Baked/Skillet/Crackling/Corn pone L184–212",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "조리형마다 우유·달걀·돼지 지방·돼지 껍질이 다르며 대체 기름도 있다.",
+          "accessFailureReason": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L200–211",
+          "readScope": "직접 표시된 지정 절·문단 판독; 전체 페이지나 인접 음식 전수 검증 아님.",
+          "paraphraseKo": "베이컨 기름의 돼지 유래를 연결했다.",
+          "accessFailureReason": null
+        }
+      ]
+    }
+  ]
+}

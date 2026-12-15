@@ -1,0 +1,40 @@
+{
+  "auditId": "food-audit42-fresh-2026-11-10-v1",
+  "reader": "reader_a",
+  "validatedAt": "2026-11-10T14:43:43.764704Z",
+  "caseCount": 33,
+  "primaryCount": 30,
+  "overlapCount": 3,
+  "optionCount": 297,
+  "counts": {
+    "definite_conflict": 100,
+    "no_documented_conflict": 118,
+    "possible_conflict": 78,
+    "unassessed": 1
+  },
+  "sourceCount": 41,
+  "readSourceCount": 40,
+  "unavailableSourceCount": 1,
+  "missingCases": [],
+  "duplicateCases": [],
+  "invalidReferences": [],
+  "sourcePolicyViolations": [],
+  "caseLevelUnassessedCount": 0,
+  "optionLevelUnassessed": [
+    {
+      "caseId": "F42_018",
+      "optionId": "P008",
+      "reason": "The garlic statement follows the excluded dry version; its reach to soup cannot be resolved from the paragraph."
+    }
+  ],
+  "priorFoodExposureCases": [
+    "F42_018",
+    "F42_024"
+  ],
+  "classificationCompositionCueCases": [
+    "F42_025",
+    "F42_043",
+    "F42_032"
+  ],
+  "passed": true
+}

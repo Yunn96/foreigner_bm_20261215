@@ -1,0 +1,6400 @@
+{
+  "auditId": "food-audit42-fresh-2026-11-10-v1",
+  "frozenAt": "2026-11-10T14:30:32.956Z",
+  "seed": "food-audit42-holdout-2026-11-10-v1",
+  "populationFoods": 2244,
+  "eligibleFrameFoods": 331,
+  "excludedCount": 1913,
+  "unit": "One food and one reproducibly selected country context, not a probability sample of country-food links.",
+  "inferenceScope": "Remaining unexposed dietary-audit frame only. Original collection/illustration exposure remains. Do not infer2244 or83-country accuracy.",
+  "strata": [
+    {
+      "id": "W4_final_collection|grain_dough_staple",
+      "N": 19,
+      "n": 4,
+      "start": 0.33396879819088876,
+      "interval": 4.75,
+      "inclusionProbability": 0.21052631578947367
+    },
+    {
+      "id": "W4_final_collection|liquid_stew_curry",
+      "N": 17,
+      "n": 4,
+      "start": 0.13160530209738508,
+      "interval": 4.25,
+      "inclusionProbability": 0.23529411764705882
+    },
+    {
+      "id": "W4_final_collection|other_solid_or_generic_meal",
+      "N": 19,
+      "n": 4,
+      "start": 0.8316973500078191,
+      "interval": 4.75,
+      "inclusionProbability": 0.21052631578947367
+    },
+    {
+      "id": "W4_final_collection|sweet_baked_dessert",
+      "N": 7,
+      "n": 3,
+      "start": 0.92968868623108,
+      "interval": 2.3333333333333335,
+      "inclusionProbability": 0.42857142857142855
+    },
+    {
+      "id": "W5_everyday_expansion|grain_dough_staple",
+      "N": 19,
+      "n": 4,
+      "start": 0.7620394498771037,
+      "interval": 4.75,
+      "inclusionProbability": 0.21052631578947367
+    },
+    {
+      "id": "W5_everyday_expansion|liquid_stew_curry",
+      "N": 22,
+      "n": 5,
+      "start": 0.23424732945323434,
+      "interval": 4.4,
+      "inclusionProbability": 0.22727272727272727
+    },
+    {
+      "id": "W5_everyday_expansion|other_solid_or_generic_meal",
+      "N": 45,
+      "n": 7,
+      "start": 0.29242528636728893,
+      "interval": 6.428571428571429,
+      "inclusionProbability": 0.15555555555555556
+    },
+    {
+      "id": "W6_final_meal_enrichment|other_solid_or_generic_meal",
+      "N": 2,
+      "n": 1,
+      "start": 0.9378097342650786,
+      "interval": 2,
+      "inclusionProbability": 0.5
+    },
+    {
+      "id": "W7_country_fifty|other_solid_or_generic_meal",
+      "N": 166,
+      "n": 12,
+      "start": 0.25094041703602055,
+      "interval": 13.833333333333334,
+      "inclusionProbability": 0.07228915662650602
+    },
+    {
+      "id": "W9_all_country_census|other_solid_or_generic_meal",
+      "N": 15,
+      "n": 4,
+      "start": 0.3469416304164954,
+      "interval": 3.75,
+      "inclusionProbability": 0.26666666666666666
+    }
+  ],
+  "singleSampleStrata": 1,
+  "assignments": [
+    {
+      "reader": "a",
+      "primaryCaseIds": [
+        "F42_059",
+        "F42_020",
+        "F42_047",
+        "F42_009",
+        "F42_053",
+        "F42_005",
+        "F42_041",
+        "F42_046",
+        "F42_019",
+        "F42_032",
+        "F42_033",
+        "F42_026",
+        "F42_048",
+        "F42_018",
+        "F42_042",
+        "F42_040",
+        "F42_043",
+        "F42_006",
+        "F42_044",
+        "F42_052",
+        "F42_004",
+        "F42_050",
+        "F42_025",
+        "F42_049",
+        "F42_013",
+        "F42_031",
+        "F42_001",
+        "F42_060",
+        "F42_027",
+        "F42_054"
+      ],
+      "overlapCaseIds": [
+        "F42_056",
+        "F42_003",
+        "F42_024"
+      ]
+    },
+    {
+      "reader": "b",
+      "primaryCaseIds": [
+        "F42_037",
+        "F42_029",
+        "F42_038",
+        "F42_015",
+        "F42_008",
+        "F42_012",
+        "F42_028",
+        "F42_057",
+        "F42_023",
+        "F42_010",
+        "F42_016",
+        "F42_003",
+        "F42_014",
+        "F42_021",
+        "F42_017",
+        "F42_036",
+        "F42_058",
+        "F42_002",
+        "F42_039",
+        "F42_011",
+        "F42_030",
+        "F42_035",
+        "F42_007",
+        "F42_055",
+        "F42_022",
+        "F42_051",
+        "F42_056",
+        "F42_034",
+        "F42_024",
+        "F42_045"
+      ],
+      "overlapCaseIds": [
+        "F42_026",
+        "F42_020",
+        "F42_001"
+      ]
+    }
+  ],
+  "frame": [
+    {
+      "foodId": "WP5_ASX_007",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "PH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PH"
+      ],
+      "allAvailableCountries": [
+        "PH"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_009",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "PH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PH"
+      ],
+      "allAvailableCountries": [
+        "PH"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_ASX_010",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PH"
+      ],
+      "allAvailableCountries": [
+        "PH"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_ASX_011",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "PH",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "PH"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_012",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "KH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KH"
+      ],
+      "allAvailableCountries": [
+        "KH"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_013",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "KH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KH"
+      ],
+      "allAvailableCountries": [
+        "KH"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_ASX_014",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "KH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KH"
+      ],
+      "allAvailableCountries": [
+        "KH"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_015",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "KH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KH"
+      ],
+      "allAvailableCountries": [
+        "KH"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_016",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "LA",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "LA"
+      ],
+      "allAvailableCountries": [
+        "LA"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_018",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "LA",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "LA"
+      ],
+      "allAvailableCountries": [
+        "LA"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_021",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "MM",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MM"
+      ],
+      "allAvailableCountries": [
+        "MM"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_025",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "MM",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MM"
+      ],
+      "allAvailableCountries": [
+        "MM"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_029",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "NP",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NP"
+      ],
+      "allAvailableCountries": [
+        "NP"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_ASX_030",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "NP",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NP"
+      ],
+      "allAvailableCountries": [
+        "NP"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_031",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "BD",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BD"
+      ],
+      "allAvailableCountries": [
+        "BD"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_033",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "BD",
+      "region": "south_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "BD"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_ASX_037",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MN"
+      ],
+      "allAvailableCountries": [
+        "MN"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_ASX_039",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "MN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MN"
+      ],
+      "allAvailableCountries": [
+        "MN"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_ASX_040",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "MN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MN"
+      ],
+      "allAvailableCountries": [
+        "MN"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_ASX_041",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "BT",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BT"
+      ],
+      "allAvailableCountries": [
+        "BT"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_ASX_044",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BT",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BT"
+      ],
+      "allAvailableCountries": [
+        "BT"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_ASX_045",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "BT",
+      "region": "south_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "BT"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_AS_001",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_AS_004",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_AS_005",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_AS_007",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_AS_008",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_AS_009",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_AS_010",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_AS_011",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_AS_012",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_AS_013",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_AS_014",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_AS_016",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_AS_017",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_AS_018",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_AS_025",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_AS_026",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_AS_028",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_AS_029",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "TW",
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "TW",
+        "CN"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_AS_035",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "TH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "TH"
+      ],
+      "allAvailableCountries": [
+        "TH"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_AS_036",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_AS_037",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "MY",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MY"
+      ],
+      "allAvailableCountries": [
+        "MY"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_AS_040",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_AS_041",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "LK",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "LK"
+      ],
+      "allAvailableCountries": [
+        "LK"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_EUX_001",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "GB",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GB"
+      ],
+      "allAvailableCountries": [
+        "GB"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_002",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "GB",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GB"
+      ],
+      "allAvailableCountries": [
+        "GB"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_006",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BE",
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "BE",
+        "FR"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_011",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NL",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NL"
+      ],
+      "allAvailableCountries": [
+        "NL"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_018",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "HU",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "HU"
+      ],
+      "allAvailableCountries": [
+        "HU"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_019",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "HU",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "HU"
+      ],
+      "allAvailableCountries": [
+        "HU"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_021",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CZ",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CZ"
+      ],
+      "allAvailableCountries": [
+        "CZ"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_022",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CZ",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CZ"
+      ],
+      "allAvailableCountries": [
+        "CZ"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_030",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NO"
+      ],
+      "allAvailableCountries": [
+        "NO"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_031",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NO"
+      ],
+      "allAvailableCountries": [
+        "NO"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_032",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NO"
+      ],
+      "allAvailableCountries": [
+        "NO"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_036",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FI",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FI"
+      ],
+      "allAvailableCountries": [
+        "FI"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_037",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FI",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FI"
+      ],
+      "allAvailableCountries": [
+        "FI"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EUX_046",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BA",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BA"
+      ],
+      "allAvailableCountries": [
+        "BA"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EU_001",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "IT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IT"
+      ],
+      "allAvailableCountries": [
+        "IT"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_EU_004",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "IT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IT"
+      ],
+      "allAvailableCountries": [
+        "IT"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_EU_005",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BE",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR",
+        "BE"
+      ],
+      "allAvailableCountries": [
+        "FR",
+        "BE"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EU_006",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR",
+        "MA"
+      ],
+      "allAvailableCountries": [
+        "FR",
+        "MA"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_EU_007",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_EU_008",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "DE",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "DE"
+      ],
+      "allAvailableCountries": [
+        "DE"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EU_010",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "DE",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "DE"
+      ],
+      "allAvailableCountries": [
+        "DE"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EU_015",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PT"
+      ],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple"
+    },
+    {
+      "foodId": "WP5_EU_016",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PT"
+      ],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_EU_017",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "GE",
+      "region": "middle_east_caucasus",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GE"
+      ],
+      "allAvailableCountries": [
+        "GE"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP5_OTX_002",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CA",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CA"
+      ],
+      "allAvailableCountries": [
+        "CA"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_004",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CO",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CO"
+      ],
+      "allAvailableCountries": [
+        "CO"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_005",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CL",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CL"
+      ],
+      "allAvailableCountries": [
+        "CL"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_007",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "EC",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "EC"
+      ],
+      "allAvailableCountries": [
+        "EC"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_008",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "EC",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "EC"
+      ],
+      "allAvailableCountries": [
+        "EC"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_009",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BO",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BO"
+      ],
+      "allAvailableCountries": [
+        "BO"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_010",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BO",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BO"
+      ],
+      "allAvailableCountries": [
+        "BO"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_021",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PA",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PA"
+      ],
+      "allAvailableCountries": [
+        "PA"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_022",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PA",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "PA"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_025",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "DZ",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "DZ"
+      ],
+      "allAvailableCountries": [
+        "DZ"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_026",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "DZ",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "DZ"
+      ],
+      "allAvailableCountries": [
+        "DZ"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_027",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KE",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KE"
+      ],
+      "allAvailableCountries": [
+        "KE"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OTX_041",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "SA",
+      "region": "middle_east_caucasus",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "SA"
+      ],
+      "allAvailableCountries": [
+        "SA"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OT_005",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CH",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US",
+        "KR",
+        "JO",
+        "FI",
+        "FR",
+        "NO",
+        "GB",
+        "IE",
+        "CA",
+        "DE",
+        "DK",
+        "NZ",
+        "IL",
+        "IT",
+        "ES",
+        "PT",
+        "GR",
+        "PL",
+        "UA",
+        "TR",
+        "BE",
+        "CH",
+        "AT",
+        "RS",
+        "BA"
+      ],
+      "allAvailableCountries": [
+        "US",
+        "KR",
+        "JO",
+        "FI",
+        "FR",
+        "NO",
+        "GB",
+        "IE",
+        "CA",
+        "DE",
+        "DK",
+        "NZ",
+        "IL",
+        "IT",
+        "ES",
+        "PT",
+        "GR",
+        "PL",
+        "UA",
+        "TR",
+        "BE",
+        "CH",
+        "AT",
+        "RS",
+        "BA"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OT_006",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US",
+        "BR"
+      ],
+      "allAvailableCountries": [
+        "US",
+        "BR"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OT_009",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US"
+      ],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP5_OT_010",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MX"
+      ],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP6_OT_003",
+      "cohort": "W6_final_meal_enrichment",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JM",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JM"
+      ],
+      "allAvailableCountries": [
+        "JM"
+      ],
+      "stratum": "W6_final_meal_enrichment|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP6_OT_005",
+      "cohort": "W6_final_meal_enrichment",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CO",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CO"
+      ],
+      "allAvailableCountries": [
+        "CO"
+      ],
+      "stratum": "W6_final_meal_enrichment|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_001",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_002",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_003",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_004",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_036",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_037",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_038",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_039",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_040",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_041",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_043",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_044",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_046",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_047",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_048",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_049",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_050",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_051",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_056",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_057",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_058",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_059",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_060",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_061",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_062",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_063",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_104",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NZ",
+      "region": "oceania",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN",
+        "NZ",
+        "CH"
+      ],
+      "allAvailableCountries": [
+        "IN",
+        "NZ",
+        "CH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_105",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_106",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_107",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_108",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_109",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_128",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MN"
+      ],
+      "allAvailableCountries": [
+        "MN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_129",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MN"
+      ],
+      "allAvailableCountries": [
+        "MN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_131",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "LA",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "LA",
+        "TH"
+      ],
+      "allAvailableCountries": [
+        "LA",
+        "TH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_142",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KH"
+      ],
+      "allAvailableCountries": [
+        "KH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_144",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KH"
+      ],
+      "allAvailableCountries": [
+        "KH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_156",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "TW"
+      ],
+      "allAvailableCountries": [
+        "TW"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_157",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "TW"
+      ],
+      "allAvailableCountries": [
+        "TW"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_158",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "TW"
+      ],
+      "allAvailableCountries": [
+        "TW"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_159",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "TW"
+      ],
+      "allAvailableCountries": [
+        "TW"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_160",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "TH"
+      ],
+      "allAvailableCountries": [
+        "TH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_161",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_164",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_165",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_166",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_167",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_168",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_169",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_170",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_171",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_172",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_173",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MY",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID",
+        "MY"
+      ],
+      "allAvailableCountries": [
+        "ID",
+        "MY"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_174",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_186",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_187",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_189",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_194",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_195",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_196",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_200",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_201",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_206",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PH"
+      ],
+      "allAvailableCountries": [
+        "PH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_207",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PH"
+      ],
+      "allAvailableCountries": [
+        "PH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_209",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PH"
+      ],
+      "allAvailableCountries": [
+        "PH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_210",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PH"
+      ],
+      "allAvailableCountries": [
+        "PH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_AS_212",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PH"
+      ],
+      "allAvailableCountries": [
+        "PH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_037",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IT"
+      ],
+      "allAvailableCountries": [
+        "IT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_038",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IT"
+      ],
+      "allAvailableCountries": [
+        "IT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_039",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IT"
+      ],
+      "allAvailableCountries": [
+        "IT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_085",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_088",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_111",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PT"
+      ],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_112",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PT"
+      ],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_113",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PT"
+      ],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_115",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PT"
+      ],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_128",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NO"
+      ],
+      "allAvailableCountries": [
+        "NO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_129",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NO"
+      ],
+      "allAvailableCountries": [
+        "NO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_130",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NO"
+      ],
+      "allAvailableCountries": [
+        "NO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_131",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NO"
+      ],
+      "allAvailableCountries": [
+        "NO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_182",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CA",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CA"
+      ],
+      "allAvailableCountries": [
+        "CA"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_209",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US"
+      ],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_210",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US"
+      ],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_211",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US"
+      ],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_212",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US"
+      ],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_219",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "GR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GR"
+      ],
+      "allAvailableCountries": [
+        "GR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_220",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "GR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GR"
+      ],
+      "allAvailableCountries": [
+        "GR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_221",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "RO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "RO"
+      ],
+      "allAvailableCountries": [
+        "RO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_231",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US"
+      ],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_232",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US"
+      ],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_235",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CA",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CA"
+      ],
+      "allAvailableCountries": [
+        "CA"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_236",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CA",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CA"
+      ],
+      "allAvailableCountries": [
+        "CA"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_237",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_238",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_239",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_240",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_241",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_242",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_243",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_250",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "HR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "HR"
+      ],
+      "allAvailableCountries": [
+        "HR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_253",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US"
+      ],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_270",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NO"
+      ],
+      "allAvailableCountries": [
+        "NO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_272",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "AT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "AT"
+      ],
+      "allAvailableCountries": [
+        "AT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_275",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "GB",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GB"
+      ],
+      "allAvailableCountries": [
+        "GB"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_276",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "GB",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GB"
+      ],
+      "allAvailableCountries": [
+        "GB"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_279",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_282",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ES",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ES"
+      ],
+      "allAvailableCountries": [
+        "ES"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_291",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "GR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GR"
+      ],
+      "allAvailableCountries": [
+        "GR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_296",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ES",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ES"
+      ],
+      "allAvailableCountries": [
+        "ES"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_297",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ES",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ES"
+      ],
+      "allAvailableCountries": [
+        "ES"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_EU_298",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ES",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ES"
+      ],
+      "allAvailableCountries": [
+        "ES"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_016",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "DZ",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "DZ"
+      ],
+      "allAvailableCountries": [
+        "DZ"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_017",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "DZ",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "DZ"
+      ],
+      "allAvailableCountries": [
+        "DZ"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_018",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "DZ",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "DZ"
+      ],
+      "allAvailableCountries": [
+        "DZ"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_041",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "EC",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "EC"
+      ],
+      "allAvailableCountries": [
+        "EC"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_042",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BO",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BO"
+      ],
+      "allAvailableCountries": [
+        "BO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_043",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BO",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BO"
+      ],
+      "allAvailableCountries": [
+        "BO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_045",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CU",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CU"
+      ],
+      "allAvailableCountries": [
+        "CU"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_050",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JM",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JM"
+      ],
+      "allAvailableCountries": [
+        "JM"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_072",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MX"
+      ],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_073",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MX"
+      ],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_074",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BR"
+      ],
+      "allAvailableCountries": [
+        "BR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_075",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BR"
+      ],
+      "allAvailableCountries": [
+        "BR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_076",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BR"
+      ],
+      "allAvailableCountries": [
+        "BR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_077",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BR"
+      ],
+      "allAvailableCountries": [
+        "BR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_078",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MA",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MA",
+        "DZ"
+      ],
+      "allAvailableCountries": [
+        "MA",
+        "DZ"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_086",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BO",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BO"
+      ],
+      "allAvailableCountries": [
+        "BO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_087",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BO",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BO"
+      ],
+      "allAvailableCountries": [
+        "BO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_088",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "GT",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GT"
+      ],
+      "allAvailableCountries": [
+        "GT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_089",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "GT",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GT"
+      ],
+      "allAvailableCountries": [
+        "GT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_101",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CL",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CL"
+      ],
+      "allAvailableCountries": [
+        "CL"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_102",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "EC",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "EC"
+      ],
+      "allAvailableCountries": [
+        "EC"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_103",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "EC",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "EC"
+      ],
+      "allAvailableCountries": [
+        "EC"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_104",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FJ",
+      "region": "oceania",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FJ"
+      ],
+      "allAvailableCountries": [
+        "FJ"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_106",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE",
+        "CO",
+        "EC"
+      ],
+      "allAvailableCountries": [
+        "PE",
+        "CO",
+        "EC"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_108",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "AR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "AR"
+      ],
+      "allAvailableCountries": [
+        "AR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_109",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "AR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "AR"
+      ],
+      "allAvailableCountries": [
+        "AR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_110",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "AR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "AR"
+      ],
+      "allAvailableCountries": [
+        "AR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_111",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "AR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "AR"
+      ],
+      "allAvailableCountries": [
+        "AR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_115",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_116",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_117",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_118",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_119",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_121",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MX"
+      ],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_122",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MX"
+      ],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_123",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MX"
+      ],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_124",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MX"
+      ],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_125",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MX"
+      ],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_126",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BR"
+      ],
+      "allAvailableCountries": [
+        "BR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_127",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TZ",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KE",
+        "TZ"
+      ],
+      "allAvailableCountries": [
+        "KE",
+        "TZ"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_128",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TZ",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "TZ"
+      ],
+      "allAvailableCountries": [
+        "TZ"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_129",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NG",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NG"
+      ],
+      "allAvailableCountries": [
+        "NG"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_130",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NG",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NG"
+      ],
+      "allAvailableCountries": [
+        "NG"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_131",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NG",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NG"
+      ],
+      "allAvailableCountries": [
+        "NG"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_132",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NG",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NG"
+      ],
+      "allAvailableCountries": [
+        "NG"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_133",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_134",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_135",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_136",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_137",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_138",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CL",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE",
+        "CL"
+      ],
+      "allAvailableCountries": [
+        "PE",
+        "CL"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_139",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_140",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_141",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP7_OT_143",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CL",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CL"
+      ],
+      "allAvailableCountries": [
+        "CL"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_AS_006",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MY",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MY",
+        "SG"
+      ],
+      "allAvailableCountries": [
+        "MY",
+        "SG"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_AS_010",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JO",
+      "region": "middle_east_caucasus",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JO"
+      ],
+      "allAvailableCountries": [
+        "JO"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_EU_001",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CH",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CH"
+      ],
+      "allAvailableCountries": [
+        "CH"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_EU_002",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NO"
+      ],
+      "allAvailableCountries": [
+        "NO"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_EU_005",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CH",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GB",
+        "CH"
+      ],
+      "allAvailableCountries": [
+        "GB",
+        "CH"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_EU_010",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BA",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BA"
+      ],
+      "allAvailableCountries": [
+        "BA"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_OT_002",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "AR",
+        "BR"
+      ],
+      "allAvailableCountries": [
+        "IT",
+        "AR",
+        "BR"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_OT_003",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "EC",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE",
+        "CO",
+        "BO",
+        "EC"
+      ],
+      "allAvailableCountries": [
+        "PE",
+        "CO",
+        "BO",
+        "EC"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_OT_004",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BR"
+      ],
+      "allAvailableCountries": [
+        "BR"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_OT_006",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "EC",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "EC"
+      ],
+      "allAvailableCountries": [
+        "EC"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_OT_010",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JM",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JM"
+      ],
+      "allAvailableCountries": [
+        "JM"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_OT_011",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TN",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "TN"
+      ],
+      "allAvailableCountries": [
+        "TN"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_OT_012",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TZ",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "TZ"
+      ],
+      "allAvailableCountries": [
+        "TZ"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_OT_015",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "SN",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "SN"
+      ],
+      "allAvailableCountries": [
+        "SN"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP9_OT_017",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JM",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JM"
+      ],
+      "allAvailableCountries": [
+        "JM"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1087",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1089",
+      "cohort": "W4_final_collection",
+      "foodType": "sweet_baked_dessert",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W4_final_collection|sweet_baked_dessert"
+    },
+    {
+      "foodId": "WP_D1093",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1094",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1096",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1099",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1102",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "CN",
+        "TW"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1103",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1106",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1108",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "TW"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1109",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "TW"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1110",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "TW"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1111",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "TW"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1113",
+      "cohort": "W4_final_collection",
+      "foodType": "sweet_baked_dessert",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "TW"
+      ],
+      "stratum": "W4_final_collection|sweet_baked_dessert"
+    },
+    {
+      "foodId": "WP_D1116",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "VN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "VN"
+      ],
+      "allAvailableCountries": [
+        "VN"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1117",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "VN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "VN"
+      ],
+      "allAvailableCountries": [
+        "VN"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1121",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "VN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "VN"
+      ],
+      "allAvailableCountries": [
+        "VN"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1123",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "VN",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "VN"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1124",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TH",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "TH"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1127",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "TH",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "TH"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1128",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "TH",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "TH"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1130",
+      "cohort": "W4_final_collection",
+      "foodType": "sweet_baked_dessert",
+      "country": "TH",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "TH"
+      ],
+      "stratum": "W4_final_collection|sweet_baked_dessert"
+    },
+    {
+      "foodId": "WP_D1136",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1139",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1141",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "MY",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MY"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1143",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "MY",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MY",
+        "ID"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1144",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "MY",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MY",
+        "ID"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1146",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "MY",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MY"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1150",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1151",
+      "cohort": "W4_final_collection",
+      "foodType": "sweet_baked_dessert",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W4_final_collection|sweet_baked_dessert"
+    },
+    {
+      "foodId": "WP_D1152",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN"
+      ],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1156",
+      "cohort": "W4_final_collection",
+      "foodType": "sweet_baked_dessert",
+      "country": "LK",
+      "region": "south_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "LK"
+      ],
+      "stratum": "W4_final_collection|sweet_baked_dessert"
+    },
+    {
+      "foodId": "WP_D1158",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "LK",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "LK"
+      ],
+      "allAvailableCountries": [
+        "LK"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1169",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1170",
+      "cohort": "W4_final_collection",
+      "foodType": "sweet_baked_dessert",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W4_final_collection|sweet_baked_dessert"
+    },
+    {
+      "foodId": "WP_D1171",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1185",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1186",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1187",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1188",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1189",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1190",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1191",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1219",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "UA",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "UA"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1221",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "UA",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "UA"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1222",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "UA",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "UA"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1308",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "AU",
+      "region": "oceania",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "AU"
+      ],
+      "allAvailableCountries": [
+        "AU"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1311",
+      "cohort": "W4_final_collection",
+      "foodType": "sweet_baked_dessert",
+      "country": "NZ",
+      "region": "oceania",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "NZ",
+        "AU"
+      ],
+      "stratum": "W4_final_collection|sweet_baked_dessert"
+    },
+    {
+      "foodId": "WP_D1342",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "AR",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "AR"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1343",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "AR",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "AR"
+      ],
+      "allAvailableCountries": [
+        "AR"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1345",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1346",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1347",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1350",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1352",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US"
+      ],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1353",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1354",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple"
+    },
+    {
+      "foodId": "WP_D1355",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1357",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    },
+    {
+      "foodId": "WP_D1360",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1361",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry"
+    },
+    {
+      "foodId": "WP_D1362",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal"
+    }
+  ],
+  "sample": [
+    {
+      "foodId": "WP7_EU_298",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ES",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ES"
+      ],
+      "allAvailableCountries": [
+        "ES"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "composite_or_origin_dependent_ingredients",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_001"
+    },
+    {
+      "foodId": "WP_D1355",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.23529411764705882,
+      "designWeight": 4.25,
+      "caseId": "F42_002"
+    },
+    {
+      "foodId": "WP_D1156",
+      "cohort": "W4_final_collection",
+      "foodType": "sweet_baked_dessert",
+      "country": "LK",
+      "region": "south_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "LK"
+      ],
+      "stratum": "W4_final_collection|sweet_baked_dessert",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.42857142857142855,
+      "designWeight": 2.3333333333333335,
+      "caseId": "F42_003"
+    },
+    {
+      "foodId": "WP_D1096",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_004"
+    },
+    {
+      "foodId": "WP5_OTX_007",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "EC",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "EC"
+      ],
+      "allAvailableCountries": [
+        "EC"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.15555555555555556,
+      "designWeight": 6.428571428571429,
+      "caseId": "F42_005"
+    },
+    {
+      "foodId": "WP7_EU_279",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "FR",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "FR"
+      ],
+      "allAvailableCountries": [
+        "FR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_006"
+    },
+    {
+      "foodId": "WP5_AS_010",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.22727272727272727,
+      "designWeight": 4.4,
+      "caseId": "F42_007"
+    },
+    {
+      "foodId": "WP5_AS_016",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.22727272727272727,
+      "designWeight": 4.4,
+      "caseId": "F42_008"
+    },
+    {
+      "foodId": "WP_D1190",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_009"
+    },
+    {
+      "foodId": "WP5_AS_025",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "JP",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JP"
+      ],
+      "allAvailableCountries": [
+        "JP"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.22727272727272727,
+      "designWeight": 4.4,
+      "caseId": "F42_010"
+    },
+    {
+      "foodId": "WP_D1102",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "CN",
+        "TW"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_011"
+    },
+    {
+      "foodId": "WP5_ASX_031",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "BD",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BD"
+      ],
+      "allAvailableCountries": [
+        "BD"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.22727272727272727,
+      "designWeight": 4.4,
+      "caseId": "F42_012"
+    },
+    {
+      "foodId": "WP7_EU_221",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "RO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "RO"
+      ],
+      "allAvailableCountries": [
+        "RO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "composite_or_origin_dependent_ingredients",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_013"
+    },
+    {
+      "foodId": "WP9_OT_010",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JM",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JM"
+      ],
+      "allAvailableCountries": [
+        "JM"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.26666666666666666,
+      "designWeight": 3.75,
+      "caseId": "F42_014"
+    },
+    {
+      "foodId": "WP6_OT_003",
+      "cohort": "W6_final_meal_enrichment",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "JM",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "JM"
+      ],
+      "allAvailableCountries": [
+        "JM"
+      ],
+      "stratum": "W6_final_meal_enrichment|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.5,
+      "designWeight": 2,
+      "caseId": "F42_015"
+    },
+    {
+      "foodId": "WP5_EU_004",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "IT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IT"
+      ],
+      "allAvailableCountries": [
+        "IT"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_016"
+    },
+    {
+      "foodId": "WP_D1158",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "LK",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "LK"
+      ],
+      "allAvailableCountries": [
+        "LK"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_017"
+    },
+    {
+      "foodId": "WP5_ASX_021",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "MM",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MM"
+      ],
+      "allAvailableCountries": [
+        "MM"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.22727272727272727,
+      "designWeight": 4.4,
+      "caseId": "F42_018"
+    },
+    {
+      "foodId": "WP_D1124",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TH",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "TH"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_019"
+    },
+    {
+      "foodId": "WP_D1106",
+      "cohort": "W4_final_collection",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W4_final_collection|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_020"
+    },
+    {
+      "foodId": "WP_D1113",
+      "cohort": "W4_final_collection",
+      "foodType": "sweet_baked_dessert",
+      "country": "TW",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "TW"
+      ],
+      "stratum": "W4_final_collection|sweet_baked_dessert",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.42857142857142855,
+      "designWeight": 2.3333333333333335,
+      "caseId": "F42_021"
+    },
+    {
+      "foodId": "WP5_EUX_019",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "HU",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "HU"
+      ],
+      "allAvailableCountries": [
+        "HU"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "sparse_recent_generic_records",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_022"
+    },
+    {
+      "foodId": "WP5_OT_009",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US"
+      ],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.15555555555555556,
+      "designWeight": 6.428571428571429,
+      "caseId": "F42_023"
+    },
+    {
+      "foodId": "WP5_EU_008",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "DE",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "DE"
+      ],
+      "allAvailableCountries": [
+        "DE"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "explicit_alternative_structure",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_024"
+    },
+    {
+      "foodId": "WP9_OT_011",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "TN",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "TN"
+      ],
+      "allAvailableCountries": [
+        "TN"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.26666666666666666,
+      "designWeight": 3.75,
+      "caseId": "F42_025"
+    },
+    {
+      "foodId": "WP_D1219",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "UA",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "UA"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_026"
+    },
+    {
+      "foodId": "WP_D1187",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "PT",
+      "region": "europe",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "PT"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "explicit_alternative_structure",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_027"
+    },
+    {
+      "foodId": "WP5_EUX_002",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "GB",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GB"
+      ],
+      "allAvailableCountries": [
+        "GB"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.15555555555555556,
+      "designWeight": 6.428571428571429,
+      "caseId": "F42_028"
+    },
+    {
+      "foodId": "WP_D1121",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "VN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "VN"
+      ],
+      "allAvailableCountries": [
+        "VN"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.23529411764705882,
+      "designWeight": 4.25,
+      "caseId": "F42_029"
+    },
+    {
+      "foodId": "WP7_OT_078",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MA",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MA",
+        "DZ"
+      ],
+      "allAvailableCountries": [
+        "MA",
+        "DZ"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_030"
+    },
+    {
+      "foodId": "WP7_EU_272",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "AT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "AT"
+      ],
+      "allAvailableCountries": [
+        "AT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "sparse_recent_generic_records",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_031"
+    },
+    {
+      "foodId": "WP7_OT_135",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PE",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PE"
+      ],
+      "allAvailableCountries": [
+        "PE"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_032"
+    },
+    {
+      "foodId": "WP_D1347",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.23529411764705882,
+      "designWeight": 4.25,
+      "caseId": "F42_033"
+    },
+    {
+      "foodId": "WP7_EU_235",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CA",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CA"
+      ],
+      "allAvailableCountries": [
+        "CA"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "sparse_recent_generic_records",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_034"
+    },
+    {
+      "foodId": "WP9_OT_006",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "EC",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "EC"
+      ],
+      "allAvailableCountries": [
+        "EC"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.26666666666666666,
+      "designWeight": 3.75,
+      "caseId": "F42_035"
+    },
+    {
+      "foodId": "WP7_AS_210",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "PH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "PH"
+      ],
+      "allAvailableCountries": [
+        "PH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_036"
+    },
+    {
+      "foodId": "WP7_AS_001",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "KR",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KR"
+      ],
+      "allAvailableCountries": [
+        "KR"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_037"
+    },
+    {
+      "foodId": "WP_D1146",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "MY",
+      "region": "east_southeast_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MY"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.23529411764705882,
+      "designWeight": 4.25,
+      "caseId": "F42_038"
+    },
+    {
+      "foodId": "WP5_ASX_037",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "MN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MN"
+      ],
+      "allAvailableCountries": [
+        "MN"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.15555555555555556,
+      "designWeight": 6.428571428571429,
+      "caseId": "F42_039"
+    },
+    {
+      "foodId": "WP5_ASX_013",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "KH",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "KH"
+      ],
+      "allAvailableCountries": [
+        "KH"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_040"
+    },
+    {
+      "foodId": "WP7_EU_038",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "IT",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IT"
+      ],
+      "allAvailableCountries": [
+        "IT"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_041"
+    },
+    {
+      "foodId": "WP7_AS_104",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NZ",
+      "region": "oceania",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "IN",
+        "NZ",
+        "CH"
+      ],
+      "allAvailableCountries": [
+        "IN",
+        "NZ",
+        "CH"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_042"
+    },
+    {
+      "foodId": "WP5_OTX_025",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "DZ",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "DZ"
+      ],
+      "allAvailableCountries": [
+        "DZ"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.15555555555555556,
+      "designWeight": 6.428571428571429,
+      "caseId": "F42_043"
+    },
+    {
+      "foodId": "WP_D1342",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "AR",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "AR"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_044"
+    },
+    {
+      "foodId": "WP5_EU_017",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "liquid_stew_curry",
+      "country": "GE",
+      "region": "middle_east_caucasus",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GE"
+      ],
+      "allAvailableCountries": [
+        "GE"
+      ],
+      "stratum": "W5_everyday_expansion|liquid_stew_curry",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "typical_optional_or_variant_roles",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_045"
+    },
+    {
+      "foodId": "WP_D1311",
+      "cohort": "W4_final_collection",
+      "foodType": "sweet_baked_dessert",
+      "country": "NZ",
+      "region": "oceania",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "NZ",
+        "AU"
+      ],
+      "stratum": "W4_final_collection|sweet_baked_dessert",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.42857142857142855,
+      "designWeight": 2.3333333333333335,
+      "caseId": "F42_046"
+    },
+    {
+      "foodId": "WP7_OT_102",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "EC",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "EC"
+      ],
+      "allAvailableCountries": [
+        "EC"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_047"
+    },
+    {
+      "foodId": "WP7_AS_186",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CN",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CN"
+      ],
+      "allAvailableCountries": [
+        "CN"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_048"
+    },
+    {
+      "foodId": "WP5_AS_037",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "MY",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "MY"
+      ],
+      "allAvailableCountries": [
+        "MY"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_049"
+    },
+    {
+      "foodId": "WP7_EU_211",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "US",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "US"
+      ],
+      "allAvailableCountries": [
+        "US"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_050"
+    },
+    {
+      "foodId": "WP9_OT_015",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "SN",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "SN"
+      ],
+      "allAvailableCountries": [
+        "SN"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "composite_or_origin_dependent_ingredients",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_051"
+    },
+    {
+      "foodId": "WP5_EUX_032",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NO",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NO"
+      ],
+      "allAvailableCountries": [
+        "NO"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.15555555555555556,
+      "designWeight": 6.428571428571429,
+      "caseId": "F42_052"
+    },
+    {
+      "foodId": "WP5_EUX_021",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CZ",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "CZ"
+      ],
+      "allAvailableCountries": [
+        "CZ"
+      ],
+      "stratum": "W5_everyday_expansion|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.15555555555555556,
+      "designWeight": 6.428571428571429,
+      "caseId": "F42_053"
+    },
+    {
+      "foodId": "WP_D1360",
+      "cohort": "W4_final_collection",
+      "foodType": "liquid_stew_curry",
+      "country": "MX",
+      "region": "americas",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "MX"
+      ],
+      "stratum": "W4_final_collection|liquid_stew_curry",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "explicit_alternative_structure",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_054"
+    },
+    {
+      "foodId": "WP7_AS_170",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "ID",
+      "region": "east_southeast_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "ID"
+      ],
+      "allAvailableCountries": [
+        "ID"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_055"
+    },
+    {
+      "foodId": "WP7_OT_131",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "NG",
+      "region": "africa",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "NG"
+      ],
+      "allAvailableCountries": [
+        "NG"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "typical_optional_or_variant_roles",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_056"
+    },
+    {
+      "foodId": "WP9_EU_005",
+      "cohort": "W9_all_country_census",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "CH",
+      "region": "europe",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "GB",
+        "CH"
+      ],
+      "allAvailableCountries": [
+        "GB",
+        "CH"
+      ],
+      "stratum": "W9_all_country_census|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.26666666666666666,
+      "designWeight": 3.75,
+      "caseId": "F42_057"
+    },
+    {
+      "foodId": "WP5_AS_041",
+      "cohort": "W5_everyday_expansion",
+      "foodType": "grain_dough_staple",
+      "country": "LK",
+      "region": "south_asia",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "LK"
+      ],
+      "allAvailableCountries": [
+        "LK"
+      ],
+      "stratum": "W5_everyday_expansion|grain_dough_staple",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.21052631578947367,
+      "designWeight": 4.75,
+      "caseId": "F42_058"
+    },
+    {
+      "foodId": "WP7_OT_087",
+      "cohort": "W7_country_fifty",
+      "foodType": "other_solid_or_generic_meal",
+      "country": "BO",
+      "region": "americas",
+      "contextKind": "meal_destination",
+      "allMealCountries": [
+        "BO"
+      ],
+      "allAvailableCountries": [
+        "BO"
+      ],
+      "stratum": "W7_country_fifty|other_solid_or_generic_meal",
+      "sampleArm": "probability",
+      "inclusionProbability": 0.07228915662650602,
+      "designWeight": 13.833333333333334,
+      "caseId": "F42_059"
+    },
+    {
+      "foodId": "WP_D1150",
+      "cohort": "W4_final_collection",
+      "foodType": "grain_dough_staple",
+      "country": "IN",
+      "region": "south_asia",
+      "contextKind": "culinary_country_nonmeal",
+      "allMealCountries": [],
+      "allAvailableCountries": [
+        "IN"
+      ],
+      "stratum": "W4_final_collection|grain_dough_staple",
+      "sampleArm": "risk_targeted",
+      "riskCriterion": "typical_optional_or_variant_roles",
+      "riskFallback": false,
+      "inclusionProbability": null,
+      "designWeight": null,
+      "caseId": "F42_060"
+    }
+  ],
+  "coverage": {
+    "probability": {
+      "foods": 48,
+      "countries": 33,
+      "countryCodes": [
+        "AR",
+        "BD",
+        "BO",
+        "CH",
+        "CN",
+        "CZ",
+        "DZ",
+        "EC",
+        "FR",
+        "GB",
+        "ID",
+        "IT",
+        "JM",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MA",
+        "MM",
+        "MN",
+        "MX",
+        "MY",
+        "NO",
+        "NZ",
+        "PE",
+        "PH",
+        "PT",
+        "TH",
+        "TN",
+        "TW",
+        "UA",
+        "US",
+        "VN"
+      ],
+      "regions": {
+        "africa": 3,
+        "americas": 12,
+        "east_southeast_asia": 18,
+        "europe": 9,
+        "oceania": 2,
+        "south_asia": 4
+      }
+    },
+    "risk": {
+      "foods": 12,
+      "countries": 12,
+      "countryCodes": [
+        "AT",
+        "CA",
+        "DE",
+        "ES",
+        "GE",
+        "HU",
+        "IN",
+        "MX",
+        "NG",
+        "PT",
+        "RO",
+        "SN"
+      ],
+      "regions": {
+        "africa": 2,
+        "americas": 2,
+        "europe": 6,
+        "middle_east_caucasus": 1,
+        "south_asia": 1
+      }
+    },
+    "combinedDescriptiveOnly": {
+      "foods": 60,
+      "countries": 43,
+      "countryCodes": [
+        "AR",
+        "AT",
+        "BD",
+        "BO",
+        "CA",
+        "CH",
+        "CN",
+        "CZ",
+        "DE",
+        "DZ",
+        "EC",
+        "ES",
+        "FR",
+        "GB",
+        "GE",
+        "HU",
+        "ID",
+        "IN",
+        "IT",
+        "JM",
+        "JP",
+        "KH",
+        "KR",
+        "LK",
+        "MA",
+        "MM",
+        "MN",
+        "MX",
+        "MY",
+        "NG",
+        "NO",
+        "NZ",
+        "PE",
+        "PH",
+        "PT",
+        "RO",
+        "SN",
+        "TH",
+        "TN",
+        "TW",
+        "UA",
+        "US",
+        "VN"
+      ],
+      "regions": {
+        "africa": 5,
+        "americas": 14,
+        "east_southeast_asia": 18,
+        "europe": 15,
+        "middle_east_caucasus": 1,
+        "oceania": 2,
+        "south_asia": 5
+      }
+    }
+  },
+  "riskShortages": []
+}

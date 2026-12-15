@@ -1,0 +1,3558 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Food roulette evidence and scope contract",
+  "description": "제안 데이터 계약. facts/증거 범위와 strict 평가를 구분하며 국가별 음식 수집 완료 또는 의료 적합성 검증을 뜻하지 않는다.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0-proposal"
+    },
+    "dataset_version": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "is_synthetic_dataset": {
+      "type": "boolean"
+    },
+    "production_eligible": {
+      "type": "boolean"
+    },
+    "geographies": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/geography"
+      }
+    },
+    "families": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/family"
+      }
+    },
+    "dishes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dish"
+      }
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/variant"
+      }
+    },
+    "menus": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/menu"
+      }
+    },
+    "ingredients": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ingredient"
+      }
+    },
+    "component_nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/component_node"
+      }
+    },
+    "component_edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/component_edge"
+      }
+    },
+    "portions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/portion"
+      }
+    },
+    "nutrients": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nutrient"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "assertions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/assertion"
+      }
+    },
+    "certifications": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/certification"
+      }
+    },
+    "cross_contact_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/cross_contact"
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/constraint"
+      }
+    },
+    "evaluations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evaluation"
+      }
+    },
+    "search_profiles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/search_profile"
+      }
+    },
+    "coverage_register": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/coverage_cell"
+      }
+    },
+    "active_selection": {
+      "type": "object",
+      "properties": {
+        "profile_id": {
+          "type": "string"
+        },
+        "profile_version": {
+          "type": "string"
+        },
+        "selection_version": {
+          "type": "string"
+        },
+        "no_filter_requested": {
+          "type": "boolean"
+        },
+        "active_hard_instances": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "constraint_id": {
+                "type": "string"
+              },
+              "constraint_version": {
+                "type": "string"
+              },
+              "rule_version": {
+                "type": "string"
+              },
+              "originating_option_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "original_input_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "constraint_id",
+              "constraint_version",
+              "rule_version",
+              "originating_option_ids",
+              "original_input_refs"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "profile_id",
+        "profile_version",
+        "selection_version",
+        "no_filter_requested",
+        "active_hard_instances"
+      ],
+      "additionalProperties": false,
+      "description": "현재 선택 원문에서 정규화한 인스턴스 집합. 동일 영양소의 상하한/다른 재료 요구도 모두 보존. 개인정보 원문은 외부 참조 가능. 인스턴스 params/scope는 constraints의 명시 버전에 고정."
+    }
+  },
+  "required": [
+    "schema_version",
+    "dataset_version",
+    "created_at",
+    "is_synthetic_dataset",
+    "production_eligible",
+    "geographies",
+    "families",
+    "dishes",
+    "variants",
+    "menus",
+    "ingredients",
+    "component_nodes",
+    "component_edges",
+    "portions",
+    "nutrients",
+    "sources",
+    "evidence",
+    "assertions",
+    "certifications",
+    "cross_contact_records",
+    "constraints",
+    "evaluations",
+    "search_profiles",
+    "coverage_register",
+    "active_selection"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "ref": {
+      "type": "object",
+      "properties": {
+        "entity": {
+          "type": "string",
+          "enum": [
+            "geography",
+            "family",
+            "dish",
+            "variant",
+            "menu",
+            "ingredient",
+            "source",
+            "evidence",
+            "assertion",
+            "certification",
+            "cross_contact",
+            "nutrient",
+            "constraint",
+            "search_profile",
+            "portion"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string",
+          "description": "명시된 버전만 참조; current 묵시적 참조 금지"
+        }
+      },
+      "required": [
+        "entity",
+        "id",
+        "version"
+      ],
+      "additionalProperties": false
+    },
+    "name": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string",
+          "description": "언어 태그; 모르면 und"
+        },
+        "script": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "local",
+            "romanized",
+            "translated",
+            "alias",
+            "search"
+          ]
+        },
+        "region_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "romanization_system": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "translation_review": {
+          "type": "string",
+          "enum": [
+            "original",
+            "machine_draft",
+            "reviewed",
+            "unresolved"
+          ]
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "text",
+        "language",
+        "script",
+        "role",
+        "region_ids",
+        "romanization_system",
+        "translation_review",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "common": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state"
+      ],
+      "additionalProperties": false
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "type": "string",
+          "enum": [
+            "concept",
+            "recipe",
+            "product",
+            "lot",
+            "menu",
+            "site",
+            "service_time"
+          ]
+        },
+        "subject_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "country_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "site_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "lot_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "valid_from": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "valid_until": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "as_of": {
+          "type": "string",
+          "description": "확인 기준 날짜; ISO 8601"
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "level",
+        "subject_ref",
+        "country_ids",
+        "site_ids",
+        "lot_ids",
+        "valid_from",
+        "valid_until",
+        "as_of",
+        "conditions"
+      ],
+      "additionalProperties": false,
+      "description": "상위의 넓은 이름/레시피 근거를 실제 업소/시간으로 승격하지 않음; 유효기간 null은 영구 보증 아님"
+    },
+    "geography": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "country",
+            "territory",
+            "region",
+            "culinary_region"
+          ]
+        },
+        "code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "code_system": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "code_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "parent_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "names": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/name"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "kind",
+        "code",
+        "code_system",
+        "code_version",
+        "parent_ids",
+        "names"
+      ],
+      "additionalProperties": false
+    },
+    "association": {
+      "type": "object",
+      "properties": {
+        "geography_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "relation": {
+          "type": "string",
+          "enum": [
+            "regional_tradition",
+            "widely_served",
+            "diaspora_tradition",
+            "modern_local_variant",
+            "origin_claim"
+          ]
+        },
+        "assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "geography_id",
+        "relation",
+        "assertion_ids"
+      ],
+      "additionalProperties": false
+    },
+    "family": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "names": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/name"
+          }
+        },
+        "external_term_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "names",
+        "external_term_refs"
+      ],
+      "additionalProperties": false
+    },
+    "dish": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "family_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "names": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/name"
+          }
+        },
+        "associations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/association"
+          }
+        },
+        "category_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "local_category_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "technique_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "occasion_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "description_assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "possible_same_as_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "family_ids",
+        "names",
+        "associations",
+        "category_terms",
+        "local_category_terms",
+        "technique_terms",
+        "occasion_terms",
+        "description_assertion_ids",
+        "possible_same_as_ids"
+      ],
+      "additionalProperties": false
+    },
+    "completeness": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "recipe_ingredient_list",
+            "composite_components",
+            "processing_aids",
+            "protein_presence",
+            "site_controls",
+            "portions",
+            "process_details"
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "partial",
+            "unknown"
+          ]
+        },
+        "applicable_constraint_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "domain",
+        "state",
+        "applicable_constraint_ids",
+        "assertion_ids"
+      ],
+      "additionalProperties": false,
+      "description": "완전성은 특정 범위와 조건에 대해 근거로 주장해야 함; 빈 배열은 없음의 증거가 아님"
+    },
+    "variant": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "dish_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "parent_variant_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "names": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/name"
+          }
+        },
+        "root_component_node_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "difference_assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "completeness": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/completeness"
+          }
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "source_recipe_evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "process_assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "portion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "dish_id",
+        "parent_variant_id",
+        "names",
+        "root_component_node_id",
+        "difference_assertion_ids",
+        "completeness",
+        "scope",
+        "source_recipe_evidence_ids",
+        "process_assertion_ids",
+        "portion_ids"
+      ],
+      "additionalProperties": false
+    },
+    "menu": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "dish_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "variant_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "venue_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "site_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "menu_item_key": {
+          "type": "string"
+        },
+        "menu_date": {
+          "type": "string"
+        },
+        "channel": {
+          "type": "string"
+        },
+        "option_selection": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "names": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/name"
+          }
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "portion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "dish_id",
+        "variant_id",
+        "venue_id",
+        "site_id",
+        "menu_item_key",
+        "menu_date",
+        "channel",
+        "option_selection",
+        "names",
+        "scope",
+        "assertion_ids",
+        "portion_ids"
+      ],
+      "additionalProperties": false,
+      "description": "이름이 같아도 레시피 변형의 성분을 실제 메뉴에 자동 상속하지 않음"
+    },
+    "ingredient": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "names": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/name"
+          }
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "simple",
+            "composite",
+            "unresolved_mixture"
+          ]
+        },
+        "scientific_taxon": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "organism_part": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "processing_state": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "external_terms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "namespace": {
+                "type": "string"
+              },
+              "identifier": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              },
+              "mapping": {
+                "type": "string",
+                "enum": [
+                  "exact",
+                  "broader",
+                  "narrower",
+                  "related"
+                ]
+              }
+            },
+            "required": [
+              "namespace",
+              "identifier",
+              "version",
+              "mapping"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "origin_assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "protein_assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "completeness": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/completeness"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "names",
+        "kind",
+        "scientific_taxon",
+        "organism_part",
+        "processing_state",
+        "external_terms",
+        "origin_assertion_ids",
+        "protein_assertion_ids",
+        "completeness"
+      ],
+      "additionalProperties": false
+    },
+    "component_node": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "subject_ref": {
+          "$ref": "#/$defs/ref"
+        }
+      },
+      "required": [
+        "id",
+        "subject_ref"
+      ],
+      "additionalProperties": false
+    },
+    "quantity": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lower": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "upper": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "basis": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "value",
+        "lower",
+        "upper",
+        "unit",
+        "basis",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "component_edge": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "parent_node_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "child_node_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "main",
+            "broth",
+            "sauce",
+            "garnish",
+            "cooking_fat",
+            "coating",
+            "starter",
+            "processing_aid",
+            "other"
+          ]
+        },
+        "presence": {
+          "type": "string",
+          "enum": [
+            "required",
+            "optional_unresolved",
+            "excluded_documented",
+            "unknown"
+          ]
+        },
+        "substitution_group": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "quantity": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/quantity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "parent_node_id",
+        "child_node_id",
+        "role",
+        "presence",
+        "substitution_group",
+        "quantity",
+        "assertion_ids"
+      ],
+      "additionalProperties": false,
+      "description": "그래프는 DAG; optional_unresolved를 제외된 재료처럼 취급 금지"
+    },
+    "portion": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "subject_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mass_g": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "volume_ml": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "edible_basis": {
+          "type": "string",
+          "enum": [
+            "edible_portion",
+            "as_purchased",
+            "unknown"
+          ]
+        },
+        "servings": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cooked_state": {
+          "type": "string",
+          "enum": [
+            "raw",
+            "cooked",
+            "as_served",
+            "unknown"
+          ]
+        },
+        "density_evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "subject_ref",
+        "amount",
+        "unit",
+        "mass_g",
+        "volume_ml",
+        "edible_basis",
+        "servings",
+        "cooked_state",
+        "density_evidence_ids",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "nutrient": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "subject_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "component_id": {
+          "type": "string",
+          "description": "성분 정의/코드 체계 포함; 탄수화물 정의 등 혼합 금지"
+        },
+        "component_definition": {
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lower": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "upper": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reporting_operator": {
+          "type": "string",
+          "enum": [
+            "eq",
+            "lt",
+            "lte",
+            "range",
+            "missing"
+          ]
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "denominator_amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "denominator_unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "portion_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "edible_basis": {
+          "type": "string",
+          "enum": [
+            "edible_portion",
+            "as_purchased",
+            "dry_matter",
+            "unknown"
+          ]
+        },
+        "preparation_state": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string",
+          "enum": [
+            "analytical",
+            "label",
+            "recipe_calculation",
+            "imputed",
+            "unknown"
+          ]
+        },
+        "method_detail": {
+          "type": "string"
+        },
+        "lod": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "loq": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "uncertainty_note": {
+          "type": "string"
+        },
+        "sample_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "database_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dataset_release": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "matching_grade": {
+          "type": "string",
+          "enum": [
+            "exact",
+            "qualified",
+            "approximate",
+            "unmatched"
+          ]
+        },
+        "yield_factor_evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "retention_factor_evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "subject_ref",
+        "component_id",
+        "component_definition",
+        "value",
+        "lower",
+        "upper",
+        "reporting_operator",
+        "unit",
+        "denominator_amount",
+        "denominator_unit",
+        "portion_id",
+        "edible_basis",
+        "preparation_state",
+        "method",
+        "method_detail",
+        "lod",
+        "loq",
+        "uncertainty_note",
+        "sample_ids",
+        "database_id",
+        "dataset_release",
+        "matching_grade",
+        "yield_factor_evidence_ids",
+        "retention_factor_evidence_ids",
+        "scope",
+        "evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "provider_family": {
+          "type": "string",
+          "description": "공통 원문을 재인용한 사이트들은 독립 제공자로 세지 않음"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "demand_conversation",
+            "culinary_identity",
+            "recipe_composition",
+            "manufacturer",
+            "menu_supply",
+            "certifier",
+            "composition_dataset",
+            "background",
+            "technical",
+            "synthetic_fixture"
+          ]
+        },
+        "language": {
+          "type": "string"
+        },
+        "published_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "updated_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "accessed_at": {
+          "type": "string"
+        },
+        "access_status": {
+          "type": "string",
+          "enum": [
+            "opened",
+            "snippet_only",
+            "blocked",
+            "not_available",
+            "not_applicable_synthetic"
+          ]
+        },
+        "license": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "terms_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reuse_scope": {
+          "type": "string"
+        },
+        "attribution": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "permission_status": {
+          "type": "string",
+          "enum": [
+            "allowed",
+            "restricted",
+            "unknown",
+            "not_applicable_synthetic"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "url",
+        "title",
+        "publisher",
+        "provider_family",
+        "role",
+        "language",
+        "published_at",
+        "updated_at",
+        "accessed_at",
+        "access_status",
+        "license",
+        "terms_url",
+        "reuse_scope",
+        "attribution",
+        "permission_status"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "source_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "locator": {
+          "type": "string",
+          "description": "문단/표/페이지/메뉴 항목; 페이지 전체만 참조 금지"
+        },
+        "content": {
+          "type": "string",
+          "description": "짧은 원문 또는 명시된 요약; 원문 전체 복제 금지"
+        },
+        "content_kind": {
+          "type": "string",
+          "enum": [
+            "short_quote",
+            "paraphrase",
+            "translation",
+            "synthetic_description"
+          ]
+        },
+        "language": {
+          "type": "string"
+        },
+        "verification_state": {
+          "type": "string",
+          "enum": [
+            "확인",
+            "존재만 확인",
+            "확인 불가",
+            "불일치"
+          ]
+        },
+        "verification_note": {
+          "type": "string"
+        },
+        "verified_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "source_id",
+        "locator",
+        "content",
+        "content_kind",
+        "language",
+        "verification_state",
+        "verification_note",
+        "verified_at",
+        "reviewer",
+        "scope"
+      ],
+      "additionalProperties": false,
+      "description": "verification_state는 원문과 요약 대조 상태이며 주장 참/실제 안전의 상태가 아님"
+    },
+    "evidence_link": {
+      "type": "object",
+      "properties": {
+        "evidence_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "relationship": {
+          "type": "string",
+          "enum": [
+            "supports",
+            "contradicts",
+            "context"
+          ]
+        },
+        "applicability_note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "evidence_id",
+        "relationship",
+        "applicability_note"
+      ],
+      "additionalProperties": false
+    },
+    "assertion": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "subject_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "predicate": {
+          "type": "string",
+          "enum": [
+            "identity",
+            "geographic_association",
+            "ingredient_present",
+            "ingredient_absent",
+            "animal_origin",
+            "contains_protein_from",
+            "processing_aid_origin",
+            "composition_complete",
+            "process_property",
+            "nutrient_value",
+            "certification_status",
+            "cross_contact_controls",
+            "search_term_equivalence",
+            "other"
+          ]
+        },
+        "object": {
+          "description": "정규화된 원료/원산/상태 등 주장 값. 형식은 predicate registry에 따른다.",
+          "type": [
+            "string",
+            "number",
+            "boolean",
+            "object",
+            "array",
+            "null"
+          ]
+        },
+        "truth": {
+          "type": "string",
+          "enum": [
+            "TRUE",
+            "FALSE",
+            "UNKNOWN"
+          ]
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "evidence_links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence_link"
+          }
+        },
+        "conflict_state": {
+          "type": "string",
+          "enum": [
+            "none",
+            "unresolved",
+            "resolved"
+          ]
+        },
+        "conflict_assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "resolution": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "resolved_by": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "resolved_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "unknown_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "subject_ref",
+        "predicate",
+        "object",
+        "truth",
+        "scope",
+        "evidence_links",
+        "conflict_state",
+        "conflict_assertion_ids",
+        "resolution",
+        "resolved_by",
+        "resolved_at",
+        "supersedes_assertion_ids",
+        "unknown_reason"
+      ],
+      "additionalProperties": false
+    },
+    "certification": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "subject_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "issuer": {
+          "type": "string"
+        },
+        "standard": {
+          "type": "string"
+        },
+        "standard_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "certificate_number": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verification_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "active",
+            "expired",
+            "suspended",
+            "revoked",
+            "unknown"
+          ]
+        },
+        "valid_from": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "valid_until": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "checked_at": {
+          "type": "string"
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "subject_ref",
+        "issuer",
+        "standard",
+        "standard_version",
+        "certificate_number",
+        "verification_url",
+        "status",
+        "valid_from",
+        "valid_until",
+        "checked_at",
+        "scope",
+        "assertion_ids"
+      ],
+      "additionalProperties": false,
+      "description": "issuer/standard가 사용자의 채택 기준에 맞는지 별도 검토; 지점/제품/로트 범위 확인"
+    },
+    "cross_contact": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "subject_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "site_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "process_id": {
+          "type": "string"
+        },
+        "target_ingredient_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "controls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "shared_equipment": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "statement_provider": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verification_method": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "change_events": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "subject_ref",
+        "site_id",
+        "process_id",
+        "target_ingredient_ids",
+        "controls",
+        "shared_equipment",
+        "statement_provider",
+        "verification_method",
+        "scope",
+        "assertion_ids",
+        "change_events"
+      ],
+      "additionalProperties": false,
+      "description": "이 기록은 관리조치에 대한 자료이지 오염위험 절대0 보증이 아님"
+    },
+    "constraint": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "label": {
+          "type": "string"
+        },
+        "rule_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "rule_version": {
+          "type": "string"
+        },
+        "intent": {
+          "type": "string"
+        },
+        "strength": {
+          "type": "string",
+          "enum": [
+            "hard",
+            "preference"
+          ]
+        },
+        "required_scope_levels": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "recipe",
+              "product",
+              "lot",
+              "menu",
+              "site",
+              "service_time"
+            ]
+          }
+        },
+        "required_evidence_domains": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "parameters": {
+          "type": "object",
+          "description": "명시적 금지원료/개인 상한/인증 기준; 질환명에서 임의 값 생성 금지",
+          "additionalProperties": true
+        },
+        "support_state": {
+          "type": "string",
+          "enum": [
+            "supported",
+            "partial",
+            "unsupported",
+            "unresolved_custom"
+          ]
+        },
+        "definition_evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "label",
+        "rule_id",
+        "rule_version",
+        "intent",
+        "strength",
+        "required_scope_levels",
+        "required_evidence_domains",
+        "parameters",
+        "support_state",
+        "definition_evidence_ids"
+      ],
+      "additionalProperties": false
+    },
+    "evaluation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "subject_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "constraint_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "rule_version": {
+          "type": "string"
+        },
+        "result": {
+          "type": "string",
+          "enum": [
+            "TRUE",
+            "FALSE",
+            "UNKNOWN"
+          ]
+        },
+        "evaluated_scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "reason_codes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "supported_match",
+              "confirmed_violation",
+              "missing_evidence",
+              "scope_mismatch",
+              "unresolved_variant",
+              "unresolved_conflict",
+              "stale_or_expired",
+              "unsupported",
+              "unresolved_custom",
+              "quantity_unknown",
+              "synthetic_not_production",
+              "evaluation_set_mismatch",
+              "evaluation_version_mismatch"
+            ]
+          }
+        },
+        "dataset_version": {
+          "type": "string"
+        },
+        "evaluated_at": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "constraint_version": {
+          "type": "string"
+        },
+        "profile_id": {
+          "type": "string"
+        },
+        "profile_version": {
+          "type": "string"
+        },
+        "selection_version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "subject_ref",
+        "constraint_id",
+        "rule_version",
+        "result",
+        "evaluated_scope",
+        "assertion_ids",
+        "reason_codes",
+        "dataset_version",
+        "evaluated_at",
+        "synthetic",
+        "constraint_version",
+        "profile_id",
+        "profile_version",
+        "selection_version"
+      ],
+      "additionalProperties": false
+    },
+    "search_profile": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "version": {
+          "type": "string"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "candidate",
+            "reviewed",
+            "published",
+            "quarantined",
+            "retired"
+          ]
+        },
+        "subject_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "language": {
+          "type": "string"
+        },
+        "base_term": {
+          "type": "string"
+        },
+        "variant_modifier": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "preserve_variant": {
+          "type": "boolean"
+        },
+        "fallback_profile_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "equivalence_assertion_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "test_state": {
+          "type": "string",
+          "enum": [
+            "untested",
+            "tested",
+            "needs_retest"
+          ]
+        },
+        "tests": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "tested_at": {
+                "type": "string"
+              },
+              "device_platform": {
+                "type": "string"
+              },
+              "app_installed": {
+                "anyOf": [
+                  {
+                    "type": "boolean"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "search_location": {
+                "type": "string"
+              },
+              "language": {
+                "type": "string"
+              },
+              "submitted_query": {
+                "type": "string"
+              },
+              "query_preserved": {
+                "type": "boolean"
+              },
+              "relevance_note": {
+                "type": "string"
+              },
+              "result_count_known": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "verified_dietary_restaurants": {
+                "const": false
+              }
+            },
+            "required": [
+              "tested_at",
+              "device_platform",
+              "app_installed",
+              "search_location",
+              "language",
+              "submitted_query",
+              "query_preserved",
+              "relevance_note",
+              "result_count_known",
+              "verified_dietary_restaurants"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "synthetic",
+        "review_state",
+        "subject_ref",
+        "language",
+        "base_term",
+        "variant_modifier",
+        "preserve_variant",
+        "fallback_profile_ids",
+        "equivalence_assertion_ids",
+        "test_state",
+        "tests"
+      ],
+      "additionalProperties": false,
+      "description": "검색 성공은 식당 식이 적합성 근거가 아니며 무관한 일반 음식 fallback은 명시적 사용자 선택 필요"
+    },
+    "coverage_cell": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "country_id": {
+          "type": "string",
+          "description": "데이터셋 내 안정적인 고유 ID; 이름 변경에 따라 바꾸지 않음"
+        },
+        "region_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "category_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "technique_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "occasion_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "source_languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "provider_families": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "unsearched",
+            "in_progress",
+            "reviewed_sample",
+            "blocked",
+            "not_applicable"
+          ]
+        },
+        "status_reason": {
+          "type": "string"
+        },
+        "discovered_records": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "deduplicated_dishes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "documented_variants": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reviewed_variants": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "eligible_counts_by_rule_version": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "unknown_reason_counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "last_batch_minutes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "new_unique_dishes_last_batch": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "gaps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "as_of": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "country_id",
+        "region_ids",
+        "category_terms",
+        "technique_terms",
+        "occasion_terms",
+        "source_languages",
+        "provider_families",
+        "status",
+        "status_reason",
+        "discovered_records",
+        "deduplicated_dishes",
+        "documented_variants",
+        "reviewed_variants",
+        "eligible_counts_by_rule_version",
+        "unknown_reason_counts",
+        "last_batch_minutes",
+        "new_unique_dishes_last_batch",
+        "gaps",
+        "as_of"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "is_synthetic_dataset": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "production_eligible": {
+            "const": false
+          }
+        }
+      }
+    }
+  ],
+  "x-semantic-invariants": [
+    "모든 ID는 데이터셋 전체에서 고유하고 명시 버전의 참조가 존재해야 한다.",
+    "component_edges는 DAG이며 모든 부모/자식 node가 존재해야 한다.",
+    "비어 있는 성분 배열/누락 필드는 부재가 아니다. 해당 제약과 범위의 완전성 근거 없이 absence TRUE 금지.",
+    "source/evidence의 확인 상태를 assertion truth나 strict 적합성으로 동일시하지 않는다.",
+    "synthetic 객체는 production 후보에 포함하지 않는다; 합성 증거는 확인으로 표시하지 않는다.",
+    "recipe의 assertion을 실제 menu/site/service_time에 자동 승격하지 않는다.",
+    "animal_origin과 contains_protein_from은 독립 predicate다.",
+    "optional_unresolved/substitution 선택은 확정 누락이 아니다.",
+    "부모 variant 태그를 자식에게 맹목 상속하지 않고 변경된 dependency를 재평가한다.",
+    "인증 issuer/standard/subject 범위와 유효기간이 일치하지 않으면 해당 조건 TRUE 금지.",
+    "정량 값의 성분정의/분모/단위/분량/방법/불확실성이 요구 기준에 맞아야 한다; 결측/LOQ를 부재0으로 바꾸지 않는다.",
+    "선택 원문을 매개변수·범위가 고정된 활성 hard constraint instance ID 집합으로 정규화한다. 후보·규칙·제약·프로필·선택·데이터 버전이 일치하는 평가가 각 인스턴스에 정확히 1개 있어야 한다. 평가 누락·중복·버전불일치는 UNKNOWN/차단. 그 뒤 hard 결과를 AND로 결합해 FALSE 하나라도 제외, UNKNOWN도 strict 제외. hard 없는 명시적 no-filter 흐름은 일반 발견이며 빈 평가로 특정 식이 적합을 주장하지 않는다.",
+    "허용/선호는 hard 금지 조건을 취소하지 않는다. 미지원 hard/free text는 조용히 무시하지 않는다.",
+    "모든 후보가 탈락하면 0개를 유지하고 자동완화/미확인 샘플 삽입을 하지 않는다.",
+    "정보탐색은 명시적 사용자 선택으로만 허용하고 적합/안전 주장을 하지 않는다.",
+    "동의어는 dish 수/추첨권을 늘리지 않는다; 여러 국가 연관은 세계 고유 음식 수의 합집합으로 센다.",
+    "지도 검색 지역과 음식 country를 분리한다. variant modifier 변경은 의미 축소를 명시한다.",
+    "지도 검색 결과를 판매/영업/식이 조건 충족 검증으로 취급하지 않는다.",
+    "conflict 해결/기각/근거 변경/인증 철회는 영향 assertion/evaluation의 재검토를 유발한다.",
+    "모든 의미 불변식은 JSON Schema 외 별도 검증과 원문 검토가 필요하다."
+  ],
+  "x-filter-semantics": {
+    "results": [
+      "TRUE",
+      "FALSE",
+      "UNKNOWN"
+    ],
+    "and_table": {
+      "TRUE,TRUE": "TRUE",
+      "TRUE,FALSE": "FALSE",
+      "TRUE,UNKNOWN": "UNKNOWN",
+      "FALSE,TRUE": "FALSE",
+      "FALSE,FALSE": "FALSE",
+      "FALSE,UNKNOWN": "FALSE",
+      "UNKNOWN,TRUE": "UNKNOWN",
+      "UNKNOWN,FALSE": "FALSE",
+      "UNKNOWN,UNKNOWN": "UNKNOWN"
+    },
+    "strict_eligible": "active hard constraint INSTANCE set == evaluated hard instance set, exactly one matching-version result per instance; then all results TRUE, sufficient scope, production_eligible and no synthetic dependency. Explicit no-filter flow makes no dietary claim.",
+    "preference": "eligible 후보의 순서/확률에만 적용",
+    "quantitative_upper_limit": "유효한 값 구간 [L,U]와 사용자 상한 T에 대해 U<=T이면 TRUE, L>T이면 FALSE, 그 외 UNKNOWN; 방법/범위 적합성이 선행",
+    "default_unknown_policy": "exclude_from_strict",
+    "exploration": "명시적으로 선택한 경우만; 적합 주장 없음",
+    "selection_completeness": "선택 원문을 매개변수·범위가 고정된 활성 hard constraint instance ID 집합으로 정규화한다. 후보·규칙·제약·프로필·선택·데이터 버전이 일치하는 평가가 각 인스턴스에 정확히 1개 있어야 한다. 평가 누락·중복·버전불일치는 UNKNOWN/차단. 그 뒤 hard 결과를 AND로 결합해 FALSE 하나라도 제외, UNKNOWN도 strict 제외. hard 없는 명시적 no-filter 흐름은 일반 발견이며 빈 평가로 특정 식이 적합을 주장하지 않는다."
+  },
+  "examples": [
+    {
+      "geographies": [
+        {
+          "id": "syn_geo_zz",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "kind": "country",
+          "code": null,
+          "code_system": null,
+          "code_version": null,
+          "parent_ids": [],
+          "names": [
+            {
+              "text": "가상 예시국",
+              "language": "ko",
+              "script": null,
+              "role": "local",
+              "region_ids": [],
+              "romanization_system": null,
+              "translation_review": "original",
+              "evidence_ids": []
+            }
+          ]
+        }
+      ],
+      "families": [
+        {
+          "id": "syn_family_bowl",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "names": [
+            {
+              "text": "합성 그릇 음식군",
+              "language": "ko",
+              "script": null,
+              "role": "local",
+              "region_ids": [],
+              "romanization_system": null,
+              "translation_review": "original",
+              "evidence_ids": []
+            }
+          ],
+          "external_term_refs": []
+        }
+      ],
+      "dishes": [
+        {
+          "id": "syn_dish_bowl",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "family_ids": [
+            "syn_family_bowl"
+          ],
+          "names": [
+            {
+              "text": "합성 채소 그릇",
+              "language": "ko",
+              "script": null,
+              "role": "local",
+              "region_ids": [],
+              "romanization_system": null,
+              "translation_review": "original",
+              "evidence_ids": []
+            }
+          ],
+          "associations": [
+            {
+              "geography_id": "syn_geo_zz",
+              "relation": "regional_tradition",
+              "assertion_ids": [
+                "syn_assert_identity"
+              ]
+            }
+          ],
+          "category_terms": [
+            "bowl"
+          ],
+          "local_category_terms": [],
+          "technique_terms": [
+            "mixed"
+          ],
+          "occasion_terms": [
+            "everyday"
+          ],
+          "description_assertion_ids": [
+            "syn_assert_identity"
+          ],
+          "possible_same_as_ids": []
+        }
+      ],
+      "variants": [
+        {
+          "id": "syn_variant_a",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "dish_id": "syn_dish_bowl",
+          "parent_variant_id": null,
+          "names": [
+            {
+              "text": "합성 채소 그릇 A: 소스 미확인",
+              "language": "ko",
+              "script": null,
+              "role": "local",
+              "region_ids": [],
+              "romanization_system": null,
+              "translation_review": "original",
+              "evidence_ids": []
+            }
+          ],
+          "root_component_node_id": "syn_node_variant",
+          "difference_assertion_ids": [],
+          "completeness": [
+            {
+              "domain": "recipe_ingredient_list",
+              "state": "partial",
+              "applicable_constraint_ids": [
+                "syn_constraint_vegan"
+              ],
+              "assertion_ids": [
+                "syn_assert_composition"
+              ]
+            }
+          ],
+          "scope": {
+            "level": "recipe",
+            "subject_ref": {
+              "entity": "variant",
+              "id": "syn_variant_a",
+              "version": "1"
+            },
+            "country_ids": [
+              "syn_geo_zz"
+            ],
+            "site_ids": [],
+            "lot_ids": [],
+            "valid_from": null,
+            "valid_until": null,
+            "as_of": "2026-10-28",
+            "conditions": [
+              "합성 구조 예시; 실제 음식·국가·성분 자료가 아님"
+            ]
+          },
+          "source_recipe_evidence_ids": [
+            "syn_ev_recipe"
+          ],
+          "process_assertion_ids": [],
+          "portion_ids": []
+        }
+      ],
+      "menus": [],
+      "ingredients": [
+        {
+          "id": "syn_ingredient_mix",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "names": [
+            {
+              "text": "합성 미확인 소스",
+              "language": "ko",
+              "script": null,
+              "role": "local",
+              "region_ids": [],
+              "romanization_system": null,
+              "translation_review": "original",
+              "evidence_ids": []
+            }
+          ],
+          "kind": "unresolved_mixture",
+          "scientific_taxon": null,
+          "organism_part": null,
+          "processing_state": null,
+          "external_terms": [],
+          "origin_assertion_ids": [
+            "syn_assert_origin"
+          ],
+          "protein_assertion_ids": [
+            "syn_assert_protein"
+          ],
+          "completeness": [
+            {
+              "domain": "composite_components",
+              "state": "unknown",
+              "applicable_constraint_ids": [
+                "syn_constraint_vegan"
+              ],
+              "assertion_ids": [
+                "syn_assert_composition"
+              ]
+            }
+          ]
+        }
+      ],
+      "component_nodes": [
+        {
+          "id": "syn_node_variant",
+          "subject_ref": {
+            "entity": "variant",
+            "id": "syn_variant_a",
+            "version": "1"
+          }
+        },
+        {
+          "id": "syn_node_sauce",
+          "subject_ref": {
+            "entity": "ingredient",
+            "id": "syn_ingredient_mix",
+            "version": "1"
+          }
+        }
+      ],
+      "component_edges": [
+        {
+          "id": "syn_edge_sauce",
+          "parent_node_id": "syn_node_variant",
+          "child_node_id": "syn_node_sauce",
+          "role": "sauce",
+          "presence": "required",
+          "substitution_group": null,
+          "quantity": null,
+          "assertion_ids": [
+            "syn_assert_composition"
+          ]
+        }
+      ],
+      "portions": [],
+      "nutrients": [],
+      "sources": [
+        {
+          "id": "syn_source_fixture",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "url": null,
+          "title": "직접 작성한 합성 구조 예시 — 외부 레시피 아님",
+          "publisher": "Codex synthetic fixture",
+          "provider_family": "synthetic",
+          "role": "synthetic_fixture",
+          "language": "ko",
+          "published_at": null,
+          "updated_at": null,
+          "accessed_at": "2026-10-28",
+          "access_status": "not_applicable_synthetic",
+          "license": null,
+          "terms_url": null,
+          "reuse_scope": "구조 설명용. 실제 음식 데이터로 재사용 금지.",
+          "attribution": null,
+          "permission_status": "not_applicable_synthetic"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "syn_ev_recipe",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "source_id": "syn_source_fixture",
+          "locator": "이 JSON의 examples[0]",
+          "content": "합성 소스의 성분을 의도적으로 미확인으로 둔다.",
+          "content_kind": "synthetic_description",
+          "language": "ko",
+          "verification_state": "확인 불가",
+          "verification_note": "실재 원문이 없는 합성 예시. 검증된 음식/레시피/나라가 아님.",
+          "verified_at": null,
+          "reviewer": null,
+          "scope": {
+            "level": "recipe",
+            "subject_ref": {
+              "entity": "variant",
+              "id": "syn_variant_a",
+              "version": "1"
+            },
+            "country_ids": [
+              "syn_geo_zz"
+            ],
+            "site_ids": [],
+            "lot_ids": [],
+            "valid_from": null,
+            "valid_until": null,
+            "as_of": "2026-10-28",
+            "conditions": [
+              "합성 구조 예시; 실제 음식·국가·성분 자료가 아님"
+            ]
+          }
+        }
+      ],
+      "assertions": [
+        {
+          "id": "syn_assert_identity",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "subject_ref": {
+            "entity": "dish",
+            "id": "syn_dish_bowl",
+            "version": "1"
+          },
+          "predicate": "identity",
+          "object": "합성 음식",
+          "truth": "UNKNOWN",
+          "scope": {
+            "level": "recipe",
+            "subject_ref": {
+              "entity": "dish",
+              "id": "syn_dish_bowl",
+              "version": "1"
+            },
+            "country_ids": [
+              "syn_geo_zz"
+            ],
+            "site_ids": [],
+            "lot_ids": [],
+            "valid_from": null,
+            "valid_until": null,
+            "as_of": "2026-10-28",
+            "conditions": [
+              "합성 구조 예시; 실제 음식·국가·성분 자료가 아님"
+            ]
+          },
+          "evidence_links": [
+            {
+              "evidence_id": "syn_ev_recipe",
+              "relationship": "context",
+              "applicability_note": "합성 구조의 설명만 제공; 실세계 주장을 뒷받침하지 않음"
+            }
+          ],
+          "conflict_state": "none",
+          "conflict_assertion_ids": [],
+          "resolution": null,
+          "resolved_by": null,
+          "resolved_at": null,
+          "supersedes_assertion_ids": [],
+          "unknown_reason": "synthetic_not_production"
+        },
+        {
+          "id": "syn_assert_composition",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "subject_ref": {
+            "entity": "variant",
+            "id": "syn_variant_a",
+            "version": "1"
+          },
+          "predicate": "composition_complete",
+          "object": false,
+          "truth": "UNKNOWN",
+          "scope": {
+            "level": "recipe",
+            "subject_ref": {
+              "entity": "variant",
+              "id": "syn_variant_a",
+              "version": "1"
+            },
+            "country_ids": [
+              "syn_geo_zz"
+            ],
+            "site_ids": [],
+            "lot_ids": [],
+            "valid_from": null,
+            "valid_until": null,
+            "as_of": "2026-10-28",
+            "conditions": [
+              "합성 구조 예시; 실제 음식·국가·성분 자료가 아님"
+            ]
+          },
+          "evidence_links": [
+            {
+              "evidence_id": "syn_ev_recipe",
+              "relationship": "context",
+              "applicability_note": "합성 구조의 설명만 제공; 실세계 주장을 뒷받침하지 않음"
+            }
+          ],
+          "conflict_state": "none",
+          "conflict_assertion_ids": [],
+          "resolution": null,
+          "resolved_by": null,
+          "resolved_at": null,
+          "supersedes_assertion_ids": [],
+          "unknown_reason": "synthetic_not_production"
+        },
+        {
+          "id": "syn_assert_origin",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "subject_ref": {
+            "entity": "ingredient",
+            "id": "syn_ingredient_mix",
+            "version": "1"
+          },
+          "predicate": "animal_origin",
+          "object": null,
+          "truth": "UNKNOWN",
+          "scope": {
+            "level": "recipe",
+            "subject_ref": {
+              "entity": "ingredient",
+              "id": "syn_ingredient_mix",
+              "version": "1"
+            },
+            "country_ids": [
+              "syn_geo_zz"
+            ],
+            "site_ids": [],
+            "lot_ids": [],
+            "valid_from": null,
+            "valid_until": null,
+            "as_of": "2026-10-28",
+            "conditions": [
+              "합성 구조 예시; 실제 음식·국가·성분 자료가 아님"
+            ]
+          },
+          "evidence_links": [
+            {
+              "evidence_id": "syn_ev_recipe",
+              "relationship": "context",
+              "applicability_note": "합성 구조의 설명만 제공; 실세계 주장을 뒷받침하지 않음"
+            }
+          ],
+          "conflict_state": "none",
+          "conflict_assertion_ids": [],
+          "resolution": null,
+          "resolved_by": null,
+          "resolved_at": null,
+          "supersedes_assertion_ids": [],
+          "unknown_reason": "synthetic_not_production"
+        },
+        {
+          "id": "syn_assert_protein",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "subject_ref": {
+            "entity": "ingredient",
+            "id": "syn_ingredient_mix",
+            "version": "1"
+          },
+          "predicate": "contains_protein_from",
+          "object": null,
+          "truth": "UNKNOWN",
+          "scope": {
+            "level": "recipe",
+            "subject_ref": {
+              "entity": "ingredient",
+              "id": "syn_ingredient_mix",
+              "version": "1"
+            },
+            "country_ids": [
+              "syn_geo_zz"
+            ],
+            "site_ids": [],
+            "lot_ids": [],
+            "valid_from": null,
+            "valid_until": null,
+            "as_of": "2026-10-28",
+            "conditions": [
+              "합성 구조 예시; 실제 음식·국가·성분 자료가 아님"
+            ]
+          },
+          "evidence_links": [
+            {
+              "evidence_id": "syn_ev_recipe",
+              "relationship": "context",
+              "applicability_note": "합성 구조의 설명만 제공; 실세계 주장을 뒷받침하지 않음"
+            }
+          ],
+          "conflict_state": "none",
+          "conflict_assertion_ids": [],
+          "resolution": null,
+          "resolved_by": null,
+          "resolved_at": null,
+          "supersedes_assertion_ids": [],
+          "unknown_reason": "synthetic_not_production"
+        }
+      ],
+      "certifications": [],
+      "cross_contact_records": [],
+      "constraints": [
+        {
+          "id": "syn_constraint_vegan",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "label": "합성 규칙: 동물 유래 원료 제외",
+          "rule_id": "syn_rule_exclude_animal_origin",
+          "rule_version": "synthetic-1",
+          "intent": "합성 예시의 미확인 원료 통과 방지 시연",
+          "strength": "hard",
+          "required_scope_levels": [
+            "recipe"
+          ],
+          "required_evidence_domains": [
+            "recipe_ingredient_list",
+            "composite_components",
+            "processing_aids"
+          ],
+          "parameters": {
+            "excluded_origin": "animal"
+          },
+          "support_state": "partial",
+          "definition_evidence_ids": []
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "syn_eval_vegan",
+          "subject_ref": {
+            "entity": "variant",
+            "id": "syn_variant_a",
+            "version": "1"
+          },
+          "constraint_id": "syn_constraint_vegan",
+          "rule_version": "synthetic-1",
+          "result": "UNKNOWN",
+          "evaluated_scope": {
+            "level": "recipe",
+            "subject_ref": {
+              "entity": "variant",
+              "id": "syn_variant_a",
+              "version": "1"
+            },
+            "country_ids": [
+              "syn_geo_zz"
+            ],
+            "site_ids": [],
+            "lot_ids": [],
+            "valid_from": null,
+            "valid_until": null,
+            "as_of": "2026-10-28",
+            "conditions": [
+              "합성 구조 예시; 실제 음식·국가·성분 자료가 아님"
+            ]
+          },
+          "assertion_ids": [
+            "syn_assert_composition",
+            "syn_assert_origin"
+          ],
+          "reason_codes": [
+            "missing_evidence",
+            "synthetic_not_production"
+          ],
+          "dataset_version": "synthetic-structure-example-1",
+          "evaluated_at": "2026-10-28",
+          "synthetic": true,
+          "constraint_version": "1",
+          "profile_id": "syn_profile",
+          "profile_version": "1",
+          "selection_version": "1"
+        }
+      ],
+      "search_profiles": [
+        {
+          "id": "syn_search_en",
+          "version": "1",
+          "synthetic": true,
+          "review_state": "candidate",
+          "subject_ref": {
+            "entity": "variant",
+            "id": "syn_variant_a",
+            "version": "1"
+          },
+          "language": "en",
+          "base_term": "SYNTHETIC EXAMPLE BOWL",
+          "variant_modifier": "SYNTHETIC UNVERIFIED SAUCE",
+          "preserve_variant": true,
+          "fallback_profile_ids": [],
+          "equivalence_assertion_ids": [],
+          "test_state": "untested",
+          "tests": []
+        }
+      ],
+      "coverage_register": [
+        {
+          "id": "syn_coverage_1",
+          "country_id": "syn_geo_zz",
+          "region_ids": [],
+          "category_terms": [
+            "bowl"
+          ],
+          "technique_terms": [
+            "mixed"
+          ],
+          "occasion_terms": [
+            "everyday"
+          ],
+          "source_languages": [
+            "ko"
+          ],
+          "provider_families": [
+            "synthetic"
+          ],
+          "status": "unsearched",
+          "status_reason": "실세계 수집 없음; 합성 레코드1건을 실자료 지표에 산입하지 않음",
+          "discovered_records": 0,
+          "deduplicated_dishes": 0,
+          "documented_variants": 0,
+          "reviewed_variants": 0,
+          "eligible_counts_by_rule_version": {},
+          "unknown_reason_counts": {},
+          "last_batch_minutes": 0,
+          "new_unique_dishes_last_batch": 0,
+          "gaps": [
+            "실자료 전체 미수집"
+          ],
+          "as_of": "2026-10-28"
+        }
+      ],
+      "schema_version": "0.1.0-proposal",
+      "dataset_version": "synthetic-structure-example-1",
+      "created_at": "2026-10-28",
+      "is_synthetic_dataset": true,
+      "production_eligible": false,
+      "active_selection": {
+        "profile_id": "syn_profile",
+        "profile_version": "1",
+        "selection_version": "1",
+        "no_filter_requested": false,
+        "active_hard_instances": [
+          {
+            "constraint_id": "syn_constraint_vegan",
+            "constraint_version": "1",
+            "rule_version": "synthetic-1",
+            "originating_option_ids": [
+              "E001"
+            ],
+            "original_input_refs": [
+              "synthetic_selection:vegan"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

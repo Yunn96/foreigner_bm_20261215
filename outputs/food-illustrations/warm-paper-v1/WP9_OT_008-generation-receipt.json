@@ -1,0 +1,18 @@
+{
+  "id": "WP9_OT_008",
+  "basePromptSha256": "9be5c934f967fe2e298e7811c9733958a2e637e8e64177b91e1ea8a5810059d9",
+  "sourceUrls": [
+    "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Costa_Rica",
+    "https://www.tiaflorita.tv/receta_pastas/chop-suey/",
+    "https://www.tiaflorita.tv/biografia"
+  ],
+  "scope": "Representative visual morphology based on source-linked partial catalog facts and directly read descriptions; no ingredient-data correction, full recipe or dietary suitability claim.",
+  "limitations": [
+    "Wikipedia confirms local dish but catalog direct ingredient field remains empty. Chef Flora Sobrado de Echandi's published recipe (ingredients and method lines 41–77) and author biography (42–46) were directly read for one illustration's noodle serving form. No catalog/dietary update, institutional-source-policy admission or complete-recipe assertion."
+  ],
+  "prompt": "Use case: stylized-concept. Create ONE standalone food illustration for BiteTrip. Style reference only: attached warm-paper board. Use soft gouache brushwork, fine paper grain inside objects, warm ivory ceramics where appropriate, natural appetizing colors, friendly rounded shapes and refined editorial clarity. Do not copy its four-panel layout or unrelated foods. No text, flags, logos, hands, faces, utensils or decorative ingredients. Single whole food/serving centered in a square canvas, 15 percent clear padding, transparent background with no paper rectangle or circle. Three-quarter overhead view; characteristic silhouette and preparation must read at 96px. No photograph, heavy outlines or shiny 3D. Do not make different foods into the same generic bowl. The art is one representative preparation, not proof of ingredients, absence, completeness or dietary suitability.\nSubject identity: Costa Rican chop suey (코스타리카식 찹수이). Local names: . Cultural context: CR. Food categories: main.\nDepict the recognizable traditional serving shape of this specifically named food. Choose ONE coherent representative preparation. Preserve its distinct texture, silhouette, cooking method and serving form. Do not turn bread/pastry/grilled food into a soup bowl. Keep accompaniments minimal.\nExisting partial ingredient evidence for context (do not place every ingredient visibly; optional and regional alternatives are NOT all simultaneously present): {}.\nNo verified ingredient breakdown is available for this record. Create a representative visual of the named food only; mark no dietary claims. Do not present invented ingredients as verified facts.\nOnly create this ONE food image; no collage. Reproduce the warm-paper reference art direction, not any unrelated dish in it.\nVisual form clarification for this one representative illustration: Costa Rican chop suey: illustrate the single published Tia Florita noodle-serving recipe, with long Chinese noodles beneath a glossy lightly thickened mixture of thin chicken and pork strips, shrimp, carrot, onion, celery, bean sprouts and sweet pepper. One plate with noodles clearly present. This visual choice is not a completed ingredient record for every Costa Rican chop suey.",
+  "referenced_image_paths": [
+    "/Users/jeongyun_shin/foreigner_bm/outputs/food-illustration-styles/retro-refinement/b-warm-print.png"
+  ],
+  "transparent_background": true
+}

@@ -1,0 +1,2651 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-04",
+  "reviewer": "followup_adjudication_b",
+  "counts": {
+    "cases": 20,
+    "decisions": 93,
+    "kinds": {
+      "possible": 86,
+      "core": 4,
+      "unknown": 3
+    },
+    "assignedSignalPairs": 91,
+    "pastDefiniteMissConfirmed": 0,
+    "pastScopeOverexclusionPairsCorrected": 4,
+    "pastScopeOverexclusionFoods": 1,
+    "prospectiveCoreFoodCount": 1,
+    "prospectiveCorePairCount": 4,
+    "referencePossibleToUnknownPairs": 2,
+    "trueOrPassDecisions": 0,
+    "integrationFollowupPairs": 1
+  },
+  "cases": [
+    {
+      "caseId": "BTH012",
+      "foodId": "WP_D182",
+      "nameEn": "Turkey rice",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "대만 칠면조밥 일반명. 전통형의 라드·샬롯은 선택 가능한 조리 형태로 기록한다.",
+      "decisionKo": "전통형을 모든 식당에 필수로 전용하지 않고 P001/P008을 가능 충돌로 보류한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chiayi_turkey_rice",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Preparation L128,138–139",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "기본형은 칠면조·밥·육즙·간장이다. 라드와 샬롯은 전통 조리형이며 식당별 차이가 명시된다."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lard",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L201",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "라드는 돼지 지방 조직에서 얻는 지방이다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH013",
+      "foodId": "WP_D476",
+      "nameEn": "Okpa",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "오크파 일반명. 가재는 선택, 양파는 일반 사용 재료이며 필수가 아니다.",
+      "decisionKo": "원문의 optional 가재·generally used 양파를 보강한다. 확정 제외로 승격하지 않는다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Okpa",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox / Preparations L119–139",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "가재는 명시적으로 선택이며 양파는 일반 사용 재료다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH016",
+      "foodId": "WP7_EU_141",
+      "nameEn": "Ražnjići",
+      "category": "scope_conflict_resolved_to_possible",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "라즈니치 일반명. 기존 출처의 고기 또는 채소 형태를 모두 포함하며 전용 문서의 고기 정의와 범위 차이를 보존한다.",
+      "decisionKo": "전용 문서는 고기, 기존 표는 고기 또는 채소다. 현행 표시가 고기형으로 한정되지 않아 E001–E004의 확정 제외를 가능 충돌·탐색 보류로 낮춘다. 채소형 적합을 뜻하지 않는다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Barbecue table L247–261",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "현재 데이터의 근거 표는 라즈니치에 고기 또는 채소를 인정하며 닭·돼지·베이컨말이를 구분한다."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ra%C5%BEnji%C4%87i",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L116–117",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "전용 문서는 구운 고기 꼬치로 정의한다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "fail",
+          "assignedSignal": true,
+          "adjudication": "scope_overexclusion_corrected_to_possible",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": true,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "fail",
+          "assignedSignal": true,
+          "adjudication": "scope_overexclusion_corrected_to_possible",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": true,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "fail",
+          "assignedSignal": true,
+          "adjudication": "scope_overexclusion_corrected_to_possible",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": true,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "fail",
+          "assignedSignal": true,
+          "adjudication": "scope_overexclusion_corrected_to_possible",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": true,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "scope_conflict_resolved_to_possible",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "scope_conflict_resolved_to_possible",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        }
+      ],
+      "rejectedInferences": [
+        "전용 문서의 고기 정의만 선택하여 기존 출처의 채소 대안을 지우는 판단",
+        "possible을 pass 또는 채식 적합으로 읽는 판단"
+      ],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH023",
+      "foodId": "WP_D039",
+      "nameEn": "Laksa",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "락사 일반명. 닭·새우·생선과 파류는 지역별·선택형이며 모든 락사에서 동시에 필수라고 보지 않는다.",
+      "decisionKo": "서술된 토핑/지역형을 선택 또는 변형 재료로 연결한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Laksa",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Soup / Regional variations L170,204–211,233,263",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "닭·생선·새우 토핑 및 파류는 지역형과 일반 사용 문맥에 분포한다. 모든 락사의 필수 재료 목록이 아니다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH024",
+      "foodId": "WP7_EU_005",
+      "nameEn": "Pyttipanna",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "피티판나 일반명. 채식형·쇠고기형·연어형·크림형을 공통 필수 조합으로 합치지 않는다.",
+      "decisionKo": "원문이 채식·비건 변형을 명시하여 일반명에는 모든 동물성 재료를 가능 충돌로 남긴다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pyttipanna",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L128–131",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "기본 설명은 고기·감자·양파이나 채식형도 명시한다. 쇠고기형·크림형과 달걀 고명을 분리한다."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Swedish_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Traditional dishes L234–256",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "Pyttipanna에는 베이컨 등을 더하거나 고기 대신 연어를 사용하는 형태가 있다."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L200–211",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "일반 베이컨은 염장 돼지고기로 정의하지만 다른 동물·식물 대체품도 따로 명시한다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH026",
+      "foodId": "WP_D1066",
+      "nameEn": "Loco moco",
+      "category": "prospective_named_composition_resolution",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "전통 햄버그스테이크형 로코모코에 한정. Loco_moco·Cuisine_of_Hawaii의 명시 성분과 Hamburg_steak의 다진 쇠고기 정의를 연결하며 다른 단백질의 loco 변형은 포함하지 않는다.",
+      "decisionKo": "이름·범위를 전통 햄버그스테이크형으로 명시하는 전향적 교정이다. 과거 축종 미해결 범위의 확정 오류 수로 소급 합산하지 않는다. 통합 검사에서 남은 P008 후보는 전통/비전통 조리 범위가 달라 unknown 보류로 닫았다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loco_moco",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox / Lead / Popularity L140–147,164",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "전통형은 햄버그스테이크/햄버거 패티·밥·그레이비·달걀이다. 다른 단백질 형태는 별도 이름으로 구분한다. 구운 양파는 비전통 추가형으로 구분된다."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hamburg_steak",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox / Lead / Historical context L129–144",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "햄버그스테이크를 다진 쇠고기 패티로 정의한다. 이 정의를 명시적으로 지정한 전통 로코모코에만 연결한다. 역사 절의 양파 서빙은 현재 로코모코의 필수 배합 근거로 쓰지 않는다."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cuisine_of_Hawaii",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Dishes L362–370",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "로코모코를 햄버그스테이크가 든 밥·그레이비·달걀로 설명한다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "prospective_named_composition_resolution",
+          "proposedKind": "core",
+          "proposedAppResult": "FALSE",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "전통형에 명시된 햄버그스테이크의 다진 쇠고기가 이 제외 조건과 충돌한다. 다른 단백질의 loco 또는 실제 업소 배합에는 전용하지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "prospective_named_composition_resolution",
+          "proposedKind": "core",
+          "proposedAppResult": "FALSE",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "전통형에 명시된 햄버그스테이크의 다진 쇠고기가 이 제외 조건과 충돌한다. 다른 단백질의 loco 또는 실제 업소 배합에는 전용하지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "prospective_named_composition_resolution",
+          "proposedKind": "core",
+          "proposedAppResult": "FALSE",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "전통형에 명시된 햄버그스테이크의 다진 쇠고기가 이 제외 조건과 충돌한다. 다른 단백질의 loco 또는 실제 업소 배합에는 전용하지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "prospective_named_composition_resolution",
+          "proposedKind": "core",
+          "proposedAppResult": "FALSE",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "전통형에 명시된 햄버그스테이크의 다진 쇠고기가 이 제외 조건과 충돌한다. 다른 단백질의 loco 또는 실제 업소 배합에는 전용하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "current_composition_allium_scope_unresolved_hold",
+          "proposedKind": "unknown",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "구운 양파는 Loco_moco 본문에서 비전통 추가형으로 설명한다. 현재 표시한 전통 햄버그스테이크형의 파류 포함 범위와 패티·그레이비 내부 성분은 확인하지 못했으므로 탐색에서 보류한다. 파류 부재나 적합 판정이 아니다.",
+          "followupPatternCandidate": true
+        }
+      ],
+      "rejectedInferences": [
+        "hamburger라는 이름만으로 모든 햄버거·로코모코 변형의 축종을 정하는 일반 규칙",
+        "과거 그레이비의 성분·축종을 추정해 확정 제외하는 판단",
+        "비전통 구운 양파 또는 19세기 햄버그스테이크의 양파 서빙을 현재 전통 로코모코의 필수 파류로 전용"
+      ],
+      "referenceCorrections": [
+        "E002/E004/E005의 과거 possible은 구체 전통형 정의를 확인한 뒤 전향적으로 core",
+        "P002의 과거 unknown은 구체 전통형 정의를 확인한 뒤 전향적으로 core"
+      ],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ],
+      "followupPatternAdjudication": {
+        "optionId": "P008",
+        "previousAssignedSignal": false,
+        "status": "source_scope_checked_unresolved_held",
+        "newSourceRound": false,
+        "basis": "Already directly read Loco_moco L140–147 and Hamburg_steak L129–144; no added source or food."
+      }
+    },
+    {
+      "caseId": "BTH030",
+      "foodId": "WP5_OTX_023",
+      "nameEn": "Lablabi",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "마늘·커민·병아리콩·빵 기본 라블라비에 일반 추가하는 달걀·참치를 구분한다. Hergma 소족형을 기본형에 합치지 않는다.",
+      "decisionKo": "일반 추가 재료를 core로 바꾸지 않고 조건별 보류 연결만 보강한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lablabi",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox / Lead / Variations L131–152",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "기본형은 병아리콩·마늘·커민·빵이며 달걀과 참치는 일반 사용 재료다. 소족형은 Hergma라는 변형이다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        }
+      ],
+      "rejectedInferences": [
+        "Hergma 소족형의 소고기를 기본 라블라비의 필수 재료로 전용"
+      ],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH033",
+      "foodId": "WP_D301",
+      "nameEn": "Paella",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "파에야 일반명. 명시 지역형의 닭·토끼·달팽이와 해산물형을 구별한다. 역사적 마늘 배합만으로 현재 일반형의 파류를 확정하지 않는다.",
+      "decisionKo": "동물 재료는 변형별 가능 충돌로 보류한다. P008은 역사적 배합을 현재형에 전용한 참조를 unknown으로 수정한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paella",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Versions L185–191,230–250",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "닭·토끼·달팽이·해산물 형태가 나뉜다. 마늘의 optional 문장은 19세기말 배합 문맥이어서 현재 일반형의 고정 판정에 전용하지 않는다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "reference_scope_unresolved_hold",
+          "proposedKind": "unknown",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "마늘의 optional 문장은 19세기말 조리 배합 문맥이다. 현재 선택한 일반형의 명시된 파류 포함 범위는 확정하지 않고 탐색에서 보류한다."
+        }
+      ],
+      "rejectedInferences": [
+        "19세기말 마늘 선택 배합을 현행 모든 파에야의 공통 재료로 전용"
+      ],
+      "referenceCorrections": [
+        "P008 possible→unknown: historical recipe evidence not established for current broad food"
+      ],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH036",
+      "foodId": "WP_D846",
+      "nameEn": "Czernina",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "체르니나의 혈액 대안 중 돼지피는 선택형이며 모든 형태의 필수 성분은 아니다.",
+      "decisionKo": "기존 선택 돼지피와 P001을 연결해 가능 충돌 보류한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Czernina",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox / Lead L131–138",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "오리피가 전통형이며 토끼피·돼지피 대안이 명시된다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH037",
+      "foodId": "WP6_AS_001",
+      "nameEn": "Nepalese chow mein",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "네팔 차우멘에서 물소고기·양파는 often이라고 기록된 흔한 형태이며 모든 변형에 필수인 것은 아니다.",
+      "decisionKo": "물소고기·양파의 typical 범위를 유지하여 보류 연결을 보강한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chow_mein",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Nepalese cuisine L269",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "네팔 차우멘은 물소고기·양파·채소로 흔히 조리한다고 서술한다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH039",
+      "foodId": "WP_D044",
+      "nameEn": "Dhokla",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "도클라 일반명. 치즈 도클라는 이름 붙은 변형이며 기본 쌀·콩 반죽 전체의 필수 유제품이 아니다.",
+      "decisionKo": "치즈라는 명명 변형의 가능성만 연결한다. 레시피 전체·치즈제품 구성은 미확인이다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dhokla",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Preparation / Types L148–172",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "일반 찐 반죽과 별도로 cheese dhokla라는 변형을 명시한다."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox / Lead L314–324",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "치즈는 우유를 이용한 유제품으로 정의한다. 레닛의 출처나 모든 치즈의 첨가물은 추정하지 않는다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH040",
+      "foodId": "WP_D148",
+      "nameEn": "Pavlova",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "파블로바의 휘핑크림은 보통 토핑으로, 머랭 전체에 필수 유제품이라고 하지 않는다.",
+      "decisionKo": "기존 typical 휘핑크림으로 E004 가능 충돌을 보류한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pavlova",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L149–154",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "달걀흰자·설탕 머랭이 핵심이며 휘핑크림은 보통 토핑이다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH044",
+      "foodId": "WP_D125",
+      "nameEn": "Chilaquiles",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "칠라킬레스의 닭고기는 선택, 유제품·양파는 흔한 고명, 달걀은 선택 곁들임이다.",
+      "decisionKo": "닭고기·유제품·파류를 필수로 올리지 않고 보류 연결한다. 달걀은 본체 재료와 구별한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chilaquiles",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Ingredients and variations L145",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "닭고기는 가끔 추가되고 크레마·치즈·양파는 흔한 고명이다. 달걀은 곁들임 문맥이다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH045",
+      "foodId": "WP_D249",
+      "nameEn": "Mallung",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "말룽의 채소·코코넛 기본형과 말디브생선·양파·샬롯·마늘 추가 형태를 구분한다.",
+      "decisionKo": "일반 추가 생선과 파류를 보강하되 core로 바꾸지 않는다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mallung",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox / Lead L110–116",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "양파·말디브생선은 일반 사용 재료이고 샬롯·마늘 등 추가 재료를 나열한다."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Maldives_fish",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L118–120",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "말디브생선은 보존 처리한 참치이며 다른 명시 어종도 기술한다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH048",
+      "foodId": "WP_D1104",
+      "nameEn": "Laobing",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "라오빙은 플레인과 일부 파 속 형태가 있으며 파는 모든 빵의 필수 재료가 아니다.",
+      "decisionKo": "선택 파 성분을 P008 가능 충돌 보류로 연결한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Laobing",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L135–136",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "대부분 플레인이고 일부 빵에 파 또는 흑설탕 속이 들어간다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH051",
+      "foodId": "WP_D390",
+      "nameEn": "Mantı (Turkish)",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "터키 만티. 고기 속 형태·속 없는 형태·요구르트/버터/파류 토핑을 구별하며 범세계 만티의 소고기를 터키형의 축종으로 단정하지 않는다.",
+      "decisionKo": "터키 직접 항목의 다진 고기·지역 가금류와 토핑으로 가능 충돌을 기록한다. P002는 터키 축종 근거 부족으로 unknown 보류한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Manti_(food)",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Turkish section L158–165,212–224",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "범세계 만티에는 양·소 설명이 있으나 터키 절에는 닭·메추리·거위와 속 없는 만티도 있어 터키 전체의 필수 고기로 단정하지 않는다."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Manti table L553–554",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "다진 고기 속, 흔한 양파 및 마늘 요구르트·버터 토핑을 서술하고 지역별 닭·메추리도 명시한다. 소 축종은 이 터키 항목에 특정하지 않는다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "reference_scope_unresolved_hold",
+          "proposedKind": "unknown",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "범세계 만티의 양고기·소고기 설명만으로 터키 만티의 축종을 확정할 수 없다. 현재형의 소 원료는 미확인으로 탐색에서 보류한다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        }
+      ],
+      "rejectedInferences": [
+        "중앙아시아·아프가니스탄 만티의 축종을 터키 만티에 전용",
+        "속 없는 만티가 있으므로 모든 터키 만티를 고기 필수로 고정"
+      ],
+      "referenceCorrections": [
+        "P002 possible→unknown: global manti species not specifically established for Turkish composition"
+      ],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH053",
+      "foodId": "WP5_AS_030",
+      "nameEn": "Yangzhou fried rice",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "양저우 볶음밥의 돼지·새우는 typical이고 파는 완두로 대체 가능하다. 목록 전체를 필수 AND 조합으로 바꾸지 않는다.",
+      "decisionKo": "대표 조합과 대체 재료의 차이를 보존해 가능 충돌로 보류한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yangzhou_fried_rice",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Ingredients L151,162–170",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "돼지고기·새우는 대표적인 조합이며 닭·오리 형태도 있다. 파는 완두로 대체할 수 있다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH054",
+      "foodId": "WP_D1309",
+      "nameEn": "Boston bun",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "보스턴번은 물/우유 대안이 있고 버터는 흔한 서빙 형태다. 코코넛 아이싱에서 유제품을 추정하지 않는다.",
+      "decisionKo": "명시 우유 대안으로 E001/E004를 가능 충돌 보류한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boston_bun",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox / Lead L113–116",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "물 또는 우유 배합과 흔한 버터 곁들임을 구분한다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        }
+      ],
+      "rejectedInferences": [
+        "coconut icing이라는 말만으로 우유·버터 포함 추정"
+      ],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH056",
+      "foodId": "WP_D298",
+      "nameEn": "Flammekueche",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "플람쿠헨 일반명. 유제품·양파·라르동은 usually 토핑이며 모든 현재/역사 변형을 필수 조합으로 합치지 않는다.",
+      "decisionKo": "현재 usually 토핑만으로 가능 충돌을 보류한다. 과거 플레인 형태를 현재 성분 부재 증명으로 쓰지 않는다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flammekueche",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Varieties L136–155",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "유제품·양파·라르동을 보통 얹는다고 서술한다. 현재 변형과 역사적 플레인 형태를 구별한다."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lardon",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L118–120",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "라르동은 지방 많은 베이컨 조각 또는 돼지 지방이며 염장 돼지고기에서 만든다고 설명한다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    },
+    {
+      "caseId": "BTH059",
+      "foodId": "WP7_EU_201",
+      "nameEn": "Grilled cheese",
+      "category": "possible_conflict_hold_strengthening",
+      "allAssignedSignalsAddressed": true,
+      "scopeDecisionKo": "그릴드치즈에서 마요네즈는 버터 대안이며 양파는 추가형이다. 마요네즈의 무달걀 대안도 있어 달걀을 필수로 보지 않는다.",
+      "decisionKo": "마요네즈형의 달걀 가능성과 선택 양파를 보류로 연결한다.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grilled_cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Preparation L144–145",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "버터 또는 마요네즈를 보통 바르고 양파 등을 추가할 수 있다."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mayonnaise",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L209–216",
+          "readScope": "웹 도구로 해당 본문과 인접 문맥 직접 확인. 페이지 전체 검수가 아님.",
+          "paraphraseKo": "기본 마요네즈에는 달걀노른자가 있고 무달걀 제품은 별도 대안이다."
+        }
+      ],
+      "options": [
+        {
+          "optionId": "E001",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E003",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        },
+        {
+          "optionId": "E004",
+          "previousReference": "exclude",
+          "previousAppStatus": "fail",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "E005",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P001",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P002",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P003",
+          "previousReference": "unknown",
+          "previousAppStatus": "unknown",
+          "assignedSignal": false,
+          "adjudication": "unchanged_no_new_adjudicated_defect",
+          "proposedKind": null,
+          "proposedAppResult": "unchanged",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "이번 배정 신호에서 새 수정 근거를 확정하지 않았다. 기존 판정을 보존하며 적합·부재를 새로 주장하지 않는다."
+        },
+        {
+          "optionId": "P008",
+          "previousReference": "possible",
+          "previousAppStatus": "unknown",
+          "assignedSignal": true,
+          "adjudication": "possible_conflict_hold_strengthening",
+          "proposedKind": "possible",
+          "proposedAppResult": "UNKNOWN_HELD",
+          "isConfirmedPastDefect": false,
+          "reasonKo": "원문에서 확인한 선택·보통·변형 재료가 해당 제외 범위와 충돌할 가능성이 있어 탐색에서 보류합니다. 모든 조리법의 필수 재료나 실제 업소 적합성은 확인하지 않았습니다."
+        }
+      ],
+      "rejectedInferences": [],
+      "referenceCorrections": [],
+      "uncertainties": [
+        "Wikipedia 기술 범위 내의 근거 교정이며 실제 식당 배합·성분 부재·교차접촉·안전성·전국 이용 빈도를 확인하지 않았다."
+      ]
+    }
+  ],
+  "accessFailures": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pavlova_(dessert)",
+      "status": "unavailable_timeout",
+      "resolution": "Pavlova canonical article directly read"
+    }
+  ]
+}

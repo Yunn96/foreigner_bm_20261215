@@ -1,0 +1,2591 @@
+{
+  "historicalGate": 26,
+  "currentComparison": [
+    {
+      "caseId": "BTS004",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "optionId": "E001",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "possible_reference_app_fail_unadjudicated"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "fail",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "ingredient_conflict",
+            "ingredientIds": [
+              "WP7_OT_099_I002",
+              "WP7_OT_099_I003"
+            ],
+            "profileId": "REF_E001_v1",
+            "evidenceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ]
+          }
+        ]
+      },
+      "current": {
+        "status": "fail",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "ingredient_conflict",
+            "messageKo": "출처에 명시된 이 음식 구성의 기본 재료가 선택한 제외 범위와 겹칩니다.",
+            "messageEn": "A documented core ingredient in this composition conflicts with the selected exclusion.",
+            "evidenceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ],
+            "ingredientIds": [
+              "WP7_OT_099_I002",
+              "WP7_OT_099_I003"
+            ],
+            "optionId": "E001",
+            "profileId": "REF_E001_v1"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E001",
+            "result": "FALSE",
+            "reason": {
+              "type": "ingredient_conflict",
+              "messageKo": "출처에 명시된 이 음식 구성의 기본 재료가 선택한 제외 범위와 겹칩니다.",
+              "messageEn": "A documented core ingredient in this composition conflicts with the selected exclusion.",
+              "evidenceUrls": [
+                "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+              ],
+              "ingredientIds": [
+                "WP7_OT_099_I002",
+                "WP7_OT_099_I003"
+              ],
+              "optionId": "E001",
+              "profileId": "REF_E001_v1"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "DZ|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS004",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "optionId": "E002",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "possible_reference_app_fail_unadjudicated"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "fail",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "ingredient_conflict",
+            "ingredientIds": [
+              "WP7_OT_099_I002",
+              "WP7_OT_099_I003"
+            ],
+            "profileId": "REF_E002_v1",
+            "evidenceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ]
+          }
+        ]
+      },
+      "current": {
+        "status": "fail",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "ingredient_conflict",
+            "messageKo": "출처에 명시된 이 음식 구성의 기본 재료가 선택한 제외 범위와 겹칩니다.",
+            "messageEn": "A documented core ingredient in this composition conflicts with the selected exclusion.",
+            "evidenceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ],
+            "ingredientIds": [
+              "WP7_OT_099_I002",
+              "WP7_OT_099_I003"
+            ],
+            "optionId": "E002",
+            "profileId": "REF_E002_v1"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E002",
+            "result": "FALSE",
+            "reason": {
+              "type": "ingredient_conflict",
+              "messageKo": "출처에 명시된 이 음식 구성의 기본 재료가 선택한 제외 범위와 겹칩니다.",
+              "messageEn": "A documented core ingredient in this composition conflicts with the selected exclusion.",
+              "evidenceUrls": [
+                "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+              ],
+              "ingredientIds": [
+                "WP7_OT_099_I002",
+                "WP7_OT_099_I003"
+              ],
+              "optionId": "E002",
+              "profileId": "REF_E002_v1"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "DZ|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS004",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "optionId": "E003",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "possible_reference_app_fail_unadjudicated"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "fail",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "ingredient_conflict",
+            "ingredientIds": [
+              "WP7_OT_099_I002",
+              "WP7_OT_099_I003"
+            ],
+            "profileId": "REF_E003_v1",
+            "evidenceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ]
+          }
+        ]
+      },
+      "current": {
+        "status": "fail",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "ingredient_conflict",
+            "messageKo": "출처에 명시된 이 음식 구성의 기본 재료가 선택한 제외 범위와 겹칩니다.",
+            "messageEn": "A documented core ingredient in this composition conflicts with the selected exclusion.",
+            "evidenceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ],
+            "ingredientIds": [
+              "WP7_OT_099_I002",
+              "WP7_OT_099_I003"
+            ],
+            "optionId": "E003",
+            "profileId": "REF_E003_v1"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E003",
+            "result": "FALSE",
+            "reason": {
+              "type": "ingredient_conflict",
+              "messageKo": "출처에 명시된 이 음식 구성의 기본 재료가 선택한 제외 범위와 겹칩니다.",
+              "messageEn": "A documented core ingredient in this composition conflicts with the selected exclusion.",
+              "evidenceUrls": [
+                "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+              ],
+              "ingredientIds": [
+                "WP7_OT_099_I002",
+                "WP7_OT_099_I003"
+              ],
+              "optionId": "E003",
+              "profileId": "REF_E003_v1"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "DZ|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS004",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "optionId": "E004",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "possible_reference_app_fail_unadjudicated"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "fail",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "ingredient_conflict",
+            "ingredientIds": [
+              "WP7_OT_099_I002",
+              "WP7_OT_099_I003"
+            ],
+            "profileId": "REF_E004_v1",
+            "evidenceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ]
+          }
+        ]
+      },
+      "current": {
+        "status": "fail",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "ingredient_conflict",
+            "messageKo": "출처에 명시된 이 음식 구성의 기본 재료가 선택한 제외 범위와 겹칩니다.",
+            "messageEn": "A documented core ingredient in this composition conflicts with the selected exclusion.",
+            "evidenceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ],
+            "ingredientIds": [
+              "WP7_OT_099_I002",
+              "WP7_OT_099_I003"
+            ],
+            "optionId": "E004",
+            "profileId": "REF_E004_v1"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E004",
+            "result": "FALSE",
+            "reason": {
+              "type": "ingredient_conflict",
+              "messageKo": "출처에 명시된 이 음식 구성의 기본 재료가 선택한 제외 범위와 겹칩니다.",
+              "messageEn": "A documented core ingredient in this composition conflicts with the selected exclusion.",
+              "evidenceUrls": [
+                "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+              ],
+              "ingredientIds": [
+                "WP7_OT_099_I002",
+                "WP7_OT_099_I003"
+              ],
+              "optionId": "E004",
+              "profileId": "REF_E004_v1"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "DZ|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS004",
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "optionId": "E005",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "possible_reference_app_fail_unadjudicated"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "fail",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "ingredient_conflict",
+            "ingredientIds": [
+              "WP7_OT_099_I002"
+            ],
+            "profileId": "REF2_005",
+            "evidenceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ]
+          }
+        ]
+      },
+      "current": {
+        "status": "fail",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "ingredient_conflict",
+            "messageKo": "출처에 명시된 이 음식 구성의 기본 재료가 선택한 제외 범위와 겹칩니다.",
+            "messageEn": "A documented core ingredient in this composition conflicts with the selected exclusion.",
+            "evidenceUrls": [
+              "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+            ],
+            "ingredientIds": [
+              "WP7_OT_099_I002"
+            ],
+            "optionId": "E005",
+            "profileId": "REF2_005"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E005",
+            "result": "FALSE",
+            "reason": {
+              "type": "ingredient_conflict",
+              "messageKo": "출처에 명시된 이 음식 구성의 기본 재료가 선택한 제외 범위와 겹칩니다.",
+              "messageEn": "A documented core ingredient in this composition conflicts with the selected exclusion.",
+              "evidenceUrls": [
+                "https://fr.wikipedia.org/wiki/Cuisine_alg%C3%A9rienne"
+              ],
+              "ingredientIds": [
+                "WP7_OT_099_I002"
+              ],
+              "optionId": "E005",
+              "profileId": "REF2_005"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "DZ|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "DZ|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS006",
+      "foodId": "WP7_AS_005",
+      "nameEn": "Maeun-tang",
+      "optionId": "P008",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "P008"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "P008",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "P008"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "KR|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "KR|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "KR|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "KR|explore|everyday": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS035",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E001",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": true,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "new_direct_ingredient_option_avoided",
+            "optionId": "E001",
+            "ingredientIds": [
+              "R41_WP7_EU_018_I001",
+              "R41_WP7_EU_018_I002",
+              "R41_WP7_EU_018_I004",
+              "R41_WP7_EU_018_I005"
+            ],
+            "evidenceUrls": [
+              "https://en.wikipedia.org/wiki/Waterzooi",
+              "https://en.wikipedia.org/wiki/Egg_as_food",
+              "https://en.wikipedia.org/wiki/Cream",
+              "https://en.wikipedia.org/wiki/Fish_as_food",
+              "https://en.wikipedia.org/wiki/Chicken_as_food"
+            ],
+            "messageKo": "출처에 기록된 재료가 선택 조건과 충돌할 수 있어 이번 탐색에서 보류합니다. 선택·대안·변형일 수 있으므로 모든 조리법에 들어간다는 뜻은 아닙니다.",
+            "messageEn": "A documented ingredient may conflict with this condition, so the food is withheld. It may be optional or a recipe alternative, not present in every version."
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E001",
+            "result": "UNKNOWN",
+            "avoidInExploration": true,
+            "reason": {
+              "type": "new_direct_ingredient_option_avoided",
+              "optionId": "E001",
+              "ingredientIds": [
+                "R41_WP7_EU_018_I001",
+                "R41_WP7_EU_018_I002",
+                "R41_WP7_EU_018_I004",
+                "R41_WP7_EU_018_I005"
+              ],
+              "evidenceUrls": [
+                "https://en.wikipedia.org/wiki/Waterzooi",
+                "https://en.wikipedia.org/wiki/Egg_as_food",
+                "https://en.wikipedia.org/wiki/Cream",
+                "https://en.wikipedia.org/wiki/Fish_as_food",
+                "https://en.wikipedia.org/wiki/Chicken_as_food"
+              ],
+              "messageKo": "출처에 기록된 재료가 선택 조건과 충돌할 수 있어 이번 탐색에서 보류합니다. 선택·대안·변형일 수 있으므로 모든 조리법에 들어간다는 뜻은 아닙니다.",
+              "messageEn": "A documented ingredient may conflict with this condition, so the food is withheld. It may be optional or a recipe alternative, not present in every version."
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "BE|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        }
+      },
+      "changed": true
+    },
+    {
+      "caseId": "BTS035",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E002",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": true,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "new_direct_ingredient_option_avoided",
+            "optionId": "E002",
+            "ingredientIds": [
+              "R41_WP7_EU_018_I004",
+              "R41_WP7_EU_018_I005"
+            ],
+            "evidenceUrls": [
+              "https://en.wikipedia.org/wiki/Waterzooi",
+              "https://en.wikipedia.org/wiki/Fish_as_food",
+              "https://en.wikipedia.org/wiki/Chicken_as_food"
+            ],
+            "messageKo": "출처에 기록된 재료가 선택 조건과 충돌할 수 있어 이번 탐색에서 보류합니다. 선택·대안·변형일 수 있으므로 모든 조리법에 들어간다는 뜻은 아닙니다.",
+            "messageEn": "A documented ingredient may conflict with this condition, so the food is withheld. It may be optional or a recipe alternative, not present in every version."
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E002",
+            "result": "UNKNOWN",
+            "avoidInExploration": true,
+            "reason": {
+              "type": "new_direct_ingredient_option_avoided",
+              "optionId": "E002",
+              "ingredientIds": [
+                "R41_WP7_EU_018_I004",
+                "R41_WP7_EU_018_I005"
+              ],
+              "evidenceUrls": [
+                "https://en.wikipedia.org/wiki/Waterzooi",
+                "https://en.wikipedia.org/wiki/Fish_as_food",
+                "https://en.wikipedia.org/wiki/Chicken_as_food"
+              ],
+              "messageKo": "출처에 기록된 재료가 선택 조건과 충돌할 수 있어 이번 탐색에서 보류합니다. 선택·대안·변형일 수 있으므로 모든 조리법에 들어간다는 뜻은 아닙니다.",
+              "messageEn": "A documented ingredient may conflict with this condition, so the food is withheld. It may be optional or a recipe alternative, not present in every version."
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "BE|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        }
+      },
+      "changed": true
+    },
+    {
+      "caseId": "BTS035",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E003",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": true,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "new_direct_ingredient_option_avoided",
+            "optionId": "E003",
+            "ingredientIds": [
+              "R41_WP7_EU_018_I001",
+              "R41_WP7_EU_018_I004",
+              "R41_WP7_EU_018_I005"
+            ],
+            "evidenceUrls": [
+              "https://en.wikipedia.org/wiki/Waterzooi",
+              "https://en.wikipedia.org/wiki/Egg_as_food",
+              "https://en.wikipedia.org/wiki/Fish_as_food",
+              "https://en.wikipedia.org/wiki/Chicken_as_food"
+            ],
+            "messageKo": "출처에 기록된 재료가 선택 조건과 충돌할 수 있어 이번 탐색에서 보류합니다. 선택·대안·변형일 수 있으므로 모든 조리법에 들어간다는 뜻은 아닙니다.",
+            "messageEn": "A documented ingredient may conflict with this condition, so the food is withheld. It may be optional or a recipe alternative, not present in every version."
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E003",
+            "result": "UNKNOWN",
+            "avoidInExploration": true,
+            "reason": {
+              "type": "new_direct_ingredient_option_avoided",
+              "optionId": "E003",
+              "ingredientIds": [
+                "R41_WP7_EU_018_I001",
+                "R41_WP7_EU_018_I004",
+                "R41_WP7_EU_018_I005"
+              ],
+              "evidenceUrls": [
+                "https://en.wikipedia.org/wiki/Waterzooi",
+                "https://en.wikipedia.org/wiki/Egg_as_food",
+                "https://en.wikipedia.org/wiki/Fish_as_food",
+                "https://en.wikipedia.org/wiki/Chicken_as_food"
+              ],
+              "messageKo": "출처에 기록된 재료가 선택 조건과 충돌할 수 있어 이번 탐색에서 보류합니다. 선택·대안·변형일 수 있으므로 모든 조리법에 들어간다는 뜻은 아닙니다.",
+              "messageEn": "A documented ingredient may conflict with this condition, so the food is withheld. It may be optional or a recipe alternative, not present in every version."
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "BE|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        }
+      },
+      "changed": true
+    },
+    {
+      "caseId": "BTS035",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "E004",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": true,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "new_direct_ingredient_option_avoided",
+            "optionId": "E004",
+            "ingredientIds": [
+              "R41_WP7_EU_018_I002",
+              "R41_WP7_EU_018_I004",
+              "R41_WP7_EU_018_I005"
+            ],
+            "evidenceUrls": [
+              "https://en.wikipedia.org/wiki/Waterzooi",
+              "https://en.wikipedia.org/wiki/Cream",
+              "https://en.wikipedia.org/wiki/Fish_as_food",
+              "https://en.wikipedia.org/wiki/Chicken_as_food"
+            ],
+            "messageKo": "출처에 기록된 재료가 선택 조건과 충돌할 수 있어 이번 탐색에서 보류합니다. 선택·대안·변형일 수 있으므로 모든 조리법에 들어간다는 뜻은 아닙니다.",
+            "messageEn": "A documented ingredient may conflict with this condition, so the food is withheld. It may be optional or a recipe alternative, not present in every version."
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E004",
+            "result": "UNKNOWN",
+            "avoidInExploration": true,
+            "reason": {
+              "type": "new_direct_ingredient_option_avoided",
+              "optionId": "E004",
+              "ingredientIds": [
+                "R41_WP7_EU_018_I002",
+                "R41_WP7_EU_018_I004",
+                "R41_WP7_EU_018_I005"
+              ],
+              "evidenceUrls": [
+                "https://en.wikipedia.org/wiki/Waterzooi",
+                "https://en.wikipedia.org/wiki/Cream",
+                "https://en.wikipedia.org/wiki/Fish_as_food",
+                "https://en.wikipedia.org/wiki/Chicken_as_food"
+              ],
+              "messageKo": "출처에 기록된 재료가 선택 조건과 충돌할 수 있어 이번 탐색에서 보류합니다. 선택·대안·변형일 수 있으므로 모든 조리법에 들어간다는 뜻은 아닙니다.",
+              "messageEn": "A documented ingredient may conflict with this condition, so the food is withheld. It may be optional or a recipe alternative, not present in every version."
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "BE|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        }
+      },
+      "changed": true
+    },
+    {
+      "caseId": "BTS035",
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "optionId": "P008",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": true,
+        "explorationEligible": false,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "new_direct_ingredient_option_avoided",
+            "optionId": "P008",
+            "ingredientIds": [
+              "R41_WP7_EU_018_I007",
+              "R41_WP7_EU_018_I009"
+            ],
+            "evidenceUrls": [
+              "https://en.wikipedia.org/wiki/Waterzooi",
+              "https://en.wikipedia.org/wiki/Onion",
+              "https://en.wikipedia.org/wiki/Leek"
+            ],
+            "messageKo": "출처에 기록된 재료가 선택 조건과 충돌할 수 있어 이번 탐색에서 보류합니다. 선택·대안·변형일 수 있으므로 모든 조리법에 들어간다는 뜻은 아닙니다.",
+            "messageEn": "A documented ingredient may conflict with this condition, so the food is withheld. It may be optional or a recipe alternative, not present in every version."
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "P008",
+            "result": "UNKNOWN",
+            "avoidInExploration": true,
+            "reason": {
+              "type": "new_direct_ingredient_option_avoided",
+              "optionId": "P008",
+              "ingredientIds": [
+                "R41_WP7_EU_018_I007",
+                "R41_WP7_EU_018_I009"
+              ],
+              "evidenceUrls": [
+                "https://en.wikipedia.org/wiki/Waterzooi",
+                "https://en.wikipedia.org/wiki/Onion",
+                "https://en.wikipedia.org/wiki/Leek"
+              ],
+              "messageKo": "출처에 기록된 재료가 선택 조건과 충돌할 수 있어 이번 탐색에서 보류합니다. 선택·대안·변형일 수 있으므로 모든 조리법에 들어간다는 뜻은 아닙니다.",
+              "messageEn": "A documented ingredient may conflict with this condition, so the food is withheld. It may be optional or a recipe alternative, not present in every version."
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "BE|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "BE|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|explore|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        },
+        "FR|explore|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": true,
+          "unknown": false
+        }
+      },
+      "changed": true
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "E001",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E001"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E001",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E001"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "UA|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|strict|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        },
+        "UA|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|explore|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "E002",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E002"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E002",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E002"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "UA|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|strict|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        },
+        "UA|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|explore|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "E003",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E003"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E003",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E003"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "UA|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|strict|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        },
+        "UA|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|explore|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "E004",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E004"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E004",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E004"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "UA|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|strict|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        },
+        "UA|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|explore|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "E005",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E005"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E005",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E005"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "UA|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|strict|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        },
+        "UA|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|explore|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS048",
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "optionId": "P008",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "P008"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "P008",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "P008"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "UA|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|strict|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        },
+        "UA|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "UA|explore|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS050",
+      "foodId": "WP5_ASX_024",
+      "nameEn": "Ohn no khao swe",
+      "optionId": "P003",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "P003"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "P003",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "P003"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "MM|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "MM|strict|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        },
+        "MM|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "MM|explore|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS050",
+      "foodId": "WP5_ASX_024",
+      "nameEn": "Ohn no khao swe",
+      "optionId": "P008",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "P008"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "P008",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "P008"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "MM|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "MM|strict|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        },
+        "MM|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "MM|explore|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS054",
+      "foodId": "WP7_EU_146",
+      "nameEn": "Paprikás krumpli",
+      "optionId": "E001",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E001"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E001",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E001"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "HU|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|explore|everyday": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS054",
+      "foodId": "WP7_EU_146",
+      "nameEn": "Paprikás krumpli",
+      "optionId": "E002",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E002"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E002",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E002"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "HU|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|explore|everyday": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS054",
+      "foodId": "WP7_EU_146",
+      "nameEn": "Paprikás krumpli",
+      "optionId": "E003",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E003"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E003",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E003"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "HU|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|explore|everyday": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS054",
+      "foodId": "WP7_EU_146",
+      "nameEn": "Paprikás krumpli",
+      "optionId": "E004",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E004"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E004",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E004"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "HU|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|strict|everyday": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "HU|explore|everyday": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS055",
+      "foodId": "WP_D1079",
+      "nameEn": "Kānga waru",
+      "optionId": "E001",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E001"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E001",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E001"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "NZ|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "NZ|strict|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        },
+        "NZ|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "NZ|explore|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS055",
+      "foodId": "WP_D1079",
+      "nameEn": "Kānga waru",
+      "optionId": "E004",
+      "sampleArm": "probability",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E004"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E004",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E004"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "NZ|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "NZ|strict|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        },
+        "NZ|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "NZ|explore|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        }
+      },
+      "changed": false
+    },
+    {
+      "caseId": "BTS002",
+      "foodId": "WP_D516",
+      "nameEn": "Sosatie",
+      "optionId": "E005",
+      "sampleArm": "risk_targeted",
+      "gateSignals": [
+        "definite_reference_exploration_exposure"
+      ],
+      "confirmedDefect": false,
+      "historical": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "ingredientIds": [],
+            "evidenceUrls": []
+          }
+        ]
+      },
+      "current": {
+        "status": "unknown",
+        "discoverable": true,
+        "excludedFromExploration": false,
+        "explorationEligible": true,
+        "strictEligible": false,
+        "reasons": [
+          {
+            "type": "missing_evidence",
+            "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+            "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+            "evidenceUrls": [],
+            "ingredientIds": [],
+            "optionId": "E005"
+          }
+        ],
+        "requirements": [
+          {
+            "optionId": "E005",
+            "result": "UNKNOWN",
+            "reason": {
+              "type": "missing_evidence",
+              "messageKo": "이 조건을 충족하는지는 미확인입니다. 기록에 없다는 이유로 재료가 없다고 판단하지 않습니다.",
+              "messageEn": "This requirement is unverified. An unlisted ingredient is not proof of absence.",
+              "evidenceUrls": [],
+              "ingredientIds": [],
+              "optionId": "E005"
+            }
+          }
+        ]
+      },
+      "currentPools": {
+        "ZA|strict|all": {
+          "inAll": true,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": true
+        },
+        "ZA|strict|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        },
+        "ZA|explore|all": {
+          "inAll": true,
+          "visible": true,
+          "drawCandidate": true,
+          "excluded": false,
+          "unknown": true
+        },
+        "ZA|explore|everyday": {
+          "inAll": false,
+          "visible": false,
+          "drawCandidate": false,
+          "excluded": false,
+          "unknown": false
+        }
+      },
+      "changed": false
+    }
+  ],
+  "summary": {
+    "changed": 5,
+    "oldDefiniteExposureNowExposed": 16,
+    "oldDefiniteExposureNowHeld": 5,
+    "oldOverexcludeStillFail": 5
+  }
+}

@@ -1,0 +1,2204 @@
+{
+  "region": "europe_north_america",
+  "foods": [
+    {
+      "id": "WP9_EU_001",
+      "compositionId": "WP9_EU_C001",
+      "nameEn": "Capuns",
+      "nameKo": "카푼스",
+      "localNames": [],
+      "countries": [
+        "CH"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "Graubünden capuns의 명시 조리 구성. 말린 고기의 세부 축종과 반죽의 달걀·밀은 추론하지 않음.",
+      "ingredients": [
+        {
+          "id": "WP9_EU_C001_I001",
+          "termId": "WP9_EU_T0001",
+          "raw": "Spätzle dough",
+          "nameEn": "Spätzle dough",
+          "nameKo": "슈페츨레 반죽",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Capuns"
+          ]
+        },
+        {
+          "id": "WP9_EU_C001_I002",
+          "termId": "WP9_EU_T0002",
+          "raw": "dried meat",
+          "nameEn": "dried meat",
+          "nameKo": "말린 고기",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Capuns"
+          ]
+        },
+        {
+          "id": "WP9_EU_C001_I003",
+          "termId": "WP9_EU_T0003",
+          "raw": "chard leaf",
+          "nameEn": "chard leaf",
+          "nameKo": "근대 잎",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Capuns"
+          ]
+        },
+        {
+          "id": "WP9_EU_C001_I004",
+          "termId": "WP9_EU_T0004",
+          "raw": "bouillon",
+          "nameEn": "bouillon",
+          "nameKo": "부용",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Capuns"
+          ]
+        },
+        {
+          "id": "WP9_EU_C001_I005",
+          "termId": "WP9_EU_T0005",
+          "raw": "milk",
+          "nameEn": "milk",
+          "nameKo": "우유",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Capuns"
+          ]
+        },
+        {
+          "id": "WP9_EU_C001_I006",
+          "termId": "WP9_EU_T0006",
+          "raw": "water",
+          "nameEn": "water",
+          "nameKo": "물",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Capuns"
+          ]
+        },
+        {
+          "id": "WP9_EU_C001_I007",
+          "termId": "WP9_EU_T0007",
+          "raw": "grated cheese",
+          "nameEn": "grated cheese",
+          "nameKo": "간 치즈",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Capuns"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피 아님. 미기재 성분 부재·식이 통과·실제 업소 적합성은 확인하지 않음.",
+        "국가 및 음식 계열 관계에서 재료·식이 판정을 상속하지 않음.",
+        "일반 meat/dried meat의 세부 축종 범위를 확정하지 않아 E005는 UNKNOWN. 가능한 충돌은 unresolvedNegativeFindings에 남김."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Capuns"
+      ],
+      "mapQuery": "Capuns",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP9_EU_001",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP9_EU_C001_I002",
+            "WP9_EU_C001_I005",
+            "WP9_EU_C001_I007"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP9_EU_C001_I002"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP9_EU_C001_I002"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP9_EU_C001_I002",
+            "WP9_EU_C001_I005",
+            "WP9_EU_C001_I007"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        }
+      ],
+      "unresolvedNegativeFindings": [
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP9_EU_C001_I002"
+          ],
+          "reasonKo": "원문이 일반 meat 또는 dried meat로 명명한 범위. 일부 육류 예시는 있으나 육상 동물 종을 모든 구성의 필수로 확정하지 않음."
+        }
+      ]
+    },
+    {
+      "id": "WP9_EU_002",
+      "compositionId": "WP9_EU_C002",
+      "nameEn": "Kjøttkaker",
+      "nameKo": "노르웨이 쇠고기 패티",
+      "localNames": [],
+      "countries": [
+        "NO"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "Norwegian cuisine Meat 절의 Kjøttkaker. Swedish meatballs와 별개 명명 구성. 소스 하위 성분·곁들임을 핵심에 합산하지 않음.",
+      "ingredients": [
+        {
+          "id": "WP9_EU_C002_I001",
+          "termId": "WP9_EU_T0008",
+          "raw": "ground beef",
+          "nameEn": "ground beef",
+          "nameKo": "다진 쇠고기",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+          ]
+        },
+        {
+          "id": "WP9_EU_C002_I002",
+          "termId": "WP9_EU_T0009",
+          "raw": "onion",
+          "nameEn": "onion",
+          "nameKo": "양파",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+          ]
+        },
+        {
+          "id": "WP9_EU_C002_I003",
+          "termId": "WP9_EU_T0010",
+          "raw": "salt",
+          "nameEn": "salt",
+          "nameKo": "소금",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+          ]
+        },
+        {
+          "id": "WP9_EU_C002_I004",
+          "termId": "WP9_EU_T0011",
+          "raw": "pepper",
+          "nameEn": "pepper",
+          "nameKo": "후추",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+          ]
+        },
+        {
+          "id": "WP9_EU_C002_I005",
+          "termId": "WP9_EU_T0012",
+          "raw": "sauce espagnole",
+          "nameEn": "sauce espagnole",
+          "nameKo": "에스파뇰 소스",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피 아님. 미기재 성분 부재·식이 통과·실제 업소 적합성은 확인하지 않음.",
+        "국가 및 음식 계열 관계에서 재료·식이 판정을 상속하지 않음."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Norwegian_cuisine"
+      ],
+      "mapQuery": "Kjøttkaker",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP9_EU_002",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP9_EU_C002_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP9_EU_C002_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP9_EU_C002_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP9_EU_C002_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP9_EU_C002_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "P002",
+          "ingredientIds": [
+            "WP9_EU_C002_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "P008",
+          "ingredientIds": [
+            "WP9_EU_C002_I002"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        }
+      ],
+      "unresolvedNegativeFindings": []
+    },
+    {
+      "id": "WP9_EU_003",
+      "compositionId": "WP9_EU_C003",
+      "nameEn": "Surinamese roti meal (Netherlands)",
+      "nameKo": "네덜란드 수리남식 로티 식사",
+      "localNames": [],
+      "countries": [
+        "NL"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "Roti 문서 Suriname 절이 설명하는 네덜란드 take-out 식사. 단독 로티 빵·Toronto East Indian roti와 구분. usually 재료는 typical로만 기록.",
+      "ingredients": [
+        {
+          "id": "WP9_EU_C003_I001",
+          "termId": "WP9_EU_T0013",
+          "raw": "roti",
+          "nameEn": "roti",
+          "nameKo": "로티",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Roti"
+          ]
+        },
+        {
+          "id": "WP9_EU_C003_I002",
+          "termId": "WP9_EU_T0014",
+          "raw": "chicken curry",
+          "nameEn": "chicken curry",
+          "nameKo": "닭고기 커리",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Roti"
+          ]
+        },
+        {
+          "id": "WP9_EU_C003_I003",
+          "termId": "WP9_EU_T0015",
+          "raw": "potatoes",
+          "nameEn": "potatoes",
+          "nameKo": "감자",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Roti"
+          ]
+        },
+        {
+          "id": "WP9_EU_C003_I004",
+          "termId": "WP9_EU_T0016",
+          "raw": "boiled egg",
+          "nameEn": "boiled egg",
+          "nameKo": "삶은 달걀",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Roti"
+          ]
+        },
+        {
+          "id": "WP9_EU_C003_I005",
+          "termId": "WP9_EU_T0017",
+          "raw": "vegetables",
+          "nameEn": "vegetables",
+          "nameKo": "채소",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Roti"
+          ]
+        },
+        {
+          "id": "WP9_EU_C003_I006",
+          "termId": "WP9_EU_T0018",
+          "raw": "yardlong bean",
+          "nameEn": "yardlong bean",
+          "nameKo": "줄콩",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Roti"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피 아님. 미기재 성분 부재·식이 통과·실제 업소 적합성은 확인하지 않음.",
+        "국가 및 음식 계열 관계에서 재료·식이 판정을 상속하지 않음.",
+        "shrimp·aubergine 등 다른 변형도 있어 일반 식사명 전체의 닭고기·달걀 포함을 확정하지 않음."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Roti"
+      ],
+      "mapQuery": "Surinamese roti meal (Netherlands)",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP9_EU_003",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [],
+      "unresolvedNegativeFindings": []
+    },
+    {
+      "id": "WP9_EU_004",
+      "compositionId": "WP9_EU_C004",
+      "nameEn": "Halifax donair",
+      "nameKo": "핼리팩스 도네어",
+      "localNames": [],
+      "countries": [
+        "CA"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "Doner kebab 문서 Canada 절의 Halifax 명명형. 캐나다 전역 변형·Edmonton형·일반 döner와 동일 구성으로 처리하지 않음.",
+      "ingredients": [
+        {
+          "id": "WP9_EU_C004_I001",
+          "termId": "WP9_EU_T0019",
+          "raw": "spiced ground beef",
+          "nameEn": "spiced ground beef",
+          "nameKo": "양념한 다진 쇠고기",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Doner_kebab"
+          ]
+        },
+        {
+          "id": "WP9_EU_C004_I002",
+          "termId": "WP9_EU_T0020",
+          "raw": "Lebanese flatbread",
+          "nameEn": "Lebanese flatbread",
+          "nameKo": "레바논식 납작빵",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Doner_kebab"
+          ]
+        },
+        {
+          "id": "WP9_EU_C004_I003",
+          "termId": "WP9_EU_T0021",
+          "raw": "condensed milk",
+          "nameEn": "condensed milk",
+          "nameKo": "연유",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Doner_kebab"
+          ]
+        },
+        {
+          "id": "WP9_EU_C004_I004",
+          "termId": "WP9_EU_T0022",
+          "raw": "vinegar",
+          "nameEn": "vinegar",
+          "nameKo": "식초",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Doner_kebab"
+          ]
+        },
+        {
+          "id": "WP9_EU_C004_I005",
+          "termId": "WP9_EU_T0023",
+          "raw": "sugar",
+          "nameEn": "sugar",
+          "nameKo": "설탕",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Doner_kebab"
+          ]
+        },
+        {
+          "id": "WP9_EU_C004_I006",
+          "termId": "WP9_EU_T0024",
+          "raw": "garlic",
+          "nameEn": "garlic",
+          "nameKo": "마늘",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Doner_kebab"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피 아님. 미기재 성분 부재·식이 통과·실제 업소 적합성은 확인하지 않음.",
+        "국가 및 음식 계열 관계에서 재료·식이 판정을 상속하지 않음.",
+        "독립 Donair 문서의 AI 작성 경고를 확인했으며 그 본문은 재료의 근거로 사용하지 않음."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Doner_kebab"
+      ],
+      "mapQuery": "Halifax donair",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP9_EU_004",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP9_EU_C004_I001",
+            "WP9_EU_C004_I003"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP9_EU_C004_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP9_EU_C004_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP9_EU_C004_I001",
+            "WP9_EU_C004_I003"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP9_EU_C004_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "P002",
+          "ingredientIds": [
+            "WP9_EU_C004_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "P008",
+          "ingredientIds": [
+            "WP9_EU_C004_I006"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        }
+      ],
+      "unresolvedNegativeFindings": []
+    },
+    {
+      "id": "WP9_EU_005",
+      "compositionId": "WP9_EU_C005",
+      "nameEn": "Chicken tikka masala",
+      "nameKo": "치킨 티카 마살라",
+      "localNames": [],
+      "countries": [
+        "GB"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "Chicken tikka masala 일반 명칭의 부분 구성. Wikipedia가 표준 레시피가 없고 조사된 레시피의 유일 공통 재료는 chicken이라고 명시하므로 나머지는 typical.",
+      "ingredients": [
+        {
+          "id": "WP9_EU_C005_I001",
+          "termId": "WP9_EU_T0025",
+          "raw": "chicken",
+          "nameEn": "chicken",
+          "nameKo": "닭고기",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+          ]
+        },
+        {
+          "id": "WP9_EU_C005_I002",
+          "termId": "WP9_EU_T0026",
+          "raw": "spices",
+          "nameEn": "spices",
+          "nameKo": "향신료",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+          ]
+        },
+        {
+          "id": "WP9_EU_C005_I003",
+          "termId": "WP9_EU_T0027",
+          "raw": "yoghurt",
+          "nameEn": "yoghurt",
+          "nameKo": "요구르트",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+          ]
+        },
+        {
+          "id": "WP9_EU_C005_I004",
+          "termId": "WP9_EU_T0028",
+          "raw": "creamy sauce",
+          "nameEn": "creamy sauce",
+          "nameKo": "크리미한 소스",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+          ]
+        },
+        {
+          "id": "WP9_EU_C005_I005",
+          "termId": "WP9_EU_T0029",
+          "raw": "tomato",
+          "nameEn": "tomato",
+          "nameKo": "토마토",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+          ]
+        },
+        {
+          "id": "WP9_EU_C005_I006",
+          "termId": "WP9_EU_T0030",
+          "raw": "coriander leaf",
+          "nameEn": "coriander leaf",
+          "nameKo": "고수 잎",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피 아님. 미기재 성분 부재·식이 통과·실제 업소 적합성은 확인하지 않음.",
+        "국가 및 음식 계열 관계에서 재료·식이 판정을 상속하지 않음.",
+        "Paneer 대체는 다른 음식형으로 남김. 특정 발명자·도시 기원설은 확정하지 않음."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+      ],
+      "mapQuery": "Chicken tikka masala",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP9_EU_005",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP9_EU_C005_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP9_EU_C005_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP9_EU_C005_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP9_EU_C005_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP9_EU_C005_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        }
+      ],
+      "unresolvedNegativeFindings": []
+    },
+    {
+      "id": "WP9_EU_006",
+      "compositionId": "WP9_EU_C006",
+      "nameEn": "Fiskekaker (Norway)",
+      "nameKo": "노르웨이 생선 패티",
+      "localNames": [],
+      "countries": [
+        "NO"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "Fishcake 문서 Norway 절의 튀겨 먹는 fiskekaker. 특정 생선종·결착제 및 반죽 재료는 기재되지 않아 추론하지 않음.",
+      "ingredients": [
+        {
+          "id": "WP9_EU_C006_I001",
+          "termId": "WP9_EU_T0031",
+          "raw": "fish",
+          "nameEn": "fish",
+          "nameKo": "생선",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C006_I002",
+          "termId": "WP9_EU_T0032",
+          "raw": "potatoes",
+          "nameEn": "potatoes",
+          "nameKo": "감자",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C006_I003",
+          "termId": "WP9_EU_T0033",
+          "raw": "pasta",
+          "nameEn": "pasta",
+          "nameKo": "파스타",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "optional",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C006_I004",
+          "termId": "WP9_EU_T0034",
+          "raw": "broccoli",
+          "nameEn": "broccoli",
+          "nameKo": "브로콜리",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C006_I005",
+          "termId": "WP9_EU_T0035",
+          "raw": "raw grated carrot",
+          "nameEn": "raw grated carrot",
+          "nameKo": "생당근채",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C006_I006",
+          "termId": "WP9_EU_T0036",
+          "raw": "brown sauce",
+          "nameEn": "brown sauce",
+          "nameKo": "갈색 소스",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피 아님. 미기재 성분 부재·식이 통과·실제 업소 적합성은 확인하지 않음.",
+        "국가 및 음식 계열 관계에서 재료·식이 판정을 상속하지 않음.",
+        "감자 또는 파스타는 곁들임 선택이며 둘 다 반드시 들어간다는 뜻이 아님."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Fishcake"
+      ],
+      "mapQuery": "Fiskekaker (Norway)",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP9_EU_006",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP9_EU_C006_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP9_EU_C006_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP9_EU_C006_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP9_EU_C006_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "P003",
+          "ingredientIds": [
+            "WP9_EU_C006_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        }
+      ],
+      "unresolvedNegativeFindings": []
+    },
+    {
+      "id": "WP9_EU_007",
+      "compositionId": "WP9_EU_C007",
+      "nameEn": "Fried Baltic herring (Finland)",
+      "nameKo": "핀란드 발트 청어 프라이",
+      "localNames": [],
+      "countries": [
+        "FI"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "Finnish cuisine Fish 절의 fried Baltic herring. 조리유·옷·양념은 미기재이며 Silakkapihvit 같은 구체 형태로 이름을 바꾸지 않음.",
+      "ingredients": [
+        {
+          "id": "WP9_EU_C007_I001",
+          "termId": "WP9_EU_T0037",
+          "raw": "Baltic herring",
+          "nameEn": "Baltic herring",
+          "nameKo": "발트 청어",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Finnish_cuisine"
+          ]
+        },
+        {
+          "id": "WP9_EU_C007_I002",
+          "termId": "WP9_EU_T0038",
+          "raw": "boiled or mashed potatoes",
+          "nameEn": "boiled or mashed potatoes",
+          "nameKo": "삶거나 으깬 감자",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Finnish_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피 아님. 미기재 성분 부재·식이 통과·실제 업소 적합성은 확인하지 않음.",
+        "국가 및 음식 계열 관계에서 재료·식이 판정을 상속하지 않음."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Finnish_cuisine"
+      ],
+      "mapQuery": "Fried Baltic herring (Finland)",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP9_EU_007",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP9_EU_C007_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP9_EU_C007_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP9_EU_C007_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP9_EU_C007_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "P003",
+          "ingredientIds": [
+            "WP9_EU_C007_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        }
+      ],
+      "unresolvedNegativeFindings": []
+    },
+    {
+      "id": "WP9_EU_008",
+      "compositionId": "WP9_EU_C008",
+      "nameEn": "Kotlety rybne (Poland)",
+      "nameKo": "폴란드 생선 커틀릿",
+      "localNames": [],
+      "countries": [
+        "PL"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "Fishcake 문서 Poland 절의 흔히 제공되는 커틀릿. typically 재료와 빵/빵가루 대안은 필수로 확정하지 않음.",
+      "ingredients": [
+        {
+          "id": "WP9_EU_C008_I001",
+          "termId": "WP9_EU_T0039",
+          "raw": "fish",
+          "nameEn": "fish",
+          "nameKo": "생선",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C008_I002",
+          "termId": "WP9_EU_T0040",
+          "raw": "white fish",
+          "nameEn": "white fish",
+          "nameKo": "흰살생선",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C008_I003",
+          "termId": "WP9_EU_T0041",
+          "raw": "stale milk-soaked wheat bread roll",
+          "nameEn": "stale milk-soaked wheat bread roll",
+          "nameKo": "우유에 적신 오래된 밀빵 롤",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "optional",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C008_I004",
+          "termId": "WP9_EU_T0042",
+          "raw": "breadcrumbs",
+          "nameEn": "breadcrumbs",
+          "nameKo": "빵가루",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "optional",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C008_I005",
+          "termId": "WP9_EU_T0043",
+          "raw": "raw egg",
+          "nameEn": "raw egg",
+          "nameKo": "날달걀",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C008_I006",
+          "termId": "WP9_EU_T0044",
+          "raw": "onions",
+          "nameEn": "onions",
+          "nameKo": "양파",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C008_I007",
+          "termId": "WP9_EU_T0045",
+          "raw": "seasonings",
+          "nameEn": "seasonings",
+          "nameKo": "양념",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        },
+        {
+          "id": "WP9_EU_C008_I008",
+          "termId": "WP9_EU_T0046",
+          "raw": "herbs",
+          "nameEn": "herbs",
+          "nameKo": "허브",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "optional",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fishcake"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피 아님. 미기재 성분 부재·식이 통과·실제 업소 적합성은 확인하지 않음.",
+        "국가 및 음식 계열 관계에서 재료·식이 판정을 상속하지 않음."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Fishcake"
+      ],
+      "mapQuery": "Kotlety rybne (Poland)",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP9_EU_008",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP9_EU_C008_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP9_EU_C008_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP9_EU_C008_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP9_EU_C008_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "P003",
+          "ingredientIds": [
+            "WP9_EU_C008_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        }
+      ],
+      "unresolvedNegativeFindings": []
+    },
+    {
+      "id": "WP9_EU_009",
+      "compositionId": "WP9_EU_C009",
+      "nameEn": "Ghiveci (Romanian vegetable stew)",
+      "nameKo": "루마니아 기베치 채소 스튜",
+      "localNames": [],
+      "countries": [
+        "RO"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "Romanian cuisine Vegetables 절의 Ghiveci. 명명된 채소 스튜라는 부분 사실만 기록하며 개별 채소·유지·동물성 부재는 추론하지 않음.",
+      "ingredients": [
+        {
+          "id": "WP9_EU_C009_I001",
+          "termId": "WP9_EU_T0047",
+          "raw": "vegetables",
+          "nameEn": "vegetables",
+          "nameKo": "채소",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Romanian_cuisine"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피 아님. 미기재 성분 부재·식이 통과·실제 업소 적합성은 확인하지 않음.",
+        "국가 및 음식 계열 관계에서 재료·식이 판정을 상속하지 않음.",
+        "Ghivetch 일반 문서의 meat/fish/poultry/dairy 변형을 루마니아 일반형의 필수 재료로 전용하지 않음."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Romanian_cuisine"
+      ],
+      "mapQuery": "Ghiveci (Romanian vegetable stew)",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP9_EU_009",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [],
+      "unresolvedNegativeFindings": []
+    },
+    {
+      "id": "WP9_EU_010",
+      "compositionId": "WP9_EU_C010",
+      "nameEn": "Bosanski lonac",
+      "nameKo": "보스니아 고기 채소 스튜",
+      "localNames": [],
+      "countries": [
+        "BA"
+      ],
+      "categories": [
+        "meal"
+      ],
+      "scope": "Bosnian pot 일반형의 부분 구성. 고기·채소 층을 만드는 조리만 core이며 개인·지역별로 달라지는 세부 축종·채소는 typical.",
+      "ingredients": [
+        {
+          "id": "WP9_EU_C010_I001",
+          "termId": "WP9_EU_T0048",
+          "raw": "meat",
+          "nameEn": "meat",
+          "nameKo": "고기",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bosnian_pot"
+          ]
+        },
+        {
+          "id": "WP9_EU_C010_I002",
+          "termId": "WP9_EU_T0049",
+          "raw": "vegetables",
+          "nameEn": "vegetables",
+          "nameKo": "채소",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "core",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bosnian_pot"
+          ]
+        },
+        {
+          "id": "WP9_EU_C010_I003",
+          "termId": "WP9_EU_T0050",
+          "raw": "beef",
+          "nameEn": "beef",
+          "nameKo": "쇠고기",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bosnian_pot"
+          ]
+        },
+        {
+          "id": "WP9_EU_C010_I004",
+          "termId": "WP9_EU_T0051",
+          "raw": "lamb",
+          "nameEn": "lamb",
+          "nameKo": "양고기",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bosnian_pot"
+          ]
+        },
+        {
+          "id": "WP9_EU_C010_I005",
+          "termId": "WP9_EU_T0052",
+          "raw": "cabbage",
+          "nameEn": "cabbage",
+          "nameKo": "양배추",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bosnian_pot"
+          ]
+        },
+        {
+          "id": "WP9_EU_C010_I006",
+          "termId": "WP9_EU_T0053",
+          "raw": "potatoes",
+          "nameEn": "potatoes",
+          "nameKo": "감자",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bosnian_pot"
+          ]
+        },
+        {
+          "id": "WP9_EU_C010_I007",
+          "termId": "WP9_EU_T0054",
+          "raw": "tomatoes",
+          "nameEn": "tomatoes",
+          "nameKo": "토마토",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bosnian_pot"
+          ]
+        },
+        {
+          "id": "WP9_EU_C010_I008",
+          "termId": "WP9_EU_T0055",
+          "raw": "carrots",
+          "nameEn": "carrots",
+          "nameKo": "당근",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bosnian_pot"
+          ]
+        },
+        {
+          "id": "WP9_EU_C010_I009",
+          "termId": "WP9_EU_T0056",
+          "raw": "parsley",
+          "nameEn": "parsley",
+          "nameKo": "파슬리",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bosnian_pot"
+          ]
+        },
+        {
+          "id": "WP9_EU_C010_I010",
+          "termId": "WP9_EU_T0057",
+          "raw": "garlic",
+          "nameEn": "garlic",
+          "nameKo": "마늘",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bosnian_pot"
+          ]
+        },
+        {
+          "id": "WP9_EU_C010_I011",
+          "termId": "WP9_EU_T0058",
+          "raw": "peppercorns",
+          "nameEn": "peppercorns",
+          "nameKo": "통후추",
+          "language": "en",
+          "derivedTranslation": true,
+          "presence": "typical",
+          "role": "component",
+          "form": "Wikipedia 명시 수준의 부분 구성; 세부 배합 및 하위 성분 미확인",
+          "status": "new_source_supported_not_independently_reaudited",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bosnian_pot"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "완전한 레시피 아님. 미기재 성분 부재·식이 통과·실제 업소 적합성은 확인하지 않음.",
+        "국가 및 음식 계열 관계에서 재료·식이 판정을 상속하지 않음.",
+        "일반 meat/dried meat의 세부 축종 범위를 확정하지 않아 E005는 UNKNOWN. 가능한 충돌은 unresolvedNegativeFindings에 남김."
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bosnian_pot"
+      ],
+      "mapQuery": "Bosanski lonac",
+      "identityStatus": "new_source_supported",
+      "familyId": "WP9_EU_010",
+      "relationshipIds": [],
+      "evaluations": {},
+      "negativeFindings": [
+        {
+          "optionId": "E001",
+          "ingredientIds": [
+            "WP9_EU_C010_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E002",
+          "ingredientIds": [
+            "WP9_EU_C010_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E003",
+          "ingredientIds": [
+            "WP9_EU_C010_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        },
+        {
+          "optionId": "E004",
+          "ingredientIds": [
+            "WP9_EU_C010_I001"
+          ],
+          "reasonKo": "Wikipedia가 이 구성의 core로 명시한 원료와 고정 제외 규칙의 충돌. 실제 업소·완전 레시피·인증 판정 아님."
+        }
+      ],
+      "unresolvedNegativeFindings": [
+        {
+          "optionId": "E005",
+          "ingredientIds": [
+            "WP9_EU_C010_I001"
+          ],
+          "reasonKo": "원문이 일반 meat 또는 dried meat로 명명한 범위. 일부 육류 예시는 있으나 육상 동물 종을 모든 구성의 필수로 확정하지 않음."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": "WP9_EU_T0001",
+      "raw": "Spätzle dough",
+      "nameEn": "Spätzle dough",
+      "nameKo": "슈페츨레 반죽",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0002",
+      "raw": "dried meat",
+      "nameEn": "dried meat",
+      "nameKo": "말린 고기",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0003",
+      "raw": "chard leaf",
+      "nameEn": "chard leaf",
+      "nameKo": "근대 잎",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0004",
+      "raw": "bouillon",
+      "nameEn": "bouillon",
+      "nameKo": "부용",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0005",
+      "raw": "milk",
+      "nameEn": "milk",
+      "nameKo": "우유",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0006",
+      "raw": "water",
+      "nameEn": "water",
+      "nameKo": "물",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0007",
+      "raw": "grated cheese",
+      "nameEn": "grated cheese",
+      "nameKo": "간 치즈",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0008",
+      "raw": "ground beef",
+      "nameEn": "ground beef",
+      "nameKo": "다진 쇠고기",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0009",
+      "raw": "onion",
+      "nameEn": "onion",
+      "nameKo": "양파",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0010",
+      "raw": "salt",
+      "nameEn": "salt",
+      "nameKo": "소금",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0011",
+      "raw": "pepper",
+      "nameEn": "pepper",
+      "nameKo": "후추",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0012",
+      "raw": "sauce espagnole",
+      "nameEn": "sauce espagnole",
+      "nameKo": "에스파뇰 소스",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0013",
+      "raw": "roti",
+      "nameEn": "roti",
+      "nameKo": "로티",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0014",
+      "raw": "chicken curry",
+      "nameEn": "chicken curry",
+      "nameKo": "닭고기 커리",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0015",
+      "raw": "potatoes",
+      "nameEn": "potatoes",
+      "nameKo": "감자",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0016",
+      "raw": "boiled egg",
+      "nameEn": "boiled egg",
+      "nameKo": "삶은 달걀",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0017",
+      "raw": "vegetables",
+      "nameEn": "vegetables",
+      "nameKo": "채소",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0018",
+      "raw": "yardlong bean",
+      "nameEn": "yardlong bean",
+      "nameKo": "줄콩",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0019",
+      "raw": "spiced ground beef",
+      "nameEn": "spiced ground beef",
+      "nameKo": "양념한 다진 쇠고기",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0020",
+      "raw": "Lebanese flatbread",
+      "nameEn": "Lebanese flatbread",
+      "nameKo": "레바논식 납작빵",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0021",
+      "raw": "condensed milk",
+      "nameEn": "condensed milk",
+      "nameKo": "연유",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0022",
+      "raw": "vinegar",
+      "nameEn": "vinegar",
+      "nameKo": "식초",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0023",
+      "raw": "sugar",
+      "nameEn": "sugar",
+      "nameKo": "설탕",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0024",
+      "raw": "garlic",
+      "nameEn": "garlic",
+      "nameKo": "마늘",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0025",
+      "raw": "chicken",
+      "nameEn": "chicken",
+      "nameKo": "닭고기",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0026",
+      "raw": "spices",
+      "nameEn": "spices",
+      "nameKo": "향신료",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0027",
+      "raw": "yoghurt",
+      "nameEn": "yoghurt",
+      "nameKo": "요구르트",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0028",
+      "raw": "creamy sauce",
+      "nameEn": "creamy sauce",
+      "nameKo": "크리미한 소스",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0029",
+      "raw": "tomato",
+      "nameEn": "tomato",
+      "nameKo": "토마토",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0030",
+      "raw": "coriander leaf",
+      "nameEn": "coriander leaf",
+      "nameKo": "고수 잎",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0031",
+      "raw": "fish",
+      "nameEn": "fish",
+      "nameKo": "생선",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0032",
+      "raw": "potatoes",
+      "nameEn": "potatoes",
+      "nameKo": "감자",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0033",
+      "raw": "pasta",
+      "nameEn": "pasta",
+      "nameKo": "파스타",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0034",
+      "raw": "broccoli",
+      "nameEn": "broccoli",
+      "nameKo": "브로콜리",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0035",
+      "raw": "raw grated carrot",
+      "nameEn": "raw grated carrot",
+      "nameKo": "생당근채",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0036",
+      "raw": "brown sauce",
+      "nameEn": "brown sauce",
+      "nameKo": "갈색 소스",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0037",
+      "raw": "Baltic herring",
+      "nameEn": "Baltic herring",
+      "nameKo": "발트 청어",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0038",
+      "raw": "boiled or mashed potatoes",
+      "nameEn": "boiled or mashed potatoes",
+      "nameKo": "삶거나 으깬 감자",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0039",
+      "raw": "fish",
+      "nameEn": "fish",
+      "nameKo": "생선",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0040",
+      "raw": "white fish",
+      "nameEn": "white fish",
+      "nameKo": "흰살생선",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0041",
+      "raw": "stale milk-soaked wheat bread roll",
+      "nameEn": "stale milk-soaked wheat bread roll",
+      "nameKo": "우유에 적신 오래된 밀빵 롤",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0042",
+      "raw": "breadcrumbs",
+      "nameEn": "breadcrumbs",
+      "nameKo": "빵가루",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0043",
+      "raw": "raw egg",
+      "nameEn": "raw egg",
+      "nameKo": "날달걀",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0044",
+      "raw": "onions",
+      "nameEn": "onions",
+      "nameKo": "양파",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0045",
+      "raw": "seasonings",
+      "nameEn": "seasonings",
+      "nameKo": "양념",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0046",
+      "raw": "herbs",
+      "nameEn": "herbs",
+      "nameKo": "허브",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0047",
+      "raw": "vegetables",
+      "nameEn": "vegetables",
+      "nameKo": "채소",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0048",
+      "raw": "meat",
+      "nameEn": "meat",
+      "nameKo": "고기",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0049",
+      "raw": "vegetables",
+      "nameEn": "vegetables",
+      "nameKo": "채소",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0050",
+      "raw": "beef",
+      "nameEn": "beef",
+      "nameKo": "쇠고기",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0051",
+      "raw": "lamb",
+      "nameEn": "lamb",
+      "nameKo": "양고기",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0052",
+      "raw": "cabbage",
+      "nameEn": "cabbage",
+      "nameKo": "양배추",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0053",
+      "raw": "potatoes",
+      "nameEn": "potatoes",
+      "nameKo": "감자",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0054",
+      "raw": "tomatoes",
+      "nameEn": "tomatoes",
+      "nameKo": "토마토",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0055",
+      "raw": "carrots",
+      "nameEn": "carrots",
+      "nameKo": "당근",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0056",
+      "raw": "parsley",
+      "nameEn": "parsley",
+      "nameKo": "파슬리",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0057",
+      "raw": "garlic",
+      "nameEn": "garlic",
+      "nameKo": "마늘",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "WP9_EU_T0058",
+      "raw": "peppercorns",
+      "nameEn": "peppercorns",
+      "nameKo": "통후추",
+      "language": "en",
+      "derivedTranslation": true,
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    }
+  ]
+}

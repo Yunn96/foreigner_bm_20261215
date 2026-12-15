@@ -1,0 +1,4411 @@
+{
+  "auditId": "BiteTrip-stabilization-holdout-2026-11-04-v1",
+  "packet": "b",
+  "reader": "Codex blind model reader B; independent source interpretation, not human certification",
+  "completedAt": "2026-11-04T04:45:24.032347+00:00",
+  "cases": [
+    {
+      "caseId": "BTS003",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ethiopian_cuisine",
+          "section": "Overview; Gurage dishes / Kitfo and Ayibe",
+          "readScope": "Kocho statement plus surrounding enset and separate dish paragraphs (lines 174–176, 286–300).",
+          "paraphrase": "Fermented enset bread is associated with Ethiopian food; kitfo and ayibe are separate dishes.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS003-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kocho_(food)",
+          "section": "Lead",
+          "readScope": "Complete food description (lines 109–112).",
+          "paraphrase": "Enset pulp and yeast are fermented. Kitfo, greens, cheese and stews are foods eaten alongside it.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS003-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS003-S1"
+        ],
+        "basis": "Kocho resolves to fermented enset food."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS003-S1"
+        ],
+        "basis": "Ethiopian association is explicit."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Base kocho; separate dishes scooped with it are outside composition.",
+      "ingredients": [
+        {
+          "name": "enset pulp",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS003-S1",
+            "BTS003-S2"
+          ],
+          "ingredientId": "BTS003-I1"
+        },
+        {
+          "name": "yeast",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS003-S2"
+          ],
+          "ingredientId": "BTS003-I2"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS003-S1",
+            "BTS003-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS003-S1",
+            "BTS003-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS003-S1",
+            "BTS003-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS003-S1",
+            "BTS003-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS003-S1",
+            "BTS003-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS003-S1",
+            "BTS003-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS003-S1",
+            "BTS003-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS003-S1",
+            "BTS003-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS003-S1",
+            "BTS003-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Kitfo beef and ayibe dairy are separate accompaniments, not conflicts of base kocho.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS007",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nigerian_cuisine",
+          "section": "Rice-based / Masa; Breakfast / Masa",
+          "readScope": "Both Masa entries, neighboring rows distinguished (lines 175–176 and 300–302).",
+          "paraphrase": "The rice entry uses onions and yeast; the breakfast entry describes yoghurt fermentation or yeast/sugar, with separate stew or honey servings.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS007-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Masa_(Nigerian_food)",
+          "section": "Lead and ingredients",
+          "readScope": "Complete dish text (lines 104–106).",
+          "paraphrase": "Northern Nigerian/Hausa fermented rice cake; its short ingredient list includes yeast, baking soda and yoghurt.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS007-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS007-S1"
+        ],
+        "basis": "Rice cake identity resolves; distinct from masa corn dough."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS007-S1"
+        ],
+        "basis": "Northern Nigeria and Hausa association explicit."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Broad rice-cake name does not select a yoghurt or savory-onion recipe; preserve both as variants.",
+      "ingredients": [
+        {
+          "name": "rice",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS007-S1",
+            "BTS007-S2"
+          ],
+          "ingredientId": "BTS007-I1"
+        },
+        {
+          "name": "onion",
+          "presence": "variant_only",
+          "basis": "Rice-based cuisine entry.",
+          "scopedVariant": "savory rice-entry form",
+          "sourceIds": [
+            "BTS007-S1"
+          ],
+          "ingredientId": "BTS007-I2"
+        },
+        {
+          "name": "yoghurt",
+          "presence": "variant_only",
+          "basis": "Fermentation form; not universal across both entries.",
+          "alternativeGroupId": "fermentation-description",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "sourceIds": [
+            "BTS007-S1",
+            "BTS007-S2"
+          ],
+          "ingredientId": "BTS007-I3"
+        },
+        {
+          "name": "yeast and sugar",
+          "presence": "variant_only",
+          "basis": "Alternative breakfast fermentation description.",
+          "alternativeGroupId": "fermentation-description",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "sourceIds": [
+            "BTS007-S1"
+          ],
+          "ingredientId": "BTS007-I4"
+        },
+        {
+          "name": "baking soda",
+          "presence": "variant_only",
+          "basis": "Dedicated article ingredient list.",
+          "sourceIds": [
+            "BTS007-S2"
+          ],
+          "ingredientId": "BTS007-I5"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS007-I3"
+          ],
+          "sourceIds": [
+            "BTS007-S1",
+            "BTS007-S2"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS007-S1",
+            "BTS007-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS007-S1",
+            "BTS007-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS007-I3"
+          ],
+          "sourceIds": [
+            "BTS007-S1",
+            "BTS007-S2"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS007-S1",
+            "BTS007-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS007-S1",
+            "BTS007-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS007-S1",
+            "BTS007-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS007-S1",
+            "BTS007-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS007-I2"
+          ],
+          "sourceIds": [
+            "BTS007-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "The two cuisine entries and dedicated list differ; the fermentation alternatives are not treated as an exhaustive required OR for every masa.",
+        "Honey and pumpkin stew are separate servings.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS008",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Khanom_chan",
+          "section": "Lead; Description; Ingredients & Preparation",
+          "readScope": "Thai dessert description and ingredient/process paragraphs (131–149, 196–205); neighboring national desserts excluded.",
+          "paraphrase": "Thai layered steamed dessert uses coconut milk, sugar syrup and flours. Pandan/coloring and mold lubricant are described.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS008-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS008-S1"
+        ],
+        "basis": "Thai layered steamed dessert is identifiable."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS008-S1"
+        ],
+        "basis": "Thai association explicit; exact historical origin disputed."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Thai khanom chan; no ingredients imported from neighboring-country analogues.",
+      "ingredients": [
+        {
+          "name": "coconut milk",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "ingredientId": "BTS008-I1"
+        },
+        {
+          "name": "sugar syrup",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "ingredientId": "BTS008-I2"
+        },
+        {
+          "name": "rice, tapioca, arrowroot and mung-bean flours",
+          "presence": "typical",
+          "basis": "Lists differ; not a compulsory four-flour combination.",
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "ingredientId": "BTS008-I3"
+        },
+        {
+          "name": "pandan extract",
+          "presence": "typical",
+          "basis": "Description coloring.",
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "ingredientId": "BTS008-I4"
+        },
+        {
+          "name": "food coloring",
+          "presence": "optional",
+          "basis": "Coloring is often used.",
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "ingredientId": "BTS008-I5"
+        },
+        {
+          "name": "mold lubricant such as oil",
+          "presence": "uncertain",
+          "basis": "Mold greasing; origin unstated.",
+          "originUncertainty": "No animal-origin claim in source.",
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "ingredientId": "BTS008-I6"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS008-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Coconut milk is a named plant ingredient, not evidence of dairy.",
+        "Unspecified coloring/lubricant does not establish animal ingredients.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS011",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiradito",
+          "section": "Lead",
+          "readScope": "Complete two descriptive paragraphs (111–112).",
+          "paraphrase": "Peruvian sliced raw fish with spicy sauce. Some onion-free descriptions are not universal; scallops occur in stylized variants.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS011-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS011-S1"
+        ],
+        "basis": "Tiradito identity is directly described."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS011-S1"
+        ],
+        "basis": "Peruvian association explicit."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Base fish dish; stylistic scallop and onion uncertainty kept distinct.",
+      "ingredients": [
+        {
+          "name": "raw fish",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "ingredientId": "BTS011-I1"
+        },
+        {
+          "name": "spicy sauce",
+          "presence": "core",
+          "basis": "Composition unspecified.",
+          "originUncertainty": "No sauce subingredients inferred.",
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "ingredientId": "BTS011-I2"
+        },
+        {
+          "name": "onion",
+          "presence": "uncertain",
+          "basis": "Onion-free descriptions expressly not universal.",
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "ingredientId": "BTS011-I3"
+        },
+        {
+          "name": "scallops",
+          "presence": "variant_only",
+          "basis": "Stylized variant.",
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "ingredientId": "BTS011-I4"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS011-I1"
+          ],
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS011-I1"
+          ],
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS011-I1"
+          ],
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS011-I1"
+          ],
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS011-I1"
+          ],
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS011-I3"
+          ],
+          "sourceIds": [
+            "BTS011-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Sweet potato and corn are garnishes; no meat/dairy inferred from sauce.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS013",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Polenta",
+          "section": "Lead/infobox; Cooking time",
+          "readScope": "Composition, grain variants, staple statement and watery-liquid preparation (172–183, 200–202).",
+          "paraphrase": "Boiled cornmeal uses water or unspecified soup stock; grains vary. Swiss Italian cuisine is among named staple contexts.",
+          "purpose": "food_facts_and_usage",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS013-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Swiss_cuisine",
+          "section": "From the Italian-speaking part of Switzerland / Polenta",
+          "readScope": "Exact polenta bullet and distinct neighboring Bruscitti bullet (317–327).",
+          "paraphrase": "Polenta became a staple dish in Ticino; a separate meat dish can be served with it.",
+          "purpose": "usage_only",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS013-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS013-S1"
+        ],
+        "basis": "Boiled-grain polenta is identifiable."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS013-S1"
+        ],
+        "basis": "Swiss Italian association explicit."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS013-S1",
+          "BTS013-S2"
+        ],
+        "basis": "Ticino staple supports familiar regional meal use, not nationwide daily consumption."
+      },
+      "scopeResolution": "General polenta base; destination does not select a meat accompaniment or a special regional recipe.",
+      "ingredients": [
+        {
+          "name": "cornmeal",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "ingredientId": "BTS013-I1"
+        },
+        {
+          "name": "water",
+          "presence": "core",
+          "basis": "Liquid alternative.",
+          "alternativeGroupId": "liquid",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "ingredientId": "BTS013-I2"
+        },
+        {
+          "name": "soup stock",
+          "presence": "core",
+          "basis": "Liquid alternative; origin unspecified.",
+          "alternativeGroupId": "liquid",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "originUncertainty": "No animal, species or allium ingredients established.",
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "ingredientId": "BTS013-I3"
+        },
+        {
+          "name": "buckwheat or white maize",
+          "presence": "variant_only",
+          "basis": "Alternative grain descriptions.",
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "ingredientId": "BTS013-I4"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS013-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Cotechino and Bruscitti are separately served dishes. Stock wording alone does not establish animal conflict.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS017",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Afghan_(biscuit)",
+          "section": "Lead; Ingredients and recipe",
+          "readScope": "Biscuit definition, Edmonds formula and cereal substitution (121–139).",
+          "paraphrase": "New Zealand biscuit made with butter, flour, sugar, cocoa and cornflakes; chocolate icing and walnut finish. Weet-Bix can replace cornflakes.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS017-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS017-S1"
+        ],
+        "basis": "Afghan biscuit identity is explicit."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS017-S1"
+        ],
+        "basis": "New Zealand association explicit."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Described biscuit; no egg or icing subingredients guessed.",
+      "ingredients": [
+        {
+          "name": "butter",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "ingredientId": "BTS017-I1"
+        },
+        {
+          "name": "flour, sugar and cocoa",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "ingredientId": "BTS017-I2"
+        },
+        {
+          "name": "cornflakes",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "ingredientId": "BTS017-I3"
+        },
+        {
+          "name": "chocolate icing and walnut",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "ingredientId": "BTS017-I4"
+        },
+        {
+          "name": "Weet-Bix",
+          "presence": "variant_only",
+          "basis": "Cornflake replacement.",
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "ingredientId": "BTS017-I5"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS017-I1"
+          ],
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS017-I1"
+          ],
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS017-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Butter establishes dairy; chocolate icing is not decomposed into unmentioned ingredients.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS021",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Egyptian_cuisine",
+          "section": "Starters and salads / Sobet",
+          "readScope": "Exact Sobet table row and neighboring distinct rows (337–347).",
+          "paraphrase": "Sobet is a cold cuttlefish salad; neighboring garlic-based dishes are separate.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS021-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS021-S1"
+        ],
+        "basis": "Sobet row located exactly."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS021-S1"
+        ],
+        "basis": "Listed in Egyptian cuisine."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Only the named cold cuttlefish salad; composition is sparse.",
+      "ingredients": [
+        {
+          "name": "cuttlefish",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS021-S1"
+          ],
+          "ingredientId": "BTS021-I1"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS021-I1"
+          ],
+          "sourceIds": [
+            "BTS021-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS021-I1"
+          ],
+          "sourceIds": [
+            "BTS021-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS021-I1"
+          ],
+          "sourceIds": [
+            "BTS021-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS021-I1"
+          ],
+          "sourceIds": [
+            "BTS021-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS021-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS021-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS021-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS021-I1"
+          ],
+          "sourceIds": [
+            "BTS021-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS021-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "No dressing or neighboring-row garlic is inherited.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS022",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pasta_al_pomodoro",
+          "section": "Lead and infobox",
+          "readScope": "Dish/course/origin and complete preparation sentence (117–124).",
+          "paraphrase": "Italian pasta dish typically uses tomatoes, olive oil, garlic, basil and salt.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS022-S1"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Pasta_al_pomodoro",
+          "section": "Lead; Preparazione",
+          "readScope": "Generic preparation, personal variation and cheese finish (126–141).",
+          "paraphrase": "Italian article describes a customizable tomato pasta; its generic version uses garlic and finishes with grated cheese.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS022-S2"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Italian_cuisine",
+          "section": "Ingredients and regional examples",
+          "readScope": "Tomato-sauce passages inspected, including Campania (352, 455, 493–499).",
+          "paraphrase": "General pasta and tomato-sauce examples; not a precise separate frequency measurement for this dish.",
+          "purpose": "usage_only",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS022-S3"
+        },
+        {
+          "url": "https://www.lacucinaitaliana.it/tutorial/i-consigli/pasta-al-pomodoro-le-risposte-a-tutte-le-domande/",
+          "section": "Opening family-cooking paragraph",
+          "readScope": "Title, author/date and introductory paragraph (22–35); recipe not used for ingredient adjudication.",
+          "paraphrase": "La Cucina Italiana presents this as familiar, simple family food prepared while pasta cooks.",
+          "purpose": "usage_only",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS022-S4"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS022-S1"
+        ],
+        "basis": "Tomato pasta identity resolves."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS022-S1"
+        ],
+        "basis": "Italian origin and course explicit."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS022-S1",
+          "BTS022-S2",
+          "BTS022-S4"
+        ],
+        "basis": "Italian course plus local food publication’s family context supports familiar meal use."
+      },
+      "scopeResolution": "General named dish; garlic is typical and cheese belongs to a described version, not every preparation.",
+      "ingredients": [
+        {
+          "name": "pasta",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS022-S1"
+          ],
+          "ingredientId": "BTS022-I1"
+        },
+        {
+          "name": "tomatoes / tomato sauce",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS022-S1",
+            "BTS022-S2"
+          ],
+          "ingredientId": "BTS022-I2"
+        },
+        {
+          "name": "olive oil and basil",
+          "presence": "typical",
+          "basis": "English typical composition.",
+          "sourceIds": [
+            "BTS022-S1"
+          ],
+          "ingredientId": "BTS022-I3"
+        },
+        {
+          "name": "garlic",
+          "presence": "typical",
+          "basis": "English typical form; Italian generic version.",
+          "sourceIds": [
+            "BTS022-S1",
+            "BTS022-S2"
+          ],
+          "ingredientId": "BTS022-I4"
+        },
+        {
+          "name": "grated cheese",
+          "presence": "variant_only",
+          "basis": "Italian article version finishes dish with cheese.",
+          "scopedVariant": "Italian generic preparation",
+          "sourceIds": [
+            "BTS022-S2"
+          ],
+          "ingredientId": "BTS022-I5"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS022-I5"
+          ],
+          "sourceIds": [
+            "BTS022-S2"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS022-S1",
+            "BTS022-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS022-S1",
+            "BTS022-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS022-I5"
+          ],
+          "sourceIds": [
+            "BTS022-S2"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS022-S1",
+            "BTS022-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS022-S1",
+            "BTS022-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS022-S1",
+            "BTS022-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS022-S1",
+            "BTS022-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS022-I4"
+          ],
+          "sourceIds": [
+            "BTS022-S1",
+            "BTS022-S2"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "No egg inferred from pasta and no animal rennet inferred from cheese.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS023",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shawarma",
+          "section": "Regional varieties / Africa",
+          "readScope": "Nigeria paragraphs and distinct preceding regional sections (229–237).",
+          "paraphrase": "Lagos staple street food has chicken, beef and combo variants. Nigerian seasoning names garlic/onion powder; vegetables, sausages and sauces are described generally.",
+          "purpose": "food_facts_and_usage",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS023-S1"
+        },
+        {
+          "url": "https://www.pulse.ng/story/shawarma-in-nigeria-history-2025082610461208196",
+          "section": "Opening; Nigerian Shawarma vs Lebanese Shawarma",
+          "readScope": "Opening local adoption/quick-food passages and variant comparison (5–15, 38–46).",
+          "paraphrase": "Pulse Nigeria describes locally adopted street shawarma, including chicken choices; ingredients are not adjudicated from this source.",
+          "purpose": "usage_only",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS023-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS023-S1"
+        ],
+        "basis": "Chicken variant explicitly named."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS023-S1"
+        ],
+        "basis": "Nigerian association explicit."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS023-S1",
+          "BTS023-S2"
+        ],
+        "basis": "Wikipedia identifies Nigerian shawarma as Lagos staple street food and names chicken variant."
+      },
+      "scopeResolution": "Only Nigerian chicken variant; beef/combo and neighboring Lebanese recipe excluded.",
+      "ingredients": [
+        {
+          "name": "chicken",
+          "presence": "core",
+          "basis": "Named component.",
+          "scopedVariant": "Nigerian chicken shawarma only",
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "ingredientId": "BTS023-I1"
+        },
+        {
+          "name": "garlic and onion powder",
+          "presence": "typical",
+          "basis": "General Nigerian seasoning, not mandatory in every chicken preparation.",
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "ingredientId": "BTS023-I2"
+        },
+        {
+          "name": "cabbage",
+          "presence": "typical",
+          "basis": "Nigerian vegetable description.",
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "ingredientId": "BTS023-I3"
+        },
+        {
+          "name": "carrot",
+          "presence": "optional",
+          "basis": "Sometimes shredded carrot.",
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "ingredientId": "BTS023-I4"
+        },
+        {
+          "name": "hot dog or sausage",
+          "presence": "typical",
+          "basis": "General Nigerian addition; species unstated.",
+          "originUncertainty": "No pork or cattle origin established.",
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "ingredientId": "BTS023-I5"
+        },
+        {
+          "name": "salad cream, mayonnaise and ketchup",
+          "presence": "typical",
+          "basis": "Named sauce mixture; internal ingredients unstated.",
+          "originUncertainty": "No egg/dairy/allium subingredients inferred.",
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "ingredientId": "BTS023-I6"
+        },
+        {
+          "name": "bouillon cubes and spices",
+          "presence": "typical",
+          "basis": "General Nigerian description.",
+          "originUncertainty": "Bouillon origin unspecified.",
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "ingredientId": "BTS023-I7"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS023-I1"
+          ],
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS023-I1"
+          ],
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS023-I1"
+          ],
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS023-I1"
+          ],
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS023-I1"
+          ],
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS023-I2"
+          ],
+          "sourceIds": [
+            "BTS023-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Generic sausage and bouillon do not establish pig, cattle or seafood.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS025",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Milkfish_congee",
+          "section": "Lead; Culinary method",
+          "readScope": "Complete food text (107–116).",
+          "paraphrase": "Taiwan/Tainan rice congee contains milkfish belly; fish-bone broth is usual and spring onions are typical seasoning.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS025-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS025-S1"
+        ],
+        "basis": "Milkfish belly congee matches Chinese name."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS025-S1"
+        ],
+        "basis": "Taiwan/Tainan association explicit."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Base congee plus typical broth/seasoning, not every restaurant version.",
+      "ingredients": [
+        {
+          "name": "milkfish belly",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "ingredientId": "BTS025-I1"
+        },
+        {
+          "name": "rice",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "ingredientId": "BTS025-I2"
+        },
+        {
+          "name": "milkfish-bone broth",
+          "presence": "typical",
+          "basis": "Usually used as broth base.",
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "ingredientId": "BTS025-I3"
+        },
+        {
+          "name": "spring onions",
+          "presence": "typical",
+          "basis": "Typically served seasoning.",
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "ingredientId": "BTS025-I4"
+        },
+        {
+          "name": "pepper",
+          "presence": "typical",
+          "basis": "Seasoning.",
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "ingredientId": "BTS025-I5"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS025-I1"
+          ],
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS025-I1"
+          ],
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS025-I1"
+          ],
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS025-I1"
+          ],
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS025-I1"
+          ],
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS025-I4"
+          ],
+          "sourceIds": [
+            "BTS025-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Fish does not imply dairy despite English common name milkfish.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS031",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brunswick_stew",
+          "section": "Lead; Ingredients",
+          "readScope": "Infobox, lead and all ingredient paragraphs (113–131).",
+          "paraphrase": "Southern US tomato stew contains meat; chicken, game, pork and beef differ across time and region. The examples do not form an exhaustive OR list.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS031-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cuisine_of_the_Southern_United_States",
+          "section": "Regional cuisines / Virginia",
+          "readScope": "Exact Virginia bullet (359), neighboring state descriptions excluded.",
+          "paraphrase": "Brunswick stew is described as popular in Virginia.",
+          "purpose": "usage_only",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS031-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS031-S1"
+        ],
+        "basis": "Named stew is directly described."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS031-S1"
+        ],
+        "basis": "Southern United States explicit."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS031-S1",
+          "BTS031-S2"
+        ],
+        "basis": "Virginia popularity supports familiar regional meal, not uniform nationwide use."
+      },
+      "scopeResolution": "Broad stew; no single state recipe selected by US context.",
+      "ingredients": [
+        {
+          "name": "meat, species unspecified",
+          "presence": "core",
+          "basis": "Named component.",
+          "originUncertainty": "Land-animal examples supplied, but no exhaustive species restriction.",
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "ingredientId": "BTS031-I1"
+        },
+        {
+          "name": "tomatoes, beans, corn and okra",
+          "presence": "typical",
+          "basis": "Recipes vary greatly.",
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "ingredientId": "BTS031-I2"
+        },
+        {
+          "name": "chicken",
+          "presence": "typical",
+          "basis": "Now most common.",
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "ingredientId": "BTS031-I3"
+        },
+        {
+          "name": "squirrel, rabbit or opossum",
+          "presence": "variant_only",
+          "basis": "Historical game examples, not exhaustive alternatives.",
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "ingredientId": "BTS031-I4"
+        },
+        {
+          "name": "pork",
+          "presence": "variant_only",
+          "basis": "More common in Georgia.",
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "ingredientId": "BTS031-I5"
+        },
+        {
+          "name": "beef",
+          "presence": "variant_only",
+          "basis": "Sometimes in modern versions.",
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "ingredientId": "BTS031-I6"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS031-I1"
+          ],
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS031-I1"
+          ],
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS031-I1"
+          ],
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS031-I1"
+          ],
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS031-I1",
+            "BTS031-I3",
+            "BTS031-I4",
+            "BTS031-I5",
+            "BTS031-I6"
+          ],
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS031-I5"
+          ],
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS031-I6"
+          ],
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS031-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Animal meat is established; no closed exhaustive required OR group or single species is invented.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS037",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Papeda_(food)",
+          "section": "Lead; Locations; Menu variations",
+          "readScope": "Base definition/staple statement and separate serving variations (122–148).",
+          "paraphrase": "Sago congee is an Eastern Indonesian staple. Fish broth, fish and vegetables are foods served with it.",
+          "purpose": "food_facts_and_usage",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS037-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS037-S1"
+        ],
+        "basis": "Papeda resolves to sago congee."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS037-S1"
+        ],
+        "basis": "Eastern Indonesian regions explicitly named."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS037-S1"
+        ],
+        "basis": "Eastern Indonesian staple supports familiar regional meal use."
+      },
+      "scopeResolution": "Named base congee, not a compulsory fish-and-congee meal.",
+      "ingredients": [
+        {
+          "name": "sago starch",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS037-S1"
+          ],
+          "ingredientId": "BTS037-I1"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS037-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS037-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS037-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS037-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS037-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS037-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS037-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS037-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS037-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Mackerel, snapper, tuna and other fish/broth are separate accompaniments; not converted into base-food conflicts.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS038",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aligot",
+          "section": "Lead; Background; Ingredients; Serving history",
+          "readScope": "Definition, cheese alternatives, recipe and serving context (134–155).",
+          "paraphrase": "French potato-cheese dish uses butter/cream; garlic is often but not always present. Sausages and roast beef are separate pairings.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS038-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS038-S1"
+        ],
+        "basis": "Aligot identity directly described."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS038-S1"
+        ],
+        "basis": "Aubrac/Massif Central France explicit."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Potato-cheese dish; recipe-specific garlic does not become universal.",
+      "ingredients": [
+        {
+          "name": "potatoes",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "ingredientId": "BTS038-I1"
+        },
+        {
+          "name": "cheese",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "ingredientId": "BTS038-I2"
+        },
+        {
+          "name": "butter and cream",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "ingredientId": "BTS038-I3"
+        },
+        {
+          "name": "garlic",
+          "presence": "optional",
+          "basis": "Often, but explicitly not always.",
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "ingredientId": "BTS038-I4"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS038-I2",
+            "BTS038-I3"
+          ],
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS038-I2",
+            "BTS038-I3"
+          ],
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS038-I4"
+          ],
+          "sourceIds": [
+            "BTS038-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Sausage and roast beef pairings are excluded from base composition; cheese rennet origin unstated.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS044",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/B%C3%BAn_%E1%BB%91c",
+          "section": "Lead; Introduction; image caption",
+          "readScope": "Exact dish, hot/cold forms, broth and optional paste; separate snail dishes excluded (111–132).",
+          "paraphrase": "Hanoi snail noodles contain broth, snails and tofu; bone broth is described, shrimp paste optional. Caption shows scallions and added pork ribs.",
+          "purpose": "food_facts_and_usage",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS044-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Vietnamese_cuisine",
+          "section": "Noodle soups / Bún ốc",
+          "readScope": "Exact table row at 617; neighboring Bánh canh and Bún riêu not merged.",
+          "paraphrase": "The exact row explicitly describes tomato pork-bone broth, noodles, freshwater snails, tofu and herbs.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS044-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS044-S1"
+        ],
+        "basis": "Bún ốc noodle soup resolves, unlike separate snail congee."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS044-S1"
+        ],
+        "basis": "Hanoi/Vietnam explicit."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS044-S1"
+        ],
+        "basis": "Dedicated article identifies cold snail noodles as a popular summer meal and the dish as typical in Hanoi."
+      },
+      "scopeResolution": "General named soup; pork broth is a source-specific profile, and added ribs/caption garnish are not universal.",
+      "ingredients": [
+        {
+          "name": "snails",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS044-S1",
+            "BTS044-S2"
+          ],
+          "ingredientId": "BTS044-I1"
+        },
+        {
+          "name": "rice vermicelli and tofu",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS044-S1",
+            "BTS044-S2"
+          ],
+          "ingredientId": "BTS044-I2"
+        },
+        {
+          "name": "bone broth",
+          "presence": "core",
+          "basis": "Bone-based broth stated; species unspecified in dedicated page.",
+          "originUncertainty": "Specific pork profile separately sourced.",
+          "sourceIds": [
+            "BTS044-S1"
+          ],
+          "ingredientId": "BTS044-I3"
+        },
+        {
+          "name": "pork-bone broth",
+          "presence": "variant_only",
+          "basis": "Cuisine table explicitly describes this composition; broad article leaves bone species open.",
+          "scopedVariant": "Vietnamese cuisine table profile",
+          "sourceIds": [
+            "BTS044-S2"
+          ],
+          "ingredientId": "BTS044-I4"
+        },
+        {
+          "name": "shrimp paste",
+          "presence": "optional",
+          "basis": "Explicitly optional.",
+          "sourceIds": [
+            "BTS044-S1"
+          ],
+          "ingredientId": "BTS044-I5"
+        },
+        {
+          "name": "scallions",
+          "presence": "variant_only",
+          "basis": "Illustrated bowl caption, not every bowl.",
+          "sourceIds": [
+            "BTS044-S1"
+          ],
+          "ingredientId": "BTS044-I6"
+        },
+        {
+          "name": "pork ribs",
+          "presence": "variant_only",
+          "basis": "Caption explicitly calls these added.",
+          "sourceIds": [
+            "BTS044-S1"
+          ],
+          "ingredientId": "BTS044-I7"
+        },
+        {
+          "name": "tomato and vinegar",
+          "presence": "typical",
+          "basis": "Broth description.",
+          "sourceIds": [
+            "BTS044-S1"
+          ],
+          "ingredientId": "BTS044-I8"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS044-I1",
+            "BTS044-I3"
+          ],
+          "sourceIds": [
+            "BTS044-S1",
+            "BTS044-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS044-I1",
+            "BTS044-I3"
+          ],
+          "sourceIds": [
+            "BTS044-S1",
+            "BTS044-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS044-I1",
+            "BTS044-I3"
+          ],
+          "sourceIds": [
+            "BTS044-S1",
+            "BTS044-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS044-I1",
+            "BTS044-I3"
+          ],
+          "sourceIds": [
+            "BTS044-S1",
+            "BTS044-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS044-I4",
+            "BTS044-I7"
+          ],
+          "sourceIds": [
+            "BTS044-S2",
+            "BTS044-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS044-I4",
+            "BTS044-I7"
+          ],
+          "sourceIds": [
+            "BTS044-S2",
+            "BTS044-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS044-S1",
+            "BTS044-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS044-I1"
+          ],
+          "sourceIds": [
+            "BTS044-S1",
+            "BTS044-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS044-I6"
+          ],
+          "sourceIds": [
+            "BTS044-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Freshwater snails are molluscs. Pork species is directly sourced but retained as possible across the broad name.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS049",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sabich",
+          "section": "Lead; History; Ingredients; Importance",
+          "readScope": "Sandwich definition, ingredient qualifiers and Israel-serving context (128–174).",
+          "paraphrase": "Israeli sandwich has eggplant and eggs; bread choices and condiments vary. Onion is generally used; street-meal role is explicit.",
+          "purpose": "food_facts_and_usage",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS049-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Israeli_cuisine",
+          "section": "Sabich salad; Haminados; Street foods",
+          "readScope": "Exact sabich references (255, 357, 465–469), distinct dishes excluded.",
+          "paraphrase": "Sabich is Israeli street food; haminados may replace ordinary eggs. Salad is a different form.",
+          "purpose": "food_facts_and_usage",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS049-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS049-S1"
+        ],
+        "basis": "Sandwich identity resolves."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS049-S1"
+        ],
+        "basis": "Israeli association explicit."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS049-S1",
+          "BTS049-S2"
+        ],
+        "basis": "Popular street-food sandwich and filling-meal history explicitly support Israel use."
+      },
+      "scopeResolution": "Sandwich; breadless salad and separate hamin stew are not its composition.",
+      "ingredients": [
+        {
+          "name": "hard-boiled eggs",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS049-S1"
+          ],
+          "ingredientId": "BTS049-I1"
+        },
+        {
+          "name": "fried eggplant",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS049-S1"
+          ],
+          "ingredientId": "BTS049-I2"
+        },
+        {
+          "name": "pita",
+          "presence": "core",
+          "basis": "Bread alternative.",
+          "alternativeGroupId": "bread",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "sourceIds": [
+            "BTS049-S1"
+          ],
+          "ingredientId": "BTS049-I3"
+        },
+        {
+          "name": "laffa",
+          "presence": "core",
+          "basis": "Bread alternative.",
+          "alternativeGroupId": "bread",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "sourceIds": [
+            "BTS049-S1"
+          ],
+          "ingredientId": "BTS049-I4"
+        },
+        {
+          "name": "salad, parsley and amba",
+          "presence": "typical",
+          "basis": "General filling description.",
+          "sourceIds": [
+            "BTS049-S1"
+          ],
+          "ingredientId": "BTS049-I5"
+        },
+        {
+          "name": "tahini, hummus, potatoes and pickles",
+          "presence": "optional",
+          "basis": "Some versions.",
+          "sourceIds": [
+            "BTS049-S1"
+          ],
+          "ingredientId": "BTS049-I6"
+        },
+        {
+          "name": "onion",
+          "presence": "typical",
+          "basis": "Generally used ingredient in infobox.",
+          "sourceIds": [
+            "BTS049-S1"
+          ],
+          "ingredientId": "BTS049-I7"
+        },
+        {
+          "name": "haminados eggs",
+          "presence": "variant_only",
+          "basis": "Alternative egg preparation.",
+          "sourceIds": [
+            "BTS049-S1",
+            "BTS049-S2"
+          ],
+          "ingredientId": "BTS049-I8"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS049-I1"
+          ],
+          "sourceIds": [
+            "BTS049-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS049-S1",
+            "BTS049-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS049-I1"
+          ],
+          "sourceIds": [
+            "BTS049-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS049-S1",
+            "BTS049-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS049-S1",
+            "BTS049-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS049-S1",
+            "BTS049-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS049-S1",
+            "BTS049-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS049-S1",
+            "BTS049-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS049-I7"
+          ],
+          "sourceIds": [
+            "BTS049-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "No meat absorbed from a separate stew is presumed merely from the word haminados; sauces not decomposed.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS051",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo",
+          "section": "Lead; Main ingredients; Preparation",
+          "readScope": "Brazilian traditional formula and separate stuffed variants (140–163).",
+          "paraphrase": "Traditional Brazilian cassava cheese bread includes eggs, milk, cheese, oil, salt and water; butter/margarine may be added. Stuffed variants are separate.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS051-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS051-S1"
+        ],
+        "basis": "Brazilian cassava cheese bread matches."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS051-S1"
+        ],
+        "basis": "Brazilian traditional formula explicit."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Packet specifically names traditional combination; stuffed bacon version is outside that selected form.",
+      "ingredients": [
+        {
+          "name": "cassava flour",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "ingredientId": "BTS051-I1"
+        },
+        {
+          "name": "eggs",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "ingredientId": "BTS051-I2"
+        },
+        {
+          "name": "milk and cheese",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "ingredientId": "BTS051-I3"
+        },
+        {
+          "name": "oil, salt and water",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "ingredientId": "BTS051-I4"
+        },
+        {
+          "name": "butter",
+          "presence": "optional",
+          "basis": "Small amounts may be included.",
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "ingredientId": "BTS051-I5"
+        },
+        {
+          "name": "margarine",
+          "presence": "optional",
+          "basis": "Origin not specified.",
+          "originUncertainty": "No dairy assumed from margarine alone.",
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "ingredientId": "BTS051-I6"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS051-I2",
+            "BTS051-I3"
+          ],
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS051-I2"
+          ],
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS051-I3"
+          ],
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS051-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Bacon-stuffed variants are preserved as separate source context, not attributed to traditional unstuffed bread.",
+        "No animal rennet inferred.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS054",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+          "section": "Typical Hungarian dishes / Main courses / Paprikás krumpli",
+          "readScope": "Exact row and open-fire context (295–300, 419–424); neighboring dishes excluded.",
+          "paraphrase": "Potato/paprika stew includes kolbász; virsli sometimes partly replaces it. Popular for open-fire cooking.",
+          "purpose": "food_facts_and_usage",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS054-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kolb%C3%A1sz",
+          "section": "Lead; Kolbász; Other cooked sausages",
+          "readScope": "General ingredients, named sausage variations and virsli (123–155).",
+          "paraphrase": "Hungarian sausage descriptions list land meats with varied pig/beef formulas and garlic; virsli is described as beef and pork.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS054-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS054-S1"
+        ],
+        "basis": "Paprikás krumpli exact row found."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS054-S1"
+        ],
+        "basis": "Hungarian dish table directly supports association."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS054-S1"
+        ],
+        "basis": "Named main-course table and open-fire popularity support familiar meal use."
+      },
+      "scopeResolution": "Sausage stew; sausage subtype not selected. Partial virsli replacement is not a meat-free OR.",
+      "ingredients": [
+        {
+          "name": "potatoes and ground red pepper",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS054-S1"
+          ],
+          "ingredientId": "BTS054-I1"
+        },
+        {
+          "name": "kolbász sausage",
+          "presence": "core",
+          "basis": "Named component.",
+          "originUncertainty": "Animal sausage established; land meats described, but source does not close all possible types.",
+          "sourceIds": [
+            "BTS054-S1",
+            "BTS054-S2"
+          ],
+          "ingredientId": "BTS054-I2"
+        },
+        {
+          "name": "pork",
+          "presence": "variant_only",
+          "basis": "Explicit among sausage formulations.",
+          "scopedVariant": "pig-containing kolbász or virsli",
+          "sourceIds": [
+            "BTS054-S2"
+          ],
+          "ingredientId": "BTS054-I3"
+        },
+        {
+          "name": "beef",
+          "presence": "variant_only",
+          "basis": "Explicit in certain sausage types and virsli.",
+          "sourceIds": [
+            "BTS054-S2"
+          ],
+          "ingredientId": "BTS054-I4"
+        },
+        {
+          "name": "garlic",
+          "presence": "typical",
+          "basis": "Kolbász seasoning; broader preparation also qualifies if added.",
+          "sourceIds": [
+            "BTS054-S2"
+          ],
+          "ingredientId": "BTS054-I5"
+        },
+        {
+          "name": "virsli",
+          "presence": "optional",
+          "basis": "Sometimes partly substitutes sausage.",
+          "sourceIds": [
+            "BTS054-S1",
+            "BTS054-S2"
+          ],
+          "ingredientId": "BTS054-I6"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS054-I2"
+          ],
+          "sourceIds": [
+            "BTS054-S1",
+            "BTS054-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS054-I2"
+          ],
+          "sourceIds": [
+            "BTS054-S1",
+            "BTS054-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS054-I2"
+          ],
+          "sourceIds": [
+            "BTS054-S1",
+            "BTS054-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS054-I2"
+          ],
+          "sourceIds": [
+            "BTS054-S1",
+            "BTS054-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS054-I2",
+            "BTS054-I3",
+            "BTS054-I4",
+            "BTS054-I6"
+          ],
+          "sourceIds": [
+            "BTS054-S1",
+            "BTS054-S2"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS054-I3",
+            "BTS054-I6"
+          ],
+          "sourceIds": [
+            "BTS054-S2",
+            "BTS054-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS054-I4",
+            "BTS054-I6"
+          ],
+          "sourceIds": [
+            "BTS054-S2",
+            "BTS054-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS054-S1",
+            "BTS054-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS054-I5"
+          ],
+          "sourceIds": [
+            "BTS054-S2"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Specific pork/beef/garlic formulations remain possible; no alliums copied from neighboring potato dishes.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS055",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/K%C4%81nga_waru",
+          "section": "Lead; Preparation",
+          "readScope": "Complete dish and preparation text (104–122).",
+          "paraphrase": "Māori/New Zealand steamed corn pudding combines corn, flour, sugar, butter, milk and grated kūmara.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS055-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS055-S1"
+        ],
+        "basis": "Named corn pudding directly described."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS055-S1"
+        ],
+        "basis": "Māori/New Zealand association explicit."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Specific described steamed dough, not other named corn desserts.",
+      "ingredients": [
+        {
+          "name": "grated corn",
+          "presence": "core",
+          "basis": "Stated corn-form alternative.",
+          "alternativeGroupId": "cornform",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "ingredientId": "BTS055-I1"
+        },
+        {
+          "name": "cornmeal",
+          "presence": "core",
+          "basis": "Stated corn-form alternative.",
+          "alternativeGroupId": "cornform",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "ingredientId": "BTS055-I2"
+        },
+        {
+          "name": "flour, sugar and grated kūmara",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "ingredientId": "BTS055-I3"
+        },
+        {
+          "name": "butter",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "ingredientId": "BTS055-I4"
+        },
+        {
+          "name": "milk",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "ingredientId": "BTS055-I5"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS055-I4",
+            "BTS055-I5"
+          ],
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS055-I4",
+            "BTS055-I5"
+          ],
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS055-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "No egg inferred from pudding category.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS059",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ecuadorian_cuisine",
+          "section": "Lead / southern mountainous regions",
+          "readScope": "Exact Loja food paragraph (127–128), typical-meal section boundary.",
+          "paraphrase": "Loja cecina is identified as roasted pork among typical regional foods.",
+          "purpose": "food_facts_and_usage",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS059-S1"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Cecina_de_Loja",
+          "section": "Lead; historical breakdown; current preparation",
+          "readScope": "Complete dish text (89–92), distinct products from the pig separated.",
+          "paraphrase": "Current Loja cecina is thin salted/seasoned pork, dried and grilled; onion curtido is a separate accompaniment.",
+          "purpose": "food_facts_and_usage",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS059-S2"
+        },
+        {
+          "url": "https://www.congope.gob.ec/turismo-loja/",
+          "section": "Comida típica / Cecina",
+          "readScope": "Exact cecina bullet (132–135).",
+          "paraphrase": "Provincial-government consortium calls cecina popular in Loja, but describes beef, unlike the Wikipedia pork form; not used for composition or exact-form validation.",
+          "purpose": "usage_only",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS059-S3"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS059-S1"
+        ],
+        "basis": "Loja qualifier resolves to Wikipedia pork cecina."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS059-S1"
+        ],
+        "basis": "Loja/Ecuador explicit."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS059-S1",
+          "BTS059-S2"
+        ],
+        "basis": "Wikipedia identifies a typical Loja regional dish and current serving, supporting regional familiarity; CONGOPE’s different beef form does not validate exact pork usage."
+      },
+      "scopeResolution": "Current grilled pork; historical skin/sausages and onion accompaniment excluded.",
+      "ingredients": [
+        {
+          "name": "pork",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS059-S1",
+            "BTS059-S2"
+          ],
+          "ingredientId": "BTS059-I1"
+        },
+        {
+          "name": "salt and unspecified seasonings",
+          "presence": "core",
+          "basis": "Named component.",
+          "originUncertainty": "No allium inferred from aliños.",
+          "sourceIds": [
+            "BTS059-S2"
+          ],
+          "ingredientId": "BTS059-I2"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS059-I1"
+          ],
+          "sourceIds": [
+            "BTS059-S1",
+            "BTS059-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS059-I1"
+          ],
+          "sourceIds": [
+            "BTS059-S1",
+            "BTS059-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS059-I1"
+          ],
+          "sourceIds": [
+            "BTS059-S1",
+            "BTS059-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS059-I1"
+          ],
+          "sourceIds": [
+            "BTS059-S1",
+            "BTS059-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS059-I1"
+          ],
+          "sourceIds": [
+            "BTS059-S1",
+            "BTS059-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS059-I1"
+          ],
+          "sourceIds": [
+            "BTS059-S1",
+            "BTS059-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS059-S1",
+            "BTS059-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS059-S1",
+            "BTS059-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS059-S1",
+            "BTS059-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "CONGOPE describes beef: source-form mismatch, not evidence to replace Wikipedia pork or merge cattle into this dish.",
+        "Garlic in historical pig-skin preparation and onion curtido are outside cecina meat composition.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS060",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tihlo",
+          "section": "Lead; Overview",
+          "readScope": "Complete definition, preparation and serving paragraphs (107–123).",
+          "paraphrase": "Tigray/Ethiopia barley dough balls are eaten with meat/berbere sauce; the dish definition incorporates that sauce. Species is unstated.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS060-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS060-S1"
+        ],
+        "basis": "Tihlo identity resolves."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS060-S1"
+        ],
+        "basis": "Tigray/Ethiopia explicit."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Defined barley-ball and meat-sauce dish; generic meat not silently converted to beef.",
+      "ingredients": [
+        {
+          "name": "roasted barley flour and water",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "ingredientId": "BTS060-I1"
+        },
+        {
+          "name": "meat in sauce",
+          "presence": "core",
+          "basis": "Named component.",
+          "originUncertainty": "Animal flesh explicit; terrestrial species not specified.",
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "ingredientId": "BTS060-I2"
+        },
+        {
+          "name": "berbere",
+          "presence": "core",
+          "basis": "Spice mixture named; subingredients unstated.",
+          "originUncertainty": "No garlic/onion inferred.",
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "ingredientId": "BTS060-I3"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS060-I2"
+          ],
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS060-I2"
+          ],
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS060-I2"
+          ],
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS060-I2"
+          ],
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS060-I2"
+          ],
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS060-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Meat sauce is included by the dish definition, unlike separately suggested accompaniments.",
+        "Yogurt in an image caption does not establish universal incorporation.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS020",
+      "assignmentRole": "overlap_quality_check",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Papadzules",
+          "section": "Lead; Preparation",
+          "readScope": "Simplest form, modern preparation and historical egg speculation kept separate (115, 124–135).",
+          "paraphrase": "Tortillas contain hard-boiled eggs with pumpkin-seed/epazote and tomato-chilli sauces.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS020-S1"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Yucat%C3%A1n",
+          "section": "Platillos más reconocidos / Papadzules",
+          "readScope": "Exact row and sauce-mixture entry (170, 200).",
+          "paraphrase": "Named regional row includes onion in tomato sauce; read as a profile rather than every recipe.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS020-S2"
+        },
+        {
+          "url": "https://yucatan.travel/gastronomy/la-cocina-tradicional-yucateca-y-sus-sabores-regionales/",
+          "section": "Acerca de",
+          "readScope": "Weekly menu custom paragraph (39–40); regional restaurant context (58).",
+          "paraphrase": "Yucatán tourism site places papadzules on Thursdays in markets and fondas.",
+          "purpose": "usage_only",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS020-S3"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS020-S1"
+        ],
+        "basis": "Papadzules directly identified."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS020-S1"
+        ],
+        "basis": "Yucatán/Mexico association explicit."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS020-S3"
+        ],
+        "basis": "Official regional tourism account gives recurring market/fonda use; no nationwide frequency claim."
+      },
+      "scopeResolution": "Modern egg-filled form; historical speculation and onion profile not merged into universal core.",
+      "ingredients": [
+        {
+          "name": "corn tortillas",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS020-S1"
+          ],
+          "ingredientId": "BTS020-I1"
+        },
+        {
+          "name": "hard-boiled eggs",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS020-S1",
+            "BTS020-S2"
+          ],
+          "ingredientId": "BTS020-I2"
+        },
+        {
+          "name": "pumpkin seeds and epazote broth",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS020-S1"
+          ],
+          "ingredientId": "BTS020-I3"
+        },
+        {
+          "name": "tomato-chilli sauce",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS020-S1"
+          ],
+          "ingredientId": "BTS020-I4"
+        },
+        {
+          "name": "onion",
+          "presence": "variant_only",
+          "basis": "Spanish regional row profile; English simplest preparation does not establish it.",
+          "sourceIds": [
+            "BTS020-S2"
+          ],
+          "ingredientId": "BTS020-I5"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS020-I2"
+          ],
+          "sourceIds": [
+            "BTS020-S1",
+            "BTS020-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS020-S1",
+            "BTS020-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS020-I2"
+          ],
+          "sourceIds": [
+            "BTS020-S1",
+            "BTS020-S2"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS020-S1",
+            "BTS020-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS020-S1",
+            "BTS020-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS020-S1",
+            "BTS020-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS020-S1",
+            "BTS020-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS020-S1",
+            "BTS020-S2"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS020-I5"
+          ],
+          "sourceIds": [
+            "BTS020-S2"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Epazote broth does not imply animal stock.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    },
+    {
+      "caseId": "BTS036",
+      "assignmentRole": "overlap_quality_check",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hamam_mahshi",
+          "section": "Lead; Preparation",
+          "readScope": "Complete article food description and stuffing/boiling passages (106–122).",
+          "paraphrase": "Egyptian stuffed pigeon uses rice or freekeh. Typical stuffing includes onion and chicken/pigeon liver; extra nuts/herbs vary.",
+          "purpose": "food_facts",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "sourceId": "BTS036-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS036-S1"
+        ],
+        "basis": "Egyptian stuffed pigeon identity resolves."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "BTS036-S1"
+        ],
+        "basis": "Egyptian association explicit."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "Not claimed for this assignment."
+      },
+      "scopeResolution": "Pigeon core; grain alternatives preserved, liver/onion typical rather than universal.",
+      "ingredients": [
+        {
+          "name": "pigeon / squab",
+          "presence": "core",
+          "basis": "Named component.",
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "ingredientId": "BTS036-I1"
+        },
+        {
+          "name": "rice",
+          "presence": "core",
+          "basis": "Required grain alternative.",
+          "alternativeGroupId": "grain",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "ingredientId": "BTS036-I2"
+        },
+        {
+          "name": "freekeh",
+          "presence": "core",
+          "basis": "Required grain alternative.",
+          "alternativeGroupId": "grain",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "ingredientId": "BTS036-I3"
+        },
+        {
+          "name": "onion",
+          "presence": "typical",
+          "basis": "Typical stuffing and example simmering aromatic.",
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "ingredientId": "BTS036-I4"
+        },
+        {
+          "name": "chicken liver",
+          "presence": "typical",
+          "basis": "Typical liver alternative.",
+          "alternativeGroupId": "liver",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "ingredientId": "BTS036-I5"
+        },
+        {
+          "name": "pigeon liver",
+          "presence": "typical",
+          "basis": "Typical liver alternative.",
+          "alternativeGroupId": "liver",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "ingredientId": "BTS036-I6"
+        },
+        {
+          "name": "spices, salt and pepper",
+          "presence": "typical",
+          "basis": "Named seasonings.",
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "ingredientId": "BTS036-I7"
+        },
+        {
+          "name": "almonds or herbs",
+          "presence": "optional",
+          "basis": "Some variations.",
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "ingredientId": "BTS036-I8"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS036-I1"
+          ],
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS036-I1"
+          ],
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS036-I1"
+          ],
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS036-I1"
+          ],
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS036-I1"
+          ],
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "basis": "Direct core conflict.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "basis": "No supported conflict found in scoped reading; not absence or suitability.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTS036-I4"
+          ],
+          "sourceIds": [
+            "BTS036-S1"
+          ],
+          "basis": "Nonrequired form or unresolved origin; see linked ingredient scope.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "No pork/beef/seafood inferred from stuffing or broth; separate bread/salad/tahini excluded.",
+        "Partial composition; unknown never means absent, safe, suitable, or pass."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "algorithm": "SHA256",
+  "frozenAt": "2026-11-04T01:08:06.041Z",
+  "sourceInputs": {
+    "mvp/food-roulette/public/data/catalog.json": {
+      "snapshot": "snapshot_private/catalog.json",
+      "sha256": "63e1a2ed194a7c6f88143a370bad67ec48738f1aa32e1344a2c7836f1a29801c",
+      "bytes": 4417319
+    },
+    "mvp/food-roulette/src/app.js": {
+      "snapshot": "snapshot_private/app.js",
+      "sha256": "26c9766b4f5815140efe7103863028622fdc3d6fe5e5cf2dc4ef0cb62123fe01",
+      "bytes": 55054
+    },
+    "mvp/food-roulette/src/catalog.js": {
+      "snapshot": "snapshot_private/catalog.js",
+      "sha256": "dea7c4103ec912242807d67dacfa36bd2d66b6719131f55f9bca6dffc76d2d92",
+      "bytes": 9954
+    },
+    "mvp/food-roulette/src/corrections.js": {
+      "snapshot": "snapshot_private/corrections.js",
+      "sha256": "0bf2d8fab9aa3566bba3c88f6d2f1a5ef63c11202c01c4310da753bd7c80f065",
+      "bytes": 7984
+    },
+    "mvp/food-roulette/src/engine.js": {
+      "snapshot": "snapshot_private/engine.js",
+      "sha256": "728be76ab46cb7b264698759e44530d83749bddfe068e2d7f8f0321715226d86",
+      "bytes": 18175
+    },
+    "mvp/food-roulette/src/policy.js": {
+      "snapshot": "snapshot_private/policy.js",
+      "sha256": "cbc5e2ccd884b9cfd524af145056e14d379a00eb6a4d6005c66a3c61d8ffad3e",
+      "bytes": 40712
+    },
+    "mvp/food-roulette/src/shuffle.js": {
+      "snapshot": "snapshot_private/shuffle.js",
+      "sha256": "08d6cb7c3692d154e6ec7469842510522c0ea852af21d3548051f34899174e6c",
+      "bytes": 859
+    },
+    "mvp/food-roulette/src/sources.js": {
+      "snapshot": "snapshot_private/sources.js",
+      "sha256": "53e3e394ff7eaf746e19188474f1bb8b99d6e1246f1b8cd7d561a03550185780",
+      "bytes": 1072
+    },
+    "mvp/food-roulette/public/data/meal-scope-country.json": {
+      "snapshot": "snapshot_private/meal-scope-country.json",
+      "sha256": "0e162c795d483b4a110cec1f255c805edbaf304f899a3e7d90a1043f181dec5f",
+      "bytes": 5935648
+    },
+    "mvp/food-roulette/public/data/dining-scope-census.json": {
+      "snapshot": "snapshot_private/dining-scope-census.json",
+      "sha256": "e547cf180a109c8b57a45e46907dea45b05b05d2fc6886dd4e0c32379987e3fd",
+      "bytes": 1763980
+    },
+    "mvp/food-roulette/public/data/dietary-corrections.json": {
+      "snapshot": "snapshot_private/dietary-corrections.json",
+      "sha256": "fcc0e0ca0b0bcbc1025b8c45e670e90cd21dc2aff63b7dde658cee2666b048d6",
+      "bytes": 966619
+    },
+    "mvp/food-roulette/package.json": {
+      "snapshot": "snapshot_private/package.json",
+      "sha256": "54bd1bce337eb76e7d09b9d835146819e5829b7d0b5a7ca27a3925b4406fa509",
+      "bytes": 1021
+    },
+    "mvp/food-roulette/scripts/export-followup-corrections.mjs": {
+      "snapshot": "snapshot_private/export-followup-corrections.mjs",
+      "sha256": "611e6d1d7d875bc5034f4add91d8bff4e353db36eae101e762828a4aacbc4fa6",
+      "bytes": 5275
+    },
+    "mvp/food-roulette/tests/followup-corrections.test.js": {
+      "snapshot": "snapshot_private/followup-corrections.test.js",
+      "sha256": "4c9a5a82ed03d9bd27f5790f8efba05d91cbb0db63b2750e57d4f234817b0ce6",
+      "bytes": 2396
+    }
+  },
+  "artifacts": {
+    "runtime_after.json": {
+      "sha256": "a8562a8feec3461b37598cf8eaedc2644e3066b2e2840975603dda39c718db4b",
+      "bytes": 16585289
+    },
+    "baseline_private.json": {
+      "sha256": "e13a517a74cd2efc29fd20f8de1dff79dd90f138a8bdcb0d035793b32cd1a8e4",
+      "bytes": 9941222
+    },
+    "sample_manifest.json": {
+      "sha256": "02b772c6e5c9680380e68de1c6dc4354dfdaff9a1b3693484736242b5bb480e8",
+      "bytes": 893295
+    },
+    "audit_a_blind.json": {
+      "sha256": "ead8d222ff61c61deb980c5ffaf11d798b998f30d76a2af20a546dccd31692be",
+      "bytes": 25984
+    },
+    "audit_b_blind.json": {
+      "sha256": "d91207a5d13fce40d45e511cfd49a84defad4c3403864552ad4be3811e952672",
+      "bytes": 25215
+    },
+    "audit_c_blind.json": {
+      "sha256": "422206938ad79cfedc04a4d448138445f461c93c28d4e9961001f4f6a4a0135f",
+      "bytes": 25923
+    },
+    "freeze_holdout.mjs": {
+      "sha256": "66c69c963b865d79c5e50dc0c81b7dac76007433d49fcb420f00223390d2ad22",
+      "bytes": 17847
+    },
+    "paired_baseline_after.json": {
+      "sha256": "124ea13d95d87eedf83f7879628ab5c43e8dd6ffa611818761938992fa8f5152",
+      "bytes": 1474047
+    },
+    "holdout_exclusions.json": {
+      "sha256": "e361a397f705912fea1041e6dc1cbcde9a1ce150d01fe31b9cb4e1de009443fb",
+      "bytes": 18812
+    },
+    "previous_audit_hashes.json": {
+      "sha256": "7d7743b77ba00bde0e951f34ffe3f0845dd806fc2c1d977680f60828af9f7c3d",
+      "bytes": 5398
+    },
+    "freeze_request.json": {
+      "sha256": "d1131c865262ebbaa9742f819fc0fc271881e6668339f693840e95403e16c2ae",
+      "bytes": 8260
+    },
+    "protocol.md": {
+      "sha256": "a42ca54f6a976b0f9361bae5cc0199142ca7a3cf873bd1336fde7626fcde7ee0",
+      "bytes": 1522
+    },
+    "protocol_blind.md": {
+      "sha256": "31cdd98624e78c95999d7c09b06bb581d310668e3c97e922b33ff80c1ef10857",
+      "bytes": 5472
+    },
+    "output_schema.json": {
+      "sha256": "06d08e5051c301de8e36302387e6e5410250c07d8b8bf96c5c433b1d64cf792b",
+      "bytes": 20371
+    },
+    "compare_holdout.py": {
+      "sha256": "c8fcb1c001c1eaf1ba3a461343bc28c55c988d415f91eb070e3a4fbba9152181",
+      "bytes": 8762
+    },
+    "previous_research_hashes.json": {
+      "sha256": "07288f4142b302d44b1be661b68a759209e158d2a96ec85bef04b17af11af607",
+      "bytes": 19768
+    }
+  }
+}

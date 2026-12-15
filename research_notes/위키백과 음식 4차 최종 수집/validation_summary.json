@@ -1,0 +1,711 @@
+{
+  "date": "2026-10-30",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "food_id_unique_1363",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "composition_id_unique_1363",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source_id_unique_1281",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "evidence_id_unique_1497",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "evidence_id_unique_1074",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "observation_id_unique_178",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "observation_id_unique_927",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ingredient_assertion_id_unique_7090",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "term_id_unique_1939",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "choice_group_id_unique_131",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "evaluation_id_unique_162197",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "reference_profile_id_unique_248",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "finding_id_unique_5240",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "relationship_id_unique_103",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "queue_id_unique_347",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "expected_exact_food_ID_append",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline_food_objects_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline_profile_objects_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline_links_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline_choices_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline_term_ID_and_objects_preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline_audit_copy_exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline_dietary_audit_copy_exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "132_baseline_file_hashes_unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "14_regional_inputs_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "build_input_hashes_match",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "food_source_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "food_evidence_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "descriptive_evidence_source_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "descriptive_evidence_observation_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "audit_evidence_observation_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "new_source_observations_source_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "link_food_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "link_composition_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "link_term_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "link_evidence_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "link_observation_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "link_choice_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "choice_member_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "choice_food_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "choice_composition_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "choice_evidence_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "term_assertion_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "term_food_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "term_evidence_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "translation_term_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "translation_assertion_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "relationship_food_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "relationship_evidence_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "queue_food_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "queue_source_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "queue_evidence_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "country_evidence_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "country_food_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "evaluation_food_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "evaluation_composition_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "evaluation_profile_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "evaluation_evidence_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "evaluation_finding_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "evaluation_core_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "one_link_per_exact_assertion",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "one_term_per_context",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source_URL_registry_unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "crosswalk_scoped_local_ID_unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "crosswalk_global_refs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "historical_resolutions_exact_pointer_and_baseline_crosswalk",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "historical_resolution_destinations_defined",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "original_queue_objects_preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "exact_119_original_options_per_composition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "expected_matrix_size",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "expected_result_counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no_TRUE",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all_new_findings_exact_profile_parameters",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "293_new_scoped_core_negatives",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "europe_all_UNKNOWN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "original_UNKNOWNs_preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "old_FALSE_gate_exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "old_hold_not_effective_negative",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "1345_old_country_assessments_preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all_country_direct_related_held",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "291_new_direct_associations_in_selected35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no_duplicate_food_country_pair",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "selected35_expected_coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all73_country_contexts_preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "coverage_categories_match_associations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline_66_group_conflicts_not_lost",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline_23_translation_holds_preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline_126_unresolved_OR_preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "new_language_exact_keys_and_pending_translations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "same20_navigation_groups",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all_new_no_rule_inheritance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all_partial_and_ineligible",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all_new_maps_planned_untested",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no_exact_normalized_new_name_alias_overlap",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "asia_delta.json_observations_preserved_exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "asia_delta.json_source_records_preserved_exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "asia_delta.json_used_source_count_exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "europe_delta.json_observations_preserved_exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "europe_delta.json_source_records_preserved_exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "europe_delta.json_used_source_count_exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "other_regions_delta.json_observations_preserved_exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "other_regions_delta.json_source_records_preserved_exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "other_regions_delta.json_used_source_count_exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "178_new_observations_preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "closed_new_queue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "final_documents_exist",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "new_document_local_links_resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "checklists_only_STATUS",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "current_STATUS_points_to29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "AGENTS_next30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "report_35country_table_matches_JSON",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "report_country_total_matches_JSON",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "report_matrix_values",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fourth_batch_foods.md_exact_food_row_count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "food_catalog.md_exact_food_row_count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ingredient_markdown_all1939_terms",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "coverage_markdown_all73_contexts",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "counts": {
+    "baseline_foods": 1083,
+    "new_foods": 280,
+    "cumulative_foods": 1363,
+    "compositions": 1363,
+    "new_ingredients": 1218,
+    "cumulative_ingredient_assertions": 7090,
+    "baseline_terms": 1591,
+    "new_terms": 348,
+    "cumulative_term_candidates": 1939,
+    "navigation_groups": 20,
+    "baseline_group_conflicts": 66,
+    "cumulative_group_conflicts": 97,
+    "baseline_translation_holds": 23,
+    "new_foreign_language_translation_pending_contexts": 39,
+    "new_foreign_language_term_candidates": 38,
+    "baseline_choices": 67,
+    "new_choices": 64,
+    "cumulative_choices": 131,
+    "baseline_unresolved_raw_or_assertions": 126,
+    "new_unresolved_raw_or_assertions": 2,
+    "new_country_associations": 291,
+    "country_coverage": {
+      "all_associated_73": {
+        "country_count": 73,
+        "original_raw_links": 1345,
+        "before_direct": 1292,
+        "added_direct": 291,
+        "after_direct": 1583,
+        "related_variant": 6,
+        "held": 47,
+        "current_raw_links": 1636,
+        "direct_min": 1,
+        "direct_median": 6,
+        "direct_max": 56
+      },
+      "selected_35": {
+        "country_count": 35,
+        "original_raw_links": 1254,
+        "before_direct": 1202,
+        "added_direct": 291,
+        "after_direct": 1493,
+        "related_variant": 5,
+        "held": 47,
+        "current_raw_links": 1545,
+        "direct_min": 27,
+        "direct_median": 43,
+        "direct_max": 56
+      },
+      "incidental_other_38": {
+        "country_count": 38,
+        "original_raw_links": 91,
+        "before_direct": 90,
+        "added_direct": 0,
+        "after_direct": 90,
+        "related_variant": 1,
+        "held": 0,
+        "current_raw_links": 91,
+        "direct_min": 1,
+        "direct_median": 2.0,
+        "direct_max": 9
+      }
+    },
+    "canonical_source_registry_size": 1281,
+    "new_canonical_source_urls": 146,
+    "new_source_observations": 178,
+    "new_observed_unique_source_ids": 178,
+    "new_food_used_source_ids": 136,
+    "new_food_used_source_languages": {
+      "en": 130,
+      "ko": 1,
+      "id": 1,
+      "pt": 1,
+      "uk": 2,
+      "es": 1
+    },
+    "new_evidence": 300,
+    "cumulative_descriptive_evidence": 1497,
+    "preserved_audit_evidence": 1074,
+    "new_relationships": 29,
+    "cumulative_relationships": 103,
+    "new_queue_path_records": 83,
+    "cumulative_queue_path_records": 347,
+    "options": 119,
+    "reference_profiles": 248,
+    "matrix_rows": 162197,
+    "results": {
+      "FALSE": 2751,
+      "UNKNOWN": 159446,
+      "TRUE": 0
+    },
+    "new_results": {
+      "FALSE": 293,
+      "UNKNOWN": 33027,
+      "TRUE": 0
+    },
+    "old_audit_decisions": {
+      "retain": 2458,
+      "downgrade_to_unknown": 91,
+      "not_reassessed": 31
+    },
+    "all_foods_partial": true,
+    "production_eligible_foods": 0
+  },
+  "baseline_preserved_file_count": 132,
+  "regional_preserved_file_count": 14,
+  "semantic_limit": "These are structural, preservation, exact-profile and declared-scope checks. Direct semantic reading is evidenced by immutable regional notes; no new independent online re-review, clinical/venue validation, or complete food_data_contract conformance is claimed.",
+  "not_validated": [
+    "all real-world recipes and ingredient absence",
+    "clinical/religious/venue suitability and cross-contact",
+    "native translation or pronunciation",
+    "Maps queries/mobile results",
+    "independent roulette-family weights",
+    "entire Wikipedia articles, footnotes or every language",
+    "production app or deployment"
+  ],
+  "reproduction": [
+    "python3 research_notes/위키백과 음식 4차 최종 수집/merge_final.py",
+    "python3 research_notes/위키백과 음식 4차 최종 수집/validate_final.py"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-11-10T14:41:17.385934+00:00",
+  "beforeFreshReferencesReceivedOrCompared": true,
+  "newLedger": "fresh_contamination_ledger.v3.json",
+  "sha256": "a6acf463db9597f266744544f340e9e63c834a3f8e4f72dec630bbf76db93d67",
+  "priorFrozenLedgerUnchanged": true,
+  "additionalExposureCase": "F42_016",
+  "coverageIssuesNotExcluded": [
+    {
+      "caseId": "F42_002",
+      "issue": "Wikipedia source timed out twice; retain selected case and all9unassessed/coverage failure."
+    },
+    {
+      "caseId": "F42_045",
+      "issue": "Operational scope cites Georgian-cuisine beef form, allowed dedicated article covers other forms; retain source/scope mismatch, do not discard or substitute to improve gate."
+    }
+  ],
+  "sharedDefinitionReads": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kimchi",
+      "inEarlierReadDefinitionSet": true,
+      "effect": "Record shared definition exposure; does not by itself mean fresh dish composition was previously reviewed."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Harissa",
+      "inEarlierReadDefinitionSet": false,
+      "effect": "New definition source; no earlier exactURL match found, not proof of all-language uniqueness."
+    }
+  ]
+}

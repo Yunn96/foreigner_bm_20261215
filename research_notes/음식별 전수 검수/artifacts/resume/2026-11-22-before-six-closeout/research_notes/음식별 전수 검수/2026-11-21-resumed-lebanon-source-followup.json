@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-21",
+  "purpose": "재개 후 레바논 두 부분 검수 음식의 원어 명칭·전문 요리책 공개 접근·발행 주체 추적",
+  "scope": {
+    "foodIds": [
+      "WP_D1245",
+      "WP_D1248"
+    ],
+    "otherFoodsNewlyReviewed": 0
+  },
+  "policy": "2026-11-21-expanded-source-policy.json",
+  "sources": [
+    {
+      "foodId": "WP_D1245",
+      "url": "https://biblia.com/api/plugins/embeddedpreview?historybuttons=false&layout=minimal&navigationbox=false&resourceName=LLS%3A9781627883344&sharebutton=false",
+      "title": "Lebanese Home Cooking",
+      "author": "Kamal Mouzawak",
+      "publisher": "Quarry Books",
+      "status": "합법 제한 미리보기의 목차·소개만 직접 확인",
+      "readRange": "표제·저자·VEGETABLES 목차·Content not shown in limited preview 안내",
+      "finding": "토란·렌틸 조리형 Kelkass bi Adass의 수록은 확인했다. 재료와 조리절은 이 공개 미리보기에 나타나지 않는다. Abu shoushe와의 동의명 관계도 확인하지 못했다.",
+      "access": "웹 도구는 rewritten summary로 표시했으므로 이것만 원문으로 세지 않았다. 동일 공개 URL의 일반 HTML 응답200을 별도로 읽어 목차와 제한 안내를 대조했다.",
+      "publicHtmlSha256": "9fadbea258e4ffc9d3138942e251b5053c812cabdca1066e95c85bd0e1192fc0",
+      "runtimeAdopted": false
+    },
+    {
+      "foodId": "WP_D1245",
+      "url": "https://books.google.com/books/about/Lebanese_Home_Cooking.html?id=2P76CwAAQBAJ",
+      "status": "서지·공개 미리보기 진입 확인; 목표 레시피 본문 미확보",
+      "readRange": "책 제목·저자·출판사와 표지 미리보기의 공개 HTML",
+      "finding": "서지와 레시피 직접 열람은 다르다. 공개 HTML에는 목표 재료 본문이 없었고, 문자 인코딩 차이로 메뉴 텍스트 일부가 깨졌다. 이를 내용 부재나 유료 구매 필요의 확정 증거로 해석하지 않는다.",
+      "publicHtmlSha256": "3e89583ceb04f84ac60a2e5a466532cf7a00e92615ca58b8a7ad07a81f2c4fb7",
+      "runtimeAdopted": false
+    },
+    {
+      "foodId": "WP_D1245",
+      "url": "https://en.wikipedia.org/wiki/Taro#Lebanon",
+      "status": "원문 직접 확인; 해당 ID와 연결 미확정",
+      "readRange": "Lebanon 791–796행",
+      "finding": "토란·렌틸 스튜와 마늘·레몬 설명, 북부의 다른 명칭 및 병아리콩 조리형을 구별해 읽었다. 이 문단이 현재 Abu shoushe ID와 같은 명명 조리형임을 직접 확인하지 못했다. 비슷한 발음이나 주재료만으로 합치지 않고 파류 판정도 추가하지 않았다.",
+      "runtimeAdopted": false
+    },
+    {
+      "foodId": "WP_D1245",
+      "url": "https://xn--mgbaj6b6cjhb0b.com/about-us/",
+      "status": "발행자 소개 직접 확인",
+      "readRange": "소개 본문 세 문단과 이용자 레시피 게시 메뉴",
+      "finding": "제다의 여러 국적 음식 애호가 팀이라는 소개를 읽었다. 홈페이지에는 독자 레시피 게시 경로가 있다. 이 소개만으로 전문 조리기관·전문 요리책·전문 매체의 실명 현장 취재 요건을 충족한다고 판단하지 않았다. 작성자 배합이 거짓이라는 판단은 아니다.",
+      "access": "웹 도구 cache miss 뒤 같은 공개 소개 URL의 일반 HTML 응답200을 직접 읽음. 레시피 URL의406은 우회하지 않았다.",
+      "publicHtmlSha256": "5c78e5b1210fdced5a24d56f10f68fbd1f0c459758c2a0d175765783c2748b15",
+      "runtimeAdopted": false
+    }
+  ],
+  "searchOnlyOrFailedLeads": [
+    {
+      "foodId": "WP_D1245",
+      "url": "https://xn--mgbaj6b6cjhb0b.com/recipe/أبو-شوشة-قلقاس-نباتية/",
+      "result": "검색에는 Abu shoushe 이름과 Rouby Dan의 병아리콩형·렌틸 대체 설명이 나타났으나 레시피 직접 열기는406. 소개는 위에서 별도 확인.",
+      "disposition": "배합 원문 확인 또는 명칭 관계 확정으로 세지 않음"
+    },
+    {
+      "foodId": "WP_D1245",
+      "url": "https://shoutabkhin.wassfat.com/ar/recipes/قلقاس-ابو-شوشة-مطبوخ",
+      "result": "검색에는 Ruwayda al-Hajj al-Rifai의 가정 배합 설명. 레시피 직접 열기는cache miss; 홈페이지는rewritten summary로 표시됨.",
+      "disposition": "실제 원문·발행 검증 요건·기존 렌틸형과의 대응을 확보하지 못해 미채택"
+    },
+    {
+      "foodId": "WP_D1245",
+      "url": "https://thegastrographer.com/recipe/kilkass-bi-adas",
+      "result": "직접 열기cache miss",
+      "disposition": "원문·발행 주체·조리자 확인 못함"
+    },
+    {
+      "foodId": "WP_D1245",
+      "url": "https://www.youtube.com/watch?v=bybgemMwDSw",
+      "result": "검색에서 Mahmoud Dadoush의 Abu Shusha 제목 에피소드가 보였으나 공개 설명은 팔레스타인 마을 이야기 맥락이며 영상 직접 열기는 실패",
+      "disposition": "영상을 시청했다고 하지 않고 같은 이름의 레바논 음식으로 연결하지 않음"
+    },
+    {
+      "foodId": "WP_D1245",
+      "url": "https://studylib.net/doc/25841613/lebanese-home-cooking---simple--delicious--mostly-vegetar...",
+      "result": "검색에서 이용자 업로드 책 사본이 재등장",
+      "disposition": "허가 재수록 근거가 없어 원문을 열거나 재료를 채택하지 않음; 출판물 탐색 단서와 합법 공개 본문을 구별"
+    },
+    {
+      "foodId": "WP_D1248",
+      "url": "https://www.sbs.ox.ac.uk/sites/default/files/2019-10/conference-hospitality-brochure-2019.pdf",
+      "result": "기존에 기록한 메뉴와 다른 연도 메뉴가 검색에 재등장. 새 명명 레시피 미확보",
+      "disposition": "이번에 PDF 본문을 새로 읽은 횟수로 세지 않으며 양념·조리유를 추론하지 않음"
+    }
+  ],
+  "result": {
+    "newCompletedReviews": 0,
+    "newIngredientAssertions": 0,
+    "newOptionChanges": 0,
+    "recordedScopeReviewsClosed": 2235,
+    "partialReviews": 9,
+    "remainingToStart": 0,
+    "fullCandidateValidationRerun": false,
+    "application": "review copy unchanged; live app unchanged",
+    "dietaryReliabilityGate": "failed; unchanged"
+  },
+  "blockerAudit": {
+    "freshAuditAfterUserResume": true,
+    "consecutiveResumedGoalTurnsWithoutResolution": 1,
+    "previousBlockedRecord": "2026-11-21-expanded-source-impasse-audit.json",
+    "sameCondition": "남은9개의 허용 원문 배합 또는 명명/구성 충돌 해소 근거 부족",
+    "status": "active; previous blocked-turn count not carried into resumed audit"
+  },
+  "integrity": {
+    "reviewInputHashesChecked": 186,
+    "liveInputHashesChecked": 56,
+    "artifactsPreserved": {
+      "validation.json": "09df161c0f12496f719bde0e37e885e3b472f2383a7539f7400c57971abbb04a",
+      "food-register.json": "82bb9d4998adc3c659678f851765b0a659a8f0ca674b70cdbcb7630595f65f58",
+      "verified-foods.md": "4e1630aa3dc2982668b40f70c11b58bd451fa10735c806c4707e7cea0a6609df"
+    },
+    "reviewedDecisions": 16054,
+    "newBlocks": 7301,
+    "priorFullCandidateChecks": 684540,
+    "newFullCandidateChecks": 0
+  }
+}

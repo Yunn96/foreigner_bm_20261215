@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "validatedAt": "2026-11-04T04:50:35.675554+00:00",
+  "url": "http://127.0.0.1:5190/#roulette",
+  "checks": [
+    "Local server restarted in same project on same 127.0.0.1:5190 address",
+    "Browser reload completed and rendered83countries/2244foodrecords",
+    "KR no filters53meal/80total;53listed candidates,52nextdrawbecausepreviousdrawomittedonce",
+    "Saved0/recent8 preserved; no new draw, external Maps visit or user test"
+  ],
+  "transportValidation": "transport_validation.json",
+  "dataSemantics": "No changes to35frozen dietary source inputs; exact JSON decoded hashes verified by27transportchecks",
+  "limits": [
+    "Decoded JSON size and parsing memory unchanged; no physical-phone performance benchmark",
+    "No remote development-server deployment"
+  ],
+  "sourceHashes": {
+    "mvp/food-roulette/server.mjs": "ff9598effcaebb83c0b912414af63243a8260eb466521804e66888a98333e151",
+    "mvp/food-roulette/scripts/check-transport.mjs": "103484d1a878114411433a92c1eedbd6509e4d4c26f0442fbe547567f8f4d0f0"
+  }
+}

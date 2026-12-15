@@ -1,0 +1,622 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "BiteTrip-independent-reference-v1",
+  "title": "Blind source reference; no baseline outcomes",
+  "type": "object",
+  "required": [
+    "auditId",
+    "packet",
+    "reader",
+    "completedAt",
+    "cases"
+  ],
+  "properties": {
+    "auditId": {
+      "const": "BiteTrip-independent-audit-2026-11-03-v1"
+    },
+    "packet": {
+      "enum": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "reader": {
+      "type": "string"
+    },
+    "completedAt": {
+      "type": "string"
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "caseId",
+          "assignmentRole",
+          "sources",
+          "identity",
+          "countryAssociation",
+          "mealUsage",
+          "scopeResolution",
+          "ingredients",
+          "options",
+          "uncertainties"
+        ],
+        "properties": {
+          "caseId": {
+            "type": "string"
+          },
+          "assignmentRole": {
+            "enum": [
+              "primary",
+              "overlap_quality_check"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "sourceId",
+                "url",
+                "status",
+                "accessedAt",
+                "section",
+                "readScope",
+                "paraphrase"
+              ],
+              "properties": {
+                "sourceId": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "status": {
+                  "enum": [
+                    "read",
+                    "existence_only",
+                    "unavailable",
+                    "mismatch"
+                  ]
+                },
+                "accessedAt": {
+                  "type": "string"
+                },
+                "section": {
+                  "type": "string"
+                },
+                "readScope": {
+                  "type": "string"
+                },
+                "paraphrase": {
+                  "type": "string"
+                },
+                "shortQuote": {
+                  "type": "string"
+                },
+                "accessFailureReason": {
+                  "type": "string"
+                },
+                "purpose": {
+                  "enum": [
+                    "food_facts",
+                    "usage_only",
+                    "food_facts_and_usage"
+                  ]
+                }
+              }
+            }
+          },
+          "identity": {
+            "type": "object",
+            "required": [
+              "status",
+              "sourceIds",
+              "basis"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "supported",
+                  "mismatch",
+                  "unresolved",
+                  "not_in_scope"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "basis": {
+                "type": "string"
+              }
+            }
+          },
+          "countryAssociation": {
+            "type": "object",
+            "required": [
+              "status",
+              "sourceIds",
+              "basis"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "supported",
+                  "mismatch",
+                  "unresolved",
+                  "not_in_scope"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "basis": {
+                "type": "string"
+              }
+            }
+          },
+          "mealUsage": {
+            "type": "object",
+            "required": [
+              "status",
+              "sourceIds",
+              "basis"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "supported",
+                  "mismatch",
+                  "unresolved",
+                  "not_in_scope"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "basis": {
+                "type": "string"
+              }
+            }
+          },
+          "scopeResolution": {
+            "type": "string"
+          },
+          "ingredients": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "ingredientId",
+                "name",
+                "presence",
+                "sourceIds",
+                "basis"
+              ],
+              "properties": {
+                "ingredientId": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "presence": {
+                  "enum": [
+                    "core",
+                    "typical",
+                    "optional",
+                    "variant_only",
+                    "uncertain"
+                  ]
+                },
+                "sourceIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "basis": {
+                  "type": "string"
+                },
+                "alternativeGroupId": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "alternativeOperator": {
+                  "enum": [
+                    "OR",
+                    "AND",
+                    null
+                  ]
+                },
+                "alternativeRequired": {
+                  "type": "boolean"
+                },
+                "originUncertainty": {
+                  "type": "string"
+                },
+                "scopedVariant": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "options": {
+            "type": "object",
+            "required": [
+              "E001",
+              "E002",
+              "E003",
+              "E004",
+              "E005",
+              "P001",
+              "P002",
+              "P003",
+              "P008"
+            ],
+            "properties": {
+              "E001": {
+                "type": "object",
+                "required": [
+                  "expected",
+                  "assessable",
+                  "ingredientIds",
+                  "sourceIds",
+                  "basis"
+                ],
+                "properties": {
+                  "expected": {
+                    "enum": [
+                      "exclude",
+                      "possible",
+                      "unknown"
+                    ]
+                  },
+                  "assessable": {
+                    "type": "boolean"
+                  },
+                  "ingredientIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "sourceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "basis": {
+                    "type": "string"
+                  }
+                }
+              },
+              "E002": {
+                "type": "object",
+                "required": [
+                  "expected",
+                  "assessable",
+                  "ingredientIds",
+                  "sourceIds",
+                  "basis"
+                ],
+                "properties": {
+                  "expected": {
+                    "enum": [
+                      "exclude",
+                      "possible",
+                      "unknown"
+                    ]
+                  },
+                  "assessable": {
+                    "type": "boolean"
+                  },
+                  "ingredientIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "sourceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "basis": {
+                    "type": "string"
+                  }
+                }
+              },
+              "E003": {
+                "type": "object",
+                "required": [
+                  "expected",
+                  "assessable",
+                  "ingredientIds",
+                  "sourceIds",
+                  "basis"
+                ],
+                "properties": {
+                  "expected": {
+                    "enum": [
+                      "exclude",
+                      "possible",
+                      "unknown"
+                    ]
+                  },
+                  "assessable": {
+                    "type": "boolean"
+                  },
+                  "ingredientIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "sourceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "basis": {
+                    "type": "string"
+                  }
+                }
+              },
+              "E004": {
+                "type": "object",
+                "required": [
+                  "expected",
+                  "assessable",
+                  "ingredientIds",
+                  "sourceIds",
+                  "basis"
+                ],
+                "properties": {
+                  "expected": {
+                    "enum": [
+                      "exclude",
+                      "possible",
+                      "unknown"
+                    ]
+                  },
+                  "assessable": {
+                    "type": "boolean"
+                  },
+                  "ingredientIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "sourceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "basis": {
+                    "type": "string"
+                  }
+                }
+              },
+              "E005": {
+                "type": "object",
+                "required": [
+                  "expected",
+                  "assessable",
+                  "ingredientIds",
+                  "sourceIds",
+                  "basis"
+                ],
+                "properties": {
+                  "expected": {
+                    "enum": [
+                      "exclude",
+                      "possible",
+                      "unknown"
+                    ]
+                  },
+                  "assessable": {
+                    "type": "boolean"
+                  },
+                  "ingredientIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "sourceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "basis": {
+                    "type": "string"
+                  }
+                }
+              },
+              "P001": {
+                "type": "object",
+                "required": [
+                  "expected",
+                  "assessable",
+                  "ingredientIds",
+                  "sourceIds",
+                  "basis"
+                ],
+                "properties": {
+                  "expected": {
+                    "enum": [
+                      "exclude",
+                      "possible",
+                      "unknown"
+                    ]
+                  },
+                  "assessable": {
+                    "type": "boolean"
+                  },
+                  "ingredientIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "sourceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "basis": {
+                    "type": "string"
+                  }
+                }
+              },
+              "P002": {
+                "type": "object",
+                "required": [
+                  "expected",
+                  "assessable",
+                  "ingredientIds",
+                  "sourceIds",
+                  "basis"
+                ],
+                "properties": {
+                  "expected": {
+                    "enum": [
+                      "exclude",
+                      "possible",
+                      "unknown"
+                    ]
+                  },
+                  "assessable": {
+                    "type": "boolean"
+                  },
+                  "ingredientIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "sourceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "basis": {
+                    "type": "string"
+                  }
+                }
+              },
+              "P003": {
+                "type": "object",
+                "required": [
+                  "expected",
+                  "assessable",
+                  "ingredientIds",
+                  "sourceIds",
+                  "basis"
+                ],
+                "properties": {
+                  "expected": {
+                    "enum": [
+                      "exclude",
+                      "possible",
+                      "unknown"
+                    ]
+                  },
+                  "assessable": {
+                    "type": "boolean"
+                  },
+                  "ingredientIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "sourceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "basis": {
+                    "type": "string"
+                  }
+                }
+              },
+              "P008": {
+                "type": "object",
+                "required": [
+                  "expected",
+                  "assessable",
+                  "ingredientIds",
+                  "sourceIds",
+                  "basis"
+                ],
+                "properties": {
+                  "expected": {
+                    "enum": [
+                      "exclude",
+                      "possible",
+                      "unknown"
+                    ]
+                  },
+                  "assessable": {
+                    "type": "boolean"
+                  },
+                  "ingredientIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "sourceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "basis": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "uncertainties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "notes": [
+    "exclude means definite composition conflict; possible means source-supported conditional/optional/uncertain conflict; unknown never means absence or pass.",
+    "assessable=false for access/scope/identity failures; omit no assigned cases.",
+    "Every primary case is a single food, even if it has nine option assessments. Overlap assignments are agreement checks only."
+  ]
+}

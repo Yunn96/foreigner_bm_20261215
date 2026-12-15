@@ -1,0 +1,28 @@
+{
+  "id": "WP_D1332",
+  "basePromptSha256": "816f9ada33dcfaf0a4b5701999c9a5b3b8b9a7594eb1f7b0aff5c117fa0a7c99",
+  "sourceUrls": [
+    "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+    "https://www.ccincagarcilaso.gob.pe/wp-content/uploads/2026/03/chasqui-32_espanol.pdf"
+  ],
+  "scope": "Representative sauce morphology only; food/ingredient/dietary data unchanged.",
+  "sourceRead": {
+    "url": "https://www.ccincagarcilaso.gob.pe/wp-content/uploads/2026/03/chasqui-32_espanol.pdf",
+    "publisher": "Ministerio de Relaciones Exteriores del Perú, Centro Cultural Inca Garcilaso",
+    "institutionEvidence": "PDF front page identifies Boletín Cultural del Ministerio de Relaciones Exteriores.",
+    "title": "CHASQUI 32, La mesa amazónica",
+    "author": "Jorge Nájar",
+    "publicationYear": 2018,
+    "pdfPage": 8,
+    "printedPages": "14–15",
+    "readScope": "PDF title/publisher page and La mesa amazónica, especially Usos del ají / Inchicucho paragraph",
+    "readMethod": "Downloaded public PDF after web tool file-size limit; extracted text with macOS PDFKit and directly read",
+    "paraphrase": "Ground peanuts and toasted yellow corn are cooked with water, then combined with a seasoned onion/chile/herb mixture and stirred to a medium-thick sauce served as a condiment.",
+    "checkedOn": "2026-11-07"
+  },
+  "prompt": "Use case: stylized-concept. Create ONE standalone food illustration for BiteTrip. Style reference only: attached warm-paper board. Use soft gouache brushwork, fine paper grain inside objects, warm ivory ceramics where appropriate, natural appetizing colors, friendly rounded shapes and refined editorial clarity. Do not copy its four-panel layout or unrelated foods. No text, flags, logos, hands, faces, utensils or decorative ingredients. Single whole food/serving centered in a square canvas, 15 percent clear padding, transparent background with no paper rectangle or circle. Three-quarter overhead view; characteristic silhouette and preparation must read at 96px. No photograph, heavy outlines or shiny 3D. Do not make different foods into the same generic bowl. The art is one representative preparation, not proof of ingredients, absence, completeness or dietary suitability.\nSubject identity: Inchicucho (인치쿠초). Local names: . Cultural context: PE. Food categories: side.\nDepict the recognizable traditional serving shape of this specifically named food. Choose ONE coherent representative preparation. Preserve its distinct texture, silhouette, cooking method and serving form. Do not turn bread/pastry/grilled food into a soup bowl. Keep accompaniments minimal.\nExisting partial ingredient evidence for context (do not place every ingredient visibly; optional and regional alternatives are NOT all simultaneously present): {\"core\":[\"corn\",\"peanuts\",\"aji hot pepper\"]}.\nUse the documented central ingredients as context. Do not invent ingredient absence or dietary labels. Where versions vary, choose one visually coherent form rather than combining all versions.\nOnly create this ONE food image; no collage. Reproduce the warm-paper reference art direction, not any unrelated dish in it.\nInchicucho is a COOKED GROUND PEANUT-AND-CORN CHILE SAUCE/PASTE of medium thickness, not a chunky whole-corn or peanut stew. Depict one small ivory sauce bowl filled with warm golden ochre, softly grainy blended paste, subtle green herb and red chile flecks, a shallow swirl showing spreadable but spoonable consistency. No large intact corn kernels, peanuts or meat garnish.",
+  "referenced_image_paths": [
+    "/Users/jeongyun_shin/foreigner_bm/outputs/food-illustration-styles/retro-refinement/b-warm-print.png"
+  ],
+  "transparent_background": true
+}

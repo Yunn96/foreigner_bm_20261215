@@ -1,0 +1,4765 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-02",
+  "sources": [
+    {
+      "id": "KR_USAGE_KTO_DAEHAKRO",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=275&vcontsId=172034",
+      "title": "Amazing Cafés and Restaurants at Daehakro – Memilhyang Geujip",
+      "publisher": "Korea Tourism Organization",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "메밀향그집 소개와 대표 메뉴. 한국인이 즐기는 인기 닭요리로 닭볶음탕을 소개하고, 서울 대학로에서 2인분 주메뉴로 먹은 뒤 볶음밥을 주문하는 모습을 설명한다."
+    },
+    {
+      "id": "KR_USAGE_KTO_HANYEONG",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=190278",
+      "title": "Hanyeong Sikdang (한영식당)",
+      "publisher": "Korea Tourism Organization",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "식당 소개·대표 메뉴·기타 메뉴·주소. 대전 한영식당은 닭볶음탕 단일 메뉴로 알려져 있고 손님들이 남은 양념에 밥을 볶아 먹는다고 설명한다."
+    },
+    {
+      "id": "MU26_81f1e1957198",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=65671",
+      "title": "I Love Sindangdong Tteokbokki",
+      "publisher": "Korea Tourism Organization",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "KR Tteokbokki (main menu)"
+    },
+    {
+      "id": "MU26_329cd68ac10b",
+      "url": "https://en.wikipedia.org/wiki/Japchae",
+      "title": "Japchae",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "KR Japchae (Introduction · 12); KR Japchae (Introduction · 14)"
+    },
+    {
+      "id": "MU26_52ccfaf70981",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=352&vcontsId=100337",
+      "title": "Gaeseong Mandu Koong",
+      "publisher": "Korea Tourism Organization",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "KR Tteokguk (Introduction and menu); KR Mandu-guk (Introduction and menu)"
+    },
+    {
+      "id": "MU26_52e0bc5fb13e",
+      "url": "https://en.wikipedia.org/wiki/Patjuk",
+      "title": "Patjuk",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "KR Patjuk (Introduction · 16); KR Patjuk (Folklore and traditions · 23)"
+    },
+    {
+      "id": "MU26_1ded5245544c",
+      "url": "https://en.wikipedia.org/wiki/Juk_(Korean_food)",
+      "title": "Juk (Korean food)",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "KR Dakjuk (Dakjuk · 14)"
+    },
+    {
+      "id": "MU26_f97887ea260a",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=53342",
+      "title": "Podocheong",
+      "publisher": "Korea Tourism Organization",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "KR Dwaeji galbi (Introduction and specialty menu)"
+    },
+    {
+      "id": "MU26_bd66dd4152a3",
+      "url": "https://english.visitkorea.or.kr/svc/thingsToDo/foodTrip/special_view.do?vcontsId=189672",
+      "title": "Pork Bulgogi Set Menu",
+      "publisher": "Korea Tourism Organization",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "KR Dwaeji bulgogi (A Filling Meal for the People)"
+    },
+    {
+      "id": "MU26_8fe9af34ff20",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=191570",
+      "title": "Kkupdang",
+      "publisher": "Korea Tourism Organization",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "KR Moksal-gui (signature dish)"
+    },
+    {
+      "id": "MU26_d14c945754cc",
+      "url": "https://en.wikipedia.org/wiki/Onigiri",
+      "title": "Onigiri",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "JP Onigiri (Introduction · 10)"
+    },
+    {
+      "id": "MU26_71d0ba5ec1b6",
+      "url": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1144/index.html",
+      "title": "Harakomeshi (Miyagi)",
+      "publisher": "Ministry of Agriculture, Forestry and Fisheries of Japan",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "JP Harako meshi (restaurants)"
+    },
+    {
+      "id": "MU26_c3e99006b4f0",
+      "url": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/490/index.html",
+      "title": "Jibuni (Ishikawa)",
+      "publisher": "Ministry of Agriculture, Forestry and Fisheries of Japan",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "JP Jibuni (Transmission, restaurants and household occasions)"
+    },
+    {
+      "id": "MU26_5765eadb530b",
+      "url": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1645/index.html",
+      "title": "Kaki no dotenabe (Hiroshima)",
+      "publisher": "Ministry of Agriculture, Forestry and Fisheries of Japan",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "JP Dote nabe (restaurants)"
+    },
+    {
+      "id": "MU26_2208d739cc8c",
+      "url": "https://en.wikipedia.org/wiki/Chicken_katsu",
+      "title": "Chicken katsu",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "JP Chicken katsu (Introduction · 7); JP Chicken katsu (Serving · 9)"
+    },
+    {
+      "id": "MU26_2056e73869b8",
+      "url": "https://en.wikipedia.org/wiki/Katsu_curry",
+      "title": "Katsu curry",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "JP Chicken katsu curry (Introduction · 9)"
+    },
+    {
+      "id": "MU26_a538241cf1e8",
+      "url": "https://www.japan.travel/en/ca/cuisine/kyushu/miyazaki/",
+      "title": "Miyazaki’s Local Flavours",
+      "publisher": "Japan National Tourism Organization",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "JP Chicken nanban (Chicken Nanban)"
+    },
+    {
+      "id": "MU26_29dcc61b4d12",
+      "url": "https://en.wikipedia.org/wiki/Chirashizushi",
+      "title": "Chirashizushi",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "JP Chirashizushi (Chirashizushi · 29)"
+    },
+    {
+      "id": "MU26_52f05e3252d2",
+      "url": "https://en.wikipedia.org/wiki/Ants_climbing_a_tree",
+      "title": "Ants climbing a tree",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "CN Ants climbing a tree (Introduction · 9)"
+    },
+    {
+      "id": "MU26_f944c3c8f6d4",
+      "url": "https://en.wikipedia.org/wiki/Wonton_noodles",
+      "title": "Wonton noodles",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "CN Wonton noodles (Introduction · 3); CN Wonton noodles (Guangzhou and Hong Kong · 21)"
+    },
+    {
+      "id": "MU26_08a1029f76e3",
+      "url": "https://en.wikipedia.org/wiki/Fried_rice",
+      "title": "Fried rice",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "CN Fried rice (Introduction · 27); CN Fried rice (Introduction · 28)"
+    },
+    {
+      "id": "MU26_0b910bb0d738",
+      "url": "https://en.wikipedia.org/wiki/Thenthuk",
+      "title": "Thenthuk",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "CN Thenthuk (Introduction · 7)"
+    },
+    {
+      "id": "MU26_1ef1abe8e9c8",
+      "url": "https://en.wikipedia.org/wiki/Hot_pot",
+      "title": "Hot pot",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "CN Hot pot (shared broth) (Description · 28)"
+    },
+    {
+      "id": "MU26_cb5266b9179b",
+      "url": "https://en.wikipedia.org/wiki/Oyster_omelette",
+      "title": "Oyster omelette",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TW Oyster omelette (Introduction · 2); TW Oyster omelette (Styles · 20); TH Oyster omelette (Introduction · 2); TH Oyster omelette (Thailand · 21)"
+    },
+    {
+      "id": "MU26_05539186f964",
+      "url": "https://en.wikipedia.org/wiki/A-gei",
+      "title": "A-gei",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TW Tamsui ageh (a-gei) (Introduction · 1); TW Tamsui ageh (a-gei) (Culture · 3)"
+    },
+    {
+      "id": "MU26_66a19d730a3c",
+      "url": "https://vietnam.travel/place-to-go/southeastern-vietnam/tay-ninh/",
+      "title": "Tay Ninh · Local specialities",
+      "publisher": "Viet Nam National Authority of Tourism",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "VN Bánh canh Trảng Bàng (Banh canh)"
+    },
+    {
+      "id": "MU26_7d39af88c9a7",
+      "url": "https://en.wikipedia.org/wiki/B%C3%A1nh_canh",
+      "title": "Bánh canh",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "VN Bánh canh Trảng Bàng (Introduction · 15)"
+    },
+    {
+      "id": "MU26_3944512e68dd",
+      "url": "https://en.wikipedia.org/wiki/Satay",
+      "title": "Satay",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TH Satay (Introduction · 3); TH Satay (Introduction · 12); ID Satay (Introduction · 3); ID Satay (Introduction · 12)"
+    },
+    {
+      "id": "MU26_11e37c127cf2",
+      "url": "https://en.wikipedia.org/wiki/Khao_yam",
+      "title": "Khao yam",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TH Nasi ulam (Introduction · 2); TH Nasi ulam (Introduction · 9); MY Nasi ulam (Introduction · 2); MY Nasi ulam (Introduction · 9); MY Nasi ulam (In Malaysia · 13)"
+    },
+    {
+      "id": "MU26_724ce8e04be0",
+      "url": "https://en.wikipedia.org/wiki/Khao_khluk_kapi",
+      "title": "Khao khluk kapi",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TH Khao khluk kapi (History · 11)"
+    },
+    {
+      "id": "MU26_4075800d41d8",
+      "url": "https://en.wikipedia.org/wiki/Pempek",
+      "title": "Pempek",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ID Pempek (Introduction · 2); ID Pempek (Sauce · 19)"
+    },
+    {
+      "id": "MU26_a0a0118b4417",
+      "url": "https://en.wikipedia.org/wiki/Siomay",
+      "title": "Siomay",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ID Siomay (Origin and varieties · 11)"
+    },
+    {
+      "id": "MU26_020e7248f9ad",
+      "url": "https://en.wikipedia.org/wiki/Karedok",
+      "title": "Karedok",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ID Karedok (Introduction · 3); ID Karedok (Introduction · 10)"
+    },
+    {
+      "id": "MU26_fdde84118c18",
+      "url": "https://en.wikipedia.org/wiki/Nasi_ambeng",
+      "title": "Nasi ambeng",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ID Nasi ambeng (Introduction · 2); ID Nasi ambeng (Introduction · 9); ID Nasi ambeng (Introduction · 10)"
+    },
+    {
+      "id": "MU26_1c929920c93d",
+      "url": "https://en.wikipedia.org/wiki/Yong_tau_foo",
+      "title": "Yong tau foo",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MY Yong tau foo (Introduction · 2); MY Yong tau foo (Regional variations · 30); MY Yong tau foo (Regional variations · 31)"
+    },
+    {
+      "id": "MU26_83a23925c6d2",
+      "url": "https://en.wikipedia.org/wiki/Undhiyu",
+      "title": "Undhiyu",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Undhiyu (Introduction · 2); IN Undhiyu (Introduction · 7); IN Undhiyu (Variations · 10)"
+    },
+    {
+      "id": "MU26_f0832ae056e7",
+      "url": "https://en.wikipedia.org/wiki/Misal_pav",
+      "title": "Misal pav",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Misal pav (Introduction · 12); IN Misal pav (Variants · 20)"
+    },
+    {
+      "id": "MU26_101d2d5863d7",
+      "url": "https://en.wikipedia.org/wiki/Champaran_meat",
+      "title": "Champaran meat",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Champaran meat (Introduction · 3); IN Champaran meat (Introduction · 12)"
+    },
+    {
+      "id": "MU26_9912d120e8e1",
+      "url": "https://en.wikipedia.org/wiki/Masala_dosa",
+      "title": "Masala dosa",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Masala dosa (Introduction · 10)"
+    },
+    {
+      "id": "MU26_94e7a3c1ae27",
+      "url": "https://en.wikipedia.org/wiki/Kolkata_biryani",
+      "title": "Kolkata biryani",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Kolkata biryani (Introduction · 11)"
+    },
+    {
+      "id": "MU26_62fc2707e050",
+      "url": "https://en.wikipedia.org/wiki/Kiribath",
+      "title": "Kiribath",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "LK Kiribath (Introduction · 3); LK Kiribath (New Year · 17)"
+    },
+    {
+      "id": "MU26_eedd33048b48",
+      "url": "https://en.wikipedia.org/wiki/Lo_mein",
+      "title": "Lo mein",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "CN Lo mein (Introduction · 2); CN Lo mein (Guangdong · 33)"
+    },
+    {
+      "id": "MU26_a7fd9e17359e",
+      "url": "https://en.wikipedia.org/wiki/Ayam_goreng",
+      "title": "Ayam goreng",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MY Ayam goreng (Introduction · 2); MY Ayam goreng (Introduction · 7); MY Ayam goreng (Marination and spices · 11)"
+    },
+    {
+      "id": "MU26_ba38f49ac229",
+      "url": "https://en.wikipedia.org/wiki/Sup_kambing",
+      "title": "Sup kambing",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MY Sup kambing Mamak (Introduction · 4); MY Sup kambing Mamak (Introduction · 9); MY Sup kambing Mamak (Introduction · 11)"
+    },
+    {
+      "id": "MU26_a24af1a2202b",
+      "url": "https://en.wikipedia.org/wiki/Lor_mee",
+      "title": "Lor mee",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MY Lor mee (Introduction · 8); MY Lor mee (Regional variations · 15)"
+    },
+    {
+      "id": "MU26_e4dd40e93db0",
+      "url": "https://en.wikipedia.org/wiki/Bhakri",
+      "title": "Bhakri",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Bhakri (Serving · 16); IN Bhakri (Serving · 17)"
+    },
+    {
+      "id": "MU26_c921cb851ee9",
+      "url": "https://en.wikipedia.org/wiki/Chicken_karahi",
+      "title": "Chicken karahi",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Chicken karahi (Introduction · 7); IN Chicken karahi (History · 10); PK Chicken karahi (Introduction · 7); PK Chicken karahi (History · 10)"
+    },
+    {
+      "id": "MU26_2f23d22cc2a4",
+      "url": "https://en.wikipedia.org/wiki/Chicken_curry",
+      "title": "Chicken curry",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Chicken curry (Indian subcontinent · 13)"
+    },
+    {
+      "id": "MU26_50add9b3556d",
+      "url": "https://en.wikipedia.org/wiki/Cacciatore",
+      "title": "Cacciatore",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IT Cacciatore (Introduction · 9); IT Cacciatore (Introduction · 10)"
+    },
+    {
+      "id": "MU26_087ccfba3f88",
+      "url": "https://en.wikipedia.org/wiki/Cacciucco",
+      "title": "Cacciucco",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IT Cacciucco (Introduction · 6); IT Cacciucco (Overview · 7)"
+    },
+    {
+      "id": "MU26_c940729cbe57",
+      "url": "https://en.wikipedia.org/wiki/Italian_cuisine",
+      "title": "Italian cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IT Pasta con i peperoni cruschi (Basilicata · 87)"
+    },
+    {
+      "id": "MU26_f71c42446231",
+      "url": "https://en.wikipedia.org/wiki/Pizza_quattro_formaggi",
+      "title": "Pizza quattro formaggi",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IT Pizza quattro formaggi (Introduction · 6)"
+    },
+    {
+      "id": "MU26_6ff045fb18b8",
+      "url": "https://en.wikipedia.org/wiki/Pizza_quattro_stagioni",
+      "title": "Pizza quattro stagioni",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IT Pizza quattro stagioni (Introduction · 7); IT Pizza quattro stagioni (Introduction · 8)"
+    },
+    {
+      "id": "MU26_0429960ed1e2",
+      "url": "https://en.wikipedia.org/wiki/Aligot",
+      "title": "Aligot",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "FR Aligot (Introduction · 5); FR Aligot (Serving history · 8)"
+    },
+    {
+      "id": "MU26_b6583ae3f6d2",
+      "url": "https://en.wikipedia.org/wiki/Piperade",
+      "title": "Piperade",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "FR Piperade (Introduction · 6)"
+    },
+    {
+      "id": "MU26_a47a1a37ba5d",
+      "url": "https://en.wikipedia.org/wiki/Polbo_%C3%A1_feira",
+      "title": "Polbo á feira",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ES Polbo á feira (Introduction · 2); ES Polbo á feira (Introduction · 9)"
+    },
+    {
+      "id": "MU26_e7cc70c5d6a3",
+      "url": "https://en.wikipedia.org/wiki/Tumbet",
+      "title": "Tumbet",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ES Tombet (Introduction · 3); ES Tombet (Introduction · 8)"
+    },
+    {
+      "id": "MU26_23889cd27ce5",
+      "url": "https://en.wikipedia.org/wiki/Olla_podrida",
+      "title": "Olla podrida",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ES Olla podrida (Introduction · 6)"
+    },
+    {
+      "id": "MU26_d5fd6e275456",
+      "url": "https://en.wikipedia.org/wiki/Canja_de_galinha",
+      "title": "Canja de galinha",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PT Canja de galinha (Portuguese form) (Introduction · 5); PT Canja de galinha (Portuguese form) (Customs · 9)"
+    },
+    {
+      "id": "MU26_912600966e44",
+      "url": "https://en.wikipedia.org/wiki/Cebolada",
+      "title": "Cebolada",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PT Bifes de cebolada (Dishes with cebolada · 6)"
+    },
+    {
+      "id": "MU26_495141a74b65",
+      "url": "https://de.wikipedia.org/wiki/Kartoffelsuppe",
+      "title": "Kartoffelsuppe",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "DE Kartoffelsuppe (Introduction · 1); DE Kartoffelsuppe (Zubereitung · 4); DE Kartoffelsuppe (Regionales · 6)"
+    },
+    {
+      "id": "MU26_7b30d873a989",
+      "url": "https://en.wikipedia.org/wiki/List_of_German_dishes",
+      "title": "List of German dishes",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "DE Kassler (Bremen and Lower Saxony · 99); DE Mecklenburger Rippenbraten (Mecklenburg-Vorpommern · 169); DE Tüffel un Plum (Mecklenburg-Vorpommern · 170); DE Muscheln Rheinischer Art (Rhineland · 191); DE Mehlbeutel (Schleswig-Holstein · 221); DE Hendl (Famous dishes · 9)"
+    },
+    {
+      "id": "MU26_070efd2e3775",
+      "url": "https://en.wikipedia.org/wiki/Strapatsada",
+      "title": "Strapatsada",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GR Strapatsada (Introduction · 8); GR Strapatsada (Introduction · 10)"
+    },
+    {
+      "id": "MU26_76f5bdaa1cdf",
+      "url": "https://www.visitgreece.gr/en/blog/recipes/grandmas-giouvarlakia",
+      "title": "Grandma’s Giouvarlakia",
+      "publisher": "Greek National Tourism Organisation",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GR Youvarlakia (soup)"
+    },
+    {
+      "id": "MU26_512e8a11528b",
+      "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+      "title": "Greek cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GR Youvarlakia (Soups · 116); GR Lahanorizo (Dishes · 139)"
+    },
+    {
+      "id": "MU26_aba178380f65",
+      "url": "https://culture.pl/en/work/polish-food-101-krupnik",
+      "title": "Polish Food 101 – Krupnik",
+      "publisher": "Culture.pl · Adam Mickiewicz Institute",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PL Krupnik (soup) (soup)"
+    },
+    {
+      "id": "MU26_88afa921ee89",
+      "url": "https://en.wikipedia.org/wiki/Krupnik_(soup)",
+      "title": "Krupnik (soup)",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PL Krupnik (soup) (Introduction · 8)"
+    },
+    {
+      "id": "MU26_26f85ecc0f31",
+      "url": "https://en.wikipedia.org/wiki/Moussaka",
+      "title": "Moussaka",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TR Moussaka (multiple variants) (Introduction · 2); TR Moussaka (multiple variants) (Turkey · 27)"
+    },
+    {
+      "id": "MU26_12582d5193ab",
+      "url": "https://en.wikipedia.org/wiki/Shish_taouk",
+      "title": "Shish taouk",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TR Shish taouk (Introduction · 7); TR Shish taouk (Methods of serving · 10)"
+    },
+    {
+      "id": "MU26_93a635069d8b",
+      "url": "https://en.wikipedia.org/wiki/D%C3%BCr%C3%BCm",
+      "title": "Dürüm",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TR Dürüm kebab (Introduction · 1)"
+    },
+    {
+      "id": "MU26_5721cf15c5aa",
+      "url": "https://en.wikipedia.org/wiki/Lahmacun",
+      "title": "Lahmacun",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "LB Lahmacun (Introduction · 8); LB Lahmacun (Introduction · 9)"
+    },
+    {
+      "id": "MU26_5fb10fd6ba3c",
+      "url": "https://en.wikipedia.org/wiki/Mirza_ghassemi",
+      "title": "Mirza ghassemi",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IR Mirza ghassemi (Introduction · 8); IR Mirza ghassemi (Etymology · 10)"
+    },
+    {
+      "id": "MU26_09a4ba8c63f9",
+      "url": "https://en.wikipedia.org/wiki/Kashk_bademjan",
+      "title": "Kashk bademjan",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IR Kashk bademjan (Introduction · 8)"
+    },
+    {
+      "id": "MU26_dde0efcb4986",
+      "url": "https://en.wikipedia.org/wiki/Boulfaf",
+      "title": "Boulfaf",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MA Boulfaf (Introduction · 12); MA Boulfaf (Preparation and serving · 14)"
+    },
+    {
+      "id": "MU26_9913f3d39ef1",
+      "url": "https://en.wikipedia.org/wiki/Hilbet",
+      "title": "Hilbet",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ET Hilbet (Introduction · 1); ET Hilbet (Introduction · 2)"
+    },
+    {
+      "id": "MU26_8913a7f79ca9",
+      "url": "https://www.gbcghanaonline.com/features/chopology/gari-soakings/2022/",
+      "title": "Chopology: Gari Soakings",
+      "publisher": "Ghana Broadcasting Corporation",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GH Gari soakings (Chopology, local students and hotel dining)"
+    },
+    {
+      "id": "MU26_bcfac9b23ac5",
+      "url": "https://en.wikipedia.org/wiki/Burrito",
+      "title": "Burrito",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MX Burrito (Introduction · 3); MX Burrito (History · 37); US Burrito bowl (Variations and similar dishes · 57)"
+    },
+    {
+      "id": "MU26_68cac23190d2",
+      "url": "https://en.wikipedia.org/wiki/Al_pastor",
+      "title": "Al pastor",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MX Tacos al pastor (Introduction · 2); MX Tacos al pastor (Introduction · 14)"
+    },
+    {
+      "id": "MU26_683f9f0d4f42",
+      "url": "https://visitrio.com.br/onde-comer-mocoto-no-rio-de-janeiro/",
+      "title": "Mocotó no Rio de Janeiro",
+      "publisher": "Visit Rio · Bruno Agostini",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "BR Mocotó (restaurantes)"
+    },
+    {
+      "id": "MU26_fb3a911898cc",
+      "url": "https://en.wikipedia.org/wiki/List_of_Brazilian_dishes",
+      "title": "List of Brazilian dishes",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "BR Mocotó (Main courses or entrées · 65)"
+    },
+    {
+      "id": "MU26_f21f18d7bc02",
+      "url": "https://en.wikipedia.org/wiki/Locro",
+      "title": "Locro",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PE Locro (Introduction · 9); PE Locro (Composition · 14)"
+    },
+    {
+      "id": "MU26_3782ca120dab",
+      "url": "https://www.peru.travel/gastronomy/en/peruvian-cuisine/andean-cuisine.html",
+      "title": "Andean cuisine",
+      "publisher": "PROMPERÚ",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PE Pachamanca (pachamanca)"
+    },
+    {
+      "id": "MU26_39eedab31a2c",
+      "url": "https://en.wikipedia.org/wiki/Pachamanca",
+      "title": "Pachamanca",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PE Pachamanca (Introduction · 1)"
+    },
+    {
+      "id": "MU26_e5dd22511aa8",
+      "url": "https://en.wikipedia.org/wiki/Peruvian_cuisine",
+      "title": "Peruvian cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PE Copús (Other regional dishes · 91)"
+    },
+    {
+      "id": "MU26_bf705d483890",
+      "url": "https://en.wikipedia.org/wiki/Shrimp_and_grits",
+      "title": "Shrimp and grits",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Shrimp and grits (Preparations · 8); US Shrimp and grits (Preparations · 9); US Shrimp and grits (Name · 10)"
+    },
+    {
+      "id": "MU26_3ea988cb1995",
+      "url": "https://en.wikipedia.org/wiki/Senate_bean_soup",
+      "title": "Senate bean soup",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Senate bean soup (Introduction · 8); US Senate bean soup (Tradition · 9)"
+    },
+    {
+      "id": "MU26_d576187dd6d5",
+      "url": "https://en.wikipedia.org/wiki/Boston_baked_beans",
+      "title": "Boston baked beans",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Boston baked beans (History · 13)"
+    },
+    {
+      "id": "MU26_4f04a2db9a08",
+      "url": "https://en.wikipedia.org/wiki/Submarine_sandwich",
+      "title": "Submarine sandwich",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Submarine sandwich (History · 15); US Submarine sandwich (History · 18)"
+    },
+    {
+      "id": "MU26_db923240511e",
+      "url": "https://en.wikipedia.org/wiki/Cheeseburger",
+      "title": "Cheeseburger",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Cheeseburger (Introduction · 2); US Cheeseburger (Origins · 13)"
+    },
+    {
+      "id": "MU26_0d258a50e263",
+      "url": "https://en.wikipedia.org/wiki/Chicken_fingers",
+      "title": "Chicken fingers",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Chicken tenders (Introduction · 2); US Chicken tenders (Introduction · 8)"
+    },
+    {
+      "id": "MU26_972fa2d575aa",
+      "url": "https://en.wikipedia.org/wiki/Teriyaki",
+      "title": "Teriyaki",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Chicken teriyaki (Introduction · 7); US Chicken teriyaki (United States · 16); US Chicken teriyaki (United States · 17)"
+    },
+    {
+      "id": "MU26_48ec2c7a0dfa",
+      "url": "https://en.wikipedia.org/wiki/Chicken_sandwich",
+      "title": "Chicken sandwich",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Chicken sandwich (Introduction · 2); US Chicken sandwich (Hot or fried chicken · 9)"
+    },
+    {
+      "id": "MU26_9654bbc165dc",
+      "url": "https://en.wikipedia.org/wiki/California_roll",
+      "title": "California roll",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US California roll (Introduction · 3); US California roll (Introduction · 10); CA California roll (Introduction · 3); CA California roll (Introduction · 10)"
+    },
+    {
+      "id": "MU26_3ea0727a5c7e",
+      "url": "https://en.wikipedia.org/wiki/Chimichanga",
+      "title": "Chimichanga",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Chimichanga (Folk history · 13); US Chimichanga (Folk history · 14)"
+    },
+    {
+      "id": "MU26_2158db2cbf4b",
+      "url": "https://en.wikipedia.org/wiki/Monte_Cristo_sandwich",
+      "title": "Monte Cristo sandwich",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Monte Cristo sandwich (Introduction · 6); US Monte Cristo sandwich (History · 7)"
+    },
+    {
+      "id": "MU26_a2f0ad793d96",
+      "url": "https://en.wikipedia.org/wiki/Spicy_tuna_roll",
+      "title": "Spicy tuna roll",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Spicy tuna roll (Introduction · 3); US Spicy tuna roll (Introduction · 7)"
+    },
+    {
+      "id": "MU26_fc89c9deedf2",
+      "url": "https://en.wikipedia.org/wiki/Rissole",
+      "title": "Rissole",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "NZ Australasian beef rissoles (Australia and New Zealand · 13)"
+    },
+    {
+      "id": "MU26_07517f45874c",
+      "url": "https://www.newworld.co.nz/recipes/main-meal/rissoles",
+      "title": "Russian rissoles",
+      "publisher": "New World New Zealand",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "NZ Australasian beef rissoles (beef)"
+    },
+    {
+      "id": "MU26_9c271054cde1",
+      "url": "https://en.wikipedia.org/wiki/Panta_bhat",
+      "title": "Panta bhat",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "BD Panta bhat (Introduction · 3); BD Panta bhat (Popularity · 17)"
+    },
+    {
+      "id": "MU26_78fb7f9b24db",
+      "url": "https://en.wikipedia.org/wiki/Roast_beef",
+      "title": "Roast beef",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Roast beef (Introduction · 9); GB Roast beef (Introduction · 10)"
+    },
+    {
+      "id": "MU26_a575ab777ee3",
+      "url": "https://en.wikipedia.org/wiki/Arepa",
+      "title": "Arepa",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "CO Arepa (Colombia · 21); CO Arepa (Colombia · 25)"
+    },
+    {
+      "id": "MU26_b81f4ebf47fe",
+      "url": "https://en.wikipedia.org/wiki/Panamanian_cuisine",
+      "title": "Panamanian cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PA Panamanian arroz con camarones y coco (Dishes · 3); PA Panamanian arroz con camarones y coco (Dishes · 5)"
+    },
+    {
+      "id": "MU26_3b2003ae5e2d",
+      "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=192861",
+      "title": "Eunhye Sikdang",
+      "publisher": "Korea Tourism Organization",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "KR Miyeok-guk (seaweed soup)"
+    },
+    {
+      "id": "MU26_3e8c5c058bc9",
+      "url": "https://en.wikipedia.org/wiki/Miyeok-guk",
+      "title": "Miyeok-guk",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "KR Miyeok-guk (History and culture · 14)"
+    },
+    {
+      "id": "MU26_ea4953525388",
+      "url": "https://en.wikipedia.org/wiki/Miso_soup",
+      "title": "Miso soup · Preparation",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "JP Tonjiru (Tonjiru is a soup served for dinner)"
+    },
+    {
+      "id": "MU26_cb5305128ff9",
+      "url": "https://en.wikipedia.org/wiki/Tonjiru",
+      "title": "Tonjiru",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "JP Tonjiru (Introduction · 6)"
+    },
+    {
+      "id": "MU26_7a6958e2ffd9",
+      "url": "https://english.shanghai.gov.cn/en-TravelAcrossChina/20250521/8709eb37705e4b3dbf3191d817183bea.html",
+      "title": "Discover Shandong · Sweet and Sour Carp",
+      "publisher": "Shanghai Municipal Government",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "CN Chinese sweet and sour fish (carp)"
+    },
+    {
+      "id": "MU26_f98950ea95a9",
+      "url": "https://en.wikipedia.org/wiki/B%C3%A1nh_b%C3%A8o",
+      "title": "Bánh bèo",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "VN Bánh bèo (Serving · 14)"
+    },
+    {
+      "id": "MU26_bf56ac43d5c3",
+      "url": "https://en.wikipedia.org/wiki/Bubur_ayam",
+      "title": "Bubur ayam",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ID Bubur ayam (Introduction · 2); ID Bubur ayam (Introduction · 8)"
+    },
+    {
+      "id": "MU26_8302ff14005e",
+      "url": "https://en.wikipedia.org/wiki/Lawar_(food)",
+      "title": "Lawar (food)",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ID Lawar (Introduction · 2); ID Lawar (Introduction · 7); ID Lawar (Ingredients · 9)"
+    },
+    {
+      "id": "MU26_2a52c704cb89",
+      "url": "https://en.wikipedia.org/wiki/Botok",
+      "title": "Botok",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ID Botok (Introduction · 3); ID Botok (Introduction · 10)"
+    },
+    {
+      "id": "MU26_3cebe6773d09",
+      "url": "https://en.wikipedia.org/wiki/Upma",
+      "title": "Upma",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Upma (Whole wheat upma · 39)"
+    },
+    {
+      "id": "MU26_a8174c80e908",
+      "url": "https://en.wikipedia.org/wiki/Aloo_paratha",
+      "title": "Aloo paratha",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Aloo paratha (Stuffed varieties · 34); IN Aloo paratha (Serving · 55); IN Aloo paratha (Serving · 56)"
+    },
+    {
+      "id": "MU26_565098764793",
+      "url": "https://en.wikipedia.org/wiki/Panzanella",
+      "title": "Panzanella",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IT Panzanella (Introduction · 7); IT Panzanella (Introduction · 8)"
+    },
+    {
+      "id": "MU26_e131c2647c4a",
+      "url": "https://en.wikipedia.org/wiki/Gnocco_fritto",
+      "title": "Gnocco fritto",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IT Gnocco fritto (Introduction · 1)"
+    },
+    {
+      "id": "MU26_6584536c97ba",
+      "url": "https://en.wikipedia.org/wiki/Dampfnudel",
+      "title": "Dampfnudel",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "FR Dampfnudel (Introduction · 5); FR Dampfnudel (Serving · 8)"
+    },
+    {
+      "id": "MU26_a8e00fbaa2f9",
+      "url": "https://blog.turismo.gal/platos-tipicos-del-invierno-gallego/",
+      "title": "Platos típicos del invierno gallego",
+      "publisher": "Turismo de Galicia",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ES Lacón con grelos (lacón)"
+    },
+    {
+      "id": "MU26_885550973d73",
+      "url": "https://en.wikipedia.org/wiki/Bolinhos_de_bacalhau",
+      "title": "Bolinhos de bacalhau",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PT Bolinhos de bacalhau (Introduction · 1)"
+    },
+    {
+      "id": "MU26_7f8551ddc588",
+      "url": "https://en.wikipedia.org/wiki/Skordalia",
+      "title": "Skordalia",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GR Skordalia (Overview · 10)"
+    },
+    {
+      "id": "MU26_1ac465b525a1",
+      "url": "https://en.wikipedia.org/wiki/Racuchy",
+      "title": "Racuchy",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PL Racuchy (Introduction · 1)"
+    },
+    {
+      "id": "MU26_d393bc69f5f3",
+      "url": "https://en.wikipedia.org/wiki/Piyaz",
+      "title": "Piyaz",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TR Piyaz (bean form) (Introduction · 7)"
+    },
+    {
+      "id": "MU26_6d8caee460bd",
+      "url": "https://georgia.travel/ossetian-khachapuri",
+      "title": "Ossetian Khachapuri",
+      "publisher": "Georgian National Tourism Administration",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GE Chakhrakina (chakhrakina)"
+    },
+    {
+      "id": "MU26_a5f1d118c326",
+      "url": "https://en.wikipedia.org/wiki/Hummus",
+      "title": "Hummus",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "LB Hummus (Regional preparations · 20)"
+    },
+    {
+      "id": "MU26_940ddb55c4c6",
+      "url": "https://en.wikipedia.org/wiki/Kourdass",
+      "title": "Kourdass",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MA Kourdass (Cultural significance · 12)"
+    },
+    {
+      "id": "MU26_5c76665d940b",
+      "url": "https://www.southafrica.net/gl/en/travel/article/south-africa-s-eastern-cape-nelson-mandela-s-home-province",
+      "title": "South Africa’s Eastern Cape, Nelson Mandela’s home province",
+      "publisher": "South African Tourism",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ZA Umphokoqo (umphokoqo)"
+    },
+    {
+      "id": "MU26_0085d66f1443",
+      "url": "https://en.wikipedia.org/wiki/South_African_cuisine",
+      "title": "South African cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ZA Umphokoqo (Savoury · 80)"
+    },
+    {
+      "id": "MU26_b32fa2f46968",
+      "url": "https://visitmexico.com/es/estado/25/sinaloa",
+      "title": "Sinaloa",
+      "publisher": "Visit Mexico",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MX Aguachile (aguachile)"
+    },
+    {
+      "id": "MU26_8707a5aaa4f8",
+      "url": "https://en.wikipedia.org/wiki/Aguachile",
+      "title": "Aguachile",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MX Aguachile (Introduction · 7)"
+    },
+    {
+      "id": "MU26_e980a6a09114",
+      "url": "https://en.wikipedia.org/wiki/Hoppin%27_John",
+      "title": "Hoppin' John",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Hoppin' John (Introduction · 8); US Hoppin' John (Introduction · 9)"
+    },
+    {
+      "id": "MU26_66de38660d89",
+      "url": "https://en.wikipedia.org/wiki/Waldorf_salad",
+      "title": "Waldorf salad",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Waldorf salad (Introduction · 11)"
+    },
+    {
+      "id": "MU26_39f7696d521b",
+      "url": "https://en.wikipedia.org/wiki/Grits",
+      "title": "Grits",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Grits (Introduction · 12)"
+    },
+    {
+      "id": "MU26_3459801ce7df",
+      "url": "https://yougov.com/en-us/articles/45715-americans-favorite-pizza-topping-pepperoni-poll",
+      "title": "Americans’ favorite pizza topping is pepperoni",
+      "publisher": "YouGov US",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Pepperoni pizza (pepperoni)"
+    },
+    {
+      "id": "MU26_53563e602031",
+      "url": "https://www.mcdonalds.com/us/en-us/meal/chicken-mcnuggets-10-piece-meal.html",
+      "title": "10 Piece Chicken McNuggets Meal",
+      "publisher": "McDonald’s USA",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Chicken nuggets (fries)"
+    },
+    {
+      "id": "MU26_4c836b3f4523",
+      "url": "https://en.wikipedia.org/wiki/Chicken_nugget",
+      "title": "Chicken nugget",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Chicken nuggets (Introduction · 11)"
+    },
+    {
+      "id": "MU26_c1e9dda15e84",
+      "url": "https://newsroom.chipotle.com/2024-03-12-CHICKEN-AL-PASTOR-IS-BACK-CHIPOTLE-REINTRODUCES-ONE-OF-ITS-MOST-POPULAR-MENU-INNOVATIONS",
+      "title": "Chicken al Pastor · Most Ordered Bowl",
+      "publisher": "Chipotle Mexican Grill",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Burrito bowl (Bowl)"
+    },
+    {
+      "id": "MU26_a18462fba518",
+      "url": "https://en.wikipedia.org/wiki/Colonial_goose",
+      "title": "Colonial goose",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "NZ Colonial goose (Introduction · 6)"
+    },
+    {
+      "id": "MU26_202385ec1641",
+      "url": "https://www.nhs.uk/healthier-families/recipes/homemade-fish-fingers-with-sweet-potato-wedges/",
+      "title": "Homemade fish fingers with sweet potato wedges",
+      "publisher": "NHS Healthier Families",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Fish fingers (serve)"
+    },
+    {
+      "id": "MU26_b51529d256ea",
+      "url": "https://en.wikipedia.org/wiki/Fish_finger",
+      "title": "Fish finger",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Fish fingers (History · 7)"
+    },
+    {
+      "id": "MU26_cd6639a08c05",
+      "url": "https://www.nhs.uk/healthier-families/recipes/healthy-beans-on-toast/",
+      "title": "Healthy beans on toast",
+      "publisher": "NHS Healthier Families",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Beans on toast (toast)"
+    },
+    {
+      "id": "MU26_aff4eb1e578b",
+      "url": "https://en.wikipedia.org/wiki/Baked_beans",
+      "title": "Baked beans",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Beans on toast (Canned baked beans · 21)"
+    },
+    {
+      "id": "MU26_eafc95821ade",
+      "url": "https://www.bbcgoodfood.com/recipes/collection/fish-pie-recipes",
+      "title": "Fish pie recipes",
+      "publisher": "Good Food",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Fish pie (family)"
+    },
+    {
+      "id": "MU26_3fb3a6734345",
+      "url": "https://en.wikipedia.org/wiki/Fish_pie",
+      "title": "Fish pie",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Fish pie (Introduction · 6)"
+    },
+    {
+      "id": "MU26_1b585fe5f4b6",
+      "url": "https://www.visitczechia.com/en-us/things-to-do/places/gastronomic-tourism/czech-cuisine-and-regional-products/g-czech-winter-cuisine",
+      "title": "Specialities of Czech winter cuisine",
+      "publisher": "CzechTourism",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "CZ Hrachová polévka (soup); CZ Čočková polévka (soup); CZ Fazolová polévka (soup)"
+    },
+    {
+      "id": "MU26_2f2481577c10",
+      "url": "https://en.wikipedia.org/wiki/Czech_cuisine",
+      "title": "Czech cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "CZ Hrachová polévka (Soup · 10); CZ Čočková polévka (Soup · 10); CZ Fazolová polévka (Soup · 10)"
+    },
+    {
+      "id": "MU26_adee73464210",
+      "url": "https://en.wikipedia.org/wiki/Shakshouka",
+      "title": "Shakshouka",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TN Shakshouka (Introduction · 3); TN Shakshouka (Variations · 17)"
+    },
+    {
+      "id": "MU26_199b752c4ed4",
+      "url": "https://www.tourismtunisia.com/eat-like-a-local-5-essential-tunisian-dishes-to-try/",
+      "title": "Eat Like a Local: 5 Essential Tunisian Dishes to Try",
+      "publisher": "Tourism Tunisia · Olivia Marsh",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TN Shakshouka (eggs)"
+    },
+    {
+      "id": "MU26_a0fd173c8957",
+      "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B8%D8%A8%D9%8A",
+      "title": "مظبي",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "SA Madhbi (نشأة المظبي · 4); SA Madhbi (انتشاره · 5)"
+    },
+    {
+      "id": "MU26_5710dfc87c59",
+      "url": "https://www.omanobserver.om/article/55764/Local/ramadhan-spurs-urge-for-traditional-delicacies",
+      "title": "Ramadhan spurs urge for traditional delicacies",
+      "publisher": "Oman Observer",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "OM Harees (harees)"
+    },
+    {
+      "id": "MU26_44d9c5cf93f1",
+      "url": "https://en.wikipedia.org/wiki/Harees",
+      "title": "Harees",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "OM Harees (Introduction · 3)"
+    },
+    {
+      "id": "MU26_60c4d0817aa1",
+      "url": "https://en.wikipedia.org/wiki/Chow_mein",
+      "title": "Chow mein",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "CN Chow mein (Introduction · 2); CN Chow mein (Introduction · 26)"
+    },
+    {
+      "id": "MU26_330304454960",
+      "url": "https://en.wikipedia.org/wiki/Red_curry",
+      "title": "Red curry",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TH Red curry (Red curry paste · 21); TH Red curry (Ingredients and preparation · 22); TH Red curry (Ingredients and preparation · 24)"
+    },
+    {
+      "id": "MU26_17af7032e85f",
+      "url": "https://en.wikipedia.org/wiki/Dhokla",
+      "title": "Dhokla",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Dhokla (Introduction · 1); IN Dhokla (Introduction · 9); IN Dhokla (Preparation · 13)"
+    },
+    {
+      "id": "MU26_50e1104a46a9",
+      "url": "https://en.wikipedia.org/wiki/Handvo",
+      "title": "Handvo",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Handvo (Introduction · 2); IN Handvo (Introduction · 9)"
+    },
+    {
+      "id": "MU26_366dfe27631c",
+      "url": "https://en.wikipedia.org/wiki/Idli",
+      "title": "Idli",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "LK Idli (Introduction · 2); LK Idli (Introduction · 4); LK Idli (Variations · 43)"
+    },
+    {
+      "id": "MU26_79a53b71795b",
+      "url": "https://www.turismoroma.it/en/30092013-gnocchi-del-giovedi",
+      "title": "Gnocchi in Rome",
+      "publisher": "Roma Capitale · Turismo Roma",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IT Gnocchi (Thursday)"
+    },
+    {
+      "id": "MU26_7f0518b56c1b",
+      "url": "https://en.wikipedia.org/wiki/Gnocchi",
+      "title": "Gnocchi",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IT Gnocchi (Introduction · 10)"
+    },
+    {
+      "id": "MU26_e22050639f89",
+      "url": "https://en.wikipedia.org/wiki/Rinderroulade",
+      "title": "Rinderroulade",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PL Rinderroulade (Introduction · 1); PL Rinderroulade (Introduction · 3)"
+    },
+    {
+      "id": "MU26_ef7644d30070",
+      "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+      "title": "Ukrainian cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "UA Rosolnyk (Other soups · 63)"
+    },
+    {
+      "id": "MU26_b1a7b2e906df",
+      "url": "https://en.wikipedia.org/wiki/Rassolnik",
+      "title": "Rassolnik",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "UA Rosolnyk (Introduction · 8)"
+    },
+    {
+      "id": "MU26_36eb1aa4e5c9",
+      "url": "https://unescoref.org/flavour-and-voices/recipes/lafun/",
+      "title": "Lafun",
+      "publisher": "Flavours and Voices · UNESCO Read and Earn Federation",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "NG Lafun (soup)"
+    },
+    {
+      "id": "MU26_73035e376a5d",
+      "url": "https://en.wikipedia.org/wiki/Nigerian_cuisine",
+      "title": "Nigerian cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "NG Lafun (Bean-based · 24)"
+    },
+    {
+      "id": "MU26_d9987fe9a603",
+      "url": "https://www.themediterraneandish.com/phyllo-meat-pie-recipe-egyptian-goulash/",
+      "title": "Egyptian Goulash (Phyllo Meat Pie)",
+      "publisher": "Suzy Karadsheh · The Mediterranean Dish",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "EG Gollash (Egypt)"
+    },
+    {
+      "id": "MU26_ec26000daa68",
+      "url": "https://en.wikipedia.org/wiki/Egyptian_cuisine",
+      "title": "Egyptian cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "EG Gollash (Dishes · 86)"
+    },
+    {
+      "id": "MU26_72d72309ff2f",
+      "url": "https://en.wikipedia.org/wiki/Farinata",
+      "title": "Farinata",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "AR Farinata (socca) (Introduction · 9); AR Farinata (socca) (Regional distribution · 16)"
+    },
+    {
+      "id": "MU26_d06795bcec33",
+      "url": "https://en.wikipedia.org/wiki/Pasta_primavera",
+      "title": "Pasta primavera",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Pasta primavera (Introduction · 9); US Pasta primavera (Origins · 11)"
+    },
+    {
+      "id": "MU26_13a347ff1170",
+      "url": "https://www.kaskaeatery.com/menu",
+      "title": "Darlinghurst café menu",
+      "publisher": "Kaska Eatery, Sydney",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "AU Avocado toast (avocado)"
+    },
+    {
+      "id": "MU26_f5950f2846d4",
+      "url": "https://en.wikipedia.org/wiki/List_of_Australian_and_New_Zealand_dishes",
+      "title": "List of Australian and New Zealand dishes",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "AU Avocado toast (Breakfast · 3)"
+    },
+    {
+      "id": "MU26_e87df622f2e7",
+      "url": "https://en.wikipedia.org/wiki/Sausage_sizzle",
+      "title": "Sausage sizzle",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "NZ Sausage in bread (sausage sizzle) (Introduction · 6); NZ Sausage in bread (sausage sizzle) (Introduction · 7)"
+    },
+    {
+      "id": "MU26_6cba6acbe23d",
+      "url": "https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=187324",
+      "title": "A Malaysian’s culinary trip to Seoul and Jeonju",
+      "publisher": "Korea.net · Honorary Reporters",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "KR Rabokki (rabokki)"
+    },
+    {
+      "id": "MU26_183482462b89",
+      "url": "https://en.wikipedia.org/wiki/Noppe",
+      "title": "Noppe",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "JP Noppe (Introduction · 5); JP Noppe (Introduction · 7)"
+    },
+    {
+      "id": "MU26_18fae1a5c860",
+      "url": "https://en.wikipedia.org/wiki/Hainanese_chicken_rice",
+      "title": "Hainanese chicken rice",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "VN Hainanese chicken rice (Introduction · 20); VN Hainanese chicken rice (Introduction · 21); ID Hainanese chicken rice (Introduction · 20); ID Hainanese chicken rice (Introduction · 21)"
+    },
+    {
+      "id": "MU26_acfa685f7eaf",
+      "url": "https://en.wikipedia.org/wiki/Shrimp_curry",
+      "title": "Shrimp curry",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "TH Prawn curry (Introduction · 5); TH Prawn curry (Introduction · 6); ID Prawn curry (Introduction · 5); ID Prawn curry (Introduction · 6); IN Prawn curry (Introduction · 5); IN Prawn curry (Introduction · 6); PT Prawn curry (Introduction · 5); PT Prawn curry (Introduction · 6)"
+    },
+    {
+      "id": "MU26_e235a27db323",
+      "url": "https://en.wikipedia.org/wiki/Puttu",
+      "title": "Puttu",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Puttu (pittu) (Serving · 18); IN Puttu (pittu) (Variations · 20)"
+    },
+    {
+      "id": "MU26_f5ab8eb1e0f5",
+      "url": "https://en.wikipedia.org/wiki/Dal_tadka",
+      "title": "Dal tadka",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Dal tadka (Gallery · 41)"
+    },
+    {
+      "id": "MU26_d88729763ba0",
+      "url": "https://en.wikipedia.org/wiki/Paneer_makhani",
+      "title": "Paneer makhani",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IN Paneer makhani (Introduction · 7); IN Paneer makhani (Introduction · 8)"
+    },
+    {
+      "id": "MU26_ac17aaa9dd9a",
+      "url": "https://www.visitgenoa.it/it/prodotti-tipici-e-ricette",
+      "title": "Prodotti tipici e ricette",
+      "publisher": "Comune di Genova · Visit Genoa",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IT Minestrone (ravioli); IT Ravioli (ravioli)"
+    },
+    {
+      "id": "MU26_e3bc73edda1b",
+      "url": "https://en.wikipedia.org/wiki/Minestrone",
+      "title": "Minestrone",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "IT Minestrone (Etymology · 11)"
+    },
+    {
+      "id": "MU26_e5a8dfdd8f3e",
+      "url": "https://en.wikipedia.org/wiki/Brandade",
+      "title": "Brandade",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "FR Brandade (Introduction · 8); FR Brandade (Introduction · 9)"
+    },
+    {
+      "id": "MU26_3f8c8ce773ec",
+      "url": "https://en.wikipedia.org/wiki/Caldeirada",
+      "title": "Caldeirada",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ES Caldeirada (Introduction · 6)"
+    },
+    {
+      "id": "MU26_ee1ba8cfd569",
+      "url": "https://en.wikipedia.org/wiki/Gachas",
+      "title": "Gachas",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ES Gachas (Introduction · 2); ES Gachas (Valencia and Aragon · 19)"
+    },
+    {
+      "id": "MU26_4607f431eac5",
+      "url": "https://www.spain.info/en/recipe/puchero-canario/",
+      "title": "Canary Island Stew",
+      "publisher": "Turespaña",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "ES Puchero canario (Category)"
+    },
+    {
+      "id": "MU26_c39206c5f8a6",
+      "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+      "title": "Polish cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PL Forszmak lubelski (Lubelszczyzna · 41); PL Forszmak lubelski (Soups · 93)"
+    },
+    {
+      "id": "MU26_b0ecbaaca887",
+      "url": "https://tasteofmaroc.com/moroccan-stewed-white-beans-recipe-loubia/",
+      "title": "Moroccan Stewed White Beans – Loubia",
+      "publisher": "Taste of Maroc",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MA Loubia (entrée)"
+    },
+    {
+      "id": "MU26_898540a9ca9f",
+      "url": "https://fr.wikipedia.org/wiki/Loubia",
+      "title": "Loubia",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "MA Loubia (Introduction · 2); MA Loubia (Introduction · 7)"
+    },
+    {
+      "id": "MU26_de60e9caddcd",
+      "url": "https://en.wikipedia.org/wiki/Papa_rellena",
+      "title": "Papa rellena",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "PE Papa rellena (Peruvian preparation) (Introduction · 5); PE Papa rellena (Peruvian preparation) (Peruvian preparation · 6)"
+    },
+    {
+      "id": "MU26_55d978776647",
+      "url": "https://en.wikipedia.org/wiki/Meatball_sandwich",
+      "title": "Meatball sandwich",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "US Meatball marinara sandwich (Introduction · 8); US Meatball marinara sandwich (Overview · 9)"
+    },
+    {
+      "id": "MU26_043c166b1579",
+      "url": "https://en.wikipedia.org/wiki/Coronation_chicken",
+      "title": "Coronation chicken",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Coronation chicken (Introduction · 5)"
+    },
+    {
+      "id": "MU26_764a03df8ae7",
+      "url": "https://www.kfc.co.uk/menu/for-one/",
+      "title": "Meals for One",
+      "publisher": "KFC UK",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Chicken and chips (fries)"
+    },
+    {
+      "id": "MU26_4186b23660e0",
+      "url": "https://en.wikipedia.org/wiki/Chicken_and_chips",
+      "title": "Chicken and chips",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Chicken and chips (United Kingdom)"
+    },
+    {
+      "id": "MU26_27e75a3ffce6",
+      "url": "https://www.oktoberfest.de/en/magazin/oktoberfest-news/vorlaeufiger-schlussbericht-2026",
+      "title": "Oktoberfest 2026 · Food sales",
+      "publisher": "Oktoberfest München",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "DE Hendl (chicken)"
+    },
+    {
+      "id": "MU26_c0fd2c7eecd7",
+      "url": "https://www.dianekochilas.com/spicy-cabbage-and-rice-pilaf-lahanorizo-thrakiotiko/",
+      "title": "Spiced Cabbage Rice from Thrace",
+      "publisher": "Diane Kochilas",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GR Lahanorizo (main)"
+    },
+    {
+      "id": "MU26_6b226ef59dc7",
+      "url": "https://www.ardennes.com/preparer-son-sejour/gastronomie-et-terroir/les-recettes-emblematiques-des-ardennes/",
+      "title": "Les recettes emblématiques des Ardennes",
+      "publisher": "Agence de Développement Touristique des Ardennes",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "FR Cacasse à cul nu (cacasse)"
+    },
+    {
+      "id": "MU26_52cbc4b7792a",
+      "url": "https://www.gordonramsayrestaurants.com/whats-on/beef-wellington-experience/",
+      "title": "Beef Wellington Experience",
+      "publisher": "Gordon Ramsay Restaurants",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Beef Wellington (signature)"
+    },
+    {
+      "id": "MU26_a0083db07740",
+      "url": "https://en.wikipedia.org/wiki/Beef_Wellington",
+      "title": "Beef Wellington",
+      "publisher": "Wikipedia contributors",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "GB Beef Wellington (Introduction · 2)"
+    },
+    {
+      "id": "MU26_abfa006bcc5a",
+      "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=de8330df-272b-476c-9240-9fb2fbf8ca06",
+      "title": "광장시장 빈대떡 골목",
+      "publisher": "Korea Tourism Organization",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "광장시장 녹두빈대떡 식사 단락"
+    },
+    {
+      "id": "MU26_5d754bbbe9e2",
+      "url": "https://www.koreanbapsang.com/hobakjuk-kabocha-porridge-and-winners/",
+      "title": "Hobakjuk",
+      "publisher": "Hyosun Ro · Korean Bapsang",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Introduction · light meal and snack"
+    },
+    {
+      "id": "MU26_e0b375a1cb64",
+      "url": "https://www.bonif.co.kr/brand/menu?brdCd=BF102",
+      "title": "본죽 매장 메뉴",
+      "publisher": "Bonjuk & Bibimbap",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "단호박죽 · 흑임자죽 1인분 메뉴 · 단호박죽 · 흑임자죽 1인분 메뉴"
+    },
+    {
+      "id": "MU26_1e1431d3fad5",
+      "url": "https://encykorea.aks.ac.kr/Article/E0029819",
+      "title": "세시풍속",
+      "publisher": "Academy of Korean Studies",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "대보름 절식 · 오곡밥과 묵은나물"
+    },
+    {
+      "id": "MU26_47d642db1335",
+      "url": "https://www.japan.travel/en/sg/story/get-your-unique-souvenir-latest-popular-food-specialties-japan/",
+      "title": "Japanese food specialities",
+      "publisher": "Japan National Tourism Organization",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Single-speciality restaurants · Dayone"
+    },
+    {
+      "id": "MU26_d5c095d5a157",
+      "url": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/2449/index.html",
+      "title": "Ozoni – Tokyo",
+      "publisher": "Ministry of Agriculture, Forestry and Fisheries of Japan",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "History and occasions for eating"
+    },
+    {
+      "id": "MU26_0a7924c79ac6",
+      "url": "https://govt.chinadaily.com.cn/regional/chengdu/dining",
+      "title": "Dining in Chengdu",
+      "publisher": "China Daily Government Services",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Maocai"
+    },
+    {
+      "id": "MU26_7ba95ac474be",
+      "url": "https://static.cdsb.com/micropub/Articles/202504/aa2b23f60aba032ef5705d80fd57b399.html",
+      "title": "在成都吃独食",
+      "publisher": "Chengdu Business Daily · 微成都",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "成都一人食与川渝冒菜"
+    },
+    {
+      "id": "MU26_be25cfe7bd08",
+      "url": "https://guide.michelin.com/en/tainan-region/tainan/restaurant/chuan-chia-congee",
+      "title": "Chuan Chia Congee",
+      "publisher": "MICHELIN Guide",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Popular milkfish congee · Tainan address and midday hours"
+    },
+    {
+      "id": "MU26_a3b3da2668dc",
+      "url": "https://guide.michelin.com/en/tainan-region/tainan/restaurant/xie-shopkeeper",
+      "title": "Xie Shopkeeper",
+      "publisher": "MICHELIN Guide",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Milkfish and assorted seafood congee · lunch and dinner hours"
+    },
+    {
+      "id": "MU26_d5ea9d9670a7",
+      "url": "https://www.indonesia.travel/gb/en/travel-ideas/gastronomy/yellow-rice-a-fortune-in-a-plate-of-rice",
+      "title": "Yellow Rice – A Fortune in a Plate of Rice",
+      "publisher": "Indonesia Travel",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Celebration meals and accompaniments in Manado and Kalimantan"
+    },
+    {
+      "id": "MU26_22d3c6154328",
+      "url": "https://nagalandskitchen.com/images/new%20food%20menu.pdf#page=9",
+      "title": "Menu",
+      "publisher": "Nagaland’s Kitchen",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Main course · chilli paneer gravy"
+    },
+    {
+      "id": "MU26_614bf71a4390",
+      "url": "https://www.turismoroma.it/it/node/45991",
+      "title": "Saltimbocca alla romana",
+      "publisher": "Roma Capitale · Turismo Roma",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Secondo piatto · trattoria in Rome"
+    },
+    {
+      "id": "MU26_aa054af72cc3",
+      "url": "https://www.visittuscany.com/en/ideas/dining-guide-of-florence/",
+      "title": "Florence food guide",
+      "publisher": "Visit Tuscany",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Typical dishes · Florentine summer bread soup"
+    },
+    {
+      "id": "MU26_0d2bc651f0c7",
+      "url": "https://www.france.fr/fr/destination/nice/",
+      "title": "Visiter Nice",
+      "publisher": "Atout France",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Spécialités locales · socca comme plat principal et pissaladière en pique-nique · Spécialités locales · socca comme plat principal et pissaladière en pique-nique"
+    },
+    {
+      "id": "MU26_7f8891e4b745",
+      "url": "https://www.france.fr/fr/article/nice-suivez-le-guide/",
+      "title": "Nice – suivez le guide",
+      "publisher": "Atout France",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Savourer les produits locaux · salade à table"
+    },
+    {
+      "id": "MU26_75e554abe002",
+      "url": "https://www.nice-cooking.com/fr/salade-nicoise/",
+      "title": "Salade niçoise",
+      "publisher": "Nice Cooking",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Quantités pour entrée ou plat principal"
+    },
+    {
+      "id": "MU26_79e24baa1f8d",
+      "url": "https://www.spain.info/en/discover-spain/easter-sweets-meals/",
+      "title": "Easter recipes in Spain",
+      "publisher": "Turespaña",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Potaje de vigilia during Easter"
+    },
+    {
+      "id": "MU26_1bcf78c71fa1",
+      "url": "https://ristoranteladuchessa.de/speisekarten/speisekarte.pdf#page=7",
+      "title": "Speisekarte",
+      "publisher": "Ristorante La Duchessa",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Nr. 83 · Jägerschnitzel vom Kalb mit Pilzen und Beilagen"
+    },
+    {
+      "id": "MU26_694c5fb9bc3f",
+      "url": "https://www.olivetomato.com/greek-spinach-and-rice-spanakorizo/",
+      "title": "Greek Spinach and Rice",
+      "publisher": "Elena Paravantes · Olive Tomato",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Main-course serving and suggested accompaniments"
+    },
+    {
+      "id": "MU26_6111461ea732",
+      "url": "https://www.olivetomato.com/greek-leeks-rice-prasorizo",
+      "title": "Greek Leeks and Rice",
+      "publisher": "Elena Paravantes · Olive Tomato",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Introduction · home cooking and main dish"
+    },
+    {
+      "id": "MU26_b4ce6378666c",
+      "url": "https://culture.pl/en/article/all-saints-day-soup-the-sunday-soup-a-soup-for-every-occasion",
+      "title": "A Soup for Every Occasion",
+      "publisher": "Culture.pl · Adam Mickiewicz Institute",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Split pea soup at Polish field kitchens and summer picnics"
+    },
+    {
+      "id": "MU26_b97f6a4fe6db",
+      "url": "https://places.georgia.travel/en/establishments/lagazi",
+      "title": "Lagazi",
+      "publisher": "Georgian National Tourism Administration",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Tushetian menu in Upper Alvani"
+    },
+    {
+      "id": "MU26_e93b49ea1210",
+      "url": "https://samzeo.ge/storage/TC5dr2XBQsePdk5murXdYdv5nIDYn9-meta4YOh4YOQ4YOt4YOb4YOa4YOY4YOhIOGDm%2BGDlOGDnOGDmOGDoyAgKDMpLnBkZg%3D%3D-.pdf#page=1",
+      "title": "Restaurant menu",
+      "publisher": "Hotel Samzeo · Omalo",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Gordila, Sakhvreta and Khmeli kalti · dumplings with Tushetian cheese"
+    },
+    {
+      "id": "MU26_f5a2a0900683",
+      "url": "https://taste.co.za/recipes/lamb-chops-chutney/",
+      "title": "Lamb chops chutney",
+      "publisher": "Charmaine Govender-Koen · Woolworths TASTE",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "South African cook · Main Meals"
+    },
+    {
+      "id": "MU26_4d0c4740263c",
+      "url": "https://visitmexico.com/en/recomendacion/11/eseneight-most-important-dishes-in-sonoran-cuisineeseslas-8-razones-deliciosas-para-enamorarte-de-sonora",
+      "title": "Eight most important dishes in Sonoran cuisine",
+      "publisher": "Visit Mexico",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Sonora-style hot dogs"
+    },
+    {
+      "id": "MU26_be834892705a",
+      "url": "https://patijinich.com/pati_2020/es/video/episodio-902-tour-culinario-por-hermosillo/",
+      "title": "Hermosillo food crawl",
+      "publisher": "Pati Jinich",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Street-food visit in Hermosillo"
+    },
+    {
+      "id": "MU26_5c273dfc68a7",
+      "url": "https://www.al.sp.gov.br/noticia/?id=515073",
+      "title": "Pratos típicos da cultura paulista",
+      "publisher": "Assembleia Legislativa do Estado de São Paulo",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Cuscuz à Paulista · Sunday lunch"
+    },
+    {
+      "id": "MU26_7682fd49cdf7",
+      "url": "https://perudelights.com/aguadito-de-pollo-chicken-and-cilantro-soup-to-warm-your-body/",
+      "title": "Aguadito de pollo",
+      "publisher": "Peru Delights",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Complete meal for lunch"
+    },
+    {
+      "id": "MU26_cf23c8632bbe",
+      "url": "https://manhattandiner.nyc/wp-content/uploads/2024/01/ManhattanDiner_1_18_24_Draft-4.pdf#page=2",
+      "title": "Diner menu",
+      "publisher": "Manhattan Diner · New York",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Sandwich Specials and Club Sandwiches · Sandwich Specials and Club Sandwiches · Sandwich Specials and Club Sandwiches · Sandwich Specials and Club Sandwiches"
+    },
+    {
+      "id": "MU26_d86da8d642b6",
+      "url": "https://www.texasroadhouse.com/global-menu",
+      "title": "Country Dinners",
+      "publisher": "Texas Roadhouse",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Country Dinners · Grilled Pork Chops"
+    },
+    {
+      "id": "MU26_9e918b21be50",
+      "url": "https://www.traveltexas.com/things-to-do/food-drink/a-taste-of-texas/",
+      "title": "A Taste of Texas",
+      "publisher": "Travel Texas",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Texas chili and state dish"
+    },
+    {
+      "id": "MU26_df9f784c03f1",
+      "url": "https://www.westfielddinernj.com/menu",
+      "title": "Westfield Diner menu",
+      "publisher": "Westfield Diner · New Jersey",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Gourmet cold salads · chef’s salad"
+    },
+    {
+      "id": "MU26_b75505eb62c2",
+      "url": "https://www.dawn.com/news/1206829",
+      "title": "Parathas – crispy treats for every meal",
+      "publisher": "Dawn",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Rawalpindi market cook and resident interviews"
+    },
+    {
+      "id": "MU26_056c4072c8a5",
+      "url": "https://www.jamieoliver.com/recipes/fish/fantastic-fish-finger-buttie/",
+      "title": "Fantastic fish finger buttie",
+      "publisher": "Jamie Oliver",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "British-style mains · single sandwich"
+    },
+    {
+      "id": "MU26_0be99c694b8d",
+      "url": "https://www.jamieoliver.com/recipes/fish/quick-fish-cakes/",
+      "title": "Quick fishcakes",
+      "publisher": "Jamie Magazine",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "British-style mains · serve with vegetables"
+    },
+    {
+      "id": "MU26_80710d0754fd",
+      "url": "https://huysenvanoisterwijk.nl/wp-content/uploads/2025/12/Friethuys-Oisterwijk_prijslijst_2026.pdf#page=7",
+      "title": "Menu – Bicky burgers",
+      "publisher": "Friethuys Oisterwijk",
+      "status": "read",
+      "sourcePurpose": "meal_usage_only",
+      "readScopeKo": "Bicky original · Oisterwijk evening opening hours"
+    }
+  ],
+  "links": [
+    {
+      "country": "KR",
+      "foodId": "WP5_AS_013",
+      "nameEn": "Dak-bokkeum-tang",
+      "sourceIds": [
+        "KR_USAGE_KTO_DAEHAKRO",
+        "KR_USAGE_KTO_HANYEONG"
+      ],
+      "reasonKo": "한국관광공사는 닭볶음탕을 한국인이 즐겨 먹는 인기 닭요리로 소개해요. 서울 대학로 메밀향그집에서는 둘이 나눠 먹는 주메뉴이고, 대전 한영식당에서는 닭볶음탕 한 가지를 전문으로 내요.",
+      "reasonEn": "The Korea Tourism Organization describes spicy braised chicken as popular in Korea. Memilhyang Geujip in Seoul serves it as a main for two, and Hanyeong Sikdang in Daejeon specializes in this single dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP_D151",
+      "nameEn": "Tteokbokki",
+      "sourceIds": [
+        "MU26_81f1e1957198"
+      ],
+      "reasonKo": "서울 신당동 떡볶이타운에서는 여럿이 식탁에서 끓여 먹는 즉석떡볶이를 전문점 주메뉴로 내요.",
+      "reasonEn": "Sindang-dong in Seoul has restaurants specializing in the tabletop version of tteokbokki.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP_D153",
+      "nameEn": "Japchae",
+      "sourceIds": [
+        "MU26_329cd68ac10b"
+      ],
+      "reasonKo": "한국에서 인기 있는 잡채는 반찬으로도 먹지만, 한 접시를 주메뉴로 먹거나 밥 위에 얹어 식사하기도 해요.",
+      "reasonEn": "Japchae is popular in Korea and can be eaten as the main dish, including over rice.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP_D162",
+      "nameEn": "Miyeok-guk",
+      "sourceIds": [
+        "MU26_3b2003ae5e2d",
+        "MU26_3e8c5c058bc9"
+      ],
+      "reasonKo": "한국에서 흔히 밥과 곁들이는 미역국은 식당에서 미역국을 중심으로 식사할 때도 있어요. 한국관광공사가 소개하는 은혜식당에서 식사 메뉴로 주문할 수 있어요.",
+      "reasonEn": "Seaweed soup commonly accompanies rice in Korea. Eunhye Sikdang also lists it as a meal order.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP_D163",
+      "nameEn": "Tteokguk",
+      "sourceIds": [
+        "MU26_52ccfaf70981"
+      ],
+      "reasonKo": "서울 인사동의 개성식 만두 전문점에서 떡국을 식사 메뉴로 따로 주문할 수 있어요. 설날에도 먹는 국이에요.",
+      "reasonEn": "A longstanding Gaeseong-style restaurant in Seoul serves rice cake soup as its own menu item.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP_D630",
+      "nameEn": "Patjuk",
+      "sourceIds": [
+        "MU26_52e0bc5fb13e"
+      ],
+      "reasonKo": "한국에서 겨울과 동지에 즐기는 팥죽은 별도의 반찬 없이 한 끼가 되는 죽이에요.",
+      "reasonEn": "Patjuk is a common Korean winter dish and can make a complete meal by itself.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP_D634",
+      "nameEn": "Dakjuk",
+      "sourceIds": [
+        "MU26_1ded5245544c"
+      ],
+      "reasonKo": "한국의 죽 전문점에서 닭과 쌀을 함께 끓인 닭죽을 한 그릇 식사로 팔아요.",
+      "reasonEn": "Korean porridge restaurants commonly offer dakjuk, a bowl of chicken and rice porridge.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP5_AS_003",
+      "nameEn": "Dwaeji galbi",
+      "sourceIds": [
+        "MU26_f97887ea260a"
+      ],
+      "reasonKo": "부산 부산진구 포도청은 돼지갈비로 알려진 식당이고, 구운 돼지갈비가 대표 메뉴예요.",
+      "reasonEn": "Podocheong in Busan is known for grilled pork ribs as its signature dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP5_AS_017",
+      "nameEn": "Mandu-guk",
+      "sourceIds": [
+        "MU26_52ccfaf70981"
+      ],
+      "reasonKo": "서울에서 30년 넘게 개성식 만두를 낸 전문점이 만둣국을 독립된 식사 메뉴로 내요.",
+      "reasonEn": "A longstanding Seoul dumpling specialist lists Gaeseong-style dumpling soup as a separate order.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP5_AS_019",
+      "nameEn": "Dwaeji bulgogi",
+      "sourceIds": [
+        "MU26_bd66dd4152a3"
+      ],
+      "reasonKo": "서울 성북동 기사식당에서는 돼지불고기를 밥과 반찬이 딸린 백반의 주메뉴로 내요. 경기와 제주에도 같은 식사가 기록돼 있어요.",
+      "reasonEn": "Pork bulgogi anchors a rice set meal at drivers’ restaurants in Seoul, with examples in Gyeonggi and Jeju.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP5_AS_020",
+      "nameEn": "Moksal-gui",
+      "sourceIds": [
+        "MU26_8fe9af34ff20"
+      ],
+      "reasonKo": "서울의 목살 전문점 꿉당은 구운 목살을 대표 식사 메뉴로 내요.",
+      "reasonEn": "Grilled pork shoulder is the signature barbecue order at Seoul’s Kkupdang.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP46_EG_RRAB",
+      "nameEn": "Rabokki",
+      "sourceIds": [
+        "MU26_6cba6acbe23d"
+      ],
+      "reasonKo": "서울 신당동 떡볶이타운에는 떡과 라면을 함께 넣어 손님이 직접 끓여 먹는 라볶이 식사 사례가 있어요.",
+      "reasonEn": "Korea.net’s field account describes diners cooking a shared pan of rabokki in Seoul’s Sindang-dong.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP_D009",
+      "nameEn": "Onigiri",
+      "sourceIds": [
+        "MU26_d14c945754cc"
+      ],
+      "reasonKo": "일본에서 오니기리는 간단히 사서 먹는 한 끼로 자리 잡았고 편의점에서도 여러 종류를 팔아요.",
+      "reasonEn": "Onigiri became a regular meal in Japan and is widely sold in convenience stores.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP_D643",
+      "nameEn": "Noppe",
+      "sourceIds": [
+        "MU26_183482462b89"
+      ],
+      "reasonKo": "일본 니가타는 채소 스튜 놋페로 유명하고 지역 축제와 새해 모임에서 즐겨 먹어요.",
+      "reasonEn": "Niigata is known for noppe, a regional stew often eaten at festivals and New Year gatherings.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP_D1095",
+      "nameEn": "Tonjiru",
+      "sourceIds": [
+        "MU26_ea4953525388",
+        "MU26_cb5305128ff9"
+      ],
+      "reasonKo": "일본에서 돼지고기와 채소를 넣은 돈지루는 점심이나 저녁에 먹는 든든한 국이에요.",
+      "reasonEn": "Japanese tonjiru is a substantial pork and vegetable soup eaten for lunch or dinner.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP7_AS_022",
+      "nameEn": "Harako meshi",
+      "sourceIds": [
+        "MU26_71d0ba5ec1b6"
+      ],
+      "reasonKo": "미야기현 와타리의 가을에는 여러 식당이 연어와 연어알을 올린 밥을 국과 함께 내요.",
+      "reasonEn": "In autumn, restaurants around Watari in Miyagi serve salmon and roe over rice, often with soup.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP7_AS_024",
+      "nameEn": "Jibuni",
+      "sourceIds": [
+        "MU26_c3e99006b4f0"
+      ],
+      "reasonKo": "이시카와현의 지역 요릿집과 도시락에서 지부니를 찾을 수 있고, 집에서는 손님상에도 올려요.",
+      "reasonEn": "Ishikawa restaurants and bento sellers serve this regional braised dish, which families also prepare for guests.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP7_AS_027",
+      "nameEn": "Dote nabe",
+      "sourceIds": [
+        "MU26_5765eadb530b"
+      ],
+      "reasonKo": "히로시마에서 겨울에 굴 도테나베를 식당과 가정에서 먹고, 지역 학교 급식에도 내요.",
+      "reasonEn": "Hiroshima serves oyster dote-nabe in winter at restaurants, at home and in school lunches.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP46_NL_RTOR",
+      "nameEn": "Chicken katsu",
+      "sourceIds": [
+        "MU26_2208d739cc8c"
+      ],
+      "reasonKo": "일본식 치킨카쓰는 밥이나 미소국을 곁들인 정식 또는 저녁 주메뉴로 내요.",
+      "reasonEn": "Japanese chicken katsu is served in set meals with rice or soup, or as a dinner dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP46_JO_RKCU",
+      "nameEn": "Chicken katsu curry",
+      "sourceIds": [
+        "MU26_2056e73869b8"
+      ],
+      "reasonKo": "일본 카쓰카레 전문점에서 먹는 한 접시 식사로, 커틀릿은 닭고기로도 만들어요.",
+      "reasonEn": "Japanese katsu curry is served as a main course at specialist chains, with chicken among the documented cutlets.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP46_BD_RNAN",
+      "nameEn": "Chicken nanban",
+      "sourceIds": [
+        "MU26_a538241cf1e8"
+      ],
+      "reasonKo": "미야자키에서 치킨난반은 현지인이 즐기는 닭요리로, 지역 식당과 이자카야에서 주문해요.",
+      "reasonEn": "Chicken nanban is a Miyazaki comfort food served in local restaurants and izakaya.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP46_MA_RCHI",
+      "nameEn": "Chirashizushi",
+      "sourceIds": [
+        "MU26_29dcc61b4d12"
+      ],
+      "reasonKo": "일본에서 밥에 생선과 채소를 올린 지라시즈시는 빨리 준비해 든든하게 먹는 초밥 한 그릇으로 인기가 있어요.",
+      "reasonEn": "Chirashizushi is a popular, filling Japanese bowl of sushi rice with assorted toppings.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CN",
+      "foodId": "WP_D658",
+      "nameEn": "Ants climbing a tree",
+      "sourceIds": [
+        "MU26_52f05e3252d2"
+      ],
+      "reasonKo": "쓰촨의 대표적인 당면 요리로, 다진 고기를 넣은 소스와 당면을 함께 볶아 한 접시로 내요.",
+      "reasonEn": "This classic Sichuan noodle dish combines bean threads and minced meat.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CN",
+      "foodId": "WP46_SG_WM",
+      "nameEn": "Wonton noodles",
+      "sourceIds": [
+        "MU26_f944c3c8f6d4"
+      ],
+      "reasonKo": "광저우와 홍콩에서는 완탕과 국수를 함께 담은 뜨거운 국물 한 그릇을 주메뉴로 먹어요.",
+      "reasonEn": "In Guangzhou and Hong Kong, wonton noodles are a main course typically served in hot soup.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CN",
+      "foodId": "WP46_AU_RFRR",
+      "nameEn": "Fried rice",
+      "sourceIds": [
+        "MU26_08a1029f76e3"
+      ],
+      "reasonKo": "중국에서 양저우식과 푸젠식 등 여러 볶음밥이 흔하고, 볶음밥 자체를 주메뉴로 먹어요.",
+      "reasonEn": "Fried rice can be a main dish, with familiar Chinese versions including Yangzhou and Hokkien styles.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CN",
+      "foodId": "WP46_BD_RLOM",
+      "nameEn": "Lo mein",
+      "sourceIds": [
+        "MU26_eedd33048b48"
+      ],
+      "reasonKo": "광둥에서는 삶은 면을 소스와 섞어 먹는 로메인을 주메뉴로 내요.",
+      "reasonEn": "Cantonese lo mein is a main course of dressed noodles.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CN",
+      "foodId": "WP46_RO_RCHM",
+      "nameEn": "Chow mein",
+      "sourceIds": [
+        "MU26_60c4d0817aa1"
+      ],
+      "reasonKo": "중국 여러 지역에서 서로 다른 방식으로 볶아 먹는 차오몐은 면을 중심으로 한 주메뉴예요.",
+      "reasonEn": "Chow mein is a noodle main dish with regional preparations across China.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CN",
+      "foodId": "WP46_NP_RTHEN",
+      "nameEn": "Thenthuk",
+      "sourceIds": [
+        "MU26_0b910bb0d738"
+      ],
+      "reasonKo": "티베트 문화권 암도에서는 손으로 뜯은 국수 텐툭을 저녁으로 자주 먹고 때로는 점심에도 먹어요.",
+      "reasonEn": "Thenthuk is a common dinner and sometimes a lunch in Amdo’s Tibetan communities.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CN",
+      "foodId": "WP46_FJ_RSSFI",
+      "nameEn": "Chinese sweet and sour fish",
+      "sourceIds": [
+        "MU26_7a6958e2ffd9"
+      ],
+      "reasonKo": "지난에서는 민물 잉어로 만든 새콤달콤한 생선 요리가 유명한 지역 특선이에요.",
+      "reasonEn": "Jinan is known for the local sweet-and-sour carp preparation.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CN",
+      "foodId": "WP46_MN_RHOTP",
+      "nameEn": "Hot pot (shared broth)",
+      "sourceIds": [
+        "MU26_1ef1abe8e9c8"
+      ],
+      "reasonKo": "충칭·베이징·윈난에는 각 지역 훠궈가 있고, 식탁에서 재료를 익히며 전골 자체를 주메뉴로 먹어요.",
+      "reasonEn": "Chongqing, Beijing and Yunnan have local versions of hot pot, served as the main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TW",
+      "foodId": "WP_D020",
+      "nameEn": "Oyster omelette",
+      "sourceIds": [
+        "MU26_cb5266b9179b"
+      ],
+      "reasonKo": "대만에서 인기 있는 푸젠식 굴전은 점심이나 저녁에도 먹는 메뉴예요.",
+      "reasonEn": "The Hokkien-style oyster omelette is popular in Taiwan and is served at lunch and dinner.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TW",
+      "foodId": "WP_D184",
+      "nameEn": "Tamsui ageh (a-gei)",
+      "sourceIds": [
+        "MU26_05539186f964"
+      ],
+      "reasonKo": "단수이 특산 아게이는 속을 채운 두부를 겨울에는 생선완자탕과, 여름에는 두유와 함께 먹어요.",
+      "reasonEn": "In Tamsui, this local stuffed-tofu speciality is commonly eaten with fish-ball soup or soy milk.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "VN",
+      "foodId": "WP_D215",
+      "nameEn": "Bánh canh Trảng Bàng",
+      "sourceIds": [
+        "MU26_66a19d730a3c",
+        "MU26_7d39af88c9a7"
+      ],
+      "reasonKo": "떠이닌 지역의 대표 국수예요. 짱방에서는 국수와 국물, 고기와 채소를 두 그릇으로 나누어 한 상에 내요.",
+      "reasonEn": "Trang Bang is known for noodle soup served with the noodles and accompanying meats in separate bowls.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "VN",
+      "foodId": "WP_D217",
+      "nameEn": "Bánh bèo",
+      "sourceIds": [
+        "MU26_f98950ea95a9"
+      ],
+      "reasonKo": "베트남 후에에서 반베오는 오후 간식으로도 먹지만, 작은 접시 여러 개를 주문해 가벼운 식사로도 먹어요.",
+      "reasonEn": "In Huế, bánh bèo may serve as a light meal as well as an afternoon snack.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "VN",
+      "foodId": "WP_D226",
+      "nameEn": "Hainanese chicken rice",
+      "sourceIds": [
+        "MU26_18fae1a5c860"
+      ],
+      "reasonKo": "베트남의 하이난계 정착 지역에서도 닭과 간을 한 밥을 한 접시로 먹는 식문화가 이어져요.",
+      "reasonEn": "Hainanese communities in Vietnam are among the Southeast Asian communities where chicken rice remains a staple.",
+      "region": "",
+      "relationType": "localized_international"
+    },
+    {
+      "country": "TH",
+      "foodId": "WP_D020",
+      "nameEn": "Oyster omelette",
+      "sourceIds": [
+        "MU26_cb5266b9179b"
+      ],
+      "reasonKo": "방콕 왕랑시장과 야오와랏 일대에서 굴전을 식당 메뉴로 팔고, 점심과 저녁에도 먹어요.",
+      "reasonEn": "Bangkok has restaurants specializing in the oyster omelette, a lunch and dinner dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TH",
+      "foodId": "WP_D232",
+      "nameEn": "Satay",
+      "sourceIds": [
+        "MU26_3944512e68dd"
+      ],
+      "reasonKo": "태국에서 사테는 널리 먹는 꼬치 요리이며, 식사에서는 주메뉴로도 내요.",
+      "reasonEn": "Satay is widely eaten in Thailand and may be served as a main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TH",
+      "foodId": "WP_D686",
+      "nameEn": "Nasi ulam",
+      "sourceIds": [
+        "MU26_11e37c127cf2"
+      ],
+      "reasonKo": "태국 남부에서 허브를 섞은 밥 나시울람을 먹어요. 원문은 이 밥을 주메뉴로 분류해요.",
+      "reasonEn": "Nasi ulam is a rice main course found in southern Thailand.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TH",
+      "foodId": "WP_D1128",
+      "nameEn": "Khao khluk kapi",
+      "sourceIds": [
+        "MU26_724ce8e04be0"
+      ],
+      "reasonKo": "태국 중부에서 유래한 새우장 비빔밥으로, 태국에서 통상 점심으로 내는 음식이에요.",
+      "reasonEn": "This central Thai rice dish with shrimp paste is typically served for lunch.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TH",
+      "foodId": "WP46_ZA_RRDC",
+      "nameEn": "Red curry",
+      "sourceIds": [
+        "MU26_330304454960"
+      ],
+      "reasonKo": "태국식 레드커리는 한 그릇에 담아 밥과 함께 먹는 카레예요. 현지 시장에서도 이 요리용 카레 페이스트를 팔아요.",
+      "reasonEn": "Thai red curry is normally eaten with steamed rice, and its paste is widely available in markets.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TH",
+      "foodId": "WP46_FJ_RPRCU",
+      "nameEn": "Prawn curry",
+      "sourceIds": [
+        "MU26_acfa685f7eaf"
+      ],
+      "reasonKo": "태국 푸껫에서는 새우를 걸쭉한 소스에 익힌 카레가 지역의 대표 카레 조리형으로 기록돼요.",
+      "reasonEn": "Prawn curry is documented as a characteristic regional curry of Phuket.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ID",
+      "foodId": "WP_D226",
+      "nameEn": "Hainanese chicken rice",
+      "sourceIds": [
+        "MU26_18fae1a5c860"
+      ],
+      "reasonKo": "인도네시아 하이난계 공동체에서도 익힌 닭과 간을 한 밥을 한 접시에 담은 하이난 치킨라이스를 먹어요.",
+      "reasonEn": "Chicken rice is documented as an established meal in Indonesian Hainanese communities.",
+      "region": "",
+      "relationType": "localized_international"
+    },
+    {
+      "country": "ID",
+      "foodId": "WP_D232",
+      "nameEn": "Satay",
+      "sourceIds": [
+        "MU26_3944512e68dd"
+      ],
+      "reasonKo": "인도네시아에서 사테는 널리 먹는 꼬치 요리로, 식사에서는 주메뉴로도 내요.",
+      "reasonEn": "Satay is widely consumed in Indonesia and is served as a main course as well as in smaller portions.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ID",
+      "foodId": "WP_D236",
+      "nameEn": "Pempek",
+      "sourceIds": [
+        "MU26_4075800d41d8"
+      ],
+      "reasonKo": "팔렘방의 펨펙은 간식과 주식 두 용도로 먹는 생선 반죽 요리로, 잠비에도 지역식이 있어요.",
+      "reasonEn": "Pempek is eaten as a main course or snack, with regional versions in Palembang and Jambi.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ID",
+      "foodId": "WP_D237",
+      "nameEn": "Siomay",
+      "sourceIds": [
+        "MU26_a0a0118b4417"
+      ],
+      "reasonKo": "인도네시아 도시의 노점과 식당에서 시오마이를 가벼운 한 끼로 팔고, 학생들의 식사로도 인기가 있어요.",
+      "reasonEn": "Siomay is a common light meal in Indonesian cities and a popular school meal.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ID",
+      "foodId": "WP_D700",
+      "nameEn": "Karedok",
+      "sourceIds": [
+        "MU26_020e7248f9ad"
+      ],
+      "reasonKo": "인도네시아에서 카레독은 노점과 와룽, 식당에서 파는 순다식 채소 요리로, 주메뉴로도 먹어요.",
+      "reasonEn": "Karedok is a Sundanese vegetable main served at Indonesian stalls, warungs and restaurants.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ID",
+      "foodId": "WP_D704",
+      "nameEn": "Bubur ayam",
+      "sourceIds": [
+        "MU26_bf56ac43d5c3"
+      ],
+      "reasonKo": "인도네시아의 닭죽은 아침 메뉴로 익숙하지만 늦은 저녁 식사로도 먹고 노점과 와룽에서 팔아요.",
+      "reasonEn": "Indonesia’s chicken congee is sold at stalls and warungs and is eaten for late supper as well as breakfast.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ID",
+      "foodId": "WP_D1134",
+      "nameEn": "Lawar",
+      "sourceIds": [
+        "MU26_8302ff14005e"
+      ],
+      "reasonKo": "발리의 식당과 와룽에서 라와르를 흔히 내며, 밥과 함께 먹는 형태가 있어요.",
+      "reasonEn": "Balinese warungs and restaurants commonly serve lawar with steamed rice.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ID",
+      "foodId": "WP_D1137",
+      "nameEn": "Botok",
+      "sourceIds": [
+        "MU26_2a52c704cb89"
+      ],
+      "reasonKo": "자바에서 흔한 보톡은 코코넛과 다른 재료를 잎에 싸서 쪄 먹는 지역 주메뉴예요.",
+      "reasonEn": "Botok is a common Javanese main dish steamed in banana leaves.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ID",
+      "foodId": "WP_D1145",
+      "nameEn": "Nasi ambeng",
+      "sourceIds": [
+        "MU26_fdde84118c18"
+      ],
+      "reasonKo": "자바의 나시암븡은 밥과 닭고기, 곁들임을 함께 먹는 인기 있는 식사예요.",
+      "reasonEn": "Nasi ambeng is a popular Javanese rice meal served with chicken and accompaniments.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ID",
+      "foodId": "WP46_FJ_RPRCU",
+      "nameEn": "Prawn curry",
+      "sourceIds": [
+        "MU26_acfa685f7eaf"
+      ],
+      "reasonKo": "인도네시아 아체와 서수마트라에서는 새우를 넣은 걸쭉한 카레가 지역 음식으로 알려져 있어요.",
+      "reasonEn": "Aceh and West Sumatra have local prawn curries.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "MY",
+      "foodId": "WP_D235",
+      "nameEn": "Ayam goreng",
+      "sourceIds": [
+        "MU26_a7fd9e17359e"
+      ],
+      "reasonKo": "말레이식 아얌고렝은 튀긴 닭에 밥과 삼발을 곁들여 먹는 주메뉴예요.",
+      "reasonEn": "Malay ayam goreng is a main dish typically served with steamed rice and sambal.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "MY",
+      "foodId": "WP_D686",
+      "nameEn": "Nasi ulam",
+      "sourceIds": [
+        "MU26_11e37c127cf2"
+      ],
+      "reasonKo": "말레이시아 크다의 나시울람은 허브를 섞은 밥에 생선과 채소를 곁들이는 지역 한 끼예요.",
+      "reasonEn": "Kedah’s nasi ulam combines rice, fish and herbs in a regional Malaysian main dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "MY",
+      "foodId": "WP_D1146",
+      "nameEn": "Sup kambing Mamak",
+      "sourceIds": [
+        "MU26_ba38f49ac229"
+      ],
+      "reasonKo": "말레이시아 인도계 무슬림 공동체와 관련된 숩캄빙은 널리 먹는 염소·양고기 국물 주메뉴예요.",
+      "reasonEn": "Sup kambing is a mutton soup main course associated with Malaysia’s Indian Muslim community.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "MY",
+      "foodId": "WP46_SG_LM",
+      "nameEn": "Lor mee",
+      "sourceIds": [
+        "MU26_a24af1a2202b"
+      ],
+      "reasonKo": "말레이시아 호키엔 공동체에서 먹는 걸쭉한 국수 한 그릇으로, 현지에서 즐겨 올리는 고명도 따로 기록돼 있어요.",
+      "reasonEn": "Malaysian Hokkien communities eat these gravy noodles with locally popular toppings.",
+      "region": "",
+      "relationType": "localized_international"
+    },
+    {
+      "country": "MY",
+      "foodId": "WP46_SG_YT",
+      "nameEn": "Yong tau foo",
+      "sourceIds": [
+        "MU26_1c929920c93d"
+      ],
+      "reasonKo": "말레이시아에서 용타우푸는 속을 채운 두부를 주메뉴로 먹는 음식이고, 지역별로 다른 방식으로 내요.",
+      "reasonEn": "Stuffed tofu is served as a main course in Malaysia, with distinct regional versions.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP_D044",
+      "nameEn": "Dhokla",
+      "sourceIds": [
+        "MU26_17af7032e85f"
+      ],
+      "reasonKo": "구자라트의 도클라는 아침이나 곁들임으로도 먹고, 처트니와 함께 주메뉴로도 내는 찐 음식이에요.",
+      "reasonEn": "Gujarat’s steamed dhokla is served with chutney and can be a main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP_D246",
+      "nameEn": "Puttu (pittu)",
+      "sourceIds": [
+        "MU26_e235a27db323"
+      ],
+      "reasonKo": "인도 케랄라에는 푸투 전문점이 있고, 코지코드의 식당에서는 닭고기 등으로 속을 채워 낸 지역 식사 형태가 있어요.",
+      "reasonEn": "Specialist restaurants in Kerala serve filled puttu, including chicken versions in Kozhikode.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP_D721",
+      "nameEn": "Undhiyu",
+      "sourceIds": [
+        "MU26_83a23925c6d2"
+      ],
+      "reasonKo": "구자라트 수라트의 지역 특선으로 여러 채소를 함께 익혀 먹는 주메뉴예요. 연회에서는 푸리와 함께 내요.",
+      "reasonEn": "Surat’s mixed-vegetable undhiyu is a Gujarati main dish, also served with puri at banquets.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP_D726",
+      "nameEn": "Upma",
+      "sourceIds": [
+        "MU26_3cebe6773d09"
+      ],
+      "reasonKo": "인도 타밀나두에서는 통밀로 만든 우프마를 아침뿐 아니라 저녁으로도 먹어요.",
+      "reasonEn": "In Tamil Nadu, whole-wheat upma is a familiar breakfast or dinner preparation.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP_D729",
+      "nameEn": "Misal pav",
+      "sourceIds": [
+        "MU26_f0832ae056e7"
+      ],
+      "reasonKo": "마하라슈트라의 미살파브는 아침이나 간식 외에 한 끼 식사로도 내고, 전문점에서 주문해 먹어요.",
+      "reasonEn": "Maharashtra’s misal pav is served as a full meal as well as at breakfast and in smaller portions.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP_D1151",
+      "nameEn": "Handvo",
+      "sourceIds": [
+        "MU26_50e1104a46a9"
+      ],
+      "reasonKo": "인도 구자라트의 한드보는 채소와 곡물로 만든 짭짤한 케이크로, 지역의 주메뉴로 분류돼요.",
+      "reasonEn": "Handvo is a savoury Gujarati vegetable and grain cake served as a main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP_D1153",
+      "nameEn": "Bhakri",
+      "sourceIds": [
+        "MU26_e4dd40e93db0"
+      ],
+      "reasonKo": "인도 여러 지역에서 바크리는 채소나 달을 곁들여 먹는 주식이에요. 농가 점심으로도 기록돼 있어요.",
+      "reasonEn": "Bhakri is a regional Indian staple documented as a farm lunch with accompaniments.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP46_NZ_RCHA",
+      "nameEn": "Champaran meat",
+      "sourceIds": [
+        "MU26_101d2d5863d7"
+      ],
+      "reasonKo": "참파란식 고기 요리는 주메뉴로 먹고 델리·뭄바이·콜카타 등 여러 인도 도시에서도 인기를 얻었어요.",
+      "reasonEn": "Champaran-style meat is a main course popular in several Indian cities.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP46_CZ_RTAD",
+      "nameEn": "Dal tadka",
+      "sourceIds": [
+        "MU26_f5ab8eb1e0f5"
+      ],
+      "reasonKo": "인도에서 달 타드카를 밥과 파파담을 곁들인 한 끼로 먹는 형태가 기록돼 있어요.",
+      "reasonEn": "Dal tadka with rice and papadam is documented as a staple meal in the Indian subcontinent.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP46_OM_RMSD",
+      "nameEn": "Masala dosa",
+      "sourceIds": [
+        "MU26_9912d120e8e1"
+      ],
+      "reasonKo": "남인도에서 감자를 채운 마살라 도사는 아침에 특히 흔하지만 하루 어느 때든 한 접시로 주문해요.",
+      "reasonEn": "A southern Indian favourite, masala dosa is served throughout the day.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP46_OM_RKAR",
+      "nameEn": "Chicken karahi",
+      "sourceIds": [
+        "MU26_c921cb851ee9"
+      ],
+      "reasonKo": "북인도에서 흔히 먹는 닭고기 카라히로, 팬에 조리한 닭요리를 식사로 나눠 먹어요.",
+      "reasonEn": "Chicken karahi is a familiar chicken dish of northern India.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP46_AE_RALP",
+      "nameEn": "Aloo paratha",
+      "sourceIds": [
+        "MU26_a8174c80e908"
+      ],
+      "reasonKo": "인도 펀자브 요리에서 감자소 파라타가 흔하고, 요구르트나 피클을 곁들인 속 채운 파라타 한 장이 한 끼가 돼요.",
+      "reasonEn": "Potato is a common Punjabi paratha filling. Stuffed parathas can make a full meal with curd or pickles.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP46_ZA_RPNM",
+      "nameEn": "Paneer makhani",
+      "sourceIds": [
+        "MU26_d88729763ba0"
+      ],
+      "reasonKo": "파니르 마카니는 뉴델리에서 유래했고, 델리 수도권과 벵갈루루의 음식 주문 조사에서도 상위 메뉴로 기록됐어요.",
+      "reasonEn": "This New Delhi paneer dish was among the most ordered foods in a survey covering Delhi-NCR and Bangalore.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP46_BD_RKOL",
+      "nameEn": "Kolkata biryani",
+      "sourceIds": [
+        "MU26_94e7a3c1ae27"
+      ],
+      "reasonKo": "콜카타식 비리야니는 콜카타와 근교, 서벵골 여러 지역에서 즐기는 고기와 밥 요리예요.",
+      "reasonEn": "Kolkata biryani is a popular rice dish in the city, its suburbs and throughout West Bengal.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP46_FJ_RCKCY",
+      "nameEn": "Chicken curry",
+      "sourceIds": [
+        "MU26_2f23d22cc2a4"
+      ],
+      "reasonKo": "인도 아대륙의 조리법에서 닭고기 카레를 밥이나 로티와 함께 먹는 방식을 설명해요.",
+      "reasonEn": "The Indian subcontinent preparation pairs chicken curry with rice or roti.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP46_FJ_RPRCU",
+      "nameEn": "Prawn curry",
+      "sourceIds": [
+        "MU26_acfa685f7eaf"
+      ],
+      "reasonKo": "인도 고아의 인도·포르투갈 식문화에서는 새우 카레가 대표 식사 요리 중 하나예요.",
+      "reasonEn": "Prawn curry is a characteristic dish of Goa’s Indo-Portuguese cuisine.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "LK",
+      "foodId": "WP_D042",
+      "nameEn": "Idli",
+      "sourceIds": [
+        "MU26_366dfe27631c"
+      ],
+      "reasonKo": "스리랑카에서는 이들리에 지역별 조리법이 있어요. 이 찐 쌀떡은 아침뿐 아니라 저녁 식사로도 분류돼요.",
+      "reasonEn": "Idli has Sri Lankan regional preparations and is documented as both a breakfast and dinner dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "LK",
+      "foodId": "WP_D048",
+      "nameEn": "Kiribath",
+      "sourceIds": [
+        "MU26_62fc2707e050"
+      ],
+      "reasonKo": "스리랑카에서 키리바트는 보통 아침에 먹지만 싱할라 새해와 특별한 날에는 식사의 중심 요리로 내요.",
+      "reasonEn": "Kiribath is the main dish of Sinhalese New Year and other special meals in Sri Lanka.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D273",
+      "nameEn": "Panzanella",
+      "sourceIds": [
+        "MU26_565098764793"
+      ],
+      "reasonKo": "토스카나와 움브리아에서 빵과 토마토를 함께 먹는 여름 요리로, 이탈리아 중부 여러 지역에서도 인기예요.",
+      "reasonEn": "Panzanella is a popular summer bread salad in Tuscany, Umbria and other parts of central Italy.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D282",
+      "nameEn": "Cacciatore",
+      "sourceIds": [
+        "MU26_50add9b3556d"
+      ],
+      "reasonKo": "이탈리아 중부에서는 닭이나 토끼 등을 조린 카차토레를 사계절 내내, 특히 일요일 점심으로 먹어요.",
+      "reasonEn": "Central Italian households eat cacciatore year-round, notably for Sunday lunch.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D283",
+      "nameEn": "Minestrone",
+      "sourceIds": [
+        "MU26_ac17aaa9dd9a",
+        "MU26_e3bc73edda1b"
+      ],
+      "reasonKo": "제노바 관광청은 제노바식 미네스트로네를 지역 트라토리아에서 맛볼 수 있는 대표적인 첫 코스 요리로 소개해요.",
+      "reasonEn": "Genoa’s official guide lists local minestrone among the traditional first-course dishes at its trattorias.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D750",
+      "nameEn": "Gnocco fritto",
+      "sourceIds": [
+        "MU26_e131c2647c4a"
+      ],
+      "reasonKo": "에밀리아로마냐에서 뇨코 프리토를 전채로도, 고기 등을 곁들여 주메뉴로도 먹어요.",
+      "reasonEn": "Emilia-Romagna’s fried gnocco can be served as a main dish as well as a starter.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D758",
+      "nameEn": "Cacciucco",
+      "sourceIds": [
+        "MU26_087ccfba3f88"
+      ],
+      "reasonKo": "토스카나 해안의 리보르노와 비아레조는 여러 생선을 넣어 끓이는 든든한 카추코로 알려져 있어요.",
+      "reasonEn": "Cacciucco is a hearty seafood stew especially associated with Livorno and Viareggio.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D1163",
+      "nameEn": "Pasta con i peperoni cruschi",
+      "sourceIds": [
+        "MU26_c940729cbe57"
+      ],
+      "reasonKo": "바실리카타의 지역 파스타로, 현지에서는 말려 바삭한 고추와 빵가루를 곁들인 파스타 한 접시로 먹어요.",
+      "reasonEn": "This pasta with crisp dried peppers is one of Basilicata’s documented regional dishes.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP9_OT_002",
+      "nameEn": "Gnocchi",
+      "sourceIds": [
+        "MU26_79a53b71795b",
+        "MU26_7f0518b56c1b"
+      ],
+      "reasonKo": "로마의 테스타초와 트라스테베레를 비롯한 지역 트라토리아에서 목요일에 뇨키를 한 접시 식사 메뉴로 내는 전통이 이어져요.",
+      "reasonEn": "Roman trattorias, especially in Testaccio and Trastevere, continue to feature gnocchi on their Thursday menus.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP46_IT_RRAV",
+      "nameEn": "Ravioli",
+      "sourceIds": [
+        "MU26_ac17aaa9dd9a"
+      ],
+      "reasonKo": "제노바 트라토리아에서는 토코 소스를 곁들인 라비올리를 대표적인 파스타 코스로 내요.",
+      "reasonEn": "Genoa’s trattorias serve ravioli al tocco as a signature pasta course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP46_BE_RQFO",
+      "nameEn": "Pizza quattro formaggi",
+      "sourceIds": [
+        "MU26_f71c42446231"
+      ],
+      "reasonKo": "이탈리아 피자 전문점 메뉴에서 널리 찾는 네 가지 치즈 피자예요.",
+      "reasonEn": "Four-cheese pizza is a familiar pizzeria order in Italy.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP46_BE_RQST",
+      "nameEn": "Pizza quattro stagioni",
+      "sourceIds": [
+        "MU26_6ff045fb18b8"
+      ],
+      "reasonKo": "네 가지 토핑을 구역별로 올리는 콰트로 스타조니는 이탈리아에서 인기 있는 피자예요.",
+      "reasonEn": "Four-seasons pizza is a popular Italian pizzeria dish with four sections of toppings.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D293",
+      "nameEn": "Aligot",
+      "sourceIds": [
+        "MU26_0429960ed1e2"
+      ],
+      "reasonKo": "오베르뉴 식당에서 흔한 알리고는 마을 모임이나 잔치에서는 주메뉴로 먹어요.",
+      "reasonEn": "Aligot is common at Auvergne restaurants and is a main dish at local gatherings.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D762",
+      "nameEn": "Brandade",
+      "sourceIds": [
+        "MU26_e5a8dfdd8f3e"
+      ],
+      "reasonKo": "프랑스 루시용과 랑그도크 등에서 브랑다드는 겨울에 빵이나 감자를 곁들여 먹는 지역 대구 요리예요.",
+      "reasonEn": "Brandade is a speciality of southern French regions, eaten in winter with bread or potatoes.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D839",
+      "nameEn": "Dampfnudel",
+      "sourceIds": [
+        "MU26_6584536c97ba"
+      ],
+      "reasonKo": "프랑스 알자스모젤에서 담프누델은 디저트로도 먹지만, 짭짤한 음식과 곁들여 식사로도 먹는 찐 경단이에요.",
+      "reasonEn": "In Alsace-Moselle, these dumplings can form a savoury meal as well as a dessert.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D1169",
+      "nameEn": "Piperade",
+      "sourceIds": [
+        "MU26_b6583ae3f6d2"
+      ],
+      "reasonKo": "프랑스 바스크 지방의 피페라드는 채소와 달걀을 익혀 곁들이거나 그 자체로 주메뉴로 먹는 요리예요.",
+      "reasonEn": "Piperade in French Basque cuisine can be served as the main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D1173",
+      "nameEn": "Cacasse à cul nu",
+      "sourceIds": [
+        "MU26_6b226ef59dc7"
+      ],
+      "reasonKo": "프랑스 아르덴 관광청은 감자를 넣고 익히는 카카스 아 퀼 뉘를 지역을 대표하는 식사 요리로 소개해요.",
+      "reasonEn": "Ardennes Tourism presents cacasse à cul nu as a signature regional potato dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D307",
+      "nameEn": "Polbo á feira",
+      "sourceIds": [
+        "MU26_a47a1a37ba5d"
+      ],
+      "reasonKo": "갈리시아에서는 삶은 문어를 전문으로 내는 폴베이라 식당에서 문어를 주메뉴로 주문해요.",
+      "reasonEn": "Galician polbeiras specialize in this boiled-octopus main dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D319",
+      "nameEn": "Caldeirada",
+      "sourceIds": [
+        "MU26_3f8c8ce773ec"
+      ],
+      "reasonKo": "스페인 갈리시아의 어촌에서는 잡힌 생선과 감자를 함께 끓인 칼데이라다를 먹으며, 마을마다 구성이 달라요.",
+      "reasonEn": "Galicia’s fishermen’s stew combines fish and potatoes, varying with the town and its catch.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D772",
+      "nameEn": "Tombet",
+      "sourceIds": [
+        "MU26_e7cc70c5d6a3"
+      ],
+      "reasonKo": "마요르카의 툼벳은 감자·가지·피망을 층층이 담아 먹는 지역 주메뉴예요.",
+      "reasonEn": "Mallorca’s layered vegetable tombet is documented as a main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D775",
+      "nameEn": "Gachas",
+      "sourceIds": [
+        "MU26_ee1ba8cfd569"
+      ],
+      "reasonKo": "스페인 아데무스 일대에서는 옥수수가루 가차스에 돼지고기나 대구 등을 넣어 즐기는 지역 주식이 있어요.",
+      "reasonEn": "Ademuz has a popular regional maize gachas served with ingredients such as pork or cod.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D909",
+      "nameEn": "Olla podrida",
+      "sourceIds": [
+        "MU26_23889cd27ce5"
+      ],
+      "reasonKo": "부르고스의 특선 스튜로, 고기와 콩을 한 냄비에 끓여 한 끼의 주메뉴로 먹어요.",
+      "reasonEn": "Burgos is known for this stew, eaten as a main course or a one-dish meal.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1177",
+      "nameEn": "Puchero canario",
+      "sourceIds": [
+        "MU26_4607f431eac5"
+      ],
+      "reasonKo": "스페인 카나리아제도에서는 고기·채소·병아리콩을 큰 냄비에 끓인 푸체로 카나리오를 여럿이 나눠 먹어요.",
+      "reasonEn": "Spain’s national tourism office documents the Canary Islands’ substantial communal stew of meat, chickpeas and vegetables.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1182",
+      "nameEn": "Lacón con grelos",
+      "sourceIds": [
+        "MU26_a8e00fbaa2f9"
+      ],
+      "reasonKo": "갈리시아의 겨울 특선으로, 돼지고기와 순무 잎, 감자 등을 함께 익혀 수프 다음에 중심 요리로 내요.",
+      "reasonEn": "Lacón con grelos is a Galician winter speciality, served after the cooking broth as the main dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D324",
+      "nameEn": "Bolinhos de bacalhau",
+      "sourceIds": [
+        "MU26_885550973d73"
+      ],
+      "reasonKo": "포르투갈의 대구 감자튀김은 전채로도 먹지만, 밥이나 샐러드를 곁들여 독립된 한 끼로도 먹어요.",
+      "reasonEn": "Portuguese cod cakes can be an appetizer or a meal in themselves with accompaniments.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D912",
+      "nameEn": "Canja de galinha (Portuguese form)",
+      "sourceIds": [
+        "MU26_d5fd6e275456"
+      ],
+      "reasonKo": "포르투갈에서 칸자 드 갈리냐는 식사 전에 조금 먹기도 하고 늦은 저녁 한 끼로도 먹는 닭고기 수프예요.",
+      "reasonEn": "Portuguese chicken soup is served both as a starter and as a late supper.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D1190",
+      "nameEn": "Bifes de cebolada",
+      "sourceIds": [
+        "MU26_912600966e44"
+      ],
+      "reasonKo": "포르투갈 식당 메뉴에 자주 오르는 양파 소스 스테이크로, 튀긴 감자를 곁들여 내요.",
+      "reasonEn": "Steak with onions is a frequent Portuguese restaurant order, served with fried potatoes.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP46_FJ_RPRCU",
+      "nameEn": "Prawn curry",
+      "sourceIds": [
+        "MU26_acfa685f7eaf"
+      ],
+      "reasonKo": "포르투갈에서 인도·포르투갈 식문화로 자리 잡은 새우 카레 카릴 드 카마랑이 기록돼 있어요.",
+      "reasonEn": "Caril de camarão is an established Indo-Portuguese curry in Portugal.",
+      "region": "",
+      "relationType": "localized_international"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D916",
+      "nameEn": "Kartoffelsuppe",
+      "sourceIds": [
+        "MU26_495141a74b65"
+      ],
+      "reasonKo": "독일 북부 가정에서 익숙한 감자 수프로, 소시지를 곁들인 든든한 식사 형태가 있어요.",
+      "reasonEn": "Potato soup is a staple of northern German home cooking, frequently paired with sausage.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP7_EU_063",
+      "nameEn": "Kassler",
+      "sourceIds": [
+        "MU26_7b30d873a989"
+      ],
+      "reasonKo": "독일 지역 음식 목록에서 카슬러를 훈제 돼지고기에 만두나 감자샐러드를 곁들인 주메뉴로 소개해요.",
+      "reasonEn": "Kassler is a documented German main course served with dumplings and cabbage or potato salad.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP7_EU_066",
+      "nameEn": "Mecklenburger Rippenbraten",
+      "sourceIds": [
+        "MU26_7b30d873a989"
+      ],
+      "reasonKo": "메클렌부르크의 지역 주메뉴로 사과와 자두를 채운 돼지갈비 구이를 먹어요.",
+      "reasonEn": "Mecklenburg’s stuffed pork rib roast is listed as a regional main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP7_EU_067",
+      "nameEn": "Tüffel un Plum",
+      "sourceIds": [
+        "MU26_7b30d873a989"
+      ],
+      "reasonKo": "메클렌부르크 지역에서 감자와 자두, 훈제 고기를 넣어 끓인 스튜를 주메뉴로 먹어요.",
+      "reasonEn": "This potato and prune stew is a documented Mecklenburg main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP7_EU_070",
+      "nameEn": "Muscheln Rheinischer Art",
+      "sourceIds": [
+        "MU26_7b30d873a989"
+      ],
+      "reasonKo": "라인란트에서는 와인과 채소에 익힌 홍합에 빵을 곁들여 주메뉴로 먹어요.",
+      "reasonEn": "Rhineland mussels cooked with wine are served with bread as a regional main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP7_EU_073",
+      "nameEn": "Mehlbeutel",
+      "sourceIds": [
+        "MU26_7b30d873a989"
+      ],
+      "reasonKo": "슐레스비히홀슈타인의 지역 주메뉴로 큰 밀가루 경단에 베이컨과 소스를 곁들여요.",
+      "reasonEn": "This large flour dumpling with bacon and sauce is a Schleswig-Holstein main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP7_EU_076",
+      "nameEn": "Hendl",
+      "sourceIds": [
+        "MU26_27e75a3ffce6",
+        "MU26_7b30d873a989"
+      ],
+      "reasonKo": "뮌헨 옥토버페스트의 대표 식사인 헨들은 통닭을 구운 바이에른식 메뉴로, 행사 주최 측이 실제 판매 동향도 기록해요.",
+      "reasonEn": "Roast Hendl is a classic Bavarian festival meal, documented in Munich Oktoberfest’s food sales report.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D350",
+      "nameEn": "Skordalia",
+      "sourceIds": [
+        "MU26_7f8551ddc588"
+      ],
+      "reasonKo": "그리스 이오니아제도에서는 스코르달리아에 대구 육수와 레몬을 더해 주메뉴로 먹는 지역 조리형이 있어요.",
+      "reasonEn": "The Ionian Islands have a local skordalia preparation eaten as a main dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D359",
+      "nameEn": "Strapatsada",
+      "sourceIds": [
+        "MU26_070efd2e3775"
+      ],
+      "reasonKo": "그리스에서는 토마토가 제철인 여름에 스트라파차다를 즐기고, 즉석에서 만들어 점심으로 먹어요.",
+      "reasonEn": "In Greece this tomato-and-egg dish is often cooked for lunch and is especially popular in summer.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D873",
+      "nameEn": "Lahanorizo",
+      "sourceIds": [
+        "MU26_c0fd2c7eecd7",
+        "MU26_512e8a11528b"
+      ],
+      "reasonKo": "그리스 북부 트라키아에서는 양배추와 쌀을 한 냄비에 익힌 라하노리조를 그 자체로 주메뉴로 먹어요.",
+      "reasonEn": "In Thrace, cabbage and rice pilaf is served as a main course as well as alongside meat.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D876",
+      "nameEn": "Youvarlakia",
+      "sourceIds": [
+        "MU26_76f5bdaa1cdf",
+        "MU26_512e8a11528b"
+      ],
+      "reasonKo": "그리스관광청은 쌀을 넣은 미트볼 수프 유바를라키아를 주메뉴로 소개해요.",
+      "reasonEn": "Visit Greece presents these meatballs in soup as a main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D333",
+      "nameEn": "Rinderroulade",
+      "sourceIds": [
+        "MU26_e22050639f89"
+      ],
+      "reasonKo": "폴란드 상실레시아에서는 소고기 말이를 지역 전통 요리로 저녁상에 올려요.",
+      "reasonEn": "Beef roulade is a traditional dinner dish in Poland’s Upper Silesia.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D365",
+      "nameEn": "Krupnik (soup)",
+      "sourceIds": [
+        "MU26_aba178380f65",
+        "MU26_88afa921ee89"
+      ],
+      "reasonKo": "폴란드의 크루프니크는 보리와 감자 등을 한 냄비에 끓여 든든하게 먹는 가정식 수프예요.",
+      "reasonEn": "Krupnik is a longstanding Polish one-pot meal with barley and vegetables.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D850",
+      "nameEn": "Racuchy",
+      "sourceIds": [
+        "MU26_1ac465b525a1"
+      ],
+      "reasonKo": "폴란드에서 라추히는 간식으로도, 저녁 한 끼로도 흔히 먹는 팬케이크예요.",
+      "reasonEn": "In Poland racuchy pancakes are eaten for dinner or supper as well as for a snack.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D887",
+      "nameEn": "Forszmak lubelski",
+      "sourceIds": [
+        "MU26_c39206c5f8a6"
+      ],
+      "reasonKo": "폴란드 루블린의 유대계 지역 음식으로 여러 고기와 채소를 넣어 끓인 포르슈마크가 기록돼요.",
+      "reasonEn": "Forszmak is a meat soup associated with Lublin’s regional cooking.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D804",
+      "nameEn": "Rosolnyk",
+      "sourceIds": [
+        "MU26_ef7644d30070",
+        "MU26_b1a7b2e906df"
+      ],
+      "reasonKo": "우크라이나에서 로솔니크는 피클을 넣어 끓여 먹는 수프로, 오늘날에도 현지에서 인기 있는 조리형으로 기록돼요.",
+      "reasonEn": "The pickle soup known as rosolnyk is documented as popular in Ukraine today.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D345",
+      "nameEn": "Moussaka (multiple variants)",
+      "sourceIds": [
+        "MU26_26f85ecc0f31"
+      ],
+      "reasonKo": "튀르키예식 무사카는 가지와 다진 고기를 층으로 쌓지 않고 함께 익히며, 밥이나 요구르트와 먹는 주메뉴예요.",
+      "reasonEn": "Turkish musakka is a main course with sautéed vegetables and minced meat, served with rice or yogurt accompaniments.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D418",
+      "nameEn": "Shish taouk",
+      "sourceIds": [
+        "MU26_12582d5193ab"
+      ],
+      "reasonKo": "튀르키예에서 닭꼬치 타부크 시시는 밥과 요구르트, 구운 채소 등을 곁들여 식사로 내요.",
+      "reasonEn": "Turkish tavuk şiş is generally served with rice, yoghurt and grilled vegetables.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D853",
+      "nameEn": "Piyaz (bean form)",
+      "sourceIds": [
+        "MU26_d393bc69f5f3"
+      ],
+      "reasonKo": "튀르키예 안탈리아에서는 타히니 소스를 곁들인 콩 피야즈를 주메뉴로 먹어요.",
+      "reasonEn": "Antalya serves its tahini-dressed bean piyaz as a main dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP46_BE_RDUR",
+      "nameEn": "Dürüm kebab",
+      "sourceIds": [
+        "MU26_93a635069d8b"
+      ],
+      "reasonKo": "튀르키예에서 케밥을 얇은 빵에 만 뒤륌은 노점뿐 아니라 앉아서 먹는 식당에서도 흔해요.",
+      "reasonEn": "Dürüm kebab wraps are widely sold on Turkish streets and in sit-down restaurants.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D796",
+      "nameEn": "Chakhrakina",
+      "sourceIds": [
+        "MU26_6d8caee460bd"
+      ],
+      "reasonKo": "조지아의 오세트식 하차푸리 중 채소로 속을 채운 차흐라키나는 이름이 따로 있는 지역 빵 요리예요.",
+      "reasonEn": "Chakhrakina is a named regional Ossetian khachapuri with a herb filling in Georgia.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "LB",
+      "foodId": "WP_D086",
+      "nameEn": "Lahmacun",
+      "sourceIds": [
+        "MU26_5721cf15c5aa"
+      ],
+      "reasonKo": "레바논에서 라흠 비 아진이라 부르는 인기 메뉴로, 고기와 채소를 얇은 빵 위에 올려 구워요.",
+      "reasonEn": "Lahm bi ajeen, a meat-topped flatbread, is popular in Lebanon.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "LB",
+      "foodId": "WP_D413",
+      "nameEn": "Hummus",
+      "sourceIds": [
+        "MU26_a5f1d118c326"
+      ],
+      "reasonKo": "레바논을 포함한 레반트에서 후무스는 빵과 함께 따뜻하게 먹는 주식으로 점심이나 저녁 한 끼가 돼요.",
+      "reasonEn": "In the Levant, including Lebanon, warm hummus with bread is eaten for lunch or dinner.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IR",
+      "foodId": "WP_D428",
+      "nameEn": "Mirza ghassemi",
+      "sourceIds": [
+        "MU26_5fb10fd6ba3c"
+      ],
+      "reasonKo": "이란 길란의 미르자 가세미는 가지를 익혀 전채로도, 주메뉴로도 먹는 지역 요리예요.",
+      "reasonEn": "Gilan’s mirza ghassemi can serve as either a starter or a main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IR",
+      "foodId": "WP_D437",
+      "nameEn": "Kashk bademjan",
+      "sourceIds": [
+        "MU26_09a4ba8c63f9"
+      ],
+      "reasonKo": "이란에서 카슈크 바뎀잔은 신선한 빵을 곁들여 주메뉴로 먹을 수 있고 전채로도 내요.",
+      "reasonEn": "This Iranian aubergine dish can be the main course, typically eaten with fresh bread.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "MA",
+      "foodId": "WP_D458",
+      "nameEn": "Boulfaf",
+      "sourceIds": [
+        "MU26_dde0efcb4986"
+      ],
+      "reasonKo": "모로코에서는 희생제에 간을 구운 불파프를 가족 점심으로 나눠 먹어요.",
+      "reasonEn": "In Morocco, boulfaf is a family lunch associated with Eid al-Adha.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "MA",
+      "foodId": "WP_D930",
+      "nameEn": "Kourdass",
+      "sourceIds": [
+        "MU26_940ddb55c4c6"
+      ],
+      "reasonKo": "모로코에서 쿠르다스는 아슈라에 가족과 손님이 모여 점심으로 먹는 명절 요리예요.",
+      "reasonEn": "Kourdass is served to family and guests for the Ashura lunch in Morocco.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "MA",
+      "foodId": "WP46_DZ_RLOUB",
+      "nameEn": "Loubia",
+      "sourceIds": [
+        "MU26_b0ecbaaca887",
+        "MU26_898540a9ca9f"
+      ],
+      "reasonKo": "모로코식 루비아는 흰콩과 토마토를 끓인 음식으로, 빵으로 떠 먹는 주메뉴로도 내요.",
+      "reasonEn": "Moroccan loubia is served as a main dish with bread for scooping the beans.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ET",
+      "foodId": "WP_D943",
+      "nameEn": "Hilbet",
+      "sourceIds": [
+        "MU26_9913f3d39ef1"
+      ],
+      "reasonKo": "에티오피아 북부 아가메 등에서 널리 먹는 힐베트는 콩 요리에 소스를 얹고 인제라로 떠 먹어요.",
+      "reasonEn": "Hilbet is widely eaten in the northern Ethiopian region of Agame with sauce and injera.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "NG",
+      "foodId": "WP_D1276",
+      "nameEn": "Lafun",
+      "sourceIds": [
+        "MU26_36eb1aa4e5c9",
+        "MU26_73035e376a5d"
+      ],
+      "reasonKo": "나이지리아 남서부 요루바 식사에서는 카사바로 만든 라푼을 주식으로 삼아 그베기리나 에웨두 같은 국물과 함께 먹어요.",
+      "reasonEn": "In southwestern Nigeria, lafun is the cassava staple eaten with soups such as ewedu or gbegiri.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GH",
+      "foodId": "WP_D968",
+      "nameEn": "Gari soakings",
+      "sourceIds": [
+        "MU26_8913a7f79ca9"
+      ],
+      "reasonKo": "가나에서는 가리 소킹스를 간식으로도, 배를 채우는 한 끼로도 먹어요. 학생 식사와 현지 호텔 판매 사례가 있어요.",
+      "reasonEn": "In Ghana, gari soakings is a popular filling meal as well as a snack, including among students.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "EG",
+      "foodId": "WP_D976",
+      "nameEn": "Gollash",
+      "sourceIds": [
+        "MU26_d9987fe9a603",
+        "MU26_ec26000daa68"
+      ],
+      "reasonKo": "이집트 가정에서 다진 고기를 채워 구운 골라시 파이를 한 판으로 만들어 나누어 먹는 식사 형태가 기록돼요.",
+      "reasonEn": "An Egyptian cook documents her family’s savoury meat-filled phyllo pie as a shared meal.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ZA",
+      "foodId": "WP_D1302",
+      "nameEn": "Umphokoqo",
+      "sourceIds": [
+        "MU26_5c76665d940b",
+        "MU26_0085d66f1443"
+      ],
+      "reasonKo": "남아프리카 동케이프의 코사식 식사로, 포슬포슬한 옥수수죽을 발효유와 함께 먹어요. 만델라의 요리사가 직접 기록한 식사예요.",
+      "reasonEn": "Mandela’s cook describes preparing this Eastern Cape maize-and-sour-milk meal for him.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "MX",
+      "foodId": "WP_D1002",
+      "nameEn": "Aguachile",
+      "sourceIds": [
+        "MU26_b32fa2f46968",
+        "MU26_8707a5aaa4f8"
+      ],
+      "reasonKo": "멕시코 시날로아의 대표 해산물 요리로, 해산물을 고추와 라임에 버무려 먹어요.",
+      "reasonEn": "Visit Mexico highlights aguachile as a speciality of Sinaloa’s seafood cuisine.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "MX",
+      "foodId": "WP46_AU_RBUR",
+      "nameEn": "Burrito",
+      "sourceIds": [
+        "MU26_bcfac9b23ac5"
+      ],
+      "reasonKo": "멕시코에서 밀 토르티야에 속을 말아 먹는 부리토는 점심이나 저녁 식사가 되고, 중남부에서는 타코 데 아리나라고도 불러요.",
+      "reasonEn": "A flour-tortilla burrito is a lunch or dinner option in Mexico, also known by regional names.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "MX",
+      "foodId": "WP46_PA_RPAS",
+      "nameEn": "Tacos al pastor",
+      "sourceIds": [
+        "MU26_68cac23190d2"
+      ],
+      "reasonKo": "멕시코에서 알 파스토르는 구운 돼지고기를 얇게 썰어 타코로 먹는 인기 있는 길거리 주메뉴예요.",
+      "reasonEn": "Tacos al pastor are a popular Mexican street-food main.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "BR",
+      "foodId": "WP_D1323",
+      "nameEn": "Mocotó",
+      "sourceIds": [
+        "MU26_683f9f0d4f42",
+        "MU26_fb3a911898cc"
+      ],
+      "reasonKo": "리우데자네이루의 식당과 선술집에서 모코토를 오늘의 식사로 내는 사례가 여러 곳 확인돼요.",
+      "reasonEn": "Rio de Janeiro botequins serve mocotó as a plate meal or the special of the day.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PE",
+      "foodId": "WP_D136",
+      "nameEn": "Locro",
+      "sourceIds": [
+        "MU26_f21f18d7bc02"
+      ],
+      "reasonKo": "페루식 로크로는 마크레 호박을 중심으로 끓인 걸쭉한 스튜로, 대표 식사 요리 중 하나예요.",
+      "reasonEn": "Peru’s version of locro is a thick pumpkin stew and a nationally recognized dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PE",
+      "foodId": "WP_D568",
+      "nameEn": "Papa rellena (Peruvian preparation)",
+      "sourceIds": [
+        "MU26_de60e9caddcd"
+      ],
+      "reasonKo": "페루에서 인기 있는 파파 레예나는 속을 채운 감자를 튀겨 살사 크리오야나 아히 소스와 함께 먹는 메뉴예요.",
+      "reasonEn": "Peru’s popular stuffed potato is typically served with salsa criolla or an ají sauce.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PE",
+      "foodId": "WP_D569",
+      "nameEn": "Pachamanca",
+      "sourceIds": [
+        "MU26_3782ca120dab",
+        "MU26_39eedab31a2c"
+      ],
+      "reasonKo": "페루 안데스 고지에서는 달군 돌에 고기와 감자 등을 함께 익히는 파차망카를 지역 한 끼로 먹어요.",
+      "reasonEn": "Pachamanca is a substantial regional Andean meal of meat and tubers cooked on hot stones.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PE",
+      "foodId": "WP_D1039",
+      "nameEn": "Copús",
+      "sourceIds": [
+        "MU26_e5dd22511aa8"
+      ],
+      "reasonKo": "페루 피우라에서 가장 잘 알려진 음식 중 하나인 코푸스는 고기와 곁들임을 함께 익히는 지역 식사예요.",
+      "reasonEn": "Copús is one of Piura’s best-known cooked meat dishes.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "AR",
+      "foodId": "WP_D055",
+      "nameEn": "Farinata (socca)",
+      "sourceIds": [
+        "MU26_72d72309ff2f"
+      ],
+      "reasonKo": "부에노스아이레스에서 파이나는 익숙한 피자집 메뉴예요. 이 지역에서는 병아리콩으로 만든 파이나를 피자 조각 위에 포개 한 끼로 먹어요.",
+      "reasonEn": "In Buenos Aires, fainá is a local speciality commonly eaten on top of a slice of pizza.",
+      "region": "",
+      "relationType": "localized_international"
+    },
+    {
+      "country": "US",
+      "foodId": "WP_D591",
+      "nameEn": "Hoppin' John",
+      "sourceIds": [
+        "MU26_e980a6a09114"
+      ],
+      "reasonKo": "미국 남부 캐롤라이나 지역의 호핑존은 콩과 밥, 고기를 한 솥에 익혀 한 끼로 먹어요.",
+      "reasonEn": "Hoppin’ John is a one-pot rice and pea meal in the Carolina tradition of the US South.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP_D1054",
+      "nameEn": "Shrimp and grits",
+      "sourceIds": [
+        "MU26_bf705d483890"
+      ],
+      "reasonKo": "미국 사우스캐롤라이나 찰스턴 식당에서 새우와 그리츠를 함께 내는 저지대 지역 메뉴예요.",
+      "reasonEn": "Charleston restaurants serve shrimp and grits as a Lowcountry speciality.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP_D1060",
+      "nameEn": "Waldorf salad",
+      "sourceIds": [
+        "MU26_66de38660d89"
+      ],
+      "reasonKo": "미국의 월도프 샐러드는 전채로도 먹지만, 과일과 견과를 넣어 가벼운 한 끼로도 내요.",
+      "reasonEn": "The American Waldorf salad is served as a light meal as well as a starter.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP_D1345",
+      "nameEn": "Senate bean soup",
+      "sourceIds": [
+        "MU26_3ea988cb1995"
+      ],
+      "reasonKo": "미국 워싱턴의 연방 상원 식당에서 매일 메뉴에 올리는 콩 수프예요.",
+      "reasonEn": "This Washington speciality is on the US Senate dining room’s menu every day.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP_D1346",
+      "nameEn": "Boston baked beans",
+      "sourceIds": [
+        "MU26_d576187dd6d5"
+      ],
+      "reasonKo": "미국 뉴잉글랜드에서는 구운 콩에 갈색 빵과 소시지를 곁들이는 식사가 토요일 저녁 메뉴로 이어지고 있어요.",
+      "reasonEn": "Baked beans with brown bread and frankfurters are a familiar Saturday supper in New England.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP_D1348",
+      "nameEn": "Grits",
+      "sourceIds": [
+        "MU26_39f7696d521b"
+      ],
+      "reasonKo": "미국에서 그리츠는 아침 외에도 고기 등을 곁들여 점심이나 저녁으로 먹는 옥수수 요리예요.",
+      "reasonEn": "Grits are eaten at lunch or supper in the US as well as for breakfast.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP45_LK_SU",
+      "nameEn": "Submarine sandwich",
+      "sourceIds": [
+        "MU26_4f04a2db9a08"
+      ],
+      "reasonKo": "미국 북동부에서 퍼진 서브 샌드위치는 속을 채운 긴 빵 한 개를 전문점에서 주문해 먹는 메뉴예요.",
+      "reasonEn": "Sub shops serve this long filled sandwich, popularized in the northeastern United States.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_NZ_RPPR",
+      "nameEn": "Pepperoni pizza",
+      "sourceIds": [
+        "MU26_3459801ce7df"
+      ],
+      "reasonKo": "미국에서 페퍼로니는 현지 피자 선호도 조사에서 가장 많이 선택된 토핑이에요. 페퍼로니를 얹은 피자 한 판이나 조각으로 주문해요.",
+      "reasonEn": "Pepperoni was the most popular pizza topping in YouGov’s US survey.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_AU_RNUG",
+      "nameEn": "Chicken nuggets",
+      "sourceIds": [
+        "MU26_53563e602031",
+        "MU26_4c836b3f4523"
+      ],
+      "reasonKo": "미국 패스트푸드점에서 치킨너깃은 감자튀김과 음료를 곁들인 식사 세트의 중심 메뉴로 팔아요.",
+      "reasonEn": "US fast-food restaurants sell chicken nuggets as the main item in a meal with fries and a drink.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_BE_RCBG",
+      "nameEn": "Cheeseburger",
+      "sourceIds": [
+        "MU26_db923240511e"
+      ],
+      "reasonKo": "미국에서 치즈버거는 햄버거 주메뉴이고, 코네티컷에는 찐 치즈버거를 내는 지역 전통도 있어요.",
+      "reasonEn": "Cheeseburgers are an American main course, with regional styles such as Connecticut’s steamed version.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_IE_RBBO",
+      "nameEn": "Burrito bowl",
+      "sourceIds": [
+        "MU26_c1e9dda15e84",
+        "MU26_bcfac9b23ac5"
+      ],
+      "reasonKo": "미국 치폴레에서는 토르티야에 싸지 않고 밥과 속재료를 담은 부리토 볼을 식사로 주문해요. 업체가 실제 주문에서 인기 조합도 공개했어요.",
+      "reasonEn": "Burrito bowls are ordered as meals at Chipotle in the US, with documented customer ordering data.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_IE_RTEN",
+      "nameEn": "Chicken tenders",
+      "sourceIds": [
+        "MU26_0d258a50e263"
+      ],
+      "reasonKo": "미국에서 치킨텐더는 간식뿐 아니라 패스트푸드 식사의 주메뉴로도 흔해요.",
+      "reasonEn": "Chicken tenders are common in the US as both a fast-food main course and a snack.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_HR_RTER",
+      "nameEn": "Chicken teriyaki",
+      "sourceIds": [
+        "MU26_972fa2d575aa"
+      ],
+      "reasonKo": "미국 시애틀에서 치킨 데리야키는 소스를 입힌 닭을 밥과 먹는 지역 패스트푸드 식사로 자리 잡았어요.",
+      "reasonEn": "Chicken teriyaki is an established Seattle fast-food meal.",
+      "region": "",
+      "relationType": "localized_international"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_OM_RCKB",
+      "nameEn": "Chicken sandwich",
+      "sourceIds": [
+        "MU26_48ec2c7a0dfa"
+      ],
+      "reasonKo": "미국의 여러 패스트푸드·캐주얼 식당에서 치킨 샌드위치를 주메뉴로 내요.",
+      "reasonEn": "Major US fast-food and casual dining chains serve chicken sandwiches as a main.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_MM_RCAI",
+      "nameEn": "California roll",
+      "sourceIds": [
+        "MU26_9654bbc165dc"
+      ],
+      "reasonKo": "캘리포니아롤은 미국에서 인기 있는 초밥 형태이며, 한 끼 주메뉴로도 먹어요.",
+      "reasonEn": "The California roll is a popular sushi main course in the United States.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_ZA_RPRI",
+      "nameEn": "Pasta primavera",
+      "sourceIds": [
+        "MU26_d06795bcec33"
+      ],
+      "reasonKo": "뉴욕 레스토랑 르 시르크에서 유명해진 이탈리아계 미국 파스타로, 크림 소스와 채소를 넣은 한 접시 메뉴예요.",
+      "reasonEn": "Pasta primavera became known as an Italian-American restaurant speciality in New York.",
+      "region": "",
+      "relationType": "localized_international"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_ZA_RCOM",
+      "nameEn": "Chimichanga",
+      "sourceIds": [
+        "MU26_3ea0727a5c7e"
+      ],
+      "reasonKo": "미국 애리조나주 투손 일대 식당에서 튀긴 부리토인 치미창가가 지역 인기 메뉴로 자리 잡았어요.",
+      "reasonEn": "Chimichangas are an established restaurant speciality in the Tucson area of Arizona.",
+      "region": "",
+      "relationType": "localized_international"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_PA_RMTC",
+      "nameEn": "Monte Cristo sandwich",
+      "sourceIds": [
+        "MU26_2158db2cbf4b"
+      ],
+      "reasonKo": "미국 남부 캘리포니아에서 유명해진 몬테크리스토는 햄과 치즈를 넣어 익힌 샌드위치 메뉴예요.",
+      "reasonEn": "This hot ham-and-cheese sandwich became a restaurant favourite in Southern California.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_PA_RSTU",
+      "nameEn": "Spicy tuna roll",
+      "sourceIds": [
+        "MU26_a2f0ad793d96"
+      ],
+      "reasonKo": "로스앤젤레스에서 시작한 스파이시 튜나 롤은 미국에서 인기 있는 초밥 주메뉴예요.",
+      "reasonEn": "The spicy tuna roll originated in Los Angeles and is one of the more popular sushi rolls in the US.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_TZ_RMBS",
+      "nameEn": "Meatball marinara sandwich",
+      "sourceIds": [
+        "MU26_55d978776647"
+      ],
+      "reasonKo": "미국과 이탈리아계 미국 식문화에서 미트볼을 토마토소스와 함께 빵에 넣어 먹는 샌드위치가 흔해요.",
+      "reasonEn": "The meatball sandwich with tomato sauce, commonly marinara, is an established Italian-American and US sandwich.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "AU",
+      "foodId": "WP_D1076",
+      "nameEn": "Avocado toast",
+      "sourceIds": [
+        "MU26_13a347ff1170",
+        "MU26_f5950f2846d4"
+      ],
+      "reasonKo": "호주 카페의 익숙한 브런치 메뉴로, 시드니 달링허스트의 카페에서는 오후 3시까지 아보카도 토스트 한 접시를 주문할 수 있어요.",
+      "reasonEn": "Avocado toast is a familiar Australian café dish, served into the afternoon at Sydney’s Kaska Eatery.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "NZ",
+      "foodId": "WP_D614",
+      "nameEn": "Sausage in bread (sausage sizzle)",
+      "sourceIds": [
+        "MU26_e87df622f2e7"
+      ],
+      "reasonKo": "뉴질랜드의 지역 행사와 모금 행사에서는 구운 소시지를 빵에 끼워 즉석에서 먹는 소시지 시즐을 내요.",
+      "reasonEn": "Sausage sizzles are a familiar New Zealand community event meal of grilled sausage in bread.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "NZ",
+      "foodId": "WP_D625",
+      "nameEn": "Colonial goose",
+      "sourceIds": [
+        "MU26_a18462fba518"
+      ],
+      "reasonKo": "뉴질랜드의 한겨울 잔치에서 일부 식당이 양고기 구이 콜로니얼 구스를 중심 요리로 내요. 계절 행사 메뉴예요.",
+      "reasonEn": "Some New Zealand restaurants feature colonial goose as a midwinter celebration main.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "NZ",
+      "foodId": "WP46_AU_RRSL",
+      "nameEn": "Australasian beef rissoles",
+      "sourceIds": [
+        "MU26_fc89c9deedf2",
+        "MU26_07517f45874c"
+      ],
+      "reasonKo": "뉴질랜드 가정에서 다진 소고기로 만드는 리솔은 집집마다 배합이 다르고 한 끼의 중심 요리로 먹어요.",
+      "reasonEn": "New Zealand families make their own versions of these beef patties for a main meal.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "BD",
+      "foodId": "WP5_ASX_033",
+      "nameEn": "Panta bhat",
+      "sourceIds": [
+        "MU26_9c271054cde1"
+      ],
+      "reasonKo": "방글라데시의 판타 바트는 아침에 흔하지만, 점심이나 저녁에도 먹는 경우가 드물지 않아요.",
+      "reasonEn": "Panta bhat is common at breakfast in Bangladesh and is also regularly eaten at noon or in the evening.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PK",
+      "foodId": "WP46_OM_RKAR",
+      "nameEn": "Chicken karahi",
+      "sourceIds": [
+        "MU26_c921cb851ee9"
+      ],
+      "reasonKo": "파키스탄에서 흔한 닭고기 카라히는 닭고기를 팬에 익혀 먹는 식사 요리예요.",
+      "reasonEn": "Chicken karahi is a familiar Pakistani chicken dish cooked in a karahi pan.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GB",
+      "foodId": "WP46_NZ_RWEL",
+      "nameEn": "Beef Wellington",
+      "sourceIds": [
+        "MU26_52cbc4b7792a",
+        "MU26_a0083db07740"
+      ],
+      "reasonKo": "영국에서 비프 웰링턴은 식당의 대표 코스 가운데 중심 요리로 내요. 런던 레스토랑에서 감자와 소스를 곁들여 주문할 수 있어요.",
+      "reasonEn": "London restaurants serve Beef Wellington as the centrepiece of a meal with potato and sauce.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GB",
+      "foodId": "WP46_AU_RFSF",
+      "nameEn": "Fish fingers",
+      "sourceIds": [
+        "MU26_202385ec1641",
+        "MU26_b51529d256ea"
+      ],
+      "reasonKo": "영국에서 익숙한 피시핑거는 감자와 채소를 한 접시에 곁들여 가족 식사로 먹는 형태가 확인돼요.",
+      "reasonEn": "Britain’s NHS documents a family meal built around fish fingers, wedges and vegetables.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GB",
+      "foodId": "WP46_IE_RBEA",
+      "nameEn": "Beans on toast",
+      "sourceIds": [
+        "MU26_cd6639a08c05",
+        "MU26_aff4eb1e578b"
+      ],
+      "reasonKo": "영국에서 구운 콩을 토스트에 올려 간단한 한 끼로 먹어요. 영국 NHS도 콩 토스트를 한 접시 식사로 소개해요.",
+      "reasonEn": "Beans on toast is a familiar British meal, also featured in the NHS family recipe collection.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GB",
+      "foodId": "WP46_IE_RFPI",
+      "nameEn": "Fish pie",
+      "sourceIds": [
+        "MU26_eafc95821ade",
+        "MU26_3fb3a6734345"
+      ],
+      "reasonKo": "영국의 피시파이는 생선 위에 으깬 감자를 올려 구워 나눠 먹는 가족 식사로 알려져 있어요.",
+      "reasonEn": "Fish pie is a traditional British dish widely presented as a family meal.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GB",
+      "foodId": "WP46_IE_RCOR",
+      "nameEn": "Coronation chicken",
+      "sourceIds": [
+        "MU26_043c166b1579"
+      ],
+      "reasonKo": "영국의 코로네이션 치킨은 차게 낸 닭고기를 밥과 함께 먹거나 샌드위치 속으로 먹는 식사 메뉴예요.",
+      "reasonEn": "This English chicken dish is served cold with rice or as a sandwich filling.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GB",
+      "foodId": "WP46_JM_RRBF",
+      "nameEn": "Roast beef",
+      "sourceIds": [
+        "MU26_78fb7f9b24db"
+      ],
+      "reasonKo": "잉글랜드의 대표 음식인 로스트비프는 일요일 점심이나 저녁에 구운 고기를 중심으로 차리는 식사예요.",
+      "reasonEn": "Roast beef is a characteristic English main dish, commonly served for Sunday lunch or dinner.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GB",
+      "foodId": "WP46_FJ_RCHPC",
+      "nameEn": "Chicken and chips",
+      "sourceIds": [
+        "MU26_764a03df8ae7",
+        "MU26_4186b23660e0"
+      ],
+      "reasonKo": "영국에서 치킨 앤 칩스를 먹는 맥락은 실제 주문 메뉴에서도 확인돼요. 영국 KFC는 조각 닭고기와 감자튀김을 1인 식사로 팔아요.",
+      "reasonEn": "UK menus serve chicken pieces and chips together as a meal for one.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CZ",
+      "foodId": "WP7_EU_012",
+      "nameEn": "Hrachová polévka",
+      "sourceIds": [
+        "MU26_1b585fe5f4b6",
+        "MU26_2f2481577c10"
+      ],
+      "reasonKo": "체코 가정에서 흔히 끓이는 완두콩 수프는 걸쭉하고 든든한 겨울 식사로 소개돼요.",
+      "reasonEn": "Czech homes commonly cook pea soup, one of the filling winter pulse soups described by VisitCzechia.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CZ",
+      "foodId": "WP7_EU_013",
+      "nameEn": "Čočková polévka",
+      "sourceIds": [
+        "MU26_1b585fe5f4b6",
+        "MU26_2f2481577c10"
+      ],
+      "reasonKo": "체코 가정에서 흔히 끓이는 렌틸 수프는 콩류를 듬뿍 넣은 든든한 겨울 음식이에요.",
+      "reasonEn": "Lentil soup is commonly home-cooked in Czechia and is among its substantial winter soups.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CZ",
+      "foodId": "WP7_EU_014",
+      "nameEn": "Fazolová polévka",
+      "sourceIds": [
+        "MU26_1b585fe5f4b6",
+        "MU26_2f2481577c10"
+      ],
+      "reasonKo": "체코 가정에서 흔히 끓이는 콩 수프는 콩류를 넣은 든든한 현지 겨울 음식이에요.",
+      "reasonEn": "Bean soup is common in Czech homes and is documented as one of the country’s substantial winter soups.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CA",
+      "foodId": "WP46_MM_RCAI",
+      "nameEn": "California roll",
+      "sourceIds": [
+        "MU26_9654bbc165dc"
+      ],
+      "reasonKo": "캐나다에서도 캘리포니아롤은 인기 있는 초밥 형태여서 한 끼 주메뉴로 주문해요.",
+      "reasonEn": "California rolls are among Canada’s popular styles of sushi and are served as a main course.",
+      "region": "",
+      "relationType": "localized_international"
+    },
+    {
+      "country": "CO",
+      "foodId": "WP46_PA_RARC",
+      "nameEn": "Arepa",
+      "sourceIds": [
+        "MU26_a575ab777ee3"
+      ],
+      "reasonKo": "콜롬비아 파이사 지역 식당에서는 달걀·고기·치즈 등으로 속을 채운 아레파를 주문해 식사해요.",
+      "reasonEn": "Restaurants in Colombia’s Paisa region serve filled arepas with options such as egg, meat and cheese.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PA",
+      "foodId": "WP5_OTX_022",
+      "nameEn": "Panamanian arroz con camarones y coco",
+      "sourceIds": [
+        "MU26_b81f4ebf47fe"
+      ],
+      "reasonKo": "파나마의 대표 식사 목록에 새우와 코코넛밀크를 함께 익힌 밥이 올라 있어요.",
+      "reasonEn": "Panamanian cuisine lists rice with shrimp and coconut milk among its meals and specialities.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TN",
+      "foodId": "WP46_OM_RSHA",
+      "nameEn": "Shakshouka",
+      "sourceIds": [
+        "MU26_adee73464210",
+        "MU26_199b752c4ed4"
+      ],
+      "reasonKo": "튀니지에서는 토마토와 달걀을 함께 익힌 샥슈카를 한 팬의 주메뉴로 먹고, 현지 조리형에 따라 채소를 더해요.",
+      "reasonEn": "Tunisian shakshouka is a tomato-and-egg main, with local variations in the vegetables.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "SA",
+      "foodId": "WP46_OM_RMDB",
+      "nameEn": "Madhbi",
+      "sourceIds": [
+        "MU26_a0fd173c8957"
+      ],
+      "reasonKo": "하드라마우트에서 전해진 돌구이 마드비는 사우디아라비아 남부 아시르에서 특히 이름난 고기 요리예요.",
+      "reasonEn": "Madhbi spread from Hadramawt to Saudi Arabia, where hot-stone meat cookery became well known.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "OM",
+      "foodId": "WP9_AS_013",
+      "nameEn": "Harees",
+      "sourceIds": [
+        "MU26_5710dfc87c59",
+        "MU26_44d9c5cf93f1"
+      ],
+      "reasonKo": "오만에서는 고기와 밀을 함께 푹 익힌 하리스를 명절 식사로 먹어요. 오만 현지 취재는 이드 기간 가정 식탁에 오르는 사례를 기록했어요.",
+      "reasonEn": "Omani families serve harees, a wheat-and-meat main, at festive meals including Eid.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP_D002",
+      "nameEn": "Bindae-tteok",
+      "sourceIds": [
+        "MU26_abfa006bcc5a"
+      ],
+      "reasonKo": "한국관광공사가 취재한 서울 광장시장 빈대떡 골목에서는 녹두빈대떡을 부쳐 한 끼로 먹어요.",
+      "reasonEn": "At Seoul’s Gwangjang Market, the Korea Tourism Organization describes freshly fried mung-bean pancakes as a filling meal.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP_D632",
+      "nameEn": "Hobak-juk",
+      "sourceIds": [
+        "MU26_5d754bbbe9e2",
+        "MU26_e0b375a1cb64"
+      ],
+      "reasonKo": "한국에서 호박죽은 가벼운 식사로도 먹어요. 본죽에서는 단호박으로 끓인 죽을 한 그릇 메뉴로 내요.",
+      "reasonEn": "Pumpkin porridge can be a light meal in Korea. Bonjuk serves the sweet-pumpkin version by the bowl.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP_D633",
+      "nameEn": "Heugimja-juk",
+      "sourceIds": [
+        "MU26_e0b375a1cb64"
+      ],
+      "reasonKo": "한국 죽 전문점 본죽에서는 검은깨로 만든 흑임자죽을 단독으로 주문하는 한 그릇 메뉴로 내요.",
+      "reasonEn": "At Korea’s Bonjuk porridge restaurants, diners can order black sesame porridge as their own bowl.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "KR",
+      "foodId": "WP_D1086",
+      "nameEn": "Ogok-bap",
+      "sourceIds": [
+        "MU26_1e1431d3fad5"
+      ],
+      "reasonKo": "정월대보름 무렵 한국에서는 오곡밥을 지어 묵은나물과 함께 먹어요. 이 경우는 명절 식사예요.",
+      "reasonEn": "Five-grain rice and preserved greens form a Korean meal around the first full moon of the lunar year.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP_D168",
+      "nameEn": "Chazuke",
+      "sourceIds": [
+        "MU26_47d642db1335"
+      ],
+      "reasonKo": "일본에서는 차나 국물을 부은 밥인 차즈케를 전문점의 한 그릇 메뉴로 주문할 수 있어요. 일본정부관광국은 다요네의 여러 차즈케를 소개해요.",
+      "reasonEn": "Ochazuke is served by the bowl in Japan, including several versions at the specialist Dayone restaurant described by JNTO.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "JP",
+      "foodId": "WP_D651",
+      "nameEn": "Zōni",
+      "sourceIds": [
+        "MU26_d5c095d5a157"
+      ],
+      "reasonKo": "도쿄 등 일본 각지에서 새해에 떡을 넣은 국인 조니를 먹어요. 도쿄식은 구운 떡을 맑은 국물에 내는 명절 식사예요.",
+      "reasonEn": "Ozoni is a Japanese New Year meal. Tokyo’s regional version serves grilled mochi in clear broth.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "CN",
+      "foodId": "WP46_MM_RMOC",
+      "nameEn": "Maocai",
+      "sourceIds": [
+        "MU26_0a7924c79ac6",
+        "MU26_7ba95ac474be"
+      ],
+      "reasonKo": "쓰촨 청두에서는 골라 담은 재료를 익혀 한 그릇에 내는 마오차이를 혼자 먹는 훠궈식 식사로 즐겨요.",
+      "reasonEn": "Chengdu diners eat maocai as a single-person hotpot-style meal, with the ingredients cooked before serving.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "TW",
+      "foodId": "WP_D188",
+      "nameEn": "Milkfish congee",
+      "sourceIds": [
+        "MU26_be25cfe7bd08",
+        "MU26_a3b3da2668dc"
+      ],
+      "reasonKo": "타이난에서는 아침뿐 아니라 점심에도 밀크피시죽을 먹을 수 있어요. 안핑의 죽집은 정오에도 이 메뉴를 팔고, 다른 전문점은 해산물을 더한 버전을 저녁에도 내요.",
+      "reasonEn": "In Tainan, milkfish congee is a midday option at Chuan Chia. Xie Shopkeeper also serves a mixed-seafood version at lunch and dinner.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ID",
+      "foodId": "WP_D703",
+      "nameEn": "Nasi kuning (Indonesia)",
+      "sourceIds": [
+        "MU26_d5ea9d9670a7"
+      ],
+      "reasonKo": "인도네시아에서 나시 쿠닝은 아침에도 먹고 결혼식이나 생일에는 여러 반찬을 곁들인 축하 식사의 중심으로 차려요.",
+      "reasonEn": "Indonesian yellow rice can be an everyday breakfast or the centre of a celebration meal with regional accompaniments.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IN",
+      "foodId": "WP46_CZ_RPAN",
+      "nameEn": "Chilli paneer",
+      "sourceIds": [
+        "MU26_22d3c6154328"
+      ],
+      "reasonKo": "인도식 중화요리 칠리 파니르 중 소스가 넉넉한 형태는 인도의 나갈랜드 키친 메뉴판에서 주메뉴로 주문해요.",
+      "reasonEn": "For this Indo-Chinese dish, Nagaland’s Kitchen in India lists the gravy version of chilli paneer among its main courses.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D281",
+      "nameEn": "Saltimbocca",
+      "sourceIds": [
+        "MU26_614bf71a4390"
+      ],
+      "reasonKo": "로마 트라토리아의 살팀보카는 송아지고기를 익혀 내는 대표 고기 주메뉴예요. 로마시 관광청이 현지 식당 사례와 함께 소개해요.",
+      "reasonEn": "Rome’s tourism office identifies saltimbocca as a traditional Roman meat course and documents its trattoria setting.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D284",
+      "nameEn": "Pappa al pomodoro",
+      "sourceIds": [
+        "MU26_aa054af72cc3"
+      ],
+      "reasonKo": "토스카나 가정에서는 토마토가 익는 여름에 빵을 넣은 걸쭉한 수프 파파 알 포모도로를 먹어요. 피렌체의 대표 식사로 소개돼요.",
+      "reasonEn": "Tuscany’s Florence dining guide describes the thick tomato-and-bread soup as a seasonal family dish in summer.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D055",
+      "nameEn": "Farinata (socca)",
+      "sourceIds": [
+        "MU26_0d2bc651f0c7"
+      ],
+      "reasonKo": "니스에서는 병아리콩 가루로 구운 소카를 간식이나 전채로도, 한 접시 주메뉴로도 먹어요.",
+      "reasonEn": "In Nice, socca is eaten on its own as a main course as well as a snack or aperitif.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D294",
+      "nameEn": "Salade niçoise",
+      "sourceIds": [
+        "MU26_7f8891e4b745",
+        "MU26_75e554abe002"
+      ],
+      "reasonKo": "니스에서는 니수아즈 샐러드를 식당에서 먹으며, 달걀 등을 넉넉히 담아 주메뉴 한 접시로 차리기도 해요.",
+      "reasonEn": "In Nice, salade niçoise is served at the table and can be portioned as a main course.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D760",
+      "nameEn": "Pissaladière",
+      "sourceIds": [
+        "MU26_0d2bc651f0c7"
+      ],
+      "reasonKo": "니스에서는 양파와 멸치를 얹은 피살라디에르를 썰어 야외에서 먹는 피크닉 식사로 즐겨요.",
+      "reasonEn": "Nice’s onion-and-anchovy tart is a local picnic food, as described by the French tourism agency.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D316",
+      "nameEn": "Potaje de vigilia",
+      "sourceIds": [
+        "MU26_79e24baa1f8d"
+      ],
+      "reasonKo": "스페인에서는 사순절과 부활절 무렵 병아리콩·채소·대구를 넣은 포타헤 데 비힐리아를 대표적인 식사로 먹어요.",
+      "reasonEn": "Potaje de vigilia is a Spanish Lenten and Easter meal built around a stew of pulses, greens and salt cod.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D838",
+      "nameEn": "Jägerschnitzel (classic veal form)",
+      "sourceIds": [
+        "MU26_1bcf78c71fa1"
+      ],
+      "reasonKo": "독일 식당 메뉴에서 송아지고기로 만든 예거슈니첼을 버섯·감자튀김·샐러드와 함께 한 접시 식사로 내요.",
+      "reasonEn": "A German restaurant menu lists the veal form of Jägerschnitzel as a plate with mushrooms, fries and salad.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D866",
+      "nameEn": "Spanakorizo",
+      "sourceIds": [
+        "MU26_694c5fb9bc3f"
+      ],
+      "reasonKo": "그리스 가정에서는 시금치와 쌀을 익힌 스파나코리조를 한 접시 주메뉴로 먹어요. 곁들임으로도 낼 수 있어요.",
+      "reasonEn": "Greek spinach and rice is served in main-course portions and can also appear as a side dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D874",
+      "nameEn": "Prasorizo",
+      "sourceIds": [
+        "MU26_6111461ea732"
+      ],
+      "reasonKo": "그리스 가정에서 리크와 쌀을 익혀 만드는 프라소리조는 보통 주메뉴로 먹으며, 기호에 따라 페타 치즈를 곁들여요.",
+      "reasonEn": "Prasorizo is a Greek home-cooked leek and rice dish usually served as a main, sometimes with feta.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D881",
+      "nameEn": "Grochówka",
+      "sourceIds": [
+        "MU26_b4ce6378666c"
+      ],
+      "reasonKo": "폴란드의 그로후프카는 완두콩과 감자 등을 넣어 한 그릇으로 식사하는 수프예요. 야외 행사와 군대식 급식에서도 볼 수 있어요.",
+      "reasonEn": "In Poland, thick split-pea soup can be a meal in a bowl, served from field kitchens at outdoor events.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D795",
+      "nameEn": "Gordila",
+      "sourceIds": [
+        "MU26_b97f6a4fe6db",
+        "MU26_e93b49ea1210"
+      ],
+      "reasonKo": "조지아 투셰티의 고르딜라는 알바니 식당의 향토 메뉴예요. 오말로에서는 삶은 반죽에 투셰티 치즈와 달걀을 곁들인 접시로 주문해요.",
+      "reasonEn": "Gordila appears on an Upper Alvani menu devoted to Tushetian food. An Omalo restaurant offers the dumplings with Tushetian cheese and egg.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "ZA",
+      "foodId": "WP_D528",
+      "nameEn": "Lamb chop chutney",
+      "sourceIds": [
+        "MU26_f5a2a0900683"
+      ],
+      "reasonKo": "남아프리카공화국의 인도계 가정 요리에서 양갈비 처트니를 주메뉴로 먹어요. 현지 조리사 샤메인 고벤더쿤이 가족 전통의 조리법을 소개해요.",
+      "reasonEn": "South African cook Charmaine Govender-Koen presents lamb chops chutney as a main meal from her family’s Indian cooking tradition.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "MX",
+      "foodId": "WP_D1363",
+      "nameEn": "Sonoran hot dog",
+      "sourceIds": [
+        "MU26_4d0c4740263c",
+        "MU26_be834892705a"
+      ],
+      "reasonKo": "멕시코 소노라의 대표 메뉴에는 소노라식 핫도그가 있어요. 에르모시요의 노점에서도 주문해 먹는 지역 음식이에요.",
+      "reasonEn": "Sonoran hot dogs are a regional speciality served on the streets of Hermosillo, as documented by Visit Mexico and cook Pati Jinich.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "BR",
+      "foodId": "WP_D1025",
+      "nameEn": "Cuscuz paulista",
+      "sourceIds": [
+        "MU26_5c273dfc68a7"
+      ],
+      "reasonKo": "브라질 상파울루에서는 쿠스쿠스 파울리스타를 가족의 일요일 점심상이나 축제 때 내요. 여행자들의 간단한 식사로도 전해져요.",
+      "reasonEn": "In São Paulo, cuscuz à paulista appears at Sunday lunches and celebrations and is traced to portable meals for travellers.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PE",
+      "foodId": "WP_D1028",
+      "nameEn": "Aguadito de pollo",
+      "sourceIds": [
+        "MU26_7682fd49cdf7"
+      ],
+      "reasonKo": "페루에서는 쌀과 닭고기를 넣은 아과디토 데 포요를 큰 그릇에 담아 점심 한 끼로 먹어요.",
+      "reasonEn": "In Peru, a large bowl of chicken and rice aguadito is served as a complete lunch.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_NZ_RCSAN",
+      "nameEn": "Chicken salad sandwich",
+      "sourceIds": [
+        "MU26_cf23c8632bbe"
+      ],
+      "reasonKo": "미국 뉴욕의 맨해튼 다이너는 치킨 샐러드를 빵 사이에 넣어 한 사람이 주문하는 샌드위치 메뉴로 내요.",
+      "reasonEn": "Manhattan Diner in New York offers the chicken salad sandwich as an individual sandwich order.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_AU_RPRK",
+      "nameEn": "Pork chops",
+      "sourceIds": [
+        "MU26_d86da8d642b6"
+      ],
+      "reasonKo": "미국의 텍사스 로드하우스에서는 구운 포크찹을 저녁 주메뉴로 내요.",
+      "reasonEn": "Texas Roadhouse lists grilled pork chops among its country dinners in the United States.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_NO_REGS",
+      "nameEn": "Egg salad sandwich",
+      "sourceIds": [
+        "MU26_cf23c8632bbe"
+      ],
+      "reasonKo": "미국 뉴욕 다이너에서는 에그 샐러드를 빵 사이에 넣어 샌드위치 한 끼로 주문할 수 있어요.",
+      "reasonEn": "New York’s Manhattan Diner offers an egg salad sandwich on its sandwich menu.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_IE_RCHI",
+      "nameEn": "Chili con carne",
+      "sourceIds": [
+        "MU26_9e918b21be50"
+      ],
+      "reasonKo": "미국 텍사스에서는 고기를 넣은 칠리를 한 그릇 식사로 먹어요. 칠리는 텍사스의 공식 주 요리이기도 해요.",
+      "reasonEn": "A bowl of chili con carne is a Texas speciality. Texas also recognizes chili as its official state dish.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_OM_RCHE",
+      "nameEn": "Chef salad",
+      "sourceIds": [
+        "MU26_df9f784c03f1"
+      ],
+      "reasonKo": "미국 뉴저지의 웨스트필드 다이너는 고기·치즈·삶은 달걀을 얹은 셰프 샐러드를 한 접시 메뉴로 내요.",
+      "reasonEn": "New Jersey’s Westfield Diner serves chef’s salad as a plated salad with meats, cheese and a hard-boiled egg.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_BD_RCLU",
+      "nameEn": "Club sandwich",
+      "sourceIds": [
+        "MU26_cf23c8632bbe"
+      ],
+      "reasonKo": "뉴욕 맨해튼 다이너에서는 칠면조나 닭고기를 넣은 클럽 샌드위치를 감자튀김과 함께 한 끼로 내요.",
+      "reasonEn": "At Manhattan Diner, turkey and grilled chicken versions of the club sandwich are served with fries.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "US",
+      "foodId": "WP46_JM_RCRB",
+      "nameEn": "Corned beef sandwich",
+      "sourceIds": [
+        "MU26_cf23c8632bbe"
+      ],
+      "reasonKo": "미국 뉴욕의 맨해튼 다이너에서는 콘비프를 빵에 넣어 먹는 샌드위치를 따로 주문할 수 있어요.",
+      "reasonEn": "Manhattan Diner’s New York sandwich menu includes corned beef as a standalone order.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "PK",
+      "foodId": "WP46_AE_RALP",
+      "nameEn": "Aloo paratha",
+      "sourceIds": [
+        "MU26_b75505eb62c2"
+      ],
+      "reasonKo": "파키스탄 라왈핀디의 시장에서는 감자소 파라타를 구워 팔아요. 현지 주민 취재에서 시장 파라타를 저녁 식사로 사 가는 사례도 확인돼요.",
+      "reasonEn": "Vendors in Rawalpindi make potato-filled paratha. Local reporting also documents residents buying market parathas for dinner.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GB",
+      "foodId": "WP46_FJ_RFSBW",
+      "nameEn": "Fish sandwich",
+      "sourceIds": [
+        "MU26_056c4072c8a5"
+      ],
+      "reasonKo": "영국에서는 피시 핑거를 식빵이나 롤에 끼운 생선 샌드위치를 간단한 한 끼로 먹어요.",
+      "reasonEn": "In Britain, the fish finger buttie is a familiar single-serving main made with bread or a roll.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "GB",
+      "foodId": "WP46_TZ_RFSCK",
+      "nameEn": "Fishcakes",
+      "sourceIds": [
+        "MU26_0be99c694b8d"
+      ],
+      "reasonKo": "영국식 피시케이크는 채소를 곁들여 접시로 내는 점심이나 저녁 주메뉴예요.",
+      "reasonEn": "British-style fishcakes can be served with vegetables for lunch or dinner.",
+      "region": "",
+      "relationType": "local_cuisine"
+    },
+    {
+      "country": "NL",
+      "foodId": "WP46_BE_RBIC",
+      "nameEn": "Bicky Burger (classic)",
+      "sourceIds": [
+        "MU26_80710d0754fd"
+      ],
+      "reasonKo": "네덜란드 오이스터베이크의 프리트 전문점은 저녁 영업 메뉴에 비키 오리지널 버거를 올려요. 현지에서 주문할 수 있는 벨기에식 버거예요.",
+      "reasonEn": "An evening frituur in Oisterwijk, the Netherlands, serves the Belgian-style Bicky Original on its burger menu.",
+      "region": "",
+      "relationType": "localized_international"
+    }
+  ]
+}

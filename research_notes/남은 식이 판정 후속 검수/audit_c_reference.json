@@ -1,0 +1,4739 @@
+{
+  "auditId": "BiteTrip-followup-holdout-2026-11-04-v1",
+  "packet": "c",
+  "reader": "Codex blind reader C",
+  "completedAt": "2026-11-04",
+  "cases": [
+    {
+      "caseId": "BTF001",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Croatian_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Seafood L205–219; Stews L235",
+          "readScope": "Seafood L205–219; Stews L235",
+          "paraphrase": "브루데트를 달마티아·두브로브니크의 여러 생선을 사용하는 스튜로 열거한다. 인접 부자라의 마늘은 별도 음식이다.",
+          "purpose": "food_facts_and_usage"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Brudet",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead/infobox L114–131",
+          "readScope": "Lead/infobox L114–131",
+          "paraphrase": "크로아티아 해안의 생선 스튜. 여러 생선·채소·향신료와 와인 또는 식초를 쓰며 폴렌타·빵 등은 곁들임이다.",
+          "purpose": "food_facts_and_usage"
+        },
+        {
+          "sourceId": "s3",
+          "url": "https://www.visit-croatia.co.uk/croatian-cuisine/eating-croatia/",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Croatian dishes of note L14–21",
+          "readScope": "Croatian dishes of note L14–21",
+          "paraphrase": "크로아티아 여행 정보 사이트가 달마티아의 브로데트를 외식 때 찾을 대표 음식으로 소개한다. 이용 문맥만 썼다.",
+          "purpose": "usage_only"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "명명된 브루데트/브로데트가 생선 스튜로 직접 설명된다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "크로아티아 달마티아·크바르네르·이스트리아 연결이 명시된다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s2",
+          "s3"
+        ],
+        "basis": "주요리 분류와 여행자의 현지 식사 안내가 함께 뒷받침한다."
+      },
+      "scopeResolution": "Brudet라는 생선 스튜의 부분 구성을 확인했다. 다른 해산물 음식 행의 마늘을 옮기지 않았고 개별 어종·반찬을 필수로 합산하지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "fish",
+          "presence": "core",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "음식 정의와 재료 설명이 생선 스튜로 일치한다."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "vegetables and spices",
+          "presence": "core",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "종류 미명시 채소·향신료를 함께 끓인다고 쓴다."
+        },
+        {
+          "ingredientId": "i3",
+          "name": "red or white wine or vinegar",
+          "presence": "optional",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "조리 액체의 대안이며 조사 조건에 없는 술은 별도 판정하지 않는다.",
+          "alternativeGroupId": "liquid",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i4",
+          "name": "polenta or bread",
+          "presence": "typical",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "보통 곁들임이며 스튜 내부와 구별한다.",
+          "scopedVariant": "serving accompaniment"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "채소·향신료의 세부 구성은 미명시다.",
+        "특정 업소 배합 또는 전국 섭취 빈도를 확정하지 않는다."
+      ]
+    },
+    {
+      "caseId": "BTF007",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Oyster_vermicelli",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Infobox/lead L115–127",
+          "readScope": "Infobox/lead L115–127",
+          "paraphrase": "대만의 굴·미수아 국수이며 면은 밀가루와 소금이 주원료다. 별도 창자 국수는 굴을 돼지 대장으로 대체한다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "굴 국수와 한자명이 일치한다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "대만 기원 및 타이베이 판매 장소가 명시된다."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "이 사례에는 현지 식사 이용 주장이 주어지지 않았다."
+      },
+      "scopeResolution": "굴 국수 자체를 판독했다. 굴을 없애고 창자로 대체한 명시적 대체 음식은 기록하되 현재 명명형의 돼지고기 충돌로 세지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "oysters",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명명된 굴 국수의 주재료."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "misua wheat noodles and salt",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "면의 주원료를 직접 설명한다."
+        },
+        {
+          "ingredientId": "i3",
+          "name": "pig large intestine",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "굴을 대신하는 별도 창자 국수다. 정확한 oyster vermicelli 구성으로 포함하지 않는다.",
+          "scopedVariant": "large-intestine vermicelli; outside exact oyster form"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "국물·조미료 전체는 미명시다.",
+        "대체형의 돼지 성분이 굴 국수의 공통 성분이라는 근거는 없다."
+      ]
+    },
+    {
+      "caseId": "BTF008",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Egyptian_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Desserts row L408",
+          "readScope": "Desserts row L408",
+          "paraphrase": "파크파키나는 계절 과일·과즙을 섞는 과일 샐러드이며 아이스크림을 자주 더한다.",
+          "purpose": "food_facts"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Fakhfakhina",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead and Preparation L108–119",
+          "readScope": "Lead and Preparation L108–119",
+          "paraphrase": "일반 소개는 과일·과즙과 흔한 아이스크림이다. 별도 조리 예에서는 에슈타 층을 올리고 꿀·견과는 선택, 바닐라 아이스크림은 변형으로 쓴다.",
+          "purpose": "food_facts"
+        },
+        {
+          "sourceId": "s3",
+          "url": "https://en.wikipedia.org/wiki/Qishta",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead L113–123",
+          "readScope": "Lead L113–123",
+          "paraphrase": "에슈타는 우유로 만드는 유제품의 이름이다.",
+          "purpose": "food_facts"
+        },
+        {
+          "sourceId": "s4",
+          "url": "https://en.wikipedia.org/wiki/Ashta",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Disambiguation L110–111",
+          "readScope": "Disambiguation L110–111",
+          "paraphrase": "지명 등이 함께 있는 동음이의 문서이며 유제품 항목을 가리킨다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "명명된 이집트 과일 샐러드와 일치한다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "이집트 음식 연결이 직접 명시된다."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "이 사례에는 현지 식사 이용 주장이 주어지지 않았다."
+      },
+      "scopeResolution": "일반 과일 샐러드형과 에슈타를 올린 조리 예를 구분했다. 음식명에 특정 조리형 한정어가 없으므로 에슈타를 모든 파크파키나의 필수 성분으로 올리지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "seasonal fruits and fruit juice",
+          "presence": "core",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "일반 정의의 과일 샐러드 공통 부분."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "ice cream",
+          "presence": "typical",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "일반 정의에서 often으로 제시한다."
+        },
+        {
+          "ingredientId": "i3",
+          "name": "eshta dairy cream",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s2",
+            "s3"
+          ],
+          "basis": "Preparation에 적힌 에슈타를 올리는 조리 예에 한정한다.",
+          "scopedVariant": "eshta-layer preparation"
+        },
+        {
+          "ingredientId": "i4",
+          "name": "honey",
+          "presence": "optional",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "꿀은 optional toppings에 해당한다."
+        },
+        {
+          "ingredientId": "i5",
+          "name": "nuts",
+          "presence": "optional",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "선택 토핑."
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "아이스크림 내부의 달걀·첨가물은 확인하지 않았다.",
+        "에슈타 층의 필수성은 해당 조리 예에만 해당한다."
+      ]
+    },
+    {
+      "caseId": "BTF009",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Culture_of_Oman",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Cuisine L136–138",
+          "readScope": "Cuisine L136–138",
+          "paraphrase": "하리스를 오만에서 흔한 밀·고기 음식으로 소개한다.",
+          "purpose": "food_facts_and_usage"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Omani_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Dishes L137",
+          "readScope": "Dishes L137",
+          "paraphrase": "밀에 meat 또는 chicken을 섞어 걸쭉하게 조리하며 기를 곁들인다고 쓴다.",
+          "purpose": "food_facts"
+        },
+        {
+          "sourceId": "s3",
+          "url": "https://en.wikipedia.org/wiki/Ghee",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead/description L187–192",
+          "readScope": "Lead/description L187–192",
+          "paraphrase": "기는 우유 버터를 정제한 지방이다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "오만 문서 두 곳에서 정확한 음식명이 확인된다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "오만 음식 문맥이 직접적이다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "common dishes의 하리스가 밀·고기 음식으로 직접 열거된다."
+      },
+      "scopeResolution": "오만의 밀·고기형에 한정했다. 다른 나라 하리스의 양고기·소고기·향신료를 전용하지 않았다. 고기 또는 닭고기 선택군은 모든 선택지가 육상 동물이다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "wheat",
+          "presence": "core",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "오만 문서들의 공통 주재료."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "meat of unspecified land animal",
+          "presence": "core",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "meat or chicken의 비가금 선택지. 종은 미명시.",
+          "alternativeGroupId": "protein",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "originUncertainty": "축종 미명시; 돼지·소를 특정하지 않음"
+        },
+        {
+          "ingredientId": "i3",
+          "name": "chicken",
+          "presence": "core",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "필수 고기 대안군의 닭고기 선택지.",
+          "alternativeGroupId": "protein",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i4",
+          "name": "ghee",
+          "presence": "typical",
+          "sourceIds": [
+            "s2",
+            "s3"
+          ],
+          "basis": "served with ghee를 곁들임으로 분리한다.",
+          "scopedVariant": "serving accompaniment"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "비가금 meat의 축종과 조미료는 미명시다."
+      ]
+    },
+    {
+      "caseId": "BTF013",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Machher_jhol",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Infobox/lead L111–129",
+          "readScope": "Infobox/lead L111–129",
+          "paraphrase": "방글라데시를 포함한 벵골권 생선 커리이며 밥과 먹는다. 마늘·양파·강황·생강·감자 등을 설명한다.",
+          "purpose": "food_facts_and_usage"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "명명된 생선 커리로 직접 정의한다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "방글라데시 및 Bangla cuisine이 직접 명시된다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "주요리·밥과 먹는 음식 및 벵골 가정 사용 어종 설명이 해당 지역의 식사 이용을 뒷받침한다."
+      },
+      "scopeResolution": "방글라데시 선택을 특정 어종이나 다른 지역의 별도 배합 선택으로 간주하지 않았다. 본문 공통 생선·마늘·양파와 사진 변형을 분리했다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "fish",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "생선 커리가 음식 정체성이다."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "garlic and onions",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "본문이 liberally seasoned라고 명시한다."
+        },
+        {
+          "ingredientId": "i3",
+          "name": "turmeric ginger potatoes and spices",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "본문의 부분 배합."
+        },
+        {
+          "ingredientId": "i4",
+          "name": "tomato",
+          "presence": "typical",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "붉은색을 위해 더한다고 설명한다."
+        },
+        {
+          "ingredientId": "i5",
+          "name": "coconut milk",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "사진 설명의 pabda형 성분이며 유제품으로 취급하지 않는다.",
+          "scopedVariant": "pabda machher jhol"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "문서에 없는 육수·조미료는 미확인이다."
+      ]
+    },
+    {
+      "caseId": "BTF017",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Luosifen",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Infobox/lead and Dish L120–147",
+          "readScope": "Infobox/lead and Dish L120–147",
+          "paraphrase": "중국 류저우의 쌀국수. 국물은 강달팽이와 돼지뼈를 끓이며 소·닭뼈도 사용할 수 있다. 토핑은 선택 가능하고 판매·가정 이용이 넓다.",
+          "purpose": "food_facts_and_usage"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "뤄쓰펀과 한자명이 일치한다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "중국 류저우·광시가 직접 명시된다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "류저우 노점·작은 식당 판매와 전국 가정식 유통을 직접 기술한다."
+      },
+      "scopeResolution": "국물 달팽이는 확정하고, 국물 뼈의 축종은 대안군으로 보존했다. 모든 명시 뼈는 육상 동물이나 돼지·소 각각은 고정하지 않는다. 토핑은 필수 성분으로 합산하지 않는다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "river snails in broth",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "살이 국물에서 풀어져 풍미를 낸다는 설명까지 확인했다."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "pork bones",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "본문 국물의 돼지뼈와 뒤의 소·닭뼈 허용을 종 대안으로 보존한다.",
+          "alternativeGroupId": "land_bones",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i3",
+          "name": "beef bones",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "국물에서 사용 가능한 소뼈 대안.",
+          "alternativeGroupId": "land_bones",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i4",
+          "name": "chicken bones",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "국물에서 사용 가능한 닭뼈 대안.",
+          "alternativeGroupId": "land_bones",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i5",
+          "name": "rice vermicelli",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명명된 쌀국수."
+        },
+        {
+          "ingredientId": "i6",
+          "name": "pickled bamboo shoots peanuts tofu skin wood ear",
+          "presence": "typical",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "common toppings이며 손님이 선택할 수 있다."
+        },
+        {
+          "ingredientId": "i7",
+          "name": "seafood topping",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "국물과 별개인 선택 해산물 토핑이다.",
+          "scopedVariant": "optional toppings"
+        },
+        {
+          "ingredientId": "i8",
+          "name": "pork topping",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "국물과 별개인 선택 돼지고기 토핑이다.",
+          "scopedVariant": "optional toppings"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i8"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i3"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "besides라는 표현은 추가와 대체의 관계를 엄밀히 구분하지 않는다. 종별 제외는 가능으로 유지한다.",
+        "절임·향신료 복합 성분 내부는 미확인이다."
+      ]
+    },
+    {
+      "caseId": "BTF021",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Tantuni",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Infobox/lead, Preparation and Serving L123–177",
+          "readScope": "Infobox/lead, Preparation and Serving L123–177",
+          "paraphrase": "튀르키예 메르신의 소고기 또는 양고기 볶음. 현대형은 소고기가 전형적이며 빵 안에 토마토·파슬리·양파를 넣는다. 요거트형은 별도다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "탄투니 음식 정의가 직접 있다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "튀르키예·메르신 기원이 명시된다."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "이 사례에는 현지 식사 이용 주장이 주어지지 않았다."
+      },
+      "scopeResolution": "기본 탄투니의 고기 대안과 현재 조립법을 판독했다. 역사형 내장과 이름 붙은 요구르트형을 분리했다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "beef",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "소 또는 양고기의 필수 고기 선택군.",
+          "alternativeGroupId": "meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i2",
+          "name": "lamb",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "양고기도 허용되는 필수 선택군.",
+          "alternativeGroupId": "meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i3",
+          "name": "onion",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "서빙 조립 과정에서 빵 속 토핑으로 명시한다."
+        },
+        {
+          "ingredientId": "i4",
+          "name": "cottonseed oil bread tomato parsley sumac red pepper",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "본문에 명시된 부분 조리 구성."
+        },
+        {
+          "ingredientId": "i5",
+          "name": "garlic yogurt and butter sauce",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "요구르틀루 탄투니의 소스이며 기본 탄투니에 합산하지 않는다.",
+          "scopedVariant": "Yoğurtlu Tantuni"
+        },
+        {
+          "ingredientId": "i6",
+          "name": "lung and beef fat",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "초기 역사형 설명이며 현재 일반형 재료로 쓰지 않는다.",
+          "scopedVariant": "historical early-to-mid-20th-century form"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i3"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "현대형의 보통 소고기 사용은 모든 탄투니의 소고기 필수성을 뜻하지 않는다."
+      ]
+    },
+    {
+      "caseId": "BTF023",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Pakistani_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Barbecue and kebabs L308–310",
+          "readScope": "Barbecue and kebabs L308–310",
+          "paraphrase": "샤미 케밥은 파키스탄 전역에서 먹는 케밥 종류로 명시된다.",
+          "purpose": "food_facts_and_usage"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Shami_kebab",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Infobox/lead and Preparation L122–138",
+          "readScope": "Infobox/lead and Preparation L122–138",
+          "paraphrase": "고기 패티로 보통 소고기, 양·닭 변형이 있고 infobox는 fish도 허용한다. 병아리콩·달걀 결착, 육류 조리 예의 마늘, 선택 양파 등을 설명한다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "샤미 케밥을 직접 확인했다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "파키스탄의 널리 먹는 요리로 설명한다."
+      },
+      "mealUsage": {
+        "status": "unresolved",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "현지 친숙성은 지지하지만 상세 문서는 snack/appetizer로 적는다. 점심·저녁 한 끼로서의 정확한 이용 범위는 확인하지 못했다."
+      },
+      "scopeResolution": "음식군에 명시된 고기/어류 선택지를 유지했다. 파키스탄 선택만으로 소고기형을 고정하지 않는다. 달걀의 정의·조리절 표현 차이와 마늘의 상세 조리 예 범위를 남겼다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "beef",
+          "presence": "core",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "육류/어류 필수 선택군의 전형적 선택지.",
+          "alternativeGroupId": "protein",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i2",
+          "name": "lamb or mutton",
+          "presence": "core",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "같은 필수 선택군의 양고기 선택지.",
+          "alternativeGroupId": "protein",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i3",
+          "name": "chicken",
+          "presence": "core",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "닭고기 변형을 명시한다.",
+          "alternativeGroupId": "protein",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i4",
+          "name": "fish",
+          "presence": "core",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "infobox의 meat or fish가 허용하는 어류 선택지. 본문 상세 조리법은 없다.",
+          "alternativeGroupId": "protein",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i5",
+          "name": "chickpeas and spices",
+          "presence": "core",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "패티의 명시 부분 구성."
+        },
+        {
+          "ingredientId": "i6",
+          "name": "egg",
+          "presence": "typical",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "도입은 결착제로 설명하나 Preparation은 may be added로 적어 필수성을 낮춘다."
+        },
+        {
+          "ingredientId": "i7",
+          "name": "garlic",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "명시된 소/양고기 조리 예에서 사용한다. 어류형의 상세는 없다.",
+          "scopedVariant": "beef/lamb preparation"
+        },
+        {
+          "ingredientId": "i8",
+          "name": "onion",
+          "presence": "optional",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "본문에서 반죽에 may be added; 생양파 샐러드는 별도 곁들임이다."
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i4"
+          ],
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i7",
+            "i8"
+          ],
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "infobox의 fish와 본문의 육류 중심 설명 사이 상세 비대칭이 있다.",
+        "달걀은 도입의 결착제 설명과 may be added 표현이 달라 전형 성분으로 남겼다."
+      ]
+    },
+    {
+      "caseId": "BTF024",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Dutch_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Dinner/stamppot L456–461",
+          "readScope": "Dinner/stamppot L456–461",
+          "paraphrase": "케일과 감자를 섞는 부런콜 스탐폿. 베이컨·그레이비·머스터드·훈제 소시지와 내며 인기 있는 겨울 식사로 설명한다.",
+          "purpose": "food_facts_and_usage"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Rookworst",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead and modern forms L122–132",
+          "readScope": "Lead and modern forms L122–132",
+          "paraphrase": "전통 루크보르스트는 돼지고기·돼지 장이며 현대 소·닭고기형 및 소 콜라겐 케이싱도 있다.",
+          "purpose": "food_facts"
+        },
+        {
+          "sourceId": "s3",
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead L200–211",
+          "readScope": "Lead L200–211",
+          "paraphrase": "기본 베이컨은 염장 돼지고기이고 다른 동물의 베이컨은 별도 이름으로 구별한다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "정확한 이름의 행을 확인했다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "네덜란드 음식과 직접 연결된다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "인기 있는 네덜란드 음식 및 추운 날 식사라는 설명이 있다."
+      },
+      "scopeResolution": "이름이 가리키는 케일·감자 매쉬와 같이 내는 고기·그레이비를 분리했다. 서빙 예시를 매쉬 내부 필수 고기로 바꾸지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "kale and potatoes",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "섞여 있는 음식 내부의 공통 부분."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "bacon",
+          "presence": "typical",
+          "sourceIds": [
+            "s1",
+            "s3"
+          ],
+          "basis": "served with의 곁들임. 매쉬 내부의 필수 성분으로 보지 않는다.",
+          "scopedVariant": "serving accompaniment"
+        },
+        {
+          "ingredientId": "i3",
+          "name": "rookworst",
+          "presence": "typical",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "곁들이는 소시지는 육상 고기이며 돼지·소 등의 종류가 있을 수 있다.",
+          "scopedVariant": "serving accompaniment",
+          "originUncertainty": "정확한 소시지 축종·케이싱은 접시마다 미확인"
+        },
+        {
+          "ingredientId": "i4",
+          "name": "gravy",
+          "presence": "typical",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "곁들임 그레이비의 내부 원료는 기재하지 않는다.",
+          "scopedVariant": "serving accompaniment",
+          "originUncertainty": "육수·지방의 원료 미명시"
+        },
+        {
+          "ingredientId": "i5",
+          "name": "mustard",
+          "presence": "typical",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "곁들임으로 기재.",
+          "scopedVariant": "serving accompaniment"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3",
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "그레이비 성분을 추정하지 않았다.",
+        "함께 나오는 고기를 사용자가 먹는지, 매쉬에 섞는지는 문서가 확정하지 않는다."
+      ]
+    },
+    {
+      "caseId": "BTF025",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Irish_stew",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Infobox and lead L137–148",
+          "readScope": "Infobox and lead L137–148",
+          "paraphrase": "전통 양고기·양고기 노령육이며 현대에는 소고기, 염소 새끼도 사용한다. 감자·양파·파슬리가 기본, 당근 등은 선택이다.",
+          "purpose": "food_facts"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Irish_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead L170–175; modern cuisine L385",
+          "readScope": "Lead L170–175; modern cuisine L385",
+          "paraphrase": "아이리시 스튜를 대표 음식으로 소개하고 전통 요리의 인기 회복을 기술한다.",
+          "purpose": "usage_only"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "아이리시 스튜 정체성이 확인된다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "아일랜드 대표 요리로 명시된다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "주요리 분류와 현대의 대표 식사·인기 설명이 있다."
+      },
+      "scopeResolution": "고기 대안을 한 필수 OR군으로 정리했다. 아일랜드 선택으로 양고기 또는 소고기 한 종류를 고정하지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "lamb or mutton",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "필수 고기 선택군의 전통 선택지.",
+          "alternativeGroupId": "meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i2",
+          "name": "beef",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "현대에 흔한 대안이지만 모든 스튜에 필수는 아니다.",
+          "alternativeGroupId": "meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i3",
+          "name": "kid goat",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "문서가 허용하는 다른 고기 대안.",
+          "alternativeGroupId": "meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i4",
+          "name": "onions",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "basic ingredients에 직접 포함한다."
+        },
+        {
+          "ingredientId": "i5",
+          "name": "potatoes and parsley",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "본문의 기본 재료."
+        },
+        {
+          "ingredientId": "i6",
+          "name": "carrots cooking wine beer",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "sometimes로 설명된 항목을 필수로 올리지 않는다."
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "일정한 단일 레시피가 없다는 원문 경고를 보존한다."
+      ]
+    },
+    {
+      "caseId": "BTF026",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Zarangollo",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Infobox and lead L111–120",
+          "readScope": "Infobox and lead L111–120",
+          "paraphrase": "스페인 무르시아의 달걀·주키니·양파 요리. 감자는 때때로 더하고 올리브유에 볶는다. 생선은 함께 먹는 다른 주요리다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "이름과 조리 정의가 일치한다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "스페인 무르시아 연결이 명시된다."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "이 사례에는 현지 식사 이용 주장이 주어지지 않았다."
+      },
+      "scopeResolution": "달걀·채소 요리 자체만 판독했다. 곁들일 수 있는 생선 주요리를 내부 성분으로 합치지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "eggs",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "스크램블드에그가 음식 정의다."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "onion",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "본문과 infobox에 명시한다."
+        },
+        {
+          "ingredientId": "i3",
+          "name": "zucchini and olive oil",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "본문 조리 구성."
+        },
+        {
+          "ingredientId": "i4",
+          "name": "potatoes",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "occasionally로 적혀 있다."
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "곁들임 주요리와 내부 성분을 구별했다."
+      ]
+    },
+    {
+      "caseId": "BTF027",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Chipa",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Infobox/lead L125–140 and Variants L163–169",
+          "readScope": "Infobox/lead L125–140 and Variants L163–169",
+          "paraphrase": "일반 치파는 치즈 풍미 빵이며 주재료표에 전분·지방·우유·달걀·치즈가 있다. 아라미로형의 돼지지방/마가린/라드, 다른 육류·양파 변형을 별도로 설명한다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "일반 치파/치파시토의 정체성이 확인된다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "북동 아르헨티나 기원·이름 및 미시오네스 등의 변형 이용이 명시된다."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "이 사례에는 현지 식사 이용 주장이 주어지지 않았다."
+      },
+      "scopeResolution": "일반 치즈빵의 주재료표와 이름 붙은 변형을 분리했다. 아르헨티나 선택만으로 파라과이 변형 하나를 고르지 않았다. 일반형과 전 음식군을 동일시하지 않는다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "milk and cheese",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명명된 일반 치즈빵의 주재료표."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "egg",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "일반 주재료표가 달걀을 명시한다."
+        },
+        {
+          "ingredientId": "i3",
+          "name": "cassava starch corn starch",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "일반 주재료표의 전분."
+        },
+        {
+          "ingredientId": "i4",
+          "name": "fat unspecified",
+          "presence": "uncertain",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "일반 주재료표 fat의 동물 유래 여부는 미명시.",
+          "originUncertainty": "종류 미명시 지방; 동물 지방 가능성은 별도 아라미로 진술로 뒷받침됨"
+        },
+        {
+          "ingredientId": "i5",
+          "name": "pork fat or lard",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "아라미로의 지방 대안 중 동물성 선택지.",
+          "alternativeGroupId": "aramiro_fat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "scopedVariant": "chipa aramirõ"
+        },
+        {
+          "ingredientId": "i6",
+          "name": "margarine",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "아라미로 지방 대안; 세부 배합은 미확인.",
+          "alternativeGroupId": "aramiro_fat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "scopedVariant": "chipa aramirõ"
+        },
+        {
+          "ingredientId": "i7",
+          "name": "ground meat",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "chipa so’o의 속재료를 일반형에 합치지 않는다.",
+          "scopedVariant": "chipa so’o",
+          "originUncertainty": "육종 미명시"
+        },
+        {
+          "ingredientId": "i8",
+          "name": "onion",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "chipa chutita의 속재료이며 일반 치파 고정 성분은 아니다.",
+          "scopedVariant": "chipa chutita"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i4",
+            "i5",
+            "i7"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i4",
+            "i5",
+            "i7"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i5"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i8"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "70여 변형을 일반 치파의 단일 레시피로 합치지 않는다.",
+        "지방 대안 문구는 세 선택지가 어디까지 연결되는지 엄밀하지 않아 돼지 성분은 가능으로 유지한다."
+      ]
+    },
+    {
+      "caseId": "BTF028",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Arancini",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead L146–159; Ingredients and variations L177–185",
+          "readScope": "Lead L146–159; Ingredients and variations L177–185",
+          "paraphrase": "속을 넣고 빵가루를 입혀 튀긴 시칠리아 쌀볼. 흔한 라구형은 고기·치즈, 부로형은 햄·치즈/베샤멜이며 버섯·피스타치오·가지 등 변형도 있다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "명명된 쌀볼 음식군이 직접 설명된다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "이탈리아·시칠리아 연결이 명시된다."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "이 사례에는 현지 식사 이용 주장이 주어지지 않았다."
+      },
+      "scopeResolution": "일반 아란치니는 여러 속재료를 가진 음식군이다. 라구형·부로형을 이름에 없는 고정 선택으로 만들지 않았고 모든 변형을 동시에 합산하지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "rice and breadcrumbs",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "일반 쌀볼 정의의 공통 구성."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "meat ragù",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "흔한 al ragù 속재료. 육종은 특정하지 않는다.",
+          "scopedVariant": "al ragù",
+          "originUncertainty": "meat/mince의 축종 미명시"
+        },
+        {
+          "ingredientId": "i3",
+          "name": "mozzarella or caciocavallo",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "라구형의 치즈 대안.",
+          "scopedVariant": "al ragù"
+        },
+        {
+          "ingredientId": "i4",
+          "name": "prosciutto",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "도입의 al burro 속재료.",
+          "scopedVariant": "al burro"
+        },
+        {
+          "ingredientId": "i5",
+          "name": "butter mozzarella or béchamel",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "부로형에 명시된 유제품 선택지. 베샤멜 내부를 별도로 확장하지 않는다.",
+          "scopedVariant": "al burro"
+        },
+        {
+          "ingredientId": "i6",
+          "name": "mushrooms pistachios or aubergine",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "서로 다른 특제 변형의 속재료.",
+          "scopedVariant": "ai funghi / al pistacchio / alla norma"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3",
+            "i4",
+            "i5"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i3",
+            "i4",
+            "i5"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "명시된 부분 구성 외 달걀 코팅·육수 등을 추정하지 않았다.",
+        "고기 라구만으로 소고기·돼지고기를 특정할 수 없다."
+      ]
+    },
+    {
+      "caseId": "BTF031",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Salads row L355, surrounding rows L352–360",
+          "readScope": "Salads row L355, surrounding rows L352–360",
+          "paraphrase": "정확한 샐러드 행은 오이·토마토·조지아 허브·잎채소·카헤티안 오일이며 호두 소스를 때때로 함께 먹는다고 한다. 이웃 봄 샐러드의 달걀은 별도다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "영문·조지아어 명명 행이 일치한다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "조지아 샐러드 목록의 직접 명명이다."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "이 사례에는 현지 식사 이용 주장이 주어지지 않았다."
+      },
+      "scopeResolution": "L355의 정확한 행을 찾았다. 인접 샐러드의 달걀과 다른 조지아 소스의 마늘을 전용하지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "cucumber tomato Georgian herbs greens and Kakhetian oil",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "해당 명명 행의 부분 배합. 허브·잎채소를 특정 파속 식물로 바꾸지 않는다."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "walnut sauce",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "sometimes eaten with의 선택 소스. 내부 조미료를 추정하지 않는다.",
+          "originUncertainty": "소스 세부 배합 미명시"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "허브·잎채소·호두 소스 내부는 더 구체적으로 명시되지 않는다.",
+        "9개 unknown은 모든 원료의 부재를 뜻하지 않는다."
+      ]
+    },
+    {
+      "caseId": "BTF036",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Maharashtrian_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Seafood L243–244 and Special dishes/Seafood L323–342",
+          "readScope": "Seafood L243–244 and Special dishes/Seafood L323–342",
+          "paraphrase": "봄베이덕은 생선 종류이며 Bombay duck fry를 인기 있는 콘칸 해산물 음식에 열거한다. 조리 배합은 없다.",
+          "purpose": "food_facts_and_usage"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Bombay_duck",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Taxonomy/lead L137–156",
+          "readScope": "Taxonomy/lead L137–156",
+          "paraphrase": "Bombay duck은 Harpadon nehereus라는 어류다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "Bombay duck fry라는 정확한 음식과 어류 정체성을 확인했다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "인도 마하라슈트라·콘칸 음식으로 직접 연결된다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "콘칸 지역의 인기 해산물 음식으로 직접 열거된다."
+      },
+      "scopeResolution": "인기 음식 목록의 정확한 fry 항목과 어종을 확인했다. 생선의 역사적 말린 조미료형은 현재 튀김 배합으로 가져오지 않는다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "Bombay duck fish",
+          "presence": "core",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "정확한 튀김 음식명이 지정한 생선이며 식문화 문서도 어종임을 확인한다."
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": false,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "정확한 생선 튀김은 확인했지만 목록과 어종 설명만으로 튀김옷·지방·양념의 해당 조건을 평가할 조리 구성을 읽을 수 없었다. 부재로 보지 않는다.",
+          "unassessableReason": "insufficient_composition"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": false,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "정확한 생선 튀김은 확인했지만 목록과 어종 설명만으로 튀김옷·지방·양념의 해당 조건을 평가할 조리 구성을 읽을 수 없었다. 부재로 보지 않는다.",
+          "unassessableReason": "insufficient_composition"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": false,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "정확한 생선 튀김은 확인했지만 목록과 어종 설명만으로 튀김옷·지방·양념의 해당 조건을 평가할 조리 구성을 읽을 수 없었다. 부재로 보지 않는다.",
+          "unassessableReason": "insufficient_composition"
+        },
+        "P003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": false,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "정확한 생선 튀김은 확인했지만 목록과 어종 설명만으로 튀김옷·지방·양념의 해당 조건을 평가할 조리 구성을 읽을 수 없었다. 부재로 보지 않는다.",
+          "unassessableReason": "insufficient_composition"
+        }
+      },
+      "uncertainties": [
+        "튀김옷·기름·향신료·소스의 조리 구성이 없다."
+      ]
+    },
+    {
+      "caseId": "BTF038",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Wat_(food)",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Overview L136–151 and Misir wat L154–158",
+          "readScope": "Overview L136–151 and Misir wat L154–158",
+          "paraphrase": "일반 왓의 고기·정제 버터 설명과 별개로 미시르 왓은 붉은 렌틸콩·마늘·양파·향신료의 비건 스튜라고 명시한다.",
+          "purpose": "food_facts_and_usage"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://www.metrosouth.health.qld.gov.au/__data/assets/pdf_file/0024/470247/cookbook-chapter-5-main-meals.pdf",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Printed p90/PDF page7, Notes L225–232",
+          "readScope": "Printed p90/PDF page7, Notes L225–232",
+          "paraphrase": "호주 퀸즐랜드 Metro South Health의 Healthy New Communities 요리 자료가 미시르 왓을 에티오피아·에리트레아의 흔한 음식이라고 설명한다. 이 사용 진술만 적용했다.",
+          "purpose": "usage_only"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "정확한 Misir wat 하위절을 확인했다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "에티오피아 음식 연결을 직접 확인했다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "비건 요리로 인기와 단식기 수요, 에티오피아의 흔한 음식이라는 사용 진술이 있다."
+      },
+      "scopeResolution": "렌틸콩 미시르 왓의 하위절에 한정했다. 일반 왓이나 도로 왓의 고기·달걀·정제 버터를 자동 상속하지 않았다. 보건기관 레시피는 현지 이용에만 썼다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "split red lentils and spices",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "Misir wat 하위절의 명시 재료."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "garlic and onion",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "정확한 하위절이 둘 다 명시한다."
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "비건이라는 설명도 실제 업소 전체 원료 확인 또는 안전 판정으로 바꾸지 않는다."
+      ]
+    },
+    {
+      "caseId": "BTF040",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Feteer_meshaltet",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Infobox/lead L115–124",
+          "readScope": "Infobox/lead L115–124",
+          "paraphrase": "프티르 메샬테트는 얇은 반죽과 기를 여러 겹 쌓는 이집트 페이스트리다. 단맛·짠맛 곁들임을 내며 속을 채운 feteer는 구별한다.",
+          "purpose": "food_facts"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Ghee",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead/description L187–192",
+          "readScope": "Lead/description L187–192",
+          "paraphrase": "기는 우유 버터로 만드는 정제 버터다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "정확한 메샬테트와 채운 feteer의 차이를 원문이 명시한다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "이집트 기원·전통 요리라고 명시한다."
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "sourceIds": [],
+        "basis": "이 사례에는 현지 식사 이용 주장이 주어지지 않았다."
+      },
+      "scopeResolution": "plain feteer meshaltet의 반죽·기 층을 확인했다. 속을 채운 feteer 가족을 이 정확한 이름에 합치지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "flour dough",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "여러 겹 반죽이 음식 정의다."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "ghee",
+          "presence": "core",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "본문에 반죽과 함께 층을 이루는 성분으로 직접 명시한다."
+        },
+        {
+          "ingredientId": "i3",
+          "name": "honey",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "단맛 곁들임으로 찍어 먹는 선택지.",
+          "scopedVariant": "sweet accompaniment"
+        },
+        {
+          "ingredientId": "i4",
+          "name": "cheese",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "짠맛 곁들임이며 속을 채운 음식과 구별한다.",
+          "scopedVariant": "savory accompaniment"
+        },
+        {
+          "ingredientId": "i5",
+          "name": "molasses jam olives torshi",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "다른 명시 곁들임. 토르시 내부를 추정하지 않는다.",
+          "scopedVariant": "accompaniments"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i2"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "곁들임은 내부 고정 배합으로 보지 않는다."
+      ]
+    },
+    {
+      "caseId": "BTF052",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Cuisine_of_Quebec",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Main courses L257/L278 and Fast food L327",
+          "readScope": "Main courses L257/L278 and Fast food L327",
+          "paraphrase": "피자게티는 퀘벡 패스트푸드·가족식당의 흔한 세트 식사다.",
+          "purpose": "food_facts_and_usage"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Pizza-ghetti",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Redirect to Pizza in Canada, Pizza-ghetti L197–204",
+          "readScope": "Redirect to Pizza in Canada, Pizza-ghetti L197–204",
+          "paraphrase": "일반 피자 조각과 토마토 소스 스파게티 세트가 기본 설명. 몬트리올의 다른 변형은 스파게티를 모차렐라 밑의 피자 토핑으로 쓴다.",
+          "purpose": "food_facts_and_usage"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "명명된 세트 음식의 정체성이 확인된다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "퀘벡 및 캐나다 연결이 직접적이다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "흔한 가족식당·패스트푸드 메뉴라는 설명이 직접 있다."
+      },
+      "scopeResolution": "기본 세트와 스파게티를 피자 위에 얹는 변형을 분리했다. 기본 피자·토마토 소스만으로 치즈·고기·마늘의 존재를 추정하지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "pizza slice",
+          "presence": "core",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "기본 세트의 한 부분이나 피자 배합은 구체화하지 않는다.",
+          "originUncertainty": "도우·치즈·토핑 배합 미명시"
+        },
+        {
+          "ingredientId": "i2",
+          "name": "spaghetti with tomato-based sauce",
+          "presence": "core",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "기본 세트의 다른 부분. 소스 내부를 추정하지 않는다.",
+          "originUncertainty": "소스·파스타 배합 미명시"
+        },
+        {
+          "ingredientId": "i3",
+          "name": "mozzarella",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "몬트리올의 피자 위 스파게티 변형에서 명시된 치즈.",
+          "scopedVariant": "spaghetti topping under mozzarella"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i3"
+          ],
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": false,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "기본 세트의 피자·파스타·소스 내부 배합이 제시되지 않아 이 옵션에 필요한 원료 판독을 끝낼 수 없다. 다른 피자 종류의 토핑을 옮기지 않았다.",
+          "unassessableReason": "insufficient_composition"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": false,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "기본 세트의 피자·파스타·소스 내부 배합이 제시되지 않아 이 옵션에 필요한 원료 판독을 끝낼 수 없다. 다른 피자 종류의 토핑을 옮기지 않았다.",
+          "unassessableReason": "insufficient_composition"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i3"
+          ],
+          "sourceIds": [
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": false,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "기본 세트의 피자·파스타·소스 내부 배합이 제시되지 않아 이 옵션에 필요한 원료 판독을 끝낼 수 없다. 다른 피자 종류의 토핑을 옮기지 않았다.",
+          "unassessableReason": "insufficient_composition"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": false,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "기본 세트의 피자·파스타·소스 내부 배합이 제시되지 않아 이 옵션에 필요한 원료 판독을 끝낼 수 없다. 다른 피자 종류의 토핑을 옮기지 않았다.",
+          "unassessableReason": "insufficient_composition"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": false,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "기본 세트의 피자·파스타·소스 내부 배합이 제시되지 않아 이 옵션에 필요한 원료 판독을 끝낼 수 없다. 다른 피자 종류의 토핑을 옮기지 않았다.",
+          "unassessableReason": "insufficient_composition"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": false,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "기본 세트의 피자·파스타·소스 내부 배합이 제시되지 않아 이 옵션에 필요한 원료 판독을 끝낼 수 없다. 다른 피자 종류의 토핑을 옮기지 않았다.",
+          "unassessableReason": "insufficient_composition"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": false,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "기본 세트의 피자·파스타·소스 내부 배합이 제시되지 않아 이 옵션에 필요한 원료 판독을 끝낼 수 없다. 다른 피자 종류의 토핑을 옮기지 않았다.",
+          "unassessableReason": "insufficient_composition"
+        }
+      },
+      "uncertainties": [
+        "기본 세트의 복합 식품 배합이 없어 특정 육류·달걀·파속의 존재와 부재를 모두 판정할 수 없다."
+      ]
+    },
+    {
+      "caseId": "BTF058",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Brazilian_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Popular dishes row L271",
+          "readScope": "Popular dishes row L271",
+          "paraphrase": "밀가루·달걀흰자를 입힌 튀긴 고기에 치즈와 토마토 소스를 올린다. 파르메산·모차렐라 표현은 대체 관계로 읽어 특정 치즈를 고정하지 않는다.",
+          "purpose": "food_facts_and_usage"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Parmigiana",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "International variations L166",
+          "readScope": "International variations L166",
+          "paraphrase": "브라질의 beef steak parmegiana를 정확히 bife à parmegiana라고 부른다.",
+          "purpose": "food_facts"
+        },
+        {
+          "sourceId": "s3",
+          "url": "https://en.wikipedia.org/wiki/Bife_%C3%A0_parmegiana",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead L110–112",
+          "readScope": "Lead L110–112",
+          "paraphrase": "상파울루 기원 및 브라질 전역의 인기 요리라고 설명한다. 별도 이 문서의 조리 진술에는 모차렐라·햄·파르메산이 함께 나온다.",
+          "purpose": "food_facts_and_usage"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "basis": "정확한 이름의 음식과 beef steak 의미를 확인했다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ],
+        "basis": "브라질·상파울루 기원이 직접 명시된다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s3"
+        ],
+        "basis": "인기 음식 목록 및 브라질 전역의 popularized 설명이 있다."
+      },
+      "scopeResolution": "주어진 치즈·토마토 소스 조리형의 핵심 구성은 확인했다. 특정 치즈의 OR 문구와 별도 상세 문서의 햄 추가형은 분리했다. 정확한 bife 명칭의 소고기 정의는 교차 읽었다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "beef steak",
+          "presence": "core",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "교차 문서가 정확한 bife 이름을 beef steak로 직접 정의한다."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "egg whites",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "선택한 명명 조리형의 빵가루옷에 명시한다."
+        },
+        {
+          "ingredientId": "i3",
+          "name": "cheese (Parmesan or mozzarella)",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "포괄 치즈는 명시된다. 특정 종류의 동시 필수성을 주장하지 않는다."
+        },
+        {
+          "ingredientId": "i4",
+          "name": "wheat flour tomato sauce oregano",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "주어진 범위에 해당하는 기재 부분 배합."
+        },
+        {
+          "ingredientId": "i5",
+          "name": "ham",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s3"
+          ],
+          "basis": "별도 상세 문서의 햄 추가 조리 진술. 주어진 표의 배합에 필수로 합치지 않는다.",
+          "scopedVariant": "dedicated article ham-topped composition"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i3"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i5"
+          ],
+          "sourceIds": [
+            "s3"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "원래 표와 상세 문서는 치즈·햄 구성 진술이 다르다. 햄은 가능 변형으로 남겼다.",
+        "치즈의 응고제와 토마토 소스 내부는 미확인이다."
+      ]
+    },
+    {
+      "caseId": "BTF060",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Birnen,_Bohnen_und_Speck",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Infobox/lead/Ingredients L118–131",
+          "readScope": "Infobox/lead/Ingredients L118–131",
+          "paraphrase": "배·콩·슈페크 스튜이며 북독일 여러 주에서 인기 있고 주로 8–9월에 먹는다. 감자는 지역 가정 조리에서 더한다.",
+          "purpose": "food_facts_and_usage"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Speck",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead L120",
+          "readScope": "Lead L120",
+          "paraphrase": "독일의 슈페크는 고기가 붙거나 붙지 않은 절인 돼지지방이라고 구분한다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1",
+          "s2"
+        ],
+        "basis": "명명된 스튜와 독일 슈페크 성분이 확인된다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "북독일 여러 주가 직접 명시된다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "해당 주에서 인기 및 8–9월 식사 이용을 설명한다."
+      },
+      "scopeResolution": "배·콩·독일 슈페크 스튜의 정확한 부분 구성을 확인했다. 다른 나라 슈페크 의미를 독일 스튜의 선택지로 옮기지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "speck pork fat/bacon",
+          "presence": "core",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "음식명·정의의 필수 스페크이며 독일 문맥의 돼지 유래를 직접 확인한다."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "pears and beans",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "음식 정의의 공통 구성."
+        },
+        {
+          "ingredientId": "i3",
+          "name": "potatoes",
+          "presence": "typical",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "북독일 시골 주방에서 더하는 성분이며 이름의 세 기본 성분과 구별한다."
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "양념·육수의 세부 배합은 미명시다."
+      ]
+    },
+    {
+      "caseId": "BTF020",
+      "assignmentRole": "overlap_quality_check",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Australian_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Take-away and convenience foods L334–345",
+          "readScope": "Take-away and convenience foods L334–345",
+          "paraphrase": "호주 햄버거는 구운 소고기 패티·상추·토마토·빵·소스로 정의된다. 베이컨·치즈·양파·달걀·비트·파인애플은 추가 옵션이다.",
+          "purpose": "food_facts_and_usage"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Lead L200–211",
+          "readScope": "Lead L200–211",
+          "paraphrase": "기본 베이컨은 돼지고기 제품이며 다른 동물의 제품은 구별된 이름을 쓴다.",
+          "purpose": "food_facts"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "호주 햄버거의 구체 정의가 있다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "호주 고유 햄버거와 미국 체인형의 차이를 설명한다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "호주의 피시앤칩스 가게에서 주로 파는 테이크아웃 음식이라는 직접 진술이 있다."
+      },
+      "scopeResolution": "정확한 Australian hamburgers 문장을 직접 읽었다. 소고기 패티 기본형과 common options to add를 구별하고 달걀·치즈·양파를 필수로 올리지 않았다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "beef patty",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "호주 햄버거의 정의에 직접 명시한다."
+        },
+        {
+          "ingredientId": "i2",
+          "name": "bread lettuce tomato",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "기본 구성."
+        },
+        {
+          "ingredientId": "i3",
+          "name": "tomato sauce or barbecue sauce",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "기본 소스 대안이며 내부 원료는 미명시.",
+          "originUncertainty": "복합 소스 배합 미확인"
+        },
+        {
+          "ingredientId": "i4",
+          "name": "bacon",
+          "presence": "optional",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "common options to add의 추가 선택 성분."
+        },
+        {
+          "ingredientId": "i5",
+          "name": "cheese",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "추가 옵션."
+        },
+        {
+          "ingredientId": "i6",
+          "name": "fried onion",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "추가 옵션."
+        },
+        {
+          "ingredientId": "i7",
+          "name": "fried egg",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "추가 옵션."
+        },
+        {
+          "ingredientId": "i8",
+          "name": "beetroot and pineapple",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "추가 옵션."
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i4"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i6"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "기본 소스·빵 내부의 모든 재료는 미확인이다."
+      ]
+    },
+    {
+      "caseId": "BTF047",
+      "assignmentRole": "overlap_quality_check",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://en.wikipedia.org/wiki/Tochitur%C4%83",
+          "status": "read",
+          "accessedAt": "2026-11-04",
+          "section": "Infobox/lead and varieties L114–120",
+          "readScope": "Infobox/lead and varieties L114–120",
+          "paraphrase": "돼지고기를 자체 지방에 조리는 루마니아 음식이며 지역에 따라 소·양·닭고기도 가능하다. 토마토 소스 유무형, 내장·베이컨·소시지 전통형과 달걀·양젖치즈 곁들임을 구분한다.",
+          "purpose": "food_facts_and_usage"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "정확한 음식 정의와 여러 지역형이 확인된다."
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "루마니아와 그 지역형을 직접 설명한다."
+      },
+      "mealUsage": {
+        "status": "supported",
+        "sourceIds": [
+          "s1"
+        ],
+        "basis": "토마토 소스형이 가장 흔하고 대부분 식당에서 준비된다는 직접 진술이 있다."
+      },
+      "scopeResolution": "루마니아 선택만으로 지역 고기형 하나를 고르지 않았다. 공통 필수 육류 OR와 토마토 유무 변형, 내장형, 달걀·치즈 곁들임을 분리했다.",
+      "ingredients": [
+        {
+          "ingredientId": "i1",
+          "name": "pork",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "도입의 돼지고기형과 뒤의 지역 대안을 함께 보존한다.",
+          "alternativeGroupId": "meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i2",
+          "name": "beef",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "지역별로 사용할 수 있는 고기 대안.",
+          "alternativeGroupId": "meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i3",
+          "name": "lamb",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "지역별로 사용할 수 있는 고기 대안.",
+          "alternativeGroupId": "meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i4",
+          "name": "chicken",
+          "presence": "core",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "지역별로 사용할 수 있는 고기 대안.",
+          "alternativeGroupId": "meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true
+        },
+        {
+          "ingredientId": "i5",
+          "name": "pork fat",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "토마토 소스 없는 전통형의 명시 지방.",
+          "scopedVariant": "without tomato sauce"
+        },
+        {
+          "ingredientId": "i6",
+          "name": "offal bacon and smoked sausage",
+          "presence": "variant_only",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전통형의 내장·가공육. 내장과 소시지 축종은 별도로 확정하지 않는다.",
+          "scopedVariant": "traditional organ-and-sausage form",
+          "originUncertainty": "일부 고기의 종은 미명시; bacon만 돼지 분류"
+        },
+        {
+          "ingredientId": "i7",
+          "name": "over-easy egg",
+          "presence": "typical",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전통적으로 served with인 별도 곁들임.",
+          "scopedVariant": "serving accompaniment"
+        },
+        {
+          "ingredientId": "i8",
+          "name": "sheep cheese",
+          "presence": "typical",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "폴렌타와 함께 내는 치즈이며 스튜 내부와 구별한다.",
+          "scopedVariant": "serving accompaniment"
+        },
+        {
+          "ingredientId": "i9",
+          "name": "tomato sauce",
+          "presence": "optional",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "유무의 두 형태를 문서가 구분한다."
+        },
+        {
+          "ingredientId": "i10",
+          "name": "mămăligă",
+          "presence": "typical",
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "별도 곁들임.",
+          "scopedVariant": "serving accompaniment"
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i2",
+            "i3",
+            "i4"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "명시된 핵심 성분 또는 필수 대안군의 모든 선택지가 이 원료 제외 조건과 충돌한다. 아래 연결 재료의 범위에 한정한다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i1",
+            "i5",
+            "i6"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "i2"
+          ],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "전형·선택·변형 성분, 불확실한 원료 또는 일부만 충돌하는 대안군에 근거한 가능 충돌이다. 고정 성분으로 확정하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "s1"
+          ],
+          "basis": "직접 읽은 이 음식의 부분 구성에서 이 조건의 확정·가능 충돌은 확인하지 못했다. 원료 부재·적합·통과를 의미하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "선택 국가만으로 pork-only 또는 beef-only 변형을 확정하지 않는다.",
+        "마늘·양파는 이 문서에 명시되지 않는다."
+      ]
+    }
+  ]
+}

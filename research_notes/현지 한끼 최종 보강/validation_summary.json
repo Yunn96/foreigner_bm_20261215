@@ -1,0 +1,166 @@
+{
+  "date": "2026-11-03",
+  "purpose": "Synthesis integrity checks; not a fresh source or food-safety audit",
+  "status": "passed",
+  "checksPassed": 22,
+  "checksTotal": 22,
+  "checks": [
+    {
+      "name": "83 countries unchanged",
+      "passed": true
+    },
+    {
+      "name": "10 unique new food IDs with no baseline or held overlap",
+      "passed": true
+    },
+    {
+      "name": "1541 active food records",
+      "passed": true
+    },
+    {
+      "name": "1734 complete country-food review rows",
+      "passed": true
+    },
+    {
+      "name": "409 unique meals and 441 country-food meal links",
+      "passed": true
+    },
+    {
+      "name": "57 promotions, 7 exclusion clarifications, 12 new reviews, no demotions",
+      "passed": true
+    },
+    {
+      "name": "64 unique meal additions and 69 country-food meal link additions",
+      "passed": true
+    },
+    {
+      "name": "every final regional review is applied exactly",
+      "passed": true
+    },
+    {
+      "name": "all unchanged fifth reviews are preserved",
+      "passed": true
+    },
+    {
+      "name": "revision history retains all 64 before/after rows",
+      "passed": true
+    },
+    {
+      "name": "all fifth food and term objects preserved",
+      "passed": true
+    },
+    {
+      "name": "old 44 held identities remain inactive",
+      "passed": true
+    },
+    {
+      "name": "new included reviews have read Wikipedia evidence",
+      "passed": true
+    },
+    {
+      "name": "new ingredients have exact term references and read source URLs",
+      "passed": true
+    },
+    {
+      "name": "all new negative findings cite core ingredients",
+      "passed": true
+    },
+    {
+      "name": "no new positive dietary judgments",
+      "passed": true
+    },
+    {
+      "name": "34 additional negative food-option pairs",
+      "passed": true
+    },
+    {
+      "name": "4 new unresolved findings remain possible exclusions",
+      "passed": true
+    },
+    {
+      "name": "exact language and raw spelling only for 25 new aliases",
+      "passed": true
+    },
+    {
+      "name": "all 20 final export input hashes match",
+      "passed": true,
+      "details": {
+        "mvp/food-roulette/public/data/catalog.json": true,
+        "research_notes/현지 일상식 5차 재조사/asia_review.json": true,
+        "research_notes/현지 일상식 5차 재조사/asia_additions.json": true,
+        "research_notes/현지 일상식 5차 재조사/europe_review.json": true,
+        "research_notes/현지 일상식 5차 재조사/europe_additions.json": true,
+        "research_notes/현지 일상식 5차 재조사/other_review.json": true,
+        "research_notes/현지 일상식 5차 재조사/other_additions.json": true,
+        "research_notes/현지 일상식 5차 재조사/asia_expansion_review.json": true,
+        "research_notes/현지 일상식 5차 재조사/asia_expansion_additions.json": true,
+        "research_notes/현지 일상식 5차 재조사/europe_expansion_review.json": true,
+        "research_notes/현지 일상식 5차 재조사/europe_expansion_additions.json": true,
+        "research_notes/현지 일상식 5차 재조사/other_expansion_review.json": true,
+        "research_notes/현지 일상식 5차 재조사/other_expansion_additions.json": true,
+        "mvp/food-roulette/public/data/meal-scope.json": true,
+        "research_notes/현지 한끼 최종 보강/asia_review.json": true,
+        "research_notes/현지 한끼 최종 보강/asia_additions.json": true,
+        "research_notes/현지 한끼 최종 보강/europe_review.json": true,
+        "research_notes/현지 한끼 최종 보강/europe_additions.json": true,
+        "research_notes/현지 한끼 최종 보강/other_review.json": true,
+        "research_notes/현지 한끼 최종 보강/other_additions.json": true
+      }
+    },
+    {
+      "name": "all 8 prior audit input hashes preserved",
+      "passed": true,
+      "details": {
+        "research_notes/위키백과 음식 4차 최종 수집/food_catalog.json": true,
+        "research_notes/위키백과 음식 4차 최종 수집/country_associations_reviewed.json": true,
+        "research_notes/위키백과 음식 4차 최종 수집/country_coverage_reviewed.json": true,
+        "research_notes/위키백과 음식 4차 최종 수집/baseline_audit_catalog.json": true,
+        "research_notes/위키백과 음식 4차 최종 수집/food_ingredient_links.json": true,
+        "research_notes/위키백과 음식 4차 최종 수집/ingredient_catalog.json": true,
+        "research_notes/위키백과 음식 4차 최종 수집/dietary_evaluations.json": true,
+        "research_notes/음식 룰렛 식이 규칙과 데이터/option_catalog.json": true
+      }
+    },
+    {
+      "name": "all 83 country totals independently match runtime metadata",
+      "passed": true
+    }
+  ],
+  "inputSha256": {
+    "mvp/food-roulette/public/data/catalog.json": "63e1a2ed194a7c6f88143a370bad67ec48738f1aa32e1344a2c7836f1a29801c",
+    "research_notes/현지 일상식 5차 재조사/asia_review.json": "5bae236bc251a2c1eec321f0665dfa7e7e11b7d8e76c2d3787af9cbd4882d222",
+    "research_notes/현지 일상식 5차 재조사/asia_additions.json": "1ffb6bcfd36aa9c2b4f6567882ef8cb7022898b1b6e34163452b71b219512cdf",
+    "research_notes/현지 일상식 5차 재조사/europe_review.json": "749a646896b5329803a9a6f919f2039cf40623efde5266d6643e6edfaf52418c",
+    "research_notes/현지 일상식 5차 재조사/europe_additions.json": "0913b36846837d357cea1ebd5401f343f8542339330ece1bf616bbd4a7c8d1eb",
+    "research_notes/현지 일상식 5차 재조사/other_review.json": "5323a7ab70ff8064b20d42a952509f38e5f7d48829146259bd5ace36a6cd0f0b",
+    "research_notes/현지 일상식 5차 재조사/other_additions.json": "50c22e21768b3d91a83a1324bccd5f0813754a8ecce266d38b869c9832dfb99c",
+    "research_notes/현지 일상식 5차 재조사/asia_expansion_review.json": "a56cb361994b3ab6063402e6fdf46ed44c8f707799e39f3ad500c98188afde5f",
+    "research_notes/현지 일상식 5차 재조사/asia_expansion_additions.json": "85e602bd032b3323a6b78f27aebee11ed8e429a2453ef8dac71b29ec803cd0d1",
+    "research_notes/현지 일상식 5차 재조사/europe_expansion_review.json": "e150d7afdacf6d926cc2fd5e058f07757e24b8d98e9e24c676d67a93374f9df8",
+    "research_notes/현지 일상식 5차 재조사/europe_expansion_additions.json": "d7096a19c9191dbffe272a00170a3923fc4ae19e4d1eaff9978e86070ed8ecf6",
+    "research_notes/현지 일상식 5차 재조사/other_expansion_review.json": "fdd4d4dcfb081d5eac60a849d8bc9b3afd28f34a4470c6788caa90406c17d8a9",
+    "research_notes/현지 일상식 5차 재조사/other_expansion_additions.json": "2bb935013b2311523145999c63ebe48b251a45060fb199025de47a10625ee134",
+    "mvp/food-roulette/public/data/meal-scope.json": "ae801cb67c14a41a860b9572c5cb5bc793448147f4ec511ea5ef6e869f66051c",
+    "research_notes/현지 한끼 최종 보강/asia_review.json": "1cecc18ceb177dee4643075acd83d186b5437680ad137242ec55b504c906dec7",
+    "research_notes/현지 한끼 최종 보강/asia_additions.json": "4810c502d756c6d7db38fdfa9d8714d9bbf45b416c460bf04656b6490bc02f87",
+    "research_notes/현지 한끼 최종 보강/europe_review.json": "82ee9ae093feae10641a079bb3111afb0d238d88959a9d2a6df9ab6c24a67c4d",
+    "research_notes/현지 한끼 최종 보강/europe_additions.json": "65c1308167860c98b50d20998bf73950a4869ce65fc2a1b3354535ff83e90860",
+    "research_notes/현지 한끼 최종 보강/other_review.json": "cf03f09f988fbedffdbc3a5e2efb8c6cad5789af515acdf256d723bf89816a40",
+    "research_notes/현지 한끼 최종 보강/other_additions.json": "fa4c014bfb8e3ccbf92eaf3cc7a35bc951322c0db965e7a12de9e1e7f2e7f100"
+  },
+  "finalOverlaySha256": "9f29d09900512f96bf35181dd9febda6a76a72adeb5457d5d89cfc75039bd33c",
+  "regionalNotesSha256": {
+    "research_notes/현지 한끼 최종 보강/asia_notes.md": "2e687079586a4ddabaf6f1ce4abd391358792629668d7684aad174d684044dd9",
+    "research_notes/현지 한끼 최종 보강/europe_notes.md": "a904e12abf2858d81487d9138c044afc5d386ec5bc5bb3774db3f44343a79d7b",
+    "research_notes/현지 한끼 최종 보강/other_notes.md": "b8d23304c3939cfdd05fc49d24dd9bebc090160419ec89121adf680e577e7963"
+  },
+  "implementationTestStatement": "Parent implementation agent reported 43 automated tests passed; report synthesis did not rerun the application suite.",
+  "documentLinks": {
+    "localLinksChecked": 114,
+    "localUniqueFiles": 18,
+    "wikipediaCitationsCheckedAgainstReadSourceRecords": 24,
+    "uniqueWikipediaUrls": 22,
+    "status": "passed",
+    "networkReopened": false
+  }
+}

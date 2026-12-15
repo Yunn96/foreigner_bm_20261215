@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-21",
+  "scope": "레잘라 명명 조리형의 재료 분리와 전문 조리교육자 근거 확인",
+  "sourcePolicy": "소속/교육 활동을 확인한 전문 조리교육자의 공식 공개 레시피라는 기존 한정 기준. 일반 책/취재 매체 확장 답변 미수신.",
+  "rezala": {
+    "foodId": "WP7_AS_166",
+    "beforeStatus": "partial_source_review",
+    "afterStatus": "recorded_scope_checked",
+    "addedAssertions": 24,
+    "candidateAssertions": 27,
+    "newHoldOptions": [
+      "P001",
+      "P002",
+      "P003",
+      "P008"
+    ],
+    "candidateOptionResults": {
+      "E001": "exclude",
+      "E002": "exclude",
+      "E003": "exclude",
+      "E004": "exclude",
+      "E005": "hold",
+      "P001": "hold",
+      "P002": "hold",
+      "P003": "hold",
+      "P008": "hold"
+    },
+    "candidatePools": {
+      "IN": {
+        "everyday": {
+          "strict": [],
+          "explore": []
+        },
+        "all": {
+          "strict": [],
+          "explore": []
+        }
+      }
+    },
+    "scopeLimit": "이전에는 공식 레시피 저자의 전문 조리교육 활동을 확인하지 않아 보류했다. 이번에는 WhizLeague 조리 전문 과정의 동일 강사·15모듈 교육과 GD Goenka/Le Cordon Bleu의 실제 조리교육 기록을 직접 확인한 뒤, 기존 전문 교육자 공식 공개 레시피와 같은 한정 범위로 채택했다. 수상/TV 출연/학교 졸업만으로 채택하지 않았고 이 레잘라가 유료 과정이나 대학 교재에 수록되었다고 주장하지 않는다. 새 재료는 해당 닭고기형의 가능 구성이다. 요거트는 기존 진술에 포함되어 중복 생성하지 않았다. 원문에서 직접 배합한 마살라는 구성 향신료로 풀고 페이스트의 명시 생강/마늘·캐슈/양귀비씨를 분리했다. 추가 유지·제품 원료와 다른 조리형은 미확인. 파라타는 곁들임이며 그 전성분은 여기에 추정하지 않았다. 일반 meat의 축종은 닭형 하나로 닫지 않고 돼지/쇠/수산물 관련 판정은 보류한다. 전체 레시피·업소 안전이나 모든 레잘라의 성분 부재를 보장하지 않는다."
+  },
+  "readings": [
+    {
+      "foodId": "WP7_AS_166",
+      "url": "https://en.wikipedia.org/wiki/Bengali_cuisine",
+      "publisher": "Wikipedia contributors",
+      "status": "directly_read",
+      "scope": "Mughal influence173",
+      "finding": "레잘라의 meat/yogurt/cardamom 직접 진술. 인접 고기 종류는 완결 대안 목록으로 옮기지 않음."
+    },
+    {
+      "foodId": "WP7_AS_166",
+      "url": "https://ranveerbrar.com/recipes/chicken-rezala/",
+      "publisher": "Ranveer Brar 공식 사이트",
+      "status": "directly_read",
+      "scope": "제목19·Cuisine31·재료34–116·조리117–152",
+      "finding": "명명 Chicken Rezala의 절임·페이스트·조리 지방·직접 배합 마살라·고명·곁들임을 분리. 24개 가능 재료 진술 보강.",
+      "limit": "특정 닭고기 조리형이며 전국 공통 필수 또는 모든 레시피 전성분 아님."
+    },
+    {
+      "foodId": "WP7_AS_166",
+      "url": "https://whizleague.com/whizlaunchpad/3/learn-to-master-spices-%2B-get-a-chance-to-work-with-masterchef-ranveer",
+      "publisher": "WhizLeague",
+      "status": "directly_read",
+      "scope": "109–154·350–368",
+      "finding": "동일 Ranveer Brar 강사의 15모듈 조리/향신료 교육과 형식 확인.",
+      "limit": "유료 수업과 교재는 읽지 않았으며 해당 레잘라 수록 여부 미확인."
+    },
+    {
+      "foodId": "WP7_AS_166",
+      "url": "https://whizleague.com/bundle/detail/11",
+      "publisher": "WhizLeague",
+      "status": "directly_read",
+      "scope": "Whiz Culinary Certificate109–124",
+      "finding": "조리 전문 교육 과정과 동일 강사의 교육을 대조.",
+      "limit": "취업 성과나 마케팅 효능은 채택하지 않음."
+    },
+    {
+      "foodId": "WP7_AS_166",
+      "url": "https://www.gdgoenkauniversity.com/happenings/news/dr-ranveer-brar-cooks-in-brars-kitchen-at-le-cordon-bleu",
+      "publisher": "GD Goenka University / Le Cordon Bleu Gurugram",
+      "status": "directly_read",
+      "scope": "205–210; 2025-08-06",
+      "finding": "동일 교육자의 실제 학생 대상 조리 수업 기록을 기관에서 직접 확인.",
+      "limit": "수업은 비리야니·곁들임·마살라이며 레잘라가 대학 교재이거나 대학 인증이라는 뜻은 아님."
+    }
+  ],
+  "buildValidation": {
+    "recordedScopeReviewsClosed": 2226,
+    "partialReviews": 18,
+    "remainingToStart": 0,
+    "reviewedDecisions": 16029,
+    "newBlocks": 7278,
+    "poolChecksIncludingCombinations": 683640,
+    "inScopeChecksIncludingCombinations": 559026,
+    "optionPairs": 20196,
+    "previousBlockedPreserved": 8817,
+    "noFilterComparisons": 166,
+    "liveInputHashesChecked": 56
+  },
+  "integrity": {
+    "reviewInputsChecked": 179,
+    "allMatch": true,
+    "changedPriorInputs": [
+      "readings/catalog-in-regional-meals.mjs"
+    ],
+    "newInputs": [
+      "readings/catalog-partial-rezala-final.mjs"
+    ],
+    "priorInputsUnchanged": 177
+  }
+}

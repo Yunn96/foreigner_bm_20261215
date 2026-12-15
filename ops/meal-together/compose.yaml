@@ -1,0 +1,31 @@
+name: foreigner-meal
+services:
+  web:
+    image: ${MEAL_CADDY_IMAGE:?Set a verified Caddy image digest}
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      MEAL_SITE_HOST: ${MEAL_SITE_HOST:?Set the HTTPS host}
+      MEAL_PREVIEW_PATH: ${MEAL_PREVIEW_PATH:?Set the private preview path}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./public:/srv/meal:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 256m
+    cpus: 0.5
+    logging:
+      driver: local
+      options:
+        max-size: "10m"
+        max-file: "3"
+volumes:
+  caddy_data:
+  caddy_config:

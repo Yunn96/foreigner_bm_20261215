@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-04",
+  "artifact": "/Users/jeongyun_shin/.codex/visualizations/2026/10/27/01a17e18-f836-7b52-bccd-b72349cbdfbf/bitetrip-design-directions.html",
+  "sha256": "ac6ef59b97671ecc42a8b9133560b06aa5affa37d112917107f0256f84402405",
+  "size_bytes": 37788,
+  "overall": "PASS_FOR_IMPLEMENTED_STATIC_AND_BROWSER_CHECKS",
+  "static_checks": {
+    "variants": [
+      "웜 미니멀",
+      "클린 유틸리티",
+      "에디토리얼 키친",
+      "포토 메뉴",
+      "재료 카드",
+      "트래블 패스포트",
+      "소프트 벤토",
+      "플레이풀 컬러",
+      "타이포 모노",
+      "나이트 다이닝"
+    ],
+    "variant_count": 10,
+    "unique_variant_count": 10,
+    "initial_visible": 1,
+    "draw_buttons": 10,
+    "filter_buttons": 10,
+    "maps_links": 10,
+    "external_images": [],
+    "external_scripts": [],
+    "uncertain_state_occurrences": 10,
+    "fragment_has_no_document_shell": true,
+    "honest_preview_label_occurrences": 10,
+    "no_network_api_in_fragment": true
+  },
+  "browser_qa": {
+    "completed": true,
+    "observer": "parent /root, relayed observed results to this QA recorder",
+    "surface": "IAB browser5 tab9 http://127.0.0.1:5192/",
+    "carousel_interactions": {
+      "all_10_variants_cycled_at_736_css_px": true,
+      "all_10_variants_cycled_at_320_css_px": true
+    },
+    "desktop_overflow": {
+      "viewport_css_px": 736,
+      "variant_count": 10,
+      "each_variant_client_width": 704,
+      "each_variant_scroll_width": 704,
+      "phone_border_box_width": 360,
+      "phone_scroll_width": 358,
+      "horizontal_overflow": false
+    },
+    "mobile_320_overflow": {
+      "viewport_css_px": 320,
+      "variant_count": 10,
+      "each_variant_client_width": 288,
+      "each_variant_scroll_width": 288,
+      "phone_client_width": 274,
+      "phone_scroll_width": 274,
+      "horizontal_overflow": false
+    },
+    "local_interaction_checks": {
+      "tested_variant": "웜 미니멀",
+      "filter_panel_expanded": true,
+      "vegan_checkbox_checked": true,
+      "mock_filter_disclaimer_visible": true,
+      "draw_label_after_click": "이번에 펼친 메뉴 · 예시",
+      "external_maps_link_clicked": false
+    },
+    "screenshot_review": {
+      "views_reviewed": [
+        "웜 미니멀 dark initial native capture",
+        "에디토리얼 키친 light whole-card capture"
+      ],
+      "confirmed_editorial_screenshot": "/Users/jeongyun_shin/foreigner_bm/research_notes/음식 룰렛 핀터레스트 디자인 제안/design-editorial-qa.png",
+      "editorial_whole_card_visible_without_overlap": true,
+      "all_10_pixel_reviewed": false
+    },
+    "console_errors": 0,
+    "artifact_sha256_unchanged": true,
+    "initial_agent_environment_issue": "Subagent IAB unavailable and Chrome tool error; parent completed the browser checks in its working IAB session.",
+    "cleanup": {
+      "observer": "parent /root",
+      "preview_tab": "IAB5/tab9 closed after clearing emulation and resetting media overrides",
+      "fallback_chrome_tab": "Temporary about:blank tab560467741 absent in fresh inventory; no claim that this agent closed it",
+      "original_app_tabs": "untouched",
+      "preview_server": "5192/Python PID51960 stopped; no listener found",
+      "existing_mvp_server": "5190/node PID81258 remained listening"
+    }
+  },
+  "limitations": [
+    "All10variants were checked through carousel state and geometry at736and320CSSpx; only selected views received screenshot visual review.",
+    "A physical phone was not tested.",
+    "Only WarmMinimal filter/check/draw interactions were exercised; this is not an exhaustive interaction or accessibility audit.",
+    "External GoogleMaps links were not clicked in this design-preview QA.",
+    "This validates the comparison preview, not the actual MVP dietary engine, food data, or human usability.",
+    "Pinterest complete pin visual checks remain0;3supplementary creator sites reviewed separately.",
+    "No app source or data edits by this QA agent."
+  ]
+}

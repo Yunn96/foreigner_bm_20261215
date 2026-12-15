@@ -1,0 +1,155 @@
+{
+  "valid": true,
+  "assignments": 22,
+  "issues": [
+    {
+      "caseId": "BTF002",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    },
+    {
+      "caseId": "BTF005",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    },
+    {
+      "caseId": "BTF006",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    },
+    {
+      "caseId": "BTF029",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    },
+    {
+      "caseId": "BTF033",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    },
+    {
+      "caseId": "BTF037",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    },
+    {
+      "caseId": "BTF044",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    },
+    {
+      "caseId": "BTF045",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    },
+    {
+      "caseId": "BTF053",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    },
+    {
+      "caseId": "BTF055",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    },
+    {
+      "caseId": "BTF057",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    },
+    {
+      "caseId": "BTF059",
+      "packet": "b",
+      "kind": "claim_status",
+      "claim": "mealUsage",
+      "status": "not_in_scope",
+      "basis": "국가 음식문화 연결만 요청되어 식사 이용 판정은 범위 밖이다."
+    }
+  ],
+  "integrity": {
+    "status": "verified",
+    "checkedCount": 44,
+    "files": [
+      "runtime_after.json",
+      "baseline_private.json",
+      "sample_manifest.json",
+      "audit_a_blind.json",
+      "audit_b_blind.json",
+      "audit_c_blind.json",
+      "freeze_holdout.mjs",
+      "paired_baseline_after.json",
+      "holdout_exclusions.json",
+      "previous_audit_hashes.json",
+      "freeze_request.json",
+      "protocol.md",
+      "protocol_blind.md",
+      "output_schema.json",
+      "compare_holdout.py",
+      "previous_research_hashes.json",
+      "snapshot_private/catalog.json",
+      "mvp/food-roulette/public/data/catalog.json",
+      "snapshot_private/app.js",
+      "mvp/food-roulette/src/app.js",
+      "snapshot_private/catalog.js",
+      "mvp/food-roulette/src/catalog.js",
+      "snapshot_private/corrections.js",
+      "mvp/food-roulette/src/corrections.js",
+      "snapshot_private/engine.js",
+      "mvp/food-roulette/src/engine.js",
+      "snapshot_private/policy.js",
+      "mvp/food-roulette/src/policy.js",
+      "snapshot_private/shuffle.js",
+      "mvp/food-roulette/src/shuffle.js",
+      "snapshot_private/sources.js",
+      "mvp/food-roulette/src/sources.js",
+      "snapshot_private/meal-scope-country.json",
+      "mvp/food-roulette/public/data/meal-scope-country.json",
+      "snapshot_private/dining-scope-census.json",
+      "mvp/food-roulette/public/data/dining-scope-census.json",
+      "snapshot_private/dietary-corrections.json",
+      "mvp/food-roulette/public/data/dietary-corrections.json",
+      "snapshot_private/package.json",
+      "mvp/food-roulette/package.json",
+      "snapshot_private/export-followup-corrections.mjs",
+      "mvp/food-roulette/scripts/export-followup-corrections.mjs",
+      "snapshot_private/followup-corrections.test.js",
+      "mvp/food-roulette/tests/followup-corrections.test.js"
+    ],
+    "frozenAt": "2026-11-04T01:08:06.041Z",
+    "priorAuditUnchangedFiles": 54,
+    "bothPreviousResearchFilesUnchanged": 134
+  }
+}

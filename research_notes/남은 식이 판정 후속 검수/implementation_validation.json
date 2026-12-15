@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-04",
+  "tests": {
+    "command": "npm test",
+    "passed": 76,
+    "failed": 0,
+    "log": "app_tests.log"
+  },
+  "reproducibility": {
+    "command": "npm run data:corrections -- --check",
+    "status": "PASS",
+    "noFilesWritten": true
+  },
+  "followupFoods": 95,
+  "followupDecisions": 419,
+  "cumulativeFoods": 134,
+  "cumulativeDecisions": 560,
+  "browser": {
+    "url": "http://127.0.0.1:5190/",
+    "observations": [
+      "Latest correction layer reloads and retains83countries2244foods",
+      "Gamja-tang detail shows pig backbone/neckbone alternatives, typical ingredients, scoped source note and Gamja-tang Maps query",
+      "Korean meals with pig exclusion: strict0/excluded10/unknown43; explicit explore43; Gamja-tang absent from full candidate list",
+      "Restored Korea/everyday/no dietaryfilters/53candidates; saved0/history8 preserved"
+    ],
+    "screenshot": "감자탕 교정 확인.png",
+    "viewport": "Default reported0width; temporary1000x900 used for screenshot, reset afterward",
+    "limits": "No actual restaurant recipe verification or physical-phone Maps handoff"
+  },
+  "deployment": "Local only; no remote deploy, commit or push"
+}

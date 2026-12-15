@@ -1,0 +1,27 @@
+{
+  "inputReferenceHashes": {
+    "b": {
+      "filename": "audit_b_reference.json",
+      "sha256": "0553feace35fd39394cc27089c73c93179c296633437957819a91da3bf193d5b",
+      "registeredAt": "2026-11-03T16:48:31.774584+00:00",
+      "authorization": "Explicit reader/parent freeze notification"
+    },
+    "a": {
+      "filename": "audit_a_reference.json",
+      "sha256": "46af81d75eefafe3d34b5f3cc353ed05bc7bc93f7bf52757b3b7b61dce8a953f",
+      "registeredAt": "2026-11-03T16:48:58.566642+00:00",
+      "authorization": "Explicit reader/parent freeze notification"
+    },
+    "c": {
+      "filename": "audit_c_reference.json",
+      "sha256": "7a8b5cf985217d22d214467d052e695d4285b6db7478ccfb24243e2a37b666be",
+      "registeredAt": "2026-11-03T16:51:54.714607+00:00",
+      "authorization": "Explicit reader/parent freeze notification"
+    }
+  },
+  "outputs": {
+    "comparison_fresh.json": "a74680415d822b5b1bd092285d1bfb947a997b08ecc9fac043d066c6a529568b",
+    "fresh_metrics.md": "d39d869b4999b945f6d56d6d1e4adb7b77939d5b00cb9c2819e028efe78cd417",
+    "compare_holdout.py": "e74dcc4b4310adad481ed29145bcd8af6edaa589d66fd28764e70d4d5115b877"
+  }
+}

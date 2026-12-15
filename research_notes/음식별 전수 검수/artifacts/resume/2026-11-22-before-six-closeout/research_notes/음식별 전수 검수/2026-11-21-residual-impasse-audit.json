@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-21",
+  "goalObjectiveUnchanged": true,
+  "completed": 2231,
+  "partial": 13,
+  "impasseCondition": "현재 허용 출처에서 명명 배합 또는 충돌 해소 원문을 확보하지 못했고 일반 전문 요리책/현장취재 확대 답변도 없다. 출처 범위 결정이나 추가 원문/접근 상태 변경이 필요하다.",
+  "consecutiveNoClosurePasses": [
+    {
+      "record": "2026-11-21-residual-publisher-access-followup.json",
+      "targets": 11,
+      "classification": "no_progress_to_required_adjudication",
+      "note": "기관성 추가 단서는 기록했으나 허용 목표 배합/충돌 해소와 실행 판정을 진전시키지 못함."
+    },
+    {
+      "record": "2026-11-21-tukun-lime-followup.json",
+      "targets": 2,
+      "classification": "no_progress_to_required_adjudication",
+      "note": "새 상세 배합은 미허용이고 공식 교재는 목표 배합을 제공하지 못함. 전체잔여13에서 같은 근거 공백 유지."
+    },
+    {
+      "record": "2026-11-21-residual-impasse-audit.json",
+      "targets": 13,
+      "classification": "no_progress_same_blocker_revalidated",
+      "note": "새 사용자 승인/원문 입력은 없고 대장13개와 검증집계,183검수입력·56현행입력 해시가 일치한다. 두 직전 목표 턴의11개+2개 조사에서 남은 근거 공백이 그대로이며 실행 중인 조회 작업을 기다리는 상태가 아니다."
+    }
+  ],
+  "blockedThresholdMet": true,
+  "requiredNextAudit": "사용자가 출처 범위를 결정하거나 새 명명 조리 원문/충돌 해소 근거가 확보되면 재개한다. 승인만으로 완료하지 않고 미채택 배합의 명명 관계·재료·9조건·실제 후보를 대조한다. 이후에도 나머지 공백은 개별 검증해야 한다.",
+  "action": "goal_blocked_confirmed",
+  "completionClaim": false,
+  "remainingRequirements": {
+    "recordedScopeChecked": 2231,
+    "partialSourceReview": 13,
+    "nameOrScopeConflicts": 6,
+    "recipeOrAuthorityGaps": 7,
+    "sourceExpansionReply": "not_received",
+    "overallReliabilityGate": "failed_preserved",
+    "liveAppApplied": false
+  },
+  "resumeSources": [
+    {
+      "foodId": "WP7_OT_053",
+      "url": "https://www.saveur.com/guatemala-food-ancient-traditions-comal/",
+      "reason": "실제 조리자와 현장 배합이 명시된 취재. 일반 현장취재를 재료 근거로 쓸 범위 승인 필요."
+    },
+    {
+      "foodId": "WP9_AS_017",
+      "url": "https://masala.tv/chinese-lemon-chicken-recipe/",
+      "reason": "요리사 귀속 배합은 직접 읽었다. 출처 범위 승인 또는 기관 권위 확인과 현재 음식의 명명 범위 대응 필요."
+    }
+  ],
+  "goalStatus": "blocked",
+  "sourceExpansionDecisionRequested": true,
+  "sourceExpansionDecisionReceived": false
+}

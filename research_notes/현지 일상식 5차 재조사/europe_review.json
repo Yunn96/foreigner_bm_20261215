@@ -1,0 +1,6252 @@
+{
+  "region": "europe",
+  "countries": [
+    "IT",
+    "FR",
+    "ES",
+    "PT",
+    "DE",
+    "GR",
+    "PL",
+    "UA",
+    "TR",
+    "GE"
+  ],
+  "metadata": {
+    "reviewDate": "2026-11-03",
+    "baseline": "mvp/food-roulette/public/data/catalog.json",
+    "scope": "Existing audited country associations, plus sourced additions; no raw held-food resurrection",
+    "notPopulationFrequencySurvey": true,
+    "defaultIncludeRequiresUsageEvidence": true,
+    "unknownIsNotRare": true
+  },
+  "sources": [
+    {
+      "id": "EU5_S001",
+      "url": "https://en.wikipedia.org/wiki/Italian_cuisine",
+      "title": "Italian cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S002",
+      "url": "https://en.wikipedia.org/wiki/French_cuisine",
+      "title": "French cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S003",
+      "url": "https://en.wikipedia.org/wiki/Spanish_cuisine",
+      "title": "Spanish cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S004",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+      "title": "Portuguese cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S005",
+      "url": "https://en.wikipedia.org/wiki/German_cuisine",
+      "title": "German cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S006",
+      "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+      "title": "Greek cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S007",
+      "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+      "title": "Polish cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S008",
+      "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+      "title": "Ukrainian cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S009",
+      "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+      "title": "Turkish cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S010",
+      "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+      "title": "Georgian cuisine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S011",
+      "url": "https://en.wikipedia.org/wiki/Steak_frites",
+      "title": "Steak frites",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S012",
+      "url": "https://en.wikipedia.org/wiki/Croque_monsieur",
+      "title": "Croque monsieur",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S013",
+      "url": "https://en.wikipedia.org/wiki/Quiche",
+      "title": "Quiche",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S014",
+      "url": "https://en.wikipedia.org/wiki/Pot-au-feu",
+      "title": "Pot-au-feu",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S015",
+      "url": "https://en.wikipedia.org/wiki/French_tacos",
+      "title": "French tacos",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S016",
+      "url": "https://en.wikipedia.org/wiki/Amatriciana",
+      "title": "Amatriciana",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S017",
+      "url": "https://en.wikipedia.org/wiki/Pizza_Margherita",
+      "title": "Pizza Margherita",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S018",
+      "url": "https://en.wikipedia.org/wiki/Bratwurst",
+      "title": "Bratwurst",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S019",
+      "url": "https://en.wikipedia.org/wiki/Spaghetti_alla_puttanesca",
+      "title": "Spaghetti alla puttanesca",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S020",
+      "url": "https://en.wikipedia.org/wiki/Lasagna",
+      "title": "Lasagna",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S021",
+      "url": "https://en.wikipedia.org/wiki/Minestrone",
+      "title": "Minestrone",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S022",
+      "url": "https://en.wikipedia.org/wiki/Jambon-beurre",
+      "title": "Jambon-beurre",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S023",
+      "url": "https://en.wikipedia.org/wiki/Steak_tartare",
+      "title": "Steak tartare",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S024",
+      "url": "https://en.wikipedia.org/wiki/Cassoulet",
+      "title": "Cassoulet",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S025",
+      "url": "https://en.wikipedia.org/wiki/Doner_kebab",
+      "title": "Doner kebab",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S026",
+      "url": "https://en.wikipedia.org/wiki/Schnitzel",
+      "title": "Schnitzel",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S027",
+      "url": "https://en.wikipedia.org/wiki/Käsespätzle",
+      "title": "Käsespätzle",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S028",
+      "url": "https://en.wikipedia.org/wiki/Maultasche",
+      "title": "Maultasche",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S029",
+      "url": "https://en.wikipedia.org/wiki/Francesinha",
+      "title": "Francesinha",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S030",
+      "url": "https://en.wikipedia.org/wiki/Bacalhau_à_Brás",
+      "title": "Bacalhau à Brás",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S031",
+      "url": "https://en.wikipedia.org/wiki/Fasolada",
+      "title": "Fasolada",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S032",
+      "url": "https://en.wikipedia.org/wiki/Moussaka",
+      "title": "Moussaka",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S033",
+      "url": "https://en.wikipedia.org/wiki/Pierogi",
+      "title": "Pierogi",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S034",
+      "url": "https://en.wikipedia.org/wiki/Ukraine",
+      "title": "Ukraine",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S035",
+      "url": "https://en.wikipedia.org/wiki/Kuru_fasulye",
+      "title": "Kuru fasulye",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S036",
+      "url": "https://en.wikipedia.org/wiki/Lahmacun",
+      "title": "Lahmacun",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S037",
+      "url": "https://en.wikipedia.org/wiki/Khachapuri",
+      "title": "Khachapuri",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S038",
+      "url": "https://en.wikipedia.org/wiki/Lentil_soup",
+      "title": "Lentil soup",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S039",
+      "url": "https://en.wikipedia.org/wiki/Patatas_bravas",
+      "title": "Patatas bravas",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S040",
+      "url": "https://en.wikipedia.org/wiki/Salmorejo",
+      "title": "Salmorejo",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S041",
+      "url": "https://en.wikipedia.org/wiki/Fabada_asturiana",
+      "title": "Fabada asturiana",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S042",
+      "url": "https://en.wikipedia.org/wiki/Cocido_madrileño",
+      "title": "Cocido madrileño",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S043",
+      "url": "https://en.wikipedia.org/wiki/Bocadillo_de_calamares",
+      "title": "Bocadillo de calamares",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S044",
+      "url": "https://en.wikipedia.org/wiki/Pastitsio",
+      "title": "Pastitsio",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S045",
+      "url": "https://en.wikipedia.org/wiki/Gemista",
+      "title": "Gemista",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S046",
+      "url": "https://en.wikipedia.org/wiki/Spanakorizo",
+      "title": "Spanakorizo",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S047",
+      "url": "https://en.wikipedia.org/wiki/Risotto",
+      "title": "Risotto",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S048",
+      "url": "https://en.wikipedia.org/wiki/Cacio_e_pepe",
+      "title": "Cacio e pepe",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S049",
+      "url": "https://en.wikipedia.org/wiki/Ribollita",
+      "title": "Ribollita",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S050",
+      "url": "https://en.wikipedia.org/wiki/Pasta_alla_Norma",
+      "title": "Pasta alla Norma",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S051",
+      "url": "https://en.wikipedia.org/wiki/Chashushuli",
+      "title": "Chashushuli",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S052",
+      "url": "https://en.wikipedia.org/wiki/Shashlik",
+      "title": "Shashlik",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S053",
+      "url": "https://en.wikipedia.org/wiki/Pasta_al_pomodoro",
+      "title": "Pasta al pomodoro",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S054",
+      "url": "https://en.wikipedia.org/wiki/Varenyky",
+      "title": "Varenyky",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S055",
+      "url": "https://en.wikipedia.org/wiki/Cabbage_roll",
+      "title": "Cabbage roll",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S056",
+      "url": "https://it.wikipedia.org/wiki/Pizza",
+      "title": "Pizza",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "Wikipedia 본문의 관련 부분 직접 열람. 요약은 한국어 번역·의역이며 섭취율 조사가 아님."
+    },
+    {
+      "id": "EU5_S057",
+      "url": "https://en.wikipedia.org/wiki/Fasolakia",
+      "title": "Fasolakia",
+      "accessed": "2026-11-03",
+      "status": "unavailable",
+      "notesKo": "영어 단독 문서 URL은 404. Greek cuisine 관련 절을 대신 열람했으며 단독 문서를 확인 완료로 세지 않음."
+    },
+    {
+      "id": "EU5_S058",
+      "url": "https://en.wikipedia.org/wiki/Prego",
+      "title": "Prego",
+      "accessed": "2026-11-03",
+      "status": "read",
+      "notesKo": "検索候補URLは米国のソースブランドを指した。ポルトガルのサンドイッチ根拠には不採用。Portuguese cuisineのprego説明のみ使用。"
+    }
+  ],
+  "reviews": [
+    {
+      "country": "IT",
+      "foodId": "WP_D051",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D052",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D053",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "staple"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S001",
+          "url": "https://en.wikipedia.org/wiki/Italian_cuisine",
+          "paraphraseKo": "북부 이탈리아에서 폴렌타와 리소토가 인기 있는 곡물 음식으로 설명됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "북부의 인기 곡물 요리라는 범위에서 수록. 단독 한 끼 또는 반찬 제공은 업소별 확인 필요.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D054",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D055",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D273",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D274",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D275",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D276",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S056",
+          "url": "https://it.wikipedia.org/wiki/Pizza",
+          "paraphraseKo": "이탈리아의 피자 판매 기반과 일상적 피자 명칭의 대표 형태인 마르게리타를 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        },
+        {
+          "sourceId": "EU5_S017",
+          "url": "https://en.wikipedia.org/wiki/Pizza_Margherita",
+          "paraphraseKo": "접시에 또는 접어 제공하는 나폴리 피자 형태.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "피자 전체의 광범위한 소비와 그 대표 형태 설명을 연결한 문맥 판정. 마르게리타만의 현지 섭취율은 없음.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D277",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S001",
+          "url": "https://en.wikipedia.org/wiki/Italian_cuisine",
+          "paraphraseKo": "카르보나라와 아마트리치아나 파스타가 라치오에서 흔히 보인다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D278",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D279",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D280",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D281",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D282",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D283",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D284",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D285",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S047",
+          "url": "https://en.wikipedia.org/wiki/Risotto",
+          "paraphraseKo": "이탈리아에서 쌀을 조리하는 가장 흔한 방식 중 하나이며 프리모 코스라고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D286",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D287",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D340",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D750",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D751",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D755",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D756",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D757",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D758",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D1159",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D1160",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D1161",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D1162",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D1163",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D1164",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D1165",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D1166",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D1167",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP_D1168",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D053",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D055",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D056",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D057",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D058",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D059",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D068",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D288",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D289",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D290",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D291",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D292",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D293",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D294",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D295",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D296",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D297",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D298",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D299",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D300",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D305",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D757",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D759",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D760",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D761",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D762",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D763",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D764",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D765",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D766",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D767",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D768",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D769",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D770",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D771",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D828",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D839",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D845",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D928",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D1169",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D1170",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D1171",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D1172",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D1173",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D1174",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D1175",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "FR",
+      "foodId": "WP_D1176",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D060",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S003",
+          "url": "https://en.wikipedia.org/wiki/Spanish_cuisine",
+          "paraphraseKo": "스페인 전역에서 흔한 기본 음식 목록에 해당 요리가 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "staple"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D061",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S003",
+          "url": "https://en.wikipedia.org/wiki/Spanish_cuisine",
+          "paraphraseKo": "스페인 전역에서 흔한 기본 음식 목록에 해당 요리가 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "staple"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D062",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S041",
+          "url": "https://en.wikipedia.org/wiki/Fabada_asturiana",
+          "paraphraseKo": "전국에서 널리 구할 수 있고 특히 겨울 점심의 큰 식사로 먹는다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D063",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D301",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S003",
+          "url": "https://en.wikipedia.org/wiki/Spanish_cuisine",
+          "paraphraseKo": "스페인 전역에서 흔한 기본 음식 목록에 해당 요리가 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "staple"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D302",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D303",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D304",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D305",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D306",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S039",
+          "url": "https://en.wikipedia.org/wiki/Patatas_bravas",
+          "paraphraseKo": "스페인 전역 식당·바에서 흔히 타파스로 제공.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "인기 근거는 있으나 감자 타파스 자체를 한 끼 본식으로 확대하지 않음.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D307",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D308",
+      "include": false,
+      "tier": "regional_specialty",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S042",
+          "url": "https://en.wikipedia.org/wiki/Cocido_madrileño",
+          "paraphraseKo": "과거 노동자 식당에서 인기였으나 이후 대중적 인기가 감소했다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "traditional_only"
+        }
+      ],
+      "reasonKo": "과거 인기를 현재의 잦은 식사로 바꾸지 않음. 마드리드 향토 음식 후보로 보존.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D309",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D310",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D311",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D312",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D313",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D314",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D315",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D316",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D319",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D327",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D772",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D773",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D774",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D775",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D776",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D777",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D778",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D779",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D829",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D902",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D903",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D907",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D908",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D909",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D910",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1052",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1177",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1178",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1179",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1180",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1181",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1182",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1183",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S043",
+          "url": "https://en.wikipedia.org/wiki/Bocadillo_de_calamares",
+          "paraphraseKo": "마드리드 대부분의 바에서 찾을 수 있는 인기 오징어 샌드위치.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "마드리드 중심의 보편적 간편식 후보. 스페인 전체 일상 빈도로 일반화하지 않음.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "ES",
+      "foodId": "WP_D1184",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D060",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D064",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S004",
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "paraphraseKo": "점심·저녁에 보통 수프를 포함하며 칼두 베르드를 흔한 수프로 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D065",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S004",
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "paraphraseKo": "염장 대구 요리는 광범위하게 먹는다고 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        },
+        {
+          "sourceId": "EU5_S030",
+          "url": "https://en.wikipedia.org/wiki/Bacalhau_à_Brás",
+          "paraphraseKo": "대구·감자·달걀을 사용하는 해당 이름의 요리를 설명.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "대구 음식군의 보편성을 특정 à Brás 변형의 빈도 증명으로 자동 전이하지 않음.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D066",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D067",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D312",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D317",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S029",
+          "url": "https://en.wikipedia.org/wiki/Francesinha",
+          "paraphraseKo": "인기를 얻었고 현재 포르투갈 전역에서 찾을 수 있는 샌드위치.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D318",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S004",
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "paraphraseKo": "주로 겨울에 먹는 흔한 포르투갈 요리라고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D319",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D320",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S004",
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "paraphraseKo": "돼지고기와 조개 요리를 인기 음식으로 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D321",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D322",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D323",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D324",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D325",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S004",
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "paraphraseKo": "인기 샌드위치이며 오늘날 그 자체로 점심이 될 수 있다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D326",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D327",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D328",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D329",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D330",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D774",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D780",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D781",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D782",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D830",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D831",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D832",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D833",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D904",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D905",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D906",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D911",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D912",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D913",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D914",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D1019",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D1185",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D1186",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D1187",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D1188",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D1189",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D1190",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PT",
+      "foodId": "WP_D1191",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D068",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D069",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D070",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D071",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D079",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D298",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D331",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D332",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D333",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D334",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D335",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S005",
+          "url": "https://en.wikipedia.org/wiki/German_cuisine",
+          "paraphraseKo": "베를린·함부르크·루르의 인기 소시지 메뉴로 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D336",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D337",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D338",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D339",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D340",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D341",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D342",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D343",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D344",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D372",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D834",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D835",
+      "include": false,
+      "tier": "regional_specialty",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S027",
+          "url": "https://en.wikipedia.org/wiki/Käsespätzle",
+          "paraphraseKo": "독일 남부와 인접 문화권의 전통 치즈 슈페츨레이며 곁들임과 제공을 설명.",
+          "shortQuote": "",
+          "evidenceType": "traditional_only"
+        }
+      ],
+      "reasonKo": "남부 지역 식사 형태는 확인. 현재 자주 먹는 정도는 이번 문서로 확정하지 않음.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D836",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D837",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D838",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S026",
+          "url": "https://en.wikipedia.org/wiki/Schnitzel",
+          "paraphraseKo": "독일에서는 버섯 소스 슈니첼과 동독 소시지 변형을 구분.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "기존 classic veal 범위의 실제 흔함이 확인되지 않음. 일반 슈니첼의 인기를 이 송아지고기 변형에 전이하지 않음.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D839",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D840",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D841",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D842",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D843",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D844",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D845",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D915",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D916",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D917",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D1192",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D1193",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D1194",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D1195",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D1196",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D1197",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D1198",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "DE",
+      "foodId": "WP_D1199",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D072",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D073",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D074",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D075",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D084",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D345",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S032",
+          "url": "https://en.wikipedia.org/wiki/Moussaka",
+          "paraphraseKo": "발칸·중동에 흔한 요리이며 그리스의 층진 뜨거운 식사 형태를 별도로 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "문화권의 보편성과 그리스 형태를 결합. 그리스만의 빈도 수치나 독점 기원 주장이 아님.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D346",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S044",
+          "url": "https://en.wikipedia.org/wiki/Pastitsio",
+          "paraphraseKo": "흔한 음식이며 샐러드를 곁들인 메인으로 자주 제공한다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D347",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S006",
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "paraphraseKo": "그리스의 흔한 길거리 식사로 수블라키와 기로스를 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D348",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S006",
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "paraphraseKo": "그리스의 흔한 길거리 식사로 수블라키와 기로스를 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D349",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D350",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D351",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D352",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D353",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D354",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S006",
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "paraphraseKo": "그리스식 아침 메뉴의 예시에 등장.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "확보한 이용 근거가 아침 식사 맥락이라 점심·저녁 기본 후보와 분리.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D355",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D356",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D357",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D358",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D359",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S006",
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "paraphraseKo": "그리스식 아침 메뉴의 예시에 등장.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "확보한 이용 근거가 아침 식사 맥락이라 점심·저녁 기본 후보와 분리.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D388",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D421",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D859",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D866",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S046",
+          "url": "https://en.wikipedia.org/wiki/Spanakorizo",
+          "paraphraseKo": "그리스 시금치·쌀 본식이며 전형적인 시골 음식으로 설명.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "본식 여부는 확인했으나 전형적 향토 음식이라는 말만으로 현재 빈도를 확정하지 않음.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D867",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D868",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D869",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D870",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S006",
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "paraphraseKo": "라데라가 전형적 가정식이며 파솔라키아·브리암을 그 범주의 요리로 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "같은 문서의 전형적 가정식 범주와 명시된 구성원을 연결. 개별 음식의 섭취율은 없음.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D871",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S006",
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "paraphraseKo": "라데라가 전형적 가정식이며 파솔라키아·브리암을 그 범주의 요리로 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "같은 문서의 전형적 가정식 범주와 명시된 구성원을 연결. 개별 음식의 섭취율은 없음.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D872",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D873",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D874",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D875",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D876",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D877",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D878",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D879",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D1200",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D1201",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D1202",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D1203",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D1204",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D1205",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D1206",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D1207",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GR",
+      "foodId": "WP_D1208",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D076",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "폴란드의 인기 국민 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D077",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "폴란드의 인기 국민 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D078",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "폴란드의 인기 국민 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D079",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D081",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D083",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D333",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D360",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "폴란드의 인기 국민 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D361",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "폴란드의 인기 국민 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D362",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "공공 식당이 보급한 인기 요리의 역사와 현재 패티 구성을 설명.",
+          "shortQuote": "",
+          "evidenceType": "traditional_only"
+        }
+      ],
+      "reasonKo": "역사적 보급 서술만으로 현재의 섭취 빈도를 확정하지 않음.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D363",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "폴란드의 인기 국민 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D364",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "폴란드의 인기 국민 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D365",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D366",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "폴란드의 인기 국민 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D367",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D368",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D369",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D370",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "현재까지 인기 있는 길거리 샌드위치라고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D371",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D372",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D845",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D846",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D847",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D849",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D850",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D851",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D880",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "폴란드의 인기 국민 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D881",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D882",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D883",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D884",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D885",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D886",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D887",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D1209",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D1210",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D1211",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D1212",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S007",
+          "url": "https://en.wikipedia.org/wiki/Polish_cuisine",
+          "paraphraseKo": "폴란드의 인기 국민 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D1213",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D1214",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D1215",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "PL",
+      "foodId": "WP_D1216",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D079",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D080",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S034",
+          "url": "https://en.wikipedia.org/wiki/Ukraine",
+          "paraphraseKo": "우크라이나의 인기 전통 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        },
+        {
+          "sourceId": "EU5_S008",
+          "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+          "paraphraseKo": "현지 수프·본식 목록에서 같은 음식을 설명.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D081",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D082",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D083",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D373",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D374",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D375",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D376",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D377",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D378",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D379",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D380",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D381",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D382",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D383",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D384",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D385",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D386",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D387",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D798",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D799",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D800",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D801",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D802",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D803",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D804",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D805",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D806",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D807",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D808",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S034",
+          "url": "https://en.wikipedia.org/wiki/Ukraine",
+          "paraphraseKo": "우크라이나의 인기 전통 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        },
+        {
+          "sourceId": "EU5_S008",
+          "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+          "paraphraseKo": "현지 수프·본식 목록에서 같은 음식을 설명.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D809",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D810",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D811",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D812",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D845",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S034",
+          "url": "https://en.wikipedia.org/wiki/Ukraine",
+          "paraphraseKo": "우크라이나의 인기 전통 음식 목록에 명시됨.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        },
+        {
+          "sourceId": "EU5_S008",
+          "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+          "paraphraseKo": "현지 수프·본식 목록에서 같은 음식을 설명.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D1217",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D1218",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D1219",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D1220",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D1221",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D1222",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "UA",
+      "foodId": "WP_D1223",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D084",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D085",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D086",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S036",
+          "url": "https://en.wikipedia.org/wiki/Lahmacun",
+          "paraphraseKo": "튀르키예에서 흔한 변형이며 현지 음식 문화에 인기 있다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D087",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D088",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S009",
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "paraphraseKo": "콩류와 곡물을 결합한 가정 식사가 전형적이라고 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        },
+        {
+          "sourceId": "EU5_S035",
+          "url": "https://en.wikipedia.org/wiki/Kuru_fasulye",
+          "paraphraseKo": "쌀·불구르와 함께 자주 제공되는 콩 스튜라고 설명.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "전형적 가정식 형태와 자주 제공되는 콩 스튜의 구성으로 연결. 국민 음식이라는 명칭만으로 선택하지 않음.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D095",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D345",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D351",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D356",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D388",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D389",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S009",
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "paraphraseKo": "많은 전문 식당이 제공하는 음식 예시에 해당 메뉴가 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "흔한 외식과 전문 식당 문맥의 후보. 전국 가정에서의 섭취 빈도는 확인하지 않음.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D390",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D391",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S009",
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "paraphraseKo": "식사는 보통 수프로 시작하며 가장 흔한 수프 목록에 해당 이름을 수록.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D392",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D393",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D395",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S032",
+          "url": "https://en.wikipedia.org/wiki/Moussaka",
+          "paraphraseKo": "비교 음식으로 카르느야르크를 튀르키예에서 인기 있는 요리라고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D396",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S009",
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "paraphraseKo": "칠브르는 튀르키예 아침 특선으로 설명.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "reasonKo": "이번에 확인한 근거는 아침 식사 맥락.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D418",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D421",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D852",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S009",
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "paraphraseKo": "크스르는 매우 인기 있는 메제·사이드로 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "인기여도 메제·반찬이라는 용도를 유지하고 단독 점심·저녁 후보와 분리.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D853",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D854",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D855",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D856",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S009",
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "paraphraseKo": "식사는 보통 수프로 시작하며 가장 흔한 수프 목록에 해당 이름을 수록.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D857",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S009",
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "paraphraseKo": "식사는 보통 수프로 시작하며 가장 흔한 수프 목록에 해당 이름을 수록.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D858",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D859",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S009",
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "paraphraseKo": "많은 전문 식당이 제공하는 음식 예시에 해당 메뉴가 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "흔한 외식과 전문 식당 문맥의 후보. 전국 가정에서의 섭취 빈도는 확인하지 않음.",
+      "confidence": "contextual"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D860",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D861",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D862",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D863",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D864",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D865",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D867",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D1224",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D1225",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D1226",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D1227",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D1228",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D1229",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D1230",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S009",
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "paraphraseKo": "식사는 보통 수프로 시작하며 가장 흔한 수프 목록에 해당 이름을 수록.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D1231",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D1232",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "TR",
+      "foodId": "WP_D1233",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D089",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S037",
+          "url": "https://en.wikipedia.org/wiki/Khachapuri",
+          "paraphraseKo": "조지아의 주식이며 식당과 길거리 모두에서 인기가 있다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "staple"
+        }
+      ],
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D090",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D091",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "로비오는 서부 조지아에서 인기 있는 콩 스튜라고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "서부 조지아 범위의 인기 식사 후보. 모든 지역에 동일하게 일반화하지 않음.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D092",
+      "include": false,
+      "tier": "side_or_component",
+      "mealRoles": [
+        "side"
+      ],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 반찬·전채·소스에 해당. 한 끼 본식의 기본 후보와 분리. 함께 먹는 식사 구성 여부는 추후 별도 연결.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D397",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D398",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D399",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D400",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D401",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D402",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D403",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D404",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D405",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D406",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D407",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D408",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D409",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D410",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D411",
+      "include": false,
+      "tier": "snack_dessert_breakfast",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 분류상 디저트·아침·의례 범주. 점심·저녁 기본 후보와 분리하며, 음식 사실이나 인기도를 부정하지 않음.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D412",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D783",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D784",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D785",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D786",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D787",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D788",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D789",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D790",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D791",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D792",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D793",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D794",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "가장 인기 있는 조지아 고기 요리 목록에 해당 음식이 포함.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "reasonKo": "문서의 인기 고기 요리 목록에 근거. 계절·지역·행사별 편차와 일별 빈도는 미확인.",
+      "confidence": "explicit"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D795",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D796",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D797",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D1234",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D1235",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D1236",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D1237",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D1238",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D1239",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D1240",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D1241",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "GE",
+      "foodId": "WP_D1242",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [],
+      "usageEvidence": [],
+      "reasonKo": "기존 감사 적용 음식의 국가 연결은 보존. 이번 열람에서 이 음식의 대중적 점심·저녁 이용을 충분히 확인하지 못해 기본 후보에서는 보류. 드물게 먹는다는 뜻이 아님.",
+      "confidence": "unverified"
+    },
+    {
+      "country": "IT",
+      "foodId": "WP5_EU_001",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S001",
+          "url": "https://en.wikipedia.org/wiki/Italian_cuisine",
+          "paraphraseKo": "아마트리치아나 파스타가 라치오에서 흔히 발견된다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "IT",
+      "foodId": "WP5_EU_002",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S001",
+          "url": "https://en.wikipedia.org/wiki/Italian_cuisine",
+          "paraphraseKo": "캄파니아 부분에서 푸타네스카를 인기 있는 파스타 요리로 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "IT",
+      "foodId": "WP5_EU_003",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S001",
+          "url": "https://en.wikipedia.org/wiki/Italian_cuisine",
+          "paraphraseKo": "토마토 파스타는 이탈리아 전역에서 흔하다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        },
+        {
+          "sourceId": "EU5_S053",
+          "url": "https://en.wikipedia.org/wiki/Pasta_al_pomodoro",
+          "paraphraseKo": "빠르고 가벼운 파스타 음식으로 설명.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "confidence": "contextual",
+      "reasonKo": "흔한 토마토 파스타 범주와 이 명칭의 식사 구성을 연결. 개별 업소 조리 내용은 미확인."
+    },
+    {
+      "country": "IT",
+      "foodId": "WP5_EU_004",
+      "include": false,
+      "tier": "usage_unverified",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S020",
+          "url": "https://en.wikipedia.org/wiki/Lasagna",
+          "paraphraseKo": "이탈리아 전역에 지역 변형이 있는 겹겹이 쌓아 굽는 본식.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "confidence": "contextual",
+      "reasonKo": "흔한 메뉴의 누락 후보로 음식 사실을 수록하되, 이번 확보 문구만으로 현재 대중적 식사 빈도를 확정하지 않음."
+    },
+    {
+      "country": "FR",
+      "foodId": "WP5_EU_005",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S011",
+          "url": "https://en.wikipedia.org/wiki/Steak_frites",
+          "paraphraseKo": "프랑스와 벨기에 브라세리에서 흔히 제공하는 소고기·감자튀김 본식.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "FR",
+      "foodId": "WP5_EU_006",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S015",
+          "url": "https://en.wikipedia.org/wiki/French_tacos",
+          "paraphraseKo": "론알프 청년층의 인기가 프랑스 다른 지역으로 확산된 현지 패스트푸드 본식.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "FR",
+      "foodId": "WP5_EU_007",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S022",
+          "url": "https://en.wikipedia.org/wiki/Jambon-beurre",
+          "paraphraseKo": "프랑스에서 매일 대량 판매되는 햄·버터 샌드위치라고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "DE",
+      "foodId": "WP5_EU_008",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S005",
+          "url": "https://en.wikipedia.org/wiki/German_cuisine",
+          "paraphraseKo": "가장 인기 있고 흔한 독일 소시지 종류 중 하나로 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        },
+        {
+          "sourceId": "EU5_S018",
+          "url": "https://en.wikipedia.org/wiki/Bratwurst",
+          "paraphraseKo": "독일 소시지 본식이며 지역별 접시·빵 제공을 설명.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "DE",
+      "foodId": "WP5_EU_009",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S025",
+          "url": "https://en.wikipedia.org/wiki/Doner_kebab",
+          "paraphraseKo": "현대 샌드위치가 베를린과 연결되며 독일 여러 도시에서 인기 패스트푸드라고 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "DE",
+      "foodId": "WP5_EU_010",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S005",
+          "url": "https://en.wikipedia.org/wiki/German_cuisine",
+          "paraphraseKo": "베를린 음식 설명에서 슈니첼이 인기가 있다고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        },
+        {
+          "sourceId": "EU5_S026",
+          "url": "https://en.wikipedia.org/wiki/Schnitzel",
+          "paraphraseKo": "독일 식당의 비너 아트 형태와 흔한 돼지고기 사용·감자튀김 제공을 설명.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "confidence": "contextual",
+      "reasonKo": "인기 슈니첼 범주와 독일 식당의 해당 형태를 결합. classic veal Jägerschnitzel와 별개."
+    },
+    {
+      "country": "TR",
+      "foodId": "WP5_EU_011",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S009",
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "paraphraseKo": "많은 음식점이 전문으로 하는 메뉴에 도네르를 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        },
+        {
+          "sourceId": "EU5_S025",
+          "url": "https://en.wikipedia.org/wiki/Doner_kebab",
+          "paraphraseKo": "터키의 수직 회전구이 고기 요리로 설명.",
+          "shortQuote": "",
+          "evidenceType": "meal_context"
+        }
+      ],
+      "confidence": "contextual",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "TR",
+      "foodId": "WP5_EU_012",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S009",
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "paraphraseKo": "가장 흔한 수프 중 렌틸 수프를 명시하고 일반 식사 시작 코스로 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "UA",
+      "foodId": "WP5_EU_013",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S033",
+          "url": "https://en.wikipedia.org/wiki/Pierogi",
+          "paraphraseKo": "우크라이나에서 인기 국민 음식이자 흔한 일상 식사로 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "UA",
+      "foodId": "WP5_EU_014",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S008",
+          "url": "https://en.wikipedia.org/wiki/Ukrainian_cuisine",
+          "paraphraseKo": "국민적 선호 음식이며 전통 우크라이나 식당의 흔한 식사라고 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "PT",
+      "foodId": "WP5_EU_015",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S004",
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "paraphraseKo": "인기 소고기 롤빵이며 그 자체로 점심이 될 수 있다고 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "PT",
+      "foodId": "WP5_EU_016",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S004",
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "paraphraseKo": "인기 해산물로 정어리, 특히 sardinhas assadas를 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "GE",
+      "foodId": "WP5_EU_017",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "인기 고기 요리 목록에 토마토 기반 소고기 스튜를 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "GE",
+      "foodId": "WP5_EU_018",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S010",
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "paraphraseKo": "인기 고기 요리 목록에 불에 익힌 고기인 므츠바디를 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "IT",
+      "foodId": "WP5_EU_019",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S001",
+          "url": "https://en.wikipedia.org/wiki/Italian_cuisine",
+          "paraphraseKo": "양파와 볶은 송아지 간을 베네치아에서 특히 인기 있는 요리로 설명.",
+          "shortQuote": "",
+          "evidenceType": "explicit_popular"
+        }
+      ],
+      "confidence": "explicit",
+      "reasonKo": "대중성 또는 보편적 이용 문맥과 식사 형태를 함께 확인한 후보. 전국 모든 지역·주민의 일별 섭취 빈도나 실제 업소 안전성 보장은 아님."
+    },
+    {
+      "country": "GR",
+      "foodId": "WP5_EU_020",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S006",
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "paraphraseKo": "전형적 가정식 라데라의 채소로 완두콩을 들고 아라카스를 해당 요리로 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "confidence": "contextual",
+      "reasonKo": "전형적 가정식 범주와 명시된 요리의 연결. 독립적인 섭취 빈도 수치는 없음."
+    },
+    {
+      "country": "GR",
+      "foodId": "WP5_EU_021",
+      "include": true,
+      "tier": "everyday_meal",
+      "mealRoles": [
+        "lunch",
+        "dinner",
+        "main"
+      ],
+      "usageEvidence": [
+        {
+          "sourceId": "EU5_S006",
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "paraphraseKo": "전형적 가정식 라데라의 채소로 오크라를 들고 바미에스를 그 범주로 명시.",
+          "shortQuote": "",
+          "evidenceType": "explicit_common"
+        }
+      ],
+      "confidence": "contextual",
+      "reasonKo": "전형적 가정식 범주와 명시된 요리의 연결. 개별 음식의 실제 주문 빈도는 미확인."
+    }
+  ],
+  "countryAssociationAdditions": []
+}

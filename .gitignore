@@ -1,0 +1,9 @@
+.DS_Store
+
+# Local environment and SSH host keys
+.env
+.env.*
+!.env.example
+.local/
+ops/ssh_config
+ops/known_hosts

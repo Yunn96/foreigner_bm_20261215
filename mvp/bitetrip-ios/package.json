@@ -1,0 +1,18 @@
+{
+  "name": "bitetrip-ios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BiteTrip iOS app: the reviewed web app bundled offline in a Capacitor shell",
+  "scripts": {
+    "www": "rm -rf www.next && python3 ../../ops/bitetrip/package.py ../food-roulette www.next --target ios ${BITETRIP_SUPPORT_EMAIL:+--support-email \"$BITETRIP_SUPPORT_EMAIL\"} ${BITETRIP_SHARE_BASE:+--share-base \"$BITETRIP_SHARE_BASE\"} ${BITETRIP_RELEASE:+--require-contact} $([ -d www ] && echo --reuse-images www) && rm -rf www && mv www.next www",
+    "sync": "cap sync ios",
+    "build:sim": "xcodebuild -workspace ios/App/App.xcworkspace -scheme App -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build/sim build"
+  },
+  "dependencies": {
+    "@capacitor/core": "7.6.11",
+    "@capacitor/ios": "7.6.11"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.6.11"
+  }
+}

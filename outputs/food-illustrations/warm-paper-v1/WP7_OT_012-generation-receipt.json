@@ -1,0 +1,21 @@
+{
+  "id": "WP7_OT_012",
+  "basePromptSha256": "559000a1eb5e339f44a572c3afde501256da63d4590bf89edfb362b233e35383",
+  "sourceUrls": [
+    "https://en.wikipedia.org/wiki/Ghanaian_cuisine",
+    "https://csirspace.foodresearchgh.org/bitstream/1/207/1/HS_2_3_Dovlo.pdf"
+  ],
+  "scope": "Representative visual morphology based on existing source-linked partial facts and additional descriptions; no ingredient-data correction or claim of recipe completeness or dietary suitability.",
+  "prompt": "Use case: stylized-concept. Create ONE standalone food illustration for BiteTrip. Style reference only: attached warm-paper board. Use soft gouache brushwork, fine paper grain inside objects, warm ivory ceramics where appropriate, natural appetizing colors, friendly rounded shapes and refined editorial clarity. Do not copy its four-panel layout or unrelated foods. No text, flags, logos, hands, faces, utensils or decorative ingredients. Single whole food/serving centered in a square canvas, 15 percent clear padding, transparent background with no paper rectangle or circle. Three-quarter overhead view; characteristic silhouette and preparation must read at 96px. No photograph, heavy outlines or shiny 3D. Do not make different foods into the same generic bowl. The art is one representative preparation, not proof of ingredients, absence, completeness or dietary suitability.\nSubject identity: Fonfom (Fonfom). Local names: . Cultural context: GH. Food categories: main.\nDepict the recognizable traditional serving shape of this specifically named food. Choose ONE coherent representative preparation. Preserve its distinct texture, silhouette, cooking method and serving form. Do not turn bread/pastry/grilled food into a soup bowl. Keep accompaniments minimal.\nExisting partial ingredient evidence for context (do not place every ingredient visibly; optional and regional alternatives are NOT all simultaneously present): {\"core\":[\"maize\"]}.\nUse the documented central ingredients as context. Do not invent ingredient absence or dietary labels. Where versions vary, choose one visually coherent form rather than combining all versions.\nOnly create this ONE food image; no collage. Reproduce the warm-paper reference art direction, not any unrelated dish in it.\nVisual form clarification for this one representative illustration: Fonfom representative: smooth pale maize-dough balls on a plain plate, boiled and pounded appearance. No whole kernels or assumed fillings.",
+  "referenced_image_paths": [
+    "/Users/jeongyun_shin/foreigner_bm/outputs/food-illustration-styles/retro-refinement/b-warm-print.png"
+  ],
+  "transparent_background": true,
+  "sourceRead": {
+    "publisher": "Food Research Institute, Ghana; Florence E. Dovlo, Maize in the Ghanaian Diet",
+    "section": "22. Fonfom (Akan)",
+    "access": "Search-indexed excerpt read; direct PDF fetch failed (502/TLS). Not counted as a directly verified original.",
+    "observation": "Excerpt describes fermented refined maize dough repeatedly boiled and pounded, finally formed into balls.",
+    "limitation": "Illustration uses this described representative form; original PDF verification remains incomplete."
+  }
+}

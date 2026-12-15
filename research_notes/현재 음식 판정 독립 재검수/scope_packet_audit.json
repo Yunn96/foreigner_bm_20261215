@@ -1,0 +1,583 @@
+{
+  "createdAt": "2026-11-10T14:23:50.752233+00:00",
+  "status": "AUDIT_INSTRUMENT_DEFECT_RECORDED_NOT_APP_DEFECT",
+  "allPacketScopeOmissions": 35,
+  "materialOmissions": 3,
+  "scopeAmbiguities": 2,
+  "specificQualifiersIndependentlyRecovered": 5,
+  "genericBoundariesEquivalent": 25,
+  "overlapNote": "Initial refs remain judgments of supplied names/scopes. Never overwrite them. All315 comparisons retain these scope limits; scope addenda are post-reference adjudications and not original blind judgments.",
+  "cases": [
+    {
+      "foodId": "WP_D1220",
+      "nameEn": "Kulish (Ukrainian millet form)",
+      "verbatimCurrentScope": "도입부가 별도로 정의한 Ukrainian millet형. Belarus flour형이나 역사적 우유·메밀·옥수수 변형은 합치지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "우크라이나 기장형을 판독. 벨라루스 밀가루형 제외. 원문 сало의 종은 필수로 고정되지 않음.",
+        "namedVariants": [
+          "milk",
+          "whey",
+          "buttermilk",
+          "fish addition"
+        ]
+      },
+      "assessment": "material",
+      "reason": "Intro-only Ukrainian millet form omitted; historical milk/fish variants in B reference exceed explicit operational boundary. Keep salo/onion/garlic intro evidence; do not add historical-variant holds.",
+      "likeForLikeWithoutAddendum": false
+    },
+    {
+      "foodId": "WP7_EU_018",
+      "nameEn": "Waterzooi",
+      "verbatimCurrentScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Waterzooi 전체 이름에 fish/chicken 완결 OR가 명시됨.",
+        "namedVariants": [
+          "fish / Viszooitje",
+          "chicken / Kippenwaterzooi"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP7_EU_146",
+      "nameEn": "Paprikás krumpli",
+      "verbatimCurrentScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "Shared identity but sources differ on sausage-free side versus sausage main-course form; no form qualifier in packet.",
+        "namedVariants": [
+          "sausage main course",
+          "potato side dish",
+          "bacon variant",
+          "sour-cream salad accompaniment"
+        ]
+      },
+      "assessment": "ambiguity",
+      "reason": "Current generic named partial form and source main-course row vs broader international side-dish definition. No sausage-form qualifier. Preserve cross-source scope uncertainty.",
+      "likeForLikeWithoutAddendum": false
+    },
+    {
+      "foodId": "WP5_ASX_024",
+      "nameEn": "Ohn no khao swe",
+      "verbatimCurrentScope": "명명된 음식의 출처상 부분 구성. 모든 지역·업소·레시피의 완전한 구성은 아니다.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Burmese coconut chicken noodle dish; aliases resolved through accented article title.",
+        "namedVariants": [
+          "evaporated-milk substitution",
+          "shwe taung dry variation"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D1079",
+      "nameEn": "Kānga waru",
+      "verbatimCurrentScope": "Wikipedia 해당 문서·행의 명시 구성. typical/optional/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Kānga waru preparation의 재료를 사용.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D516",
+      "nameEn": "Sosatie",
+      "verbatimCurrentScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "generic Sosatie. 일반 meat와 usually lamb 및 여러 예시를 구별.",
+        "namedVariants": [
+          "lamb",
+          "beef",
+          "chicken"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP7_AS_005",
+      "nameEn": "Maeun-tang",
+      "verbatimCurrentScope": "Wikipedia의 명명된 부분 구성이며 모든 업소·레시피를 대표하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Fish maeun-tang; additional shellfish and undefined infobox meat are separated.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP6_OT_006",
+      "nameEn": "Saudi Bukhari rice",
+      "verbatimCurrentScope": "Wikipedia 명명 음식의 부분 구성. 모든 변형과 업소 조리법을 대표하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "Saudi Bukhari rice 행은 식별했지만 meat의 종은 명시하지 않음.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D656",
+      "nameEn": "Mala xiang guo",
+      "verbatimCurrentScope": "Wikipedia의 해당 조리 설명 또는 명명된 변형. optional/typical/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "Customer-selected mixed stir-fry; no fixed protein recipe.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP7_OT_099",
+      "nameEn": "Dwida",
+      "verbatimCurrentScope": "해당 국가·지역의 문서 명명 음식. 일부 재료만 기록하며 모든 레시피를 대표하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "Dwida는 파스타명이며 Jijel·Annaba 조리형을 구별. Algeria 국가는 둘 중 하나를 선택하지 않음.",
+        "namedVariants": [
+          "Jijel chicken/kadid",
+          "Annaba milk soup"
+        ]
+      },
+      "assessment": "ambiguity",
+      "reason": "Current generic national/regional wording does not identify Jijel vs Annaba while ingredients select Jijel. Exact scope unresolved; do not label historical fail a confirmed excess without selecting or naming form.",
+      "likeForLikeWithoutAddendum": false
+    },
+    {
+      "foodId": "WP_D771",
+      "nameEn": "Pommes Anna",
+      "verbatimCurrentScope": "Wikipedia의 기재 구성 또는 이름에 적은 구체 형태만. 완전 레시피가 아니며 optional에는 선택 성분과 대안군을 포함한다. 일반형 전체의 고정 배합으로 간주하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "기본 Pommes Anna와 추가 변형을 구분.",
+        "namedVariants": [
+          "cheese",
+          "artichoke/truffle/mushroom"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D571",
+      "nameEn": "Tiradito",
+      "verbatimCurrentScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Raw-fish tiradito; stylized mollusc and onion variants remain separate.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D145",
+      "nameEn": "Lamington",
+      "verbatimCurrentScope": "Wikipedia described composition, not every recipe or venue. 호주의 사각 케이크에 초콜릿 소스를 입히고 말린 코코넛을 묻힌 디저트.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "두 명명 케이크 바탕의 완결 OR를 연결 정의로 분해. 버터·크림은 모든 가지의 필수가 아님.",
+        "namedVariants": [
+          "butter-cake base",
+          "sponge-cake base",
+          "cream or jam sandwich"
+        ]
+      },
+      "assessment": "qualifier_recovered",
+      "reason": "Australian square cake description omitted; reader recovered cake identities independently.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D010",
+      "nameEn": "Tonkatsu",
+      "verbatimCurrentScope": "Wikipedia described composition, not every recipe or venue",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Pork tonkatsu; other meats in the katsu family are excluded.",
+        "namedVariants": [
+          "cheese-stuffed tonkatsu",
+          "katsudon serving"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP7_OT_021",
+      "nameEn": "Ndizi nyama",
+      "verbatimCurrentScope": "해당 국가·지역의 문서 명명 음식. 일부 재료만 기록하며 모든 레시피를 대표하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "문서 내 정확한 ndizi-nyama 구절은 확인. 요리법·종은 매우 부분적.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D622",
+      "nameEn": "Afghan biscuit",
+      "verbatimCurrentScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "뉴질랜드 Afghan biscuit 명명 범위.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D163",
+      "nameEn": "Tteokguk",
+      "verbatimCurrentScope": "Wikipedia described composition; partial; not every variant or restaurant",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "Generic tteokguk, with general broth examples and variable garnish; no specific variant selected.",
+        "namedVariants": [
+          "beef",
+          "chicken",
+          "pork",
+          "pheasant",
+          "seafood broth"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D1011",
+      "nameEn": "Papadzules",
+      "verbatimCurrentScope": "Wikipedia 해당 문서·행의 명시 구성. typical/optional/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "현대 Papadzules의 명명된 기본 조리 설명.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP5_EU_003",
+      "nameEn": "Pasta al pomodoro",
+      "verbatimCurrentScope": "명시한 Wikipedia 조리 형태의 부분 구성. 나라 전체의 모든 레시피와 실제 업소에 적용하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "일반 이름의 파스타와 typical sauce. 특정 면 종류 미지정.",
+        "namedVariants": [
+          "water dough",
+          "egg dough"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP8_OT_002",
+      "nameEn": "Nigerian chicken shawarma",
+      "verbatimCurrentScope": "Africa 절에 명명된 Nigerian chicken shawarma형만. beef/combo 대안은 별도이며 레바논 샌드위치형의 양파·토마토·타히니를 상속하지 않음. 채소·소스는 지역 일반 설명이므로 typical로 기록.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Precisely Nigerian chicken shawarma; beef/combo main meats excluded from this named scope.",
+        "namedVariants": []
+      },
+      "assessment": "material",
+      "reason": "Current named Nigerian chicken form explicitly treats regional vegetable/sauce claims as typical; source-level unconditional wording must be adjudicated separately from an actual observed form. P008 definite reference is not like-for-like.",
+      "likeForLikeWithoutAddendum": false
+    },
+    {
+      "foodId": "WP5_EUX_012",
+      "nameEn": "Rösti",
+      "verbatimCurrentScope": "이 문서의 해당 지역·이름에 적은 형태만. 대안·곁들임은 필수로 합산하지 않는 부분 구성 모델.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Potato rösti, with additions and separately served meal combinations distinguished.",
+        "namedVariants": [
+          "plain",
+          "bacon or cheese additions",
+          "egg or veal-sausage serving"
+        ]
+      },
+      "assessment": "qualifier_recovered",
+      "reason": "Accompaniments-not-required rule omitted verbatim but supplied protocol and reader retained it.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D036",
+      "nameEn": "Klepon",
+      "verbatimCurrentScope": "Wikipedia described composition, not every recipe or venue",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "전통 기본형과 현대 변형을 분리. Malaysia라는 문맥으로 변형을 제거하거나 강제 선택하지 않음.",
+        "namedVariants": [
+          "traditional",
+          "cheese",
+          "salted egg",
+          "bolognese"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP5_EUX_025",
+      "nameEn": "Șaormă (Romanian shawarma association)",
+      "verbatimCurrentScope": "루마니아의 샤와르마 문화연결과 일반 회전구이 육류형. 루마니아식 특정 소스·감자튀김 배합은 검증되지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "Romanian 문서는 이름·현지 연결만 확인. 성분은 global Shawarma 범위이며 특정 Romanian recipe를 식별하지 못함.",
+        "namedVariants": [
+          "meat alternatives",
+          "falafel alternative",
+          "Middle Eastern sauce styles"
+        ]
+      },
+      "assessment": "material",
+      "reason": "Current explicit general rotisserie-meat form omitted. Broad falafel alternative in supplied-name reference does not refute current meat-form exclusions.",
+      "likeForLikeWithoutAddendum": false
+    },
+    {
+      "foodId": "WP_D1285",
+      "nameEn": "Kosua ne meko",
+      "verbatimCurrentScope": "Wikipedia Kosua ne meko의 인용 위치에 기술된 부분 구성. 원문에 이름 붙은 조리형·대안·일반 성분 범위를 보존하며 모든 레시피나 업소 배합이 아님. ",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "Egg-and-pepper dish identified; typical meko is separately sourced.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D093",
+      "nameEn": "Tabbouleh",
+      "verbatimCurrentScope": "Wikipedia described composition, not every recipe or venue",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "General tabbouleh; the country does not select a grain variant.",
+        "namedVariants": [
+          "semolina substitution",
+          "lettuce addition"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D389",
+      "nameEn": "Gözleme",
+      "verbatimCurrentScope": "Wikipedia 문서의 명시 구성. optional/typical/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "종류를 지정하지 않은 stuffed turnover. 충전물 목록은 비완결 선택 목록.",
+        "namedVariants": [
+          "meat",
+          "seafood",
+          "cheese",
+          "vegetable",
+          "egg"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP7_OT_047",
+      "nameEn": "Spaghetti a la Dominicana",
+      "verbatimCurrentScope": "해당 국가·지역의 문서 명명 음식. 일부 재료만 기록하며 모든 레시피를 대표하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "Spaghetti with explicitly Dominican salami; narrower national ingredient definition used.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D1120",
+      "nameEn": "Bún ốc",
+      "verbatimCurrentScope": "해당 Wikipedia 위치의 명명 구성/선택한 조리형. core는 이 진술에 한정하며 전체 음식명·모든 레시피·실제 업소로 확대하지 않는다.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Snail-noodle dish with hot/cold service; caption additions remain optional scope.",
+        "namedVariants": [
+          "hot broth",
+          "separate cold broth",
+          "added pork ribs"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP9_AS_019",
+      "nameEn": "Gobi Manchurian with gravy",
+      "verbatimCurrentScope": "인도 중국 요리의 인기 콜리플라워형 중 밥과 함께 먹는 그레이비 식사형. 드라이 안주형과 닭고기형을 분리하며 채식 명칭만으로 식이 적합성을 확정하지 않는다.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Cauliflower gobi with gravy; chicken/prawn/paneer Manchurian are different named forms.",
+        "namedVariants": []
+      },
+      "assessment": "qualifier_recovered",
+      "reason": "Gravy/cauliflower distinction was omitted verbatim but exact English name retained it and reader separated chicken/dry variants.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D105",
+      "nameEn": "Shiro",
+      "verbatimCurrentScope": "Wikipedia described composition, not every recipe or venue. 에티오피아·에리트레아의 콩가루 스튜. 채식이라는 설명과 버터·육류 변형 설명이 함께 있어 변형 확인이 필요하다.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "General shiro includes named non-vegan variants; they are not required in plain shiro.",
+        "namedVariants": [
+          "tegabino",
+          "bozena",
+          "fit-fit"
+        ]
+      },
+      "assessment": "qualifier_recovered",
+      "reason": "Shiro vegan base/butter/meat-variant scope omitted; reader independently kept variants possible.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP5_OTX_037",
+      "nameEn": "Sabich",
+      "verbatimCurrentScope": "명명한 국가·조리형의 부분 구성. 대안이나 가변 토핑을 모든 조리법의 핵심 성분으로 합산하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Egg-and-eggplant sabich sandwich; salad form is separately named.",
+        "namedVariants": [
+          "haminados egg",
+          "bread-free salad"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D403",
+      "nameEn": "Chikhirtma",
+      "verbatimCurrentScope": "Wikipedia 문서의 명시 구성. optional/typical/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Named Georgian egg-thickened poultry soup.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP9_AS_012",
+      "nameEn": "Khao jee pâté",
+      "verbatimCurrentScope": "라오스의 바게트 샌드위치. 돼지간 파테를 바르는 본문 조리형이며 베트남 반미와 별도 기록. 동일 명칭의 달걀 찹쌀구이와 구분.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "resolved",
+        "description": "Lao baguette sandwich. 달걀 코팅 sticky-rice Khao jee는 다른 음식으로 제외.",
+        "namedVariants": [
+          "pork or sausage filling",
+          "optional Jeow bong"
+        ]
+      },
+      "assessment": "qualifier_recovered",
+      "reason": "Pork-liver baguette vs grilled egg-rice namesake scope omitted verbatim but reader independently recovered exact named distinction.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D486",
+      "nameEn": "Asaro / Mpoto mpoto",
+      "verbatimCurrentScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "Source explicitly equates mpoto mpoto and Nigerian asaro; separately scoped Nigerian recipes remain unverified.",
+        "namedVariants": []
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    },
+    {
+      "foodId": "WP_D461",
+      "nameEn": "Tihlo",
+      "verbatimCurrentScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "packetScopeWasVerbatim": false,
+      "referenceScope": {
+        "status": "partial",
+        "description": "본문 고기 소스를 포함한 Tihlo를 대상. 보리 공만 따로 판독하지 않음.",
+        "namedVariants": [
+          "covered presentation",
+          "shared dipping stew"
+        ]
+      },
+      "assessment": "generic_boundary_equivalent",
+      "reason": "Verbatim generic partial-composition disclaimer omitted, but provided protocol retains partialness, exact dish identity, OR and variant separation. No additional named qualifier was found. This is a scope equivalence review, not proof of food facts.",
+      "likeForLikeWithoutAddendum": true
+    }
+  ]
+}

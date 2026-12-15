@@ -1,0 +1,712 @@
+{
+  "title": "현지 일상식 5차 재조사",
+  "date": "2026-11-03",
+  "status": "research_synthesis_complete_app_validation_reported_separately_by_implementation",
+  "baselineRawFoods": 1363,
+  "baselineLiveFoods": 1319,
+  "baselineHeldFoods": 44,
+  "newFoodRecords": 212,
+  "arithmeticRawTotalNotNewMergedCatalog": 1575,
+  "appLiveFoodCount": 1531,
+  "baselineCountryCount": 35,
+  "newCountryCount": 48,
+  "appCountryCount": 83,
+  "baselineLiveCountryAssociations": 1485,
+  "newFoodCountryAssociations": 220,
+  "reusedFoodNewCountryAssociations": 17,
+  "totalCountryAssociationReviewRows": 1722,
+  "includedUniqueFoods": 345,
+  "includedCountryAssociations": 372,
+  "includedConfidenceCounts": {
+    "contextual": 108,
+    "explicit": 264
+  },
+  "tierCounts": {
+    "everyday_meal": 372,
+    "side_or_component": 118,
+    "usage_unverified": 959,
+    "snack_dessert_breakfast": 261,
+    "regional_specialty": 12
+  },
+  "newIngredientAssertions": 926,
+  "researchTermRecords": 330,
+  "appAdditionalExactTerms": 188,
+  "appExactTermAliases": 142,
+  "rawNegativeFindingRecords": 750,
+  "appAddedFoodOptionFalsePairs": 745,
+  "unresolvedNegativeFindingRecords": 6,
+  "positiveCount": 0,
+  "sourceRecords": 367,
+  "sourceUniqueUrls": 363,
+  "readSourceRecords": 348,
+  "readSourceUniqueUrls": 344,
+  "unavailableSourceRecords": 19,
+  "unavailableSourceUniqueUrls": 19,
+  "sourceRecordMeaning": "Per-part URL observation records, not HTTP requests or complete article reads",
+  "parts": [
+    {
+      "part": "asia",
+      "countries": 10,
+      "newFoods": 41,
+      "reviewRows": 495,
+      "includedAssociations": 94,
+      "ingredientAssertions": 171,
+      "researchTermRecords": 34,
+      "sourceRecords": 104,
+      "readRecords": 98,
+      "unavailableRecords": 6
+    },
+    {
+      "part": "europe",
+      "countries": 10,
+      "newFoods": 21,
+      "reviewRows": 457,
+      "includedAssociations": 78,
+      "ingredientAssertions": 94,
+      "researchTermRecords": 28,
+      "sourceRecords": 58,
+      "readRecords": 57,
+      "unavailableRecords": 1
+    },
+    {
+      "part": "other",
+      "countries": 15,
+      "newFoods": 15,
+      "reviewRows": 613,
+      "includedAssociations": 82,
+      "ingredientAssertions": 45,
+      "researchTermRecords": 36,
+      "sourceRecords": 62,
+      "readRecords": 57,
+      "unavailableRecords": 5
+    },
+    {
+      "part": "asia_expansion",
+      "countries": 10,
+      "newFoods": 45,
+      "reviewRows": 55,
+      "includedAssociations": 42,
+      "ingredientAssertions": 216,
+      "researchTermRecords": 51,
+      "sourceRecords": 49,
+      "readRecords": 42,
+      "unavailableRecords": 7
+    },
+    {
+      "part": "europe_expansion",
+      "countries": 16,
+      "newFoods": 46,
+      "reviewRows": 53,
+      "includedAssociations": 39,
+      "ingredientAssertions": 193,
+      "researchTermRecords": 52,
+      "sourceRecords": 40,
+      "readRecords": 40,
+      "unavailableRecords": 0
+    },
+    {
+      "part": "other_expansion",
+      "countries": 22,
+      "newFoods": 44,
+      "reviewRows": 49,
+      "includedAssociations": 37,
+      "ingredientAssertions": 207,
+      "researchTermRecords": 129,
+      "sourceRecords": 54,
+      "readRecords": 54,
+      "unavailableRecords": 0
+    }
+  ],
+  "countries": [
+    {
+      "code": "KR",
+      "nameKo": "한국",
+      "nameEn": "South Korea",
+      "all": 65,
+      "everyday": 25
+    },
+    {
+      "code": "JP",
+      "nameKo": "일본",
+      "nameEn": "Japan",
+      "all": 47,
+      "everyday": 10
+    },
+    {
+      "code": "CN",
+      "nameKo": "중국",
+      "nameEn": "China",
+      "all": 49,
+      "everyday": 7
+    },
+    {
+      "code": "TW",
+      "nameKo": "대만",
+      "nameEn": "Taiwan",
+      "all": 48,
+      "everyday": 4
+    },
+    {
+      "code": "VN",
+      "nameKo": "베트남",
+      "nameEn": "Vietnam",
+      "all": 41,
+      "everyday": 12
+    },
+    {
+      "code": "TH",
+      "nameKo": "태국",
+      "nameEn": "Thailand",
+      "all": 48,
+      "everyday": 9
+    },
+    {
+      "code": "ID",
+      "nameKo": "인도네시아",
+      "nameEn": "Indonesia",
+      "all": 57,
+      "everyday": 9
+    },
+    {
+      "code": "MY",
+      "nameKo": "말레이시아",
+      "nameEn": "Malaysia",
+      "all": 51,
+      "everyday": 7
+    },
+    {
+      "code": "IN",
+      "nameKo": "인도",
+      "nameEn": "India",
+      "all": 48,
+      "everyday": 8
+    },
+    {
+      "code": "LK",
+      "nameKo": "스리랑카",
+      "nameEn": "Sri Lanka",
+      "all": 41,
+      "everyday": 3
+    },
+    {
+      "code": "IT",
+      "nameKo": "이탈리아",
+      "nameEn": "Italy",
+      "all": 42,
+      "everyday": 8
+    },
+    {
+      "code": "FR",
+      "nameKo": "프랑스",
+      "nameEn": "France",
+      "all": 50,
+      "everyday": 3
+    },
+    {
+      "code": "ES",
+      "nameKo": "스페인",
+      "nameEn": "Spain",
+      "all": 46,
+      "everyday": 5
+    },
+    {
+      "code": "PT",
+      "nameKo": "포르투갈",
+      "nameEn": "Portugal",
+      "all": 45,
+      "everyday": 7
+    },
+    {
+      "code": "DE",
+      "nameKo": "독일",
+      "nameEn": "Germany",
+      "all": 47,
+      "everyday": 4
+    },
+    {
+      "code": "GR",
+      "nameKo": "그리스",
+      "nameEn": "Greece",
+      "all": 48,
+      "everyday": 8
+    },
+    {
+      "code": "PL",
+      "nameKo": "폴란드",
+      "nameEn": "Poland",
+      "all": 42,
+      "everyday": 11
+    },
+    {
+      "code": "UA",
+      "nameKo": "우크라이나",
+      "nameEn": "Ukraine",
+      "all": 45,
+      "everyday": 5
+    },
+    {
+      "code": "TR",
+      "nameKo": "튀르키예",
+      "nameEn": "Türkiye",
+      "all": 46,
+      "everyday": 11
+    },
+    {
+      "code": "GE",
+      "nameKo": "조지아",
+      "nameEn": "Georgia",
+      "all": 46,
+      "everyday": 16
+    },
+    {
+      "code": "LB",
+      "nameKo": "레바논",
+      "nameEn": "Lebanon",
+      "all": 43,
+      "everyday": 6
+    },
+    {
+      "code": "IR",
+      "nameKo": "이란",
+      "nameEn": "Iran",
+      "all": 47,
+      "everyday": 2
+    },
+    {
+      "code": "MA",
+      "nameKo": "모로코",
+      "nameEn": "Morocco",
+      "all": 38,
+      "everyday": 2
+    },
+    {
+      "code": "ET",
+      "nameKo": "에티오피아",
+      "nameEn": "Ethiopia",
+      "all": 36,
+      "everyday": 2
+    },
+    {
+      "code": "NG",
+      "nameKo": "나이지리아",
+      "nameEn": "Nigeria",
+      "all": 45,
+      "everyday": 5
+    },
+    {
+      "code": "GH",
+      "nameKo": "가나",
+      "nameEn": "Ghana",
+      "all": 35,
+      "everyday": 9
+    },
+    {
+      "code": "EG",
+      "nameKo": "이집트",
+      "nameEn": "Egypt",
+      "all": 39,
+      "everyday": 4
+    },
+    {
+      "code": "ZA",
+      "nameKo": "남아프리카공화국",
+      "nameEn": "South Africa",
+      "all": 42,
+      "everyday": 4
+    },
+    {
+      "code": "MX",
+      "nameKo": "멕시코",
+      "nameEn": "Mexico",
+      "all": 42,
+      "everyday": 2
+    },
+    {
+      "code": "BR",
+      "nameKo": "브라질",
+      "nameEn": "Brazil",
+      "all": 48,
+      "everyday": 8
+    },
+    {
+      "code": "PE",
+      "nameKo": "페루",
+      "nameEn": "Peru",
+      "all": 49,
+      "everyday": 9
+    },
+    {
+      "code": "AR",
+      "nameKo": "아르헨티나",
+      "nameEn": "Argentina",
+      "all": 38,
+      "everyday": 7
+    },
+    {
+      "code": "US",
+      "nameKo": "미국",
+      "nameEn": "United States",
+      "all": 50,
+      "everyday": 9
+    },
+    {
+      "code": "AU",
+      "nameKo": "호주",
+      "nameEn": "Australia",
+      "all": 33,
+      "everyday": 11
+    },
+    {
+      "code": "NZ",
+      "nameKo": "뉴질랜드",
+      "nameEn": "New Zealand",
+      "all": 28,
+      "everyday": 2
+    },
+    {
+      "code": "SG",
+      "nameKo": "싱가포르",
+      "nameEn": "Singapore",
+      "all": 7,
+      "everyday": 7
+    },
+    {
+      "code": "PH",
+      "nameKo": "필리핀",
+      "nameEn": "Philippines",
+      "all": 5,
+      "everyday": 4
+    },
+    {
+      "code": "KH",
+      "nameKo": "캄보디아",
+      "nameEn": "Cambodia",
+      "all": 4,
+      "everyday": 4
+    },
+    {
+      "code": "LA",
+      "nameKo": "라오스",
+      "nameEn": "Laos",
+      "all": 5,
+      "everyday": 3
+    },
+    {
+      "code": "MM",
+      "nameKo": "미얀마",
+      "nameEn": "Myanmar",
+      "all": 7,
+      "everyday": 4
+    },
+    {
+      "code": "NP",
+      "nameKo": "네팔",
+      "nameEn": "Nepal",
+      "all": 5,
+      "everyday": 4
+    },
+    {
+      "code": "BD",
+      "nameKo": "방글라데시",
+      "nameEn": "Bangladesh",
+      "all": 5,
+      "everyday": 3
+    },
+    {
+      "code": "PK",
+      "nameKo": "파키스탄",
+      "nameEn": "Pakistan",
+      "all": 7,
+      "everyday": 7
+    },
+    {
+      "code": "MN",
+      "nameKo": "몽골",
+      "nameEn": "Mongolia",
+      "all": 4,
+      "everyday": 4
+    },
+    {
+      "code": "BT",
+      "nameKo": "부탄",
+      "nameEn": "Bhutan",
+      "all": 6,
+      "everyday": 2
+    },
+    {
+      "code": "GB",
+      "nameKo": "영국",
+      "nameEn": "United Kingdom",
+      "all": 3,
+      "everyday": 2
+    },
+    {
+      "code": "IE",
+      "nameKo": "아일랜드",
+      "nameEn": "Ireland",
+      "all": 4,
+      "everyday": 1
+    },
+    {
+      "code": "BE",
+      "nameKo": "벨기에",
+      "nameEn": "Belgium",
+      "all": 4,
+      "everyday": 3
+    },
+    {
+      "code": "NL",
+      "nameKo": "네덜란드",
+      "nameEn": "Netherlands",
+      "all": 3,
+      "everyday": 3
+    },
+    {
+      "code": "CH",
+      "nameKo": "스위스",
+      "nameEn": "Switzerland",
+      "all": 5,
+      "everyday": 3
+    },
+    {
+      "code": "AT",
+      "nameKo": "오스트리아",
+      "nameEn": "Austria",
+      "all": 3,
+      "everyday": 2
+    },
+    {
+      "code": "HU",
+      "nameKo": "헝가리",
+      "nameEn": "Hungary",
+      "all": 3,
+      "everyday": 2
+    },
+    {
+      "code": "CZ",
+      "nameKo": "체코",
+      "nameEn": "Czechia",
+      "all": 3,
+      "everyday": 2
+    },
+    {
+      "code": "RO",
+      "nameKo": "루마니아",
+      "nameEn": "Romania",
+      "all": 3,
+      "everyday": 2
+    },
+    {
+      "code": "SE",
+      "nameKo": "스웨덴",
+      "nameEn": "Sweden",
+      "all": 3,
+      "everyday": 1
+    },
+    {
+      "code": "NO",
+      "nameKo": "노르웨이",
+      "nameEn": "Norway",
+      "all": 3,
+      "everyday": 3
+    },
+    {
+      "code": "DK",
+      "nameKo": "덴마크",
+      "nameEn": "Denmark",
+      "all": 3,
+      "everyday": 3
+    },
+    {
+      "code": "FI",
+      "nameKo": "핀란드",
+      "nameEn": "Finland",
+      "all": 3,
+      "everyday": 3
+    },
+    {
+      "code": "HR",
+      "nameKo": "크로아티아",
+      "nameEn": "Croatia",
+      "all": 3,
+      "everyday": 3
+    },
+    {
+      "code": "RS",
+      "nameKo": "세르비아",
+      "nameEn": "Serbia",
+      "all": 3,
+      "everyday": 2
+    },
+    {
+      "code": "BA",
+      "nameKo": "보스니아 헤르체고비나",
+      "nameEn": "Bosnia and Herzegovina",
+      "all": 4,
+      "everyday": 4
+    },
+    {
+      "code": "CA",
+      "nameKo": "캐나다",
+      "nameEn": "Canada",
+      "all": 2,
+      "everyday": 2
+    },
+    {
+      "code": "CO",
+      "nameKo": "콜롬비아",
+      "nameEn": "Colombia",
+      "all": 2,
+      "everyday": 1
+    },
+    {
+      "code": "CL",
+      "nameKo": "칠레",
+      "nameEn": "Chile",
+      "all": 2,
+      "everyday": 1
+    },
+    {
+      "code": "EC",
+      "nameKo": "에콰도르",
+      "nameEn": "Ecuador",
+      "all": 2,
+      "everyday": 2
+    },
+    {
+      "code": "BO",
+      "nameKo": "볼리비아",
+      "nameEn": "Bolivia",
+      "all": 2,
+      "everyday": 2
+    },
+    {
+      "code": "CR",
+      "nameKo": "코스타리카",
+      "nameEn": "Costa Rica",
+      "all": 2,
+      "everyday": 1
+    },
+    {
+      "code": "CU",
+      "nameKo": "쿠바",
+      "nameEn": "Cuba",
+      "all": 2,
+      "everyday": 1
+    },
+    {
+      "code": "DO",
+      "nameKo": "도미니카공화국",
+      "nameEn": "Dominican Republic",
+      "all": 2,
+      "everyday": 2
+    },
+    {
+      "code": "JM",
+      "nameKo": "자메이카",
+      "nameEn": "Jamaica",
+      "all": 2,
+      "everyday": 2
+    },
+    {
+      "code": "GT",
+      "nameKo": "과테말라",
+      "nameEn": "Guatemala",
+      "all": 2,
+      "everyday": 2
+    },
+    {
+      "code": "PA",
+      "nameKo": "파나마",
+      "nameEn": "Panama",
+      "all": 2,
+      "everyday": 1
+    },
+    {
+      "code": "TN",
+      "nameKo": "튀니지",
+      "nameEn": "Tunisia",
+      "all": 2,
+      "everyday": 2
+    },
+    {
+      "code": "DZ",
+      "nameKo": "알제리",
+      "nameEn": "Algeria",
+      "all": 2,
+      "everyday": 2
+    },
+    {
+      "code": "KE",
+      "nameKo": "케냐",
+      "nameEn": "Kenya",
+      "all": 2,
+      "everyday": 2
+    },
+    {
+      "code": "TZ",
+      "nameKo": "탄자니아",
+      "nameEn": "Tanzania",
+      "all": 2,
+      "everyday": 1
+    },
+    {
+      "code": "SN",
+      "nameKo": "세네갈",
+      "nameEn": "Senegal",
+      "all": 3,
+      "everyday": 3
+    },
+    {
+      "code": "JO",
+      "nameKo": "요르단",
+      "nameEn": "Jordan",
+      "all": 3,
+      "everyday": 3
+    },
+    {
+      "code": "IL",
+      "nameKo": "이스라엘",
+      "nameEn": "Israel",
+      "all": 3,
+      "everyday": 3
+    },
+    {
+      "code": "AE",
+      "nameKo": "아랍에미리트",
+      "nameEn": "United Arab Emirates",
+      "all": 3,
+      "everyday": 3
+    },
+    {
+      "code": "SA",
+      "nameKo": "사우디아라비아",
+      "nameEn": "Saudi Arabia",
+      "all": 3,
+      "everyday": 1
+    },
+    {
+      "code": "OM",
+      "nameKo": "오만",
+      "nameEn": "Oman",
+      "all": 2,
+      "everyday": 0
+    },
+    {
+      "code": "FJ",
+      "nameKo": "피지",
+      "nameEn": "Fiji",
+      "all": 2,
+      "everyday": 0
+    }
+  ],
+  "limitations": [
+    "Counts are research records, not national food totals or measured population eating frequency.",
+    "include=false is not a rarity judgment; default usage_unverified rows do not claim a fresh article read.",
+    "83 selected countries are not all countries or a travel eligibility/safety determination.",
+    "All ingredient compositions are partial and new additions have no independent second source audit.",
+    "No new TRUE suitability results; 119 stored options are not 119 supported automatic judgments.",
+    "Maps query quality and actual restaurant availability/recipes/cross-contact were not validated by this research.",
+    "Oman and Fiji have two stored foods each but zero default meal candidates."
+  ]
+}

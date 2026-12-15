@@ -1,0 +1,5946 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-04",
+  "policy": {
+    "definitionScope": "ingredient definition only; never every dish recipe",
+    "matching": "exact raw + language; reviewed explicit name list only",
+    "noFlagMeansComplete": false,
+    "alternativeSemantics": "OR is inclusive; examples not exhaustive unless source explicitly bounded; no automatic dish assertion split",
+    "dietaryEffect": "none",
+    "inheritToDietaryEngine": false,
+    "priorDefinitionSourcesReusedAsNewReads": 0
+  },
+  "sources": [
+    {
+      "id": "R41_COMPONENT_SRC_SOY",
+      "url": "https://en.wikipedia.org/wiki/Soy_sauce",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Brewed / Blended / Japanese / Korean, lines442–460,495–507,536–545",
+      "paraphraseKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_FISHSAUCE",
+      "url": "https://en.wikipedia.org/wiki/Fish_sauce",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Ingredients and manufacture, lines286–288",
+      "paraphraseKo": "액젓은 어류 또는 패류와 소금을 발효해 만든다. 종과 첨가물은 달라지며 일부는 허브·향신료·당밀·쌀 등을 첨가한다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_GOCHUJANG",
+      "url": "https://en.wikipedia.org/wiki/Gochujang",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead162; Ingredients183–186",
+      "paraphraseKo": "고추장은 고춧가루·쌀·발효 대두·소금이 주요 구성이고 보리 맥아를 쓰는 조리형이 설명된다. 곡물 대체와 꿀 등 감미료 첨가 변형이 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님.",
+      "qualityCaveatKo": "Ingredients 절에 출처 부족 표시가 있어 변형 세부를 제품의 필수 성분으로 취급하지 않는다."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_MAYO",
+      "url": "https://en.wikipedia.org/wiki/Mayonnaise",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead209–216; Preparation249–250",
+      "paraphraseKo": "전통 마요네즈는 기름·달걀노른자·식초 또는 레몬즙의 유화물이다. 머스터드를 더하기도 하며 달걀 없는 상업적 대체품도 존재한다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_TOMATOSAUCE",
+      "url": "https://en.wikipedia.org/wiki/Tomato_sauce",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead159–166",
+      "paraphraseKo": "토마토소스는 토마토가 주원료인 여러 소스의 통칭이다. 국가에 따라 요리 소스 또는 조미료를 뜻하며 토마토 페이스트·퓌레도 사용할 수 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_TOMATOPASTE",
+      "url": "https://en.wikipedia.org/wiki/Tomato_paste",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead139–140",
+      "paraphraseKo": "토마토 페이스트는 토마토를 끓이고 씨·껍질을 거른 뒤 농축한 것이다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_DASHI",
+      "url": "https://en.wikipedia.org/wiki/Dashi",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Preparation158–159; Variations164–166",
+      "paraphraseKo": "다시는 육수의 한 계열이다. 흔한 조합은 다시마와 가쓰오부시이며 다시마만, 말린 정어리, 표고버섯을 사용하는 유형도 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_MISO",
+      "url": "https://en.wikipedia.org/wiki/Miso",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead172–177",
+      "paraphraseKo": "미소는 대두·소금·누룩으로 발효한 장이며 쌀·보리·해조류 등을 더하는 유형이 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_OYSTER",
+      "url": "https://en.wikipedia.org/wiki/Oyster_sauce",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead183–184; Varieties213–220; European229–230",
+      "paraphraseKo": "흔한 현대 굴소스는 굴 추출물·설탕·소금·물에 전분을 넣는다. 버섯으로 만든 채식 대체품과 우유·버터를 쓰는 역사적 유럽형도 구별된다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_WORCESTER",
+      "url": "https://en.wikipedia.org/wiki/Worcestershire_sauce",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Ingredients200–203",
+      "paraphraseKo": "우스터소스의 원료는 제조사별로 다르다. 식초·염분·감미료·향채·생선류가 흔하며 앤초비 없는 제품도 존재한다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_SHRIMPPASTE",
+      "url": "https://en.wikipedia.org/wiki/Shrimp_paste",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Infobox161; Lead216",
+      "paraphraseKo": "새우 페이스트는 새우 또는 크릴을 소금과 섞어 발효한다. 건조·습식 등 지역별 형태가 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_PEANUTSAUCE",
+      "url": "https://en.wikipedia.org/wiki/Peanut_sauce",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Ingredients136–137",
+      "paraphraseKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_CURRYPASTE",
+      "url": "https://en.wikipedia.org/wiki/Curry_paste",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead120; Southeast Asian129–130",
+      "paraphraseKo": "커리 페이스트는 지역과 같은 요리권 안에서도 다른 배합을 가리킨다. 향신료를 기름·물 또는 코코넛밀크 등과 섞는 유형이 설명된다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_REDCURRY",
+      "url": "https://en.wikipedia.org/wiki/Red_curry",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Red curry paste151–152",
+      "paraphraseKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_BUTTER",
+      "url": "https://en.wikipedia.org/wiki/Butter",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead277–279",
+      "paraphraseKo": "버터는 우유나 크림을 저어 유지방을 분리해 만든 유제품이다. 소금·색소는 추가될 수 있고 원유 동물 종류도 다를 수 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_GHEE",
+      "url": "https://en.wikipedia.org/wiki/Ghee",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead187; Description192",
+      "paraphraseKo": "기는 보통 소 또는 물소의 버터를 가열해 맑은 지방을 분리한 것이다. 향신료가 추가될 수 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_CLARIFIED",
+      "url": "https://en.wikipedia.org/wiki/Clarified_butter",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead143–151",
+      "paraphraseKo": "정제버터는 버터를 가열하거나 분리해 물과 고형분을 제거하고 유지방을 얻는 가공 형태다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_CHEESE",
+      "url": "https://en.wikipedia.org/wiki/Cheese",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead316–324",
+      "paraphraseKo": "치즈는 우유를 응고시킨 유제품이다. 보통 소·염소·양 등의 우유를 쓰며 레닛 또는 유사한 작용의 효소로 응고하는 유형을 설명한다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_CREAM",
+      "url": "https://en.wikipedia.org/wiki/Cream",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead227–230",
+      "paraphraseKo": "유크림은 우유에서 분리한 고지방층이다. 유지방 비율과 발효 상태가 다른 제품이 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_SOURCREAM",
+      "url": "https://en.wikipedia.org/wiki/Sour_cream",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead152; Traditional157",
+      "paraphraseKo": "사워크림은 크림을 유산균으로 발효시킨 유제품이다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_COCONUTMILK",
+      "url": "https://en.wikipedia.org/wiki/Coconut_milk",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead202–208",
+      "paraphraseKo": "코코넛밀크는 성숙한 코코넛 과육에서 얻는 식물성 액체다. 크림·밀크 등 지방 함량이 다른 형태가 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_BROTH",
+      "url": "https://en.wikipedia.org/wiki/Broth",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead170–171",
+      "paraphraseKo": "육수는 물에 고기·생선 또는 채소를 끓인 액체를 말한다. 일반명은 육류 사용이나 종류를 확정하지 않는다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_STOCK",
+      "url": "https://en.wikipedia.org/wiki/Stock_(food)",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead132; Preparation137–140",
+      "paraphraseKo": "스톡은 동물 뼈·고기·수산물·채소 등을 물이나 와인에 끓인 액체다. 향채나 미르푸아를 추가할 수 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_SAUSAGE",
+      "url": "https://en.wikipedia.org/wiki/Sausage",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead251–253",
+      "paraphraseKo": "소시지는 보통 간 고기·소금·향신료로 만들며 곡물·빵가루를 넣을 수 있다. 고기 종과 케이싱 소재가 달라진다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_DOUGH",
+      "url": "https://en.wikipedia.org/wiki/Dough",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead193–194",
+      "paraphraseKo": "반죽은 주로 가루와 물 또는 다른 액체를 섞은 것으로 효모·팽창제·지방·향료가 추가될 수 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_BATTER",
+      "url": "https://en.wikipedia.org/wiki/Batter_(cooking)",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead146; Methods151–152",
+      "paraphraseKo": "묽은 반죽은 가루와 액체를 섞으며 물·우유·달걀을 쓰거나 곡물을 불려 갈 수 있다. 설탕·소금·팽창제·맥주 등은 유형에 따른다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_KIMCHI",
+      "url": "https://en.wikipedia.org/wiki/Kimchi",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead240; Ingredients339–351",
+      "paraphraseKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_YOGURT",
+      "url": "https://en.wikipedia.org/wiki/Yogurt",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead258–262",
+      "paraphraseKo": "요구르트는 우유를 세균으로 발효해 만든다. 소젖이 흔하나 다른 포유동물의 젖도 사용한다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_BECHAMEL",
+      "url": "https://en.wikipedia.org/wiki/B%C3%A9chamel_sauce",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead164–169",
+      "paraphraseKo": "베샤멜은 버터·가루 루에 우유 또는 크림을 더하고 육두구로 맛낸 흰 소스다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_CONDENSED",
+      "url": "https://en.wikipedia.org/wiki/Condensed_milk",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead174–176",
+      "paraphraseKo": "연유는 수분을 줄인 우유이며 오늘날 설탕을 넣는 가당 연유를 가리키는 일이 흔하다. 무가당 농축유는 구별해야 한다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_EVAPORATED",
+      "url": "https://en.wikipedia.org/wiki/Evaporated_milk",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead144–145",
+      "paraphraseKo": "무가당 농축유는 우유의 수분을 줄여 보존 처리한 것으로 가당 연유와 구별된다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_BREAD",
+      "url": "https://en.wikipedia.org/wiki/Bread",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead351–355",
+      "paraphraseKo": "빵은 가루와 물을 기본으로 만들며 효모를 흔히 사용한다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_NOODLE",
+      "url": "https://en.wikipedia.org/wiki/Noodle",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead212–215",
+      "paraphraseKo": "국수는 흔히 무발효 반죽을 길게 잘라 만들며 다양한 형태와 종류가 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_PASTA",
+      "url": "https://en.wikipedia.org/wiki/Pasta",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead245–251",
+      "paraphraseKo": "파스타는 보통 밀가루 반죽에 물 또는 달걀을 섞는다. 쌀가루나 콩류 등 대체 원료 파스타도 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_TOFU",
+      "url": "https://en.wikipedia.org/wiki/Tofu",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead262–266",
+      "paraphraseKo": "두부는 두유를 응고시켜 나온 응유를 누른 식품이다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_SWEETSOY",
+      "url": "https://en.wikipedia.org/wiki/Sweet_soy_sauce",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Ingredients137–138",
+      "paraphraseKo": "케찹 마니스는 콩·곡물·염수로 발효한 소스에 야자당을 더하며 향신료가 추가되기도 한다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_TAHINI",
+      "url": "https://en.wikipedia.org/wiki/Tahini",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead177–181",
+      "paraphraseKo": "타히니는 참깨를 간 페이스트이며 볶음·생참깨, 껍질 유무의 변형이 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_HOISIN",
+      "url": "https://en.wikipedia.org/wiki/Hoisin_sauce",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead159; Name165",
+      "paraphraseKo": "호이신은 지역별 변형이 있고 흔히 대두·회향·고추·마늘을 쓰며 식초·오향분·설탕도 첨가한다. 이름의 해산물 의미만으로 수산물을 연결하지 않는다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_ROUX",
+      "url": "https://en.wikipedia.org/wiki/Roux",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead146; Ingredients152–153",
+      "paraphraseKo": "루는 가루와 지방을 익혀 만든 증점 재료다. 버터·베이컨 지방·라드·식물성 기름 등 여러 지방이 사용된다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_REDBEAN",
+      "url": "https://en.wikipedia.org/wiki/Red_bean_paste",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Infobox148–152",
+      "paraphraseKo": "팥 페이스트는 팥을 기본으로 하고 설탕 또는 꿀로 단맛을 낸 형태를 설명한다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님.",
+      "qualityCaveatKo": "문서에 출처 보강 요청이 있어 지역별 상세 배합은 보류한다."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_SOYMILK",
+      "url": "https://en.wikipedia.org/wiki/Soy_milk",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead210",
+      "paraphraseKo": "두유는 대두를 불려 갈고 끓인 뒤 고형물을 거른 식물성 음료다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_PEANUTBUTTER",
+      "url": "https://en.wikipedia.org/wiki/Peanut_butter",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead191–205",
+      "paraphraseKo": "땅콩버터는 볶아 간 땅콩으로 만들며 소금·감미료·유화제가 추가되기도 한다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_CHILI",
+      "url": "https://en.wikipedia.org/wiki/Chili_sauce_and_paste",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead170–173",
+      "paraphraseKo": "칠리소스와 칠리 페이스트는 고추를 사용하며 단맛·토마토·발효콩 등의 변형이 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님.",
+      "qualityCaveatKo": "문서에 출처 보강 요청이 있어 개별 제품의 배합은 별도 확인한다."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_BBQ",
+      "url": "https://en.wikipedia.org/wiki/Barbecue_sauce",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead144–150",
+      "paraphraseKo": "바비큐소스는 지역에 따라 식초·토마토 페이스트 등의 베이스와 향신료·감미료가 달라진다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님.",
+      "qualityCaveatKo": "문서는 미국 중심이라는 범위 경고가 있다."
+    },
+    {
+      "id": "R41_COMPONENT_SRC_GARLICSAUCE",
+      "url": "https://en.wikipedia.org/wiki/Garlic_sauce",
+      "status": "read",
+      "readDate": "2026-11-04",
+      "section": "Lead141",
+      "paraphraseKo": "마늘소스는 마늘이 주재료이며 기름·버터·마요네즈 등으로 유화하는 유형이 있다.",
+      "readScope": "이번 조사에서 Wikipedia의 명시 구간을 직접 재판독한 재료 일반 정의. 개별 음식 조리형의 재판독은 아님."
+    }
+  ],
+  "definitions": [
+    {
+      "id": "R41_COMPONENT_SOY",
+      "nameKo": "간장",
+      "nameEn": "soy sauce",
+      "exactRawNames": [
+        "soy sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_SOY"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Soy_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_SOY_C001",
+          "nameKo": "대두",
+          "nameEn": "soybeans",
+          "raw": "soybeans",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_sauce"
+          ],
+          "evidenceKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SOY_C002",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_sauce"
+          ],
+          "evidenceKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SOY_C003",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_sauce"
+          ],
+          "evidenceKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SOY_C004",
+          "nameKo": "밀",
+          "nameEn": "wheat",
+          "raw": "wheat",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_sauce"
+          ],
+          "evidenceKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "밀은 모든 간장에 공통인 필수 재료가 아니다.",
+        "국가 선택만으로 간장 품종이나 제품을 확정하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1338",
+          "raw": "soy sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 52,
+      "linkedFoodCount": 52
+    },
+    {
+      "id": "R41_COMPONENT_LIGHTSOY",
+      "nameKo": "연한 간장",
+      "nameEn": "light soy sauce",
+      "exactRawNames": [
+        "light soy sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_SOY"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Soy_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_LIGHTSOY_C001",
+          "nameKo": "대두",
+          "nameEn": "soybeans",
+          "raw": "soybeans",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_sauce"
+          ],
+          "evidenceKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_LIGHTSOY_C002",
+          "nameKo": "밀",
+          "nameEn": "wheat",
+          "raw": "wheat",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_sauce"
+          ],
+          "evidenceKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_LIGHTSOY_C003",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_sauce"
+          ],
+          "evidenceKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_LIGHTSOY_C004",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_sauce"
+          ],
+          "evidenceKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "중국식 light soy 문맥을 우선한 일반 정의이며 제품 원료는 별도 확인한다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0786",
+          "raw": "light soy sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 1,
+      "linkedFoodCount": 1
+    },
+    {
+      "id": "R41_COMPONENT_DARKSOY",
+      "nameKo": "진한 간장",
+      "nameEn": "dark soy sauce",
+      "exactRawNames": [
+        "dark soy sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_SOY"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Soy_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_DARKSOY_C001",
+          "nameKo": "간장",
+          "nameEn": "soy sauce",
+          "raw": "soy sauce",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_sauce"
+          ],
+          "evidenceKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_SOY"
+        },
+        {
+          "id": "R41_COMPONENT_DARKSOY_C002",
+          "nameKo": "캐러멜 색소",
+          "nameEn": "caramel colour",
+          "raw": "caramel colour",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_sauce"
+          ],
+          "evidenceKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_DARKSOY_C003",
+          "nameKo": "당밀",
+          "nameEn": "molasses",
+          "raw": "molasses",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_sauce"
+          ],
+          "evidenceKo": "간장은 콩·염수로 만들며 많은 조리형에서 밀을 사용한다. 한식 간장과 일본 간장 유형에 따라 곡물 구성이 다르다. 진한 간장의 색·당 첨가도 변형이다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "색·당 첨가는 제품별로 달라 필수로 승계하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0404",
+          "raw": "dark soy sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 4,
+      "linkedFoodCount": 4
+    },
+    {
+      "id": "R41_COMPONENT_FISHSAUCE",
+      "nameKo": "액젓",
+      "nameEn": "fish sauce",
+      "exactRawNames": [
+        "fish sauce",
+        "fermented fish sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_FISHSAUCE"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Fish_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_FISHSAUCE_C001",
+          "nameKo": "어류",
+          "nameEn": "fish",
+          "raw": "fish",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_FISHSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fish_sauce"
+          ],
+          "evidenceKo": "액젓은 어류 또는 패류와 소금을 발효해 만든다. 종과 첨가물은 달라지며 일부는 허브·향신료·당밀·쌀 등을 첨가한다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_FISHSAUCE_animal",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_FISHSAUCE_C002",
+          "nameKo": "패류·갑각류",
+          "nameEn": "shellfish",
+          "raw": "shellfish",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_FISHSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fish_sauce"
+          ],
+          "evidenceKo": "액젓은 어류 또는 패류와 소금을 발효해 만든다. 종과 첨가물은 달라지며 일부는 허브·향신료·당밀·쌀 등을 첨가한다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_FISHSAUCE_animal",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_FISHSAUCE_C003",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_FISHSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fish_sauce"
+          ],
+          "evidenceKo": "액젓은 어류 또는 패류와 소금을 발효해 만든다. 종과 첨가물은 달라지며 일부는 허브·향신료·당밀·쌀 등을 첨가한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_FISHSAUCE_C004",
+          "nameKo": "허브",
+          "nameEn": "herbs",
+          "raw": "herbs",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_FISHSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fish_sauce"
+          ],
+          "evidenceKo": "액젓은 어류 또는 패류와 소금을 발효해 만든다. 종과 첨가물은 달라지며 일부는 허브·향신료·당밀·쌀 등을 첨가한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_FISHSAUCE_C005",
+          "nameKo": "향신료",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_FISHSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Fish_sauce"
+          ],
+          "evidenceKo": "액젓은 어류 또는 패류와 소금을 발효해 만든다. 종과 첨가물은 달라지며 일부는 허브·향신료·당밀·쌀 등을 첨가한다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "종 미상: fish sauce만으로 멸치·새우 중 어느 종인지 확정하지 않는다.",
+        "희석·당 첨가·2차 추출 제품의 상세 배합 미확인."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "alternativeGroups": [
+        {
+          "id": "R41_COMPONENT_FISHSAUCE_animal",
+          "operator": "OR",
+          "required": true,
+          "exhaustive": false,
+          "componentIds": [
+            "R41_COMPONENT_FISHSAUCE_C001",
+            "R41_COMPONENT_FISHSAUCE_C002"
+          ],
+          "sourceIds": [
+            "R41_COMPONENT_SRC_FISHSAUCE"
+          ],
+          "scopeNoteKo": "문헌의 원료 범주이며 해당 음식에 사용한 수산물 종을 특정하지 못한다."
+        }
+      ],
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0526",
+          "raw": "fish sauce",
+          "language": "en"
+        },
+        {
+          "termId": "R38A_TERM_FISH_SAUCE",
+          "raw": "fish sauce",
+          "language": "en"
+        },
+        {
+          "termId": "WP7_AS_T0472",
+          "raw": "fermented fish sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 27,
+      "linkedFoodCount": 27
+    },
+    {
+      "id": "R41_COMPONENT_GOCHUJANG",
+      "nameKo": "고추장",
+      "nameEn": "gochujang",
+      "exactRawNames": [
+        "gochujang"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_GOCHUJANG"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Gochujang"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_GOCHUJANG_C001",
+          "nameKo": "고춧가루",
+          "nameEn": "red chili powder",
+          "raw": "red chili powder",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GOCHUJANG"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Gochujang"
+          ],
+          "evidenceKo": "고추장은 고춧가루·쌀·발효 대두·소금이 주요 구성이고 보리 맥아를 쓰는 조리형이 설명된다. 곡물 대체와 꿀 등 감미료 첨가 변형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_GOCHUJANG_C002",
+          "nameKo": "발효 대두 가루",
+          "nameEn": "fermented soybean powder",
+          "raw": "fermented soybean powder",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GOCHUJANG"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Gochujang"
+          ],
+          "evidenceKo": "고추장은 고춧가루·쌀·발효 대두·소금이 주요 구성이고 보리 맥아를 쓰는 조리형이 설명된다. 곡물 대체와 꿀 등 감미료 첨가 변형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_GOCHUJANG_C003",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GOCHUJANG"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Gochujang"
+          ],
+          "evidenceKo": "고추장은 고춧가루·쌀·발효 대두·소금이 주요 구성이고 보리 맥아를 쓰는 조리형이 설명된다. 곡물 대체와 꿀 등 감미료 첨가 변형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_GOCHUJANG_C004",
+          "nameKo": "찹쌀",
+          "nameEn": "glutinous rice",
+          "raw": "glutinous rice",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GOCHUJANG"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Gochujang"
+          ],
+          "evidenceKo": "고추장은 고춧가루·쌀·발효 대두·소금이 주요 구성이고 보리 맥아를 쓰는 조리형이 설명된다. 곡물 대체와 꿀 등 감미료 첨가 변형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_GOCHUJANG_C005",
+          "nameKo": "보리 맥아",
+          "nameEn": "barley malt",
+          "raw": "barley malt",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GOCHUJANG"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Gochujang"
+          ],
+          "evidenceKo": "고추장은 고춧가루·쌀·발효 대두·소금이 주요 구성이고 보리 맥아를 쓰는 조리형이 설명된다. 곡물 대체와 꿀 등 감미료 첨가 변형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_GOCHUJANG_C006",
+          "nameKo": "밀",
+          "nameEn": "wheat",
+          "raw": "wheat",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GOCHUJANG"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Gochujang"
+          ],
+          "evidenceKo": "고추장은 고춧가루·쌀·발효 대두·소금이 주요 구성이고 보리 맥아를 쓰는 조리형이 설명된다. 곡물 대체와 꿀 등 감미료 첨가 변형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_GOCHUJANG_C007",
+          "nameKo": "꿀",
+          "nameEn": "honey",
+          "raw": "honey",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GOCHUJANG"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Gochujang"
+          ],
+          "evidenceKo": "고추장은 고춧가루·쌀·발효 대두·소금이 주요 구성이고 보리 맥아를 쓰는 조리형이 설명된다. 곡물 대체와 꿀 등 감미료 첨가 변형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_GOCHUJANG_C008",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GOCHUJANG"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Gochujang"
+          ],
+          "evidenceKo": "고추장은 고춧가루·쌀·발효 대두·소금이 주요 구성이고 보리 맥아를 쓰는 조리형이 설명된다. 곡물 대체와 꿀 등 감미료 첨가 변형이 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "보리·밀·꿀의 유무는 실제 제품과 조리형을 확인해야 한다.",
+        "고추장 기반 소스는 고추장 자체와 동일한 완성 배합이 아니다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0599",
+          "raw": "gochujang",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 8,
+      "linkedFoodCount": 8
+    },
+    {
+      "id": "R41_COMPONENT_MAYO",
+      "nameKo": "마요네즈",
+      "nameEn": "mayonnaise",
+      "exactRawNames": [
+        "mayonnaise"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_MAYO"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mayonnaise"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_MAYO_C001",
+          "nameKo": "기름",
+          "nameEn": "oil",
+          "raw": "oil",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MAYO"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mayonnaise"
+          ],
+          "evidenceKo": "전통 마요네즈는 기름·달걀노른자·식초 또는 레몬즙의 유화물이다. 머스터드를 더하기도 하며 달걀 없는 상업적 대체품도 존재한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_MAYO_C002",
+          "nameKo": "달걀노른자",
+          "nameEn": "egg yolk",
+          "raw": "egg yolk",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MAYO"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mayonnaise"
+          ],
+          "evidenceKo": "전통 마요네즈는 기름·달걀노른자·식초 또는 레몬즙의 유화물이다. 머스터드를 더하기도 하며 달걀 없는 상업적 대체품도 존재한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_MAYO_C003",
+          "nameKo": "식초",
+          "nameEn": "vinegar",
+          "raw": "vinegar",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MAYO"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mayonnaise"
+          ],
+          "evidenceKo": "전통 마요네즈는 기름·달걀노른자·식초 또는 레몬즙의 유화물이다. 머스터드를 더하기도 하며 달걀 없는 상업적 대체품도 존재한다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_MAYO_acid",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_MAYO_C004",
+          "nameKo": "레몬즙",
+          "nameEn": "lemon juice",
+          "raw": "lemon juice",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MAYO"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mayonnaise"
+          ],
+          "evidenceKo": "전통 마요네즈는 기름·달걀노른자·식초 또는 레몬즙의 유화물이다. 머스터드를 더하기도 하며 달걀 없는 상업적 대체품도 존재한다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_MAYO_acid",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_MAYO_C005",
+          "nameKo": "머스터드",
+          "nameEn": "mustard",
+          "raw": "mustard",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MAYO"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Mayonnaise"
+          ],
+          "evidenceKo": "전통 마요네즈는 기름·달걀노른자·식초 또는 레몬즙의 유화물이다. 머스터드를 더하기도 하며 달걀 없는 상업적 대체품도 존재한다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "달걀 없는 제품이 있어 일반명만으로 모든 조리형의 달걀을 필수로 확정하지 않는다.",
+        "기름 종류·머스터드 유무·제품 첨가물 미확인."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "alternativeGroups": [
+        {
+          "id": "R41_COMPONENT_MAYO_acid",
+          "operator": "OR",
+          "required": true,
+          "exhaustive": false,
+          "componentIds": [
+            "R41_COMPONENT_MAYO_C003",
+            "R41_COMPONENT_MAYO_C004"
+          ],
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MAYO"
+          ],
+          "scopeNoteKo": "문헌의 대표 산미 재료 대안; 제품의 실제 산미제는 미확인."
+        }
+      ],
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0838",
+          "raw": "mayonnaise",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 20,
+      "linkedFoodCount": 20
+    },
+    {
+      "id": "R41_COMPONENT_TOMATOSAUCE",
+      "nameKo": "토마토소스",
+      "nameEn": "tomato sauce",
+      "exactRawNames": [
+        "tomato sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_TOMATOSAUCE"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tomato_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_TOMATOSAUCE_C001",
+          "nameKo": "토마토",
+          "nameEn": "tomatoes",
+          "raw": "tomatoes",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_TOMATOSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tomato_sauce"
+          ],
+          "evidenceKo": "토마토소스는 토마토가 주원료인 여러 소스의 통칭이다. 국가에 따라 요리 소스 또는 조미료를 뜻하며 토마토 페이스트·퓌레도 사용할 수 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "양파·마늘·기름·육류 유무를 이름만으로 확정할 수 없다.",
+        "일부 국가의 tomato sauce는 케첩을 뜻하므로 음식 문맥 확인이 필요하다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1450",
+          "raw": "tomato sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 49,
+      "linkedFoodCount": 49
+    },
+    {
+      "id": "R41_COMPONENT_TOMATOPASTE",
+      "nameKo": "토마토 페이스트",
+      "nameEn": "tomato paste",
+      "exactRawNames": [
+        "tomato paste"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_TOMATOPASTE"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tomato_paste"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_TOMATOPASTE_C001",
+          "nameKo": "토마토",
+          "nameEn": "tomatoes",
+          "raw": "tomatoes",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_TOMATOPASTE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tomato_paste"
+          ],
+          "evidenceKo": "토마토 페이스트는 토마토를 끓이고 씨·껍질을 거른 뒤 농축한 것이다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "제조 상품의 소금·첨가물 유무는 확인되지 않았다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1447",
+          "raw": "tomato paste",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 13,
+      "linkedFoodCount": 13
+    },
+    {
+      "id": "R41_COMPONENT_DASHI",
+      "nameKo": "다시 육수",
+      "nameEn": "dashi",
+      "exactRawNames": [
+        "dashi",
+        "dashi stock",
+        "dashi broth"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_DASHI"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Dashi"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_DASHI_C001",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_DASHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dashi"
+          ],
+          "evidenceKo": "다시는 육수의 한 계열이다. 흔한 조합은 다시마와 가쓰오부시이며 다시마만, 말린 정어리, 표고버섯을 사용하는 유형도 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_DASHI_C002",
+          "nameKo": "다시마",
+          "nameEn": "kombu",
+          "raw": "kombu",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_DASHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dashi"
+          ],
+          "evidenceKo": "다시는 육수의 한 계열이다. 흔한 조합은 다시마와 가쓰오부시이며 다시마만, 말린 정어리, 표고버섯을 사용하는 유형도 있다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_DASHI_base",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_DASHI_C003",
+          "nameKo": "가쓰오부시",
+          "nameEn": "katsuobushi",
+          "raw": "katsuobushi",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_DASHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dashi"
+          ],
+          "evidenceKo": "다시는 육수의 한 계열이다. 흔한 조합은 다시마와 가쓰오부시이며 다시마만, 말린 정어리, 표고버섯을 사용하는 유형도 있다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_DASHI_base",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_DASHI_C004",
+          "nameKo": "말린 정어리",
+          "nameEn": "dried sardines",
+          "raw": "dried sardines",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_DASHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dashi"
+          ],
+          "evidenceKo": "다시는 육수의 한 계열이다. 흔한 조합은 다시마와 가쓰오부시이며 다시마만, 말린 정어리, 표고버섯을 사용하는 유형도 있다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_DASHI_base",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_DASHI_C005",
+          "nameKo": "표고버섯",
+          "nameEn": "shiitake",
+          "raw": "shiitake",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_DASHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dashi"
+          ],
+          "evidenceKo": "다시는 육수의 한 계열이다. 흔한 조합은 다시마와 가쓰오부시이며 다시마만, 말린 정어리, 표고버섯을 사용하는 유형도 있다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_DASHI_base",
+          "choiceOperator": "OR"
+        }
+      ],
+      "uncertainties": [
+        "다시라는 이름만으로 생선 포함·불포함을 확정하지 않는다.",
+        "대안 구성은 조합도 가능하며 선택집합은 완전한 레시피 목록이 아니다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "alternativeGroups": [
+        {
+          "id": "R41_COMPONENT_DASHI_base",
+          "operator": "OR",
+          "required": true,
+          "exhaustive": false,
+          "componentIds": [
+            "R41_COMPONENT_DASHI_C002",
+            "R41_COMPONENT_DASHI_C003",
+            "R41_COMPONENT_DASHI_C004",
+            "R41_COMPONENT_DASHI_C005"
+          ],
+          "sourceIds": [
+            "R41_COMPONENT_SRC_DASHI"
+          ],
+          "scopeNoteKo": "다시 종류에 따라 하나 이상을 사용한다. OR는 상호 배타적 XOR가 아니다."
+        }
+      ],
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0405",
+          "raw": "dashi",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_0407",
+          "raw": "dashi stock",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_0406",
+          "raw": "dashi broth",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 15,
+      "linkedFoodCount": 15
+    },
+    {
+      "id": "R41_COMPONENT_MISO",
+      "nameKo": "미소",
+      "nameEn": "miso",
+      "exactRawNames": [
+        "miso",
+        "miso (fermented soybeans)"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_MISO"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Miso"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_MISO_C001",
+          "nameKo": "대두",
+          "nameEn": "soybeans",
+          "raw": "soybeans",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MISO"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Miso"
+          ],
+          "evidenceKo": "미소는 대두·소금·누룩으로 발효한 장이며 쌀·보리·해조류 등을 더하는 유형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_MISO_C002",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MISO"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Miso"
+          ],
+          "evidenceKo": "미소는 대두·소금·누룩으로 발효한 장이며 쌀·보리·해조류 등을 더하는 유형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_MISO_C003",
+          "nameKo": "누룩",
+          "nameEn": "koji",
+          "raw": "koji",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MISO"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Miso"
+          ],
+          "evidenceKo": "미소는 대두·소금·누룩으로 발효한 장이며 쌀·보리·해조류 등을 더하는 유형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_MISO_C004",
+          "nameKo": "쌀",
+          "nameEn": "rice",
+          "raw": "rice",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MISO"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Miso"
+          ],
+          "evidenceKo": "미소는 대두·소금·누룩으로 발효한 장이며 쌀·보리·해조류 등을 더하는 유형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_MISO_C005",
+          "nameKo": "보리",
+          "nameEn": "barley",
+          "raw": "barley",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MISO"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Miso"
+          ],
+          "evidenceKo": "미소는 대두·소금·누룩으로 발효한 장이며 쌀·보리·해조류 등을 더하는 유형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_MISO_C006",
+          "nameKo": "해조류",
+          "nameEn": "seaweed",
+          "raw": "seaweed",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_MISO"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Miso"
+          ],
+          "evidenceKo": "미소는 대두·소금·누룩으로 발효한 장이며 쌀·보리·해조류 등을 더하는 유형이 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "누룩의 곡물과 제품별 배합 미확인.",
+        "미소 소스·미소국은 미소 자체보다 추가 구성 확인이 필요하다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0872",
+          "raw": "miso",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_0873",
+          "raw": "miso (fermented soybeans)",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 7,
+      "linkedFoodCount": 7
+    },
+    {
+      "id": "R41_COMPONENT_OYSTER",
+      "nameKo": "굴소스",
+      "nameEn": "oyster sauce",
+      "exactRawNames": [
+        "oyster sauce",
+        "Chinese oyster sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_OYSTER"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Oyster_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_OYSTER_C001",
+          "nameKo": "굴 추출물",
+          "nameEn": "oyster extract",
+          "raw": "oyster extract",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_OYSTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Oyster_sauce"
+          ],
+          "evidenceKo": "흔한 현대 굴소스는 굴 추출물·설탕·소금·물에 전분을 넣는다. 버섯으로 만든 채식 대체품과 우유·버터를 쓰는 역사적 유럽형도 구별된다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_OYSTER_C002",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_OYSTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Oyster_sauce"
+          ],
+          "evidenceKo": "흔한 현대 굴소스는 굴 추출물·설탕·소금·물에 전분을 넣는다. 버섯으로 만든 채식 대체품과 우유·버터를 쓰는 역사적 유럽형도 구별된다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_OYSTER_C003",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_OYSTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Oyster_sauce"
+          ],
+          "evidenceKo": "흔한 현대 굴소스는 굴 추출물·설탕·소금·물에 전분을 넣는다. 버섯으로 만든 채식 대체품과 우유·버터를 쓰는 역사적 유럽형도 구별된다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_OYSTER_C004",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_OYSTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Oyster_sauce"
+          ],
+          "evidenceKo": "흔한 현대 굴소스는 굴 추출물·설탕·소금·물에 전분을 넣는다. 버섯으로 만든 채식 대체품과 우유·버터를 쓰는 역사적 유럽형도 구별된다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_OYSTER_C005",
+          "nameKo": "옥수수 전분",
+          "nameEn": "corn starch",
+          "raw": "corn starch",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_OYSTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Oyster_sauce"
+          ],
+          "evidenceKo": "흔한 현대 굴소스는 굴 추출물·설탕·소금·물에 전분을 넣는다. 버섯으로 만든 채식 대체품과 우유·버터를 쓰는 역사적 유럽형도 구별된다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_OYSTER_C006",
+          "nameKo": "버섯",
+          "nameEn": "mushrooms",
+          "raw": "mushrooms",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_OYSTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Oyster_sauce"
+          ],
+          "evidenceKo": "흔한 현대 굴소스는 굴 추출물·설탕·소금·물에 전분을 넣는다. 버섯으로 만든 채식 대체품과 우유·버터를 쓰는 역사적 유럽형도 구별된다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "버섯 대체품의 존재가 특정 음식에 쓰인 굴소스가 채식이라는 증거는 아니다.",
+        "전통 환원형과 상업형의 전분·당 사용은 다르다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0966",
+          "raw": "oyster sauce",
+          "language": "en"
+        },
+        {
+          "termId": "WP9_AS_T0086",
+          "raw": "Chinese oyster sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 5,
+      "linkedFoodCount": 5
+    },
+    {
+      "id": "R41_COMPONENT_WORCESTER",
+      "nameKo": "우스터소스",
+      "nameEn": "Worcestershire sauce",
+      "exactRawNames": [
+        "Worcestershire sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_WORCESTER"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Worcestershire_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_WORCESTER_C001",
+          "nameKo": "식초",
+          "nameEn": "vinegar",
+          "raw": "vinegar",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_WORCESTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Worcestershire_sauce"
+          ],
+          "evidenceKo": "우스터소스의 원료는 제조사별로 다르다. 식초·염분·감미료·향채·생선류가 흔하며 앤초비 없는 제품도 존재한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_WORCESTER_C002",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_WORCESTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Worcestershire_sauce"
+          ],
+          "evidenceKo": "우스터소스의 원료는 제조사별로 다르다. 식초·염분·감미료·향채·생선류가 흔하며 앤초비 없는 제품도 존재한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_WORCESTER_C003",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_WORCESTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Worcestershire_sauce"
+          ],
+          "evidenceKo": "우스터소스의 원료는 제조사별로 다르다. 식초·염분·감미료·향채·생선류가 흔하며 앤초비 없는 제품도 존재한다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_WORCESTER_sweet",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_WORCESTER_C004",
+          "nameKo": "당밀",
+          "nameEn": "molasses",
+          "raw": "molasses",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_WORCESTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Worcestershire_sauce"
+          ],
+          "evidenceKo": "우스터소스의 원료는 제조사별로 다르다. 식초·염분·감미료·향채·생선류가 흔하며 앤초비 없는 제품도 존재한다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_WORCESTER_sweet",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_WORCESTER_C005",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_WORCESTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Worcestershire_sauce"
+          ],
+          "evidenceKo": "우스터소스의 원료는 제조사별로 다르다. 식초·염분·감미료·향채·생선류가 흔하며 앤초비 없는 제품도 존재한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_WORCESTER_C006",
+          "nameKo": "양파",
+          "nameEn": "onion",
+          "raw": "onion",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_WORCESTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Worcestershire_sauce"
+          ],
+          "evidenceKo": "우스터소스의 원료는 제조사별로 다르다. 식초·염분·감미료·향채·생선류가 흔하며 앤초비 없는 제품도 존재한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_WORCESTER_C007",
+          "nameKo": "앤초비",
+          "nameEn": "anchovies",
+          "raw": "anchovies",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_WORCESTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Worcestershire_sauce"
+          ],
+          "evidenceKo": "우스터소스의 원료는 제조사별로 다르다. 식초·염분·감미료·향채·생선류가 흔하며 앤초비 없는 제품도 존재한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_WORCESTER_C008",
+          "nameKo": "타마린드",
+          "nameEn": "tamarind",
+          "raw": "tamarind",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_WORCESTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Worcestershire_sauce"
+          ],
+          "evidenceKo": "우스터소스의 원료는 제조사별로 다르다. 식초·염분·감미료·향채·생선류가 흔하며 앤초비 없는 제품도 존재한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_WORCESTER_C009",
+          "nameKo": "간장",
+          "nameEn": "soy sauce",
+          "raw": "soy sauce",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_WORCESTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Worcestershire_sauce"
+          ],
+          "evidenceKo": "우스터소스의 원료는 제조사별로 다르다. 식초·염분·감미료·향채·생선류가 흔하며 앤초비 없는 제품도 존재한다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_SOY"
+        }
+      ],
+      "uncertainties": [
+        "브랜드·국가별 배합이 달라 앤초비·간장을 공통 필수 재료로 승계하지 않는다.",
+        "Worcestershire-style sauce는 이 정확 일치 연결에서 제외한다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "alternativeGroups": [
+        {
+          "id": "R41_COMPONENT_WORCESTER_sweet",
+          "operator": "OR",
+          "required": false,
+          "exhaustive": false,
+          "componentIds": [
+            "R41_COMPONENT_WORCESTER_C003",
+            "R41_COMPONENT_WORCESTER_C004"
+          ],
+          "sourceIds": [
+            "R41_COMPONENT_SRC_WORCESTER"
+          ],
+          "scopeNoteKo": "제조사별 감미료 예시이며 전체 가능 대안이 아니다."
+        }
+      ],
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1571",
+          "raw": "Worcestershire sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 4,
+      "linkedFoodCount": 4
+    },
+    {
+      "id": "R41_COMPONENT_SHRIMPPASTE",
+      "nameKo": "새우 페이스트",
+      "nameEn": "shrimp paste",
+      "exactRawNames": [
+        "shrimp paste",
+        "dried shrimp paste"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_SHRIMPPASTE"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Shrimp_paste"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_SHRIMPPASTE_C001",
+          "nameKo": "새우",
+          "nameEn": "shrimp",
+          "raw": "shrimp",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SHRIMPPASTE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shrimp_paste"
+          ],
+          "evidenceKo": "새우 페이스트는 새우 또는 크릴을 소금과 섞어 발효한다. 건조·습식 등 지역별 형태가 있다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_SHRIMPPASTE_animal",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_SHRIMPPASTE_C002",
+          "nameKo": "크릴",
+          "nameEn": "krill",
+          "raw": "krill",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SHRIMPPASTE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shrimp_paste"
+          ],
+          "evidenceKo": "새우 페이스트는 새우 또는 크릴을 소금과 섞어 발효한다. 건조·습식 등 지역별 형태가 있다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_SHRIMPPASTE_animal",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_SHRIMPPASTE_C003",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SHRIMPPASTE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Shrimp_paste"
+          ],
+          "evidenceKo": "새우 페이스트는 새우 또는 크릴을 소금과 섞어 발효한다. 건조·습식 등 지역별 형태가 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "새우와 크릴의 정확한 종 및 지역 제품 첨가물 미확인."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "alternativeGroups": [
+        {
+          "id": "R41_COMPONENT_SHRIMPPASTE_animal",
+          "operator": "OR",
+          "required": true,
+          "exhaustive": true,
+          "componentIds": [
+            "R41_COMPONENT_SHRIMPPASTE_C001",
+            "R41_COMPONENT_SHRIMPPASTE_C002"
+          ],
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SHRIMPPASTE"
+          ],
+          "scopeNoteKo": "원문이 명시한 기본 원료 대안이며 개별 제품의 종 확정은 아니다."
+        }
+      ],
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1309",
+          "raw": "shrimp paste",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_0444",
+          "raw": "dried shrimp paste",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 13,
+      "linkedFoodCount": 13
+    },
+    {
+      "id": "R41_COMPONENT_PEANUTSAUCE",
+      "nameKo": "땅콩소스",
+      "nameEn": "peanut sauce",
+      "exactRawNames": [
+        "peanut sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_PEANUTSAUCE"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Peanut_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_PEANUTSAUCE_C001",
+          "nameKo": "땅콩",
+          "nameEn": "peanuts",
+          "raw": "peanuts",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_sauce"
+          ],
+          "evidenceKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTSAUCE_C002",
+          "nameKo": "코코넛밀크",
+          "nameEn": "coconut milk",
+          "raw": "coconut milk",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_sauce"
+          ],
+          "evidenceKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_COCONUTMILK"
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTSAUCE_C003",
+          "nameKo": "간장",
+          "nameEn": "soy sauce",
+          "raw": "soy sauce",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_sauce"
+          ],
+          "evidenceKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_SOY"
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTSAUCE_C004",
+          "nameKo": "타마린드",
+          "nameEn": "tamarind",
+          "raw": "tamarind",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_sauce"
+          ],
+          "evidenceKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTSAUCE_C005",
+          "nameKo": "갈랑갈",
+          "nameEn": "galangal",
+          "raw": "galangal",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_sauce"
+          ],
+          "evidenceKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTSAUCE_C006",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_sauce"
+          ],
+          "evidenceKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTSAUCE_C007",
+          "nameKo": "향신료",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_sauce"
+          ],
+          "evidenceKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTSAUCE_C008",
+          "nameKo": "고추",
+          "nameEn": "chili peppers",
+          "raw": "chili peppers",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_sauce"
+          ],
+          "evidenceKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTSAUCE_C009",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_sauce"
+          ],
+          "evidenceKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTSAUCE_C010",
+          "nameKo": "양파",
+          "nameEn": "onion",
+          "raw": "onion",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_sauce"
+          ],
+          "evidenceKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTSAUCE_C011",
+          "nameKo": "레몬그라스",
+          "nameEn": "lemongrass",
+          "raw": "lemongrass",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_sauce"
+          ],
+          "evidenceKo": "땅콩소스는 볶아 간 땅콩이 기본이다. 코코넛밀크·간장·타마린드·갈랑갈·마늘·향신료가 흔하며 고추·설탕·양파·레몬그라스는 가능한 추가 재료다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "땅콩 이외 재료는 모든 나라·제품에 공통인 필수가 아니다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1014",
+          "raw": "peanut sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 10,
+      "linkedFoodCount": 10
+    },
+    {
+      "id": "R41_COMPONENT_CURRYPASTE",
+      "nameKo": "커리 페이스트",
+      "nameEn": "curry paste",
+      "exactRawNames": [
+        "curry paste"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_CURRYPASTE"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Curry_paste"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_CURRYPASTE_C001",
+          "nameKo": "향신료",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CURRYPASTE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Curry_paste"
+          ],
+          "evidenceKo": "커리 페이스트는 지역과 같은 요리권 안에서도 다른 배합을 가리킨다. 향신료를 기름·물 또는 코코넛밀크 등과 섞는 유형이 설명된다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_CURRYPASTE_C002",
+          "nameKo": "기름",
+          "nameEn": "oil",
+          "raw": "oil",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CURRYPASTE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Curry_paste"
+          ],
+          "evidenceKo": "커리 페이스트는 지역과 같은 요리권 안에서도 다른 배합을 가리킨다. 향신료를 기름·물 또는 코코넛밀크 등과 섞는 유형이 설명된다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_CURRYPASTE_C003",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CURRYPASTE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Curry_paste"
+          ],
+          "evidenceKo": "커리 페이스트는 지역과 같은 요리권 안에서도 다른 배합을 가리킨다. 향신료를 기름·물 또는 코코넛밀크 등과 섞는 유형이 설명된다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_CURRYPASTE_C004",
+          "nameKo": "코코넛밀크",
+          "nameEn": "coconut milk",
+          "raw": "coconut milk",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CURRYPASTE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Curry_paste"
+          ],
+          "evidenceKo": "커리 페이스트는 지역과 같은 요리권 안에서도 다른 배합을 가리킨다. 향신료를 기름·물 또는 코코넛밀크 등과 섞는 유형이 설명된다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_COCONUTMILK"
+        }
+      ],
+      "uncertainties": [
+        "일반명만으로 태국 레드커리나 새우 페이스트를 확정하지 않는다.",
+        "구체 지역·제품·커리 종류를 확인해야 한다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0394",
+          "raw": "curry paste",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 5,
+      "linkedFoodCount": 5
+    },
+    {
+      "id": "R41_COMPONENT_REDCURRY",
+      "nameKo": "태국 레드커리 페이스트",
+      "nameEn": "Thai red curry paste",
+      "exactRawNames": [
+        "red curry paste"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_REDCURRY"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Red_curry"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_REDCURRY_C001",
+          "nameKo": "말린 붉은 고추",
+          "nameEn": "dried red chilies",
+          "raw": "dried red chilies",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_REDCURRY_C002",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_REDCURRY_C003",
+          "nameKo": "샬롯",
+          "nameEn": "shallots",
+          "raw": "shallots",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_REDCURRY_C004",
+          "nameKo": "갈랑갈",
+          "nameEn": "galangal",
+          "raw": "galangal",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_REDCURRY_C005",
+          "nameKo": "새우 페이스트",
+          "nameEn": "shrimp paste",
+          "raw": "shrimp paste",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_SHRIMPPASTE"
+        },
+        {
+          "id": "R41_COMPONENT_REDCURRY_C006",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_REDCURRY_C007",
+          "nameKo": "마크루트 라임 잎",
+          "nameEn": "makrut lime leaves",
+          "raw": "makrut lime leaves",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_REDCURRY_C008",
+          "nameKo": "고수 뿌리",
+          "nameEn": "coriander root",
+          "raw": "coriander root",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_REDCURRY_C009",
+          "nameKo": "고수 씨",
+          "nameEn": "coriander seeds",
+          "raw": "coriander seeds",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_REDCURRY_C010",
+          "nameKo": "커민",
+          "nameEn": "cumin",
+          "raw": "cumin",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_REDCURRY_C011",
+          "nameKo": "후추",
+          "nameEn": "peppercorns",
+          "raw": "peppercorns",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_REDCURRY_C012",
+          "nameKo": "레몬그라스",
+          "nameEn": "lemongrass",
+          "raw": "lemongrass",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDCURRY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_curry"
+          ],
+          "evidenceKo": "태국 레드커리 페이스트의 대표 구성으로 말린 붉은 고추·마늘·샬롯·갈랑갈·새우 페이스트·소금·라임잎·고수·커민·후추·레몬그라스를 명시한다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "태국의 대표 배합이며 제품·채식 변형은 별도 확인한다.",
+        "Southern Thai red curry paste는 문맥이 더 좁아 동일 배합으로 자동 연결하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "WP7_AS_T0340",
+          "raw": "red curry paste",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 1,
+      "linkedFoodCount": 1
+    },
+    {
+      "id": "R41_COMPONENT_BUTTER",
+      "nameKo": "버터",
+      "nameEn": "butter",
+      "exactRawNames": [
+        "butter"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_BUTTER"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Butter"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_BUTTER_C001",
+          "nameKo": "동물성 유즙에서 얻은 유지방",
+          "nameEn": "milk-derived fat",
+          "raw": "milk-derived fat",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BUTTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Butter"
+          ],
+          "evidenceKo": "버터는 우유나 크림을 저어 유지방을 분리해 만든 유제품이다. 소금·색소는 추가될 수 있고 원유 동물 종류도 다를 수 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BUTTER_C002",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BUTTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Butter"
+          ],
+          "evidenceKo": "버터는 우유나 크림을 저어 유지방을 분리해 만든 유제품이다. 소금·색소는 추가될 수 있고 원유 동물 종류도 다를 수 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BUTTER_C003",
+          "nameKo": "색소",
+          "nameEn": "colouring",
+          "raw": "colouring",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BUTTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Butter"
+          ],
+          "evidenceKo": "버터는 우유나 크림을 저어 유지방을 분리해 만든 유제품이다. 소금·색소는 추가될 수 있고 원유 동물 종류도 다를 수 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "원유 종·가염 여부·제품 첨가물을 확인하지 않았다.",
+        "땅콩버터 등 식물성 이름에 이 정의를 부분문자열로 적용하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0178",
+          "raw": "butter",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 91,
+      "linkedFoodCount": 91
+    },
+    {
+      "id": "R41_COMPONENT_GHEE",
+      "nameKo": "기",
+      "nameEn": "ghee",
+      "exactRawNames": [
+        "ghee"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_GHEE"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ghee"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_GHEE_C001",
+          "nameKo": "버터",
+          "nameEn": "butter",
+          "raw": "butter",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GHEE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ghee"
+          ],
+          "evidenceKo": "기는 보통 소 또는 물소의 버터를 가열해 맑은 지방을 분리한 것이다. 향신료가 추가될 수 있다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_BUTTER"
+        },
+        {
+          "id": "R41_COMPONENT_GHEE_C002",
+          "nameKo": "향신료",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GHEE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Ghee"
+          ],
+          "evidenceKo": "기는 보통 소 또는 물소의 버터를 가열해 맑은 지방을 분리한 것이다. 향신료가 추가될 수 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "정제 과정으로 우유 성분 부재나 알레르기 적합성을 보장하지 않는다.",
+        "제품 원유의 종과 가공 정도 미확인."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0584",
+          "raw": "ghee",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 18,
+      "linkedFoodCount": 18
+    },
+    {
+      "id": "R41_COMPONENT_CLARIFIED",
+      "nameKo": "정제버터",
+      "nameEn": "clarified butter",
+      "exactRawNames": [
+        "clarified butter"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_CLARIFIED"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Clarified_butter"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_CLARIFIED_C001",
+          "nameKo": "버터",
+          "nameEn": "butter",
+          "raw": "butter",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CLARIFIED"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Clarified_butter"
+          ],
+          "evidenceKo": "정제버터는 버터를 가열하거나 분리해 물과 고형분을 제거하고 유지방을 얻는 가공 형태다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_BUTTER"
+        }
+      ],
+      "uncertainties": [
+        "가공 방식 설명을 해당 음식의 잔류 단백질·유당 부재 판정으로 사용하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0308",
+          "raw": "clarified butter",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 4,
+      "linkedFoodCount": 4
+    },
+    {
+      "id": "R41_COMPONENT_CHEESE",
+      "nameKo": "치즈",
+      "nameEn": "cheese",
+      "exactRawNames": [
+        "cheese",
+        "grated cheese",
+        "melted cheese"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_CHEESE"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Cheese"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_CHEESE_C001",
+          "nameKo": "동물성 유즙",
+          "nameEn": "dairy milk",
+          "raw": "dairy milk",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CHEESE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "evidenceKo": "치즈는 우유를 응고시킨 유제품이다. 보통 소·염소·양 등의 우유를 쓰며 레닛 또는 유사한 작용의 효소로 응고하는 유형을 설명한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_CHEESE_C002",
+          "nameKo": "응고 효소",
+          "nameEn": "coagulating enzymes",
+          "raw": "coagulating enzymes",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CHEESE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "evidenceKo": "치즈는 우유를 응고시킨 유제품이다. 보통 소·염소·양 등의 우유를 쓰며 레닛 또는 유사한 작용의 효소로 응고하는 유형을 설명한다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "원유 종·치즈 종류·레닛의 동물성/미생물성 출처 미확인.",
+        "grated/melted는 모양·가열 상태일 뿐 특정 치즈 배합을 확정하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0231",
+          "raw": "cheese",
+          "language": "en"
+        },
+        {
+          "termId": "WP5_EU_T011",
+          "raw": "grated cheese",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_1823",
+          "raw": "melted cheese",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 109,
+      "linkedFoodCount": 109
+    },
+    {
+      "id": "R41_COMPONENT_CREAM",
+      "nameKo": "유크림",
+      "nameEn": "cream",
+      "exactRawNames": [
+        "cream",
+        "fresh cream",
+        "double cream"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_CREAM"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Cream"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_CREAM_C001",
+          "nameKo": "동물성 유즙",
+          "nameEn": "dairy milk",
+          "raw": "dairy milk",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CREAM"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Cream"
+          ],
+          "evidenceKo": "유크림은 우유에서 분리한 고지방층이다. 유지방 비율과 발효 상태가 다른 제품이 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "원유 종·유지방 등급·상업적 첨가물 미확인.",
+        "coconut cream 및 cream sauce를 동일한 재료로 연결하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0373",
+          "raw": "cream",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_1875",
+          "raw": "fresh cream",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_0421",
+          "raw": "double cream",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 39,
+      "linkedFoodCount": 39
+    },
+    {
+      "id": "R41_COMPONENT_SOURCREAM",
+      "nameKo": "사워크림",
+      "nameEn": "sour cream",
+      "exactRawNames": [
+        "sour cream"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_SOURCREAM"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sour_cream"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_SOURCREAM_C001",
+          "nameKo": "유크림",
+          "nameEn": "dairy cream",
+          "raw": "dairy cream",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOURCREAM"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sour_cream"
+          ],
+          "evidenceKo": "사워크림은 크림을 유산균으로 발효시킨 유제품이다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SOURCREAM_C002",
+          "nameKo": "유산균 배양물",
+          "nameEn": "lactic acid bacteria culture",
+          "raw": "lactic acid bacteria culture",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOURCREAM"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sour_cream"
+          ],
+          "evidenceKo": "사워크림은 크림을 유산균으로 발효시킨 유제품이다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "증점제 및 상업적 첨가물은 제조 제품별 확인이 필요하다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1331",
+          "raw": "sour cream",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 20,
+      "linkedFoodCount": 20
+    },
+    {
+      "id": "R41_COMPONENT_COCONUTMILK",
+      "nameKo": "코코넛밀크",
+      "nameEn": "coconut milk",
+      "exactRawNames": [
+        "coconut milk",
+        "coconut cream"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_COCONUTMILK"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Coconut_milk"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_COCONUTMILK_C001",
+          "nameKo": "코코넛 과육",
+          "nameEn": "coconut flesh",
+          "raw": "coconut flesh",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_COCONUTMILK"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Coconut_milk"
+          ],
+          "evidenceKo": "코코넛밀크는 성숙한 코코넛 과육에서 얻는 식물성 액체다. 크림·밀크 등 지방 함량이 다른 형태가 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "첨가하는 물·안정제·제품의 구체 배합 미확인.",
+        "일반 우유와 동일하게 연결하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0321",
+          "raw": "coconut milk",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_0317",
+          "raw": "coconut cream",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 67,
+      "linkedFoodCount": 65
+    },
+    {
+      "id": "R41_COMPONENT_BROTH",
+      "nameKo": "국물·육수",
+      "nameEn": "broth",
+      "exactRawNames": [
+        "broth",
+        "soup broth"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_BROTH"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Broth"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_BROTH_C001",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BROTH"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Broth"
+          ],
+          "evidenceKo": "육수는 물에 고기·생선 또는 채소를 끓인 액체를 말한다. 일반명은 육류 사용이나 종류를 확정하지 않는다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BROTH_C002",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BROTH"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Broth"
+          ],
+          "evidenceKo": "육수는 물에 고기·생선 또는 채소를 끓인 액체를 말한다. 일반명은 육류 사용이나 종류를 확정하지 않는다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_BROTH_base",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_BROTH_C003",
+          "nameKo": "생선",
+          "nameEn": "fish",
+          "raw": "fish",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BROTH"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Broth"
+          ],
+          "evidenceKo": "육수는 물에 고기·생선 또는 채소를 끓인 액체를 말한다. 일반명은 육류 사용이나 종류를 확정하지 않는다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_BROTH_base",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_BROTH_C004",
+          "nameKo": "채소",
+          "nameEn": "vegetables",
+          "raw": "vegetables",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BROTH"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Broth"
+          ],
+          "evidenceKo": "육수는 물에 고기·생선 또는 채소를 끓인 액체를 말한다. 일반명은 육류 사용이나 종류를 확정하지 않는다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_BROTH_base",
+          "choiceOperator": "OR"
+        }
+      ],
+      "uncertainties": [
+        "일반 육수만으로 육류 포함·불포함 또는 동물 종을 확정하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "alternativeGroups": [
+        {
+          "id": "R41_COMPONENT_BROTH_base",
+          "operator": "OR",
+          "required": true,
+          "exhaustive": false,
+          "componentIds": [
+            "R41_COMPONENT_BROTH_C002",
+            "R41_COMPONENT_BROTH_C003",
+            "R41_COMPONENT_BROTH_C004"
+          ],
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BROTH"
+          ],
+          "scopeNoteKo": "하나 이상을 쓸 수 있는 종류 예시이며 혼합형도 가능하다."
+        }
+      ],
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0166",
+          "raw": "broth",
+          "language": "en"
+        },
+        {
+          "termId": "WP5_AS_T024",
+          "raw": "soup broth",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 30,
+      "linkedFoodCount": 30
+    },
+    {
+      "id": "R41_COMPONENT_STOCK",
+      "nameKo": "스톡",
+      "nameEn": "stock",
+      "exactRawNames": [
+        "stock",
+        "soup stock"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_STOCK"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Stock_(food)"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_STOCK_C001",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_STOCK"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Stock_(food)"
+          ],
+          "evidenceKo": "스톡은 동물 뼈·고기·수산물·채소 등을 물이나 와인에 끓인 액체다. 향채나 미르푸아를 추가할 수 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_STOCK_C002",
+          "nameKo": "와인",
+          "nameEn": "wine",
+          "raw": "wine",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_STOCK"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Stock_(food)"
+          ],
+          "evidenceKo": "스톡은 동물 뼈·고기·수산물·채소 등을 물이나 와인에 끓인 액체다. 향채나 미르푸아를 추가할 수 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_STOCK_C003",
+          "nameKo": "동물 뼈",
+          "nameEn": "animal bones",
+          "raw": "animal bones",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_STOCK"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Stock_(food)"
+          ],
+          "evidenceKo": "스톡은 동물 뼈·고기·수산물·채소 등을 물이나 와인에 끓인 액체다. 향채나 미르푸아를 추가할 수 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_STOCK_C004",
+          "nameKo": "고기",
+          "nameEn": "meat",
+          "raw": "meat",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_STOCK"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Stock_(food)"
+          ],
+          "evidenceKo": "스톡은 동물 뼈·고기·수산물·채소 등을 물이나 와인에 끓인 액체다. 향채나 미르푸아를 추가할 수 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_STOCK_C005",
+          "nameKo": "수산물",
+          "nameEn": "seafood",
+          "raw": "seafood",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_STOCK"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Stock_(food)"
+          ],
+          "evidenceKo": "스톡은 동물 뼈·고기·수산물·채소 등을 물이나 와인에 끓인 액체다. 향채나 미르푸아를 추가할 수 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_STOCK_C006",
+          "nameKo": "채소",
+          "nameEn": "vegetables",
+          "raw": "vegetables",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_STOCK"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Stock_(food)"
+          ],
+          "evidenceKo": "스톡은 동물 뼈·고기·수산물·채소 등을 물이나 와인에 끓인 액체다. 향채나 미르푸아를 추가할 수 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "소·닭·돼지 등 동물 종과 미르푸아의 실제 사용 여부는 별도 확인한다.",
+        "일반 스톡 정의의 가능한 재료들을 한 음식의 필수 목록으로 합치지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1375",
+          "raw": "stock",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_1328",
+          "raw": "soup stock",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 12,
+      "linkedFoodCount": 12
+    },
+    {
+      "id": "R41_COMPONENT_SAUSAGE",
+      "nameKo": "소시지",
+      "nameEn": "sausage",
+      "exactRawNames": [
+        "sausage",
+        "sausages",
+        "sausage meat"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_SAUSAGE"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sausage"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_SAUSAGE_C001",
+          "nameKo": "간 고기",
+          "nameEn": "ground meat",
+          "raw": "ground meat",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SAUSAGE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sausage"
+          ],
+          "evidenceKo": "소시지는 보통 간 고기·소금·향신료로 만들며 곡물·빵가루를 넣을 수 있다. 고기 종과 케이싱 소재가 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SAUSAGE_C002",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SAUSAGE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sausage"
+          ],
+          "evidenceKo": "소시지는 보통 간 고기·소금·향신료로 만들며 곡물·빵가루를 넣을 수 있다. 고기 종과 케이싱 소재가 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SAUSAGE_C003",
+          "nameKo": "향신료",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SAUSAGE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sausage"
+          ],
+          "evidenceKo": "소시지는 보통 간 고기·소금·향신료로 만들며 곡물·빵가루를 넣을 수 있다. 고기 종과 케이싱 소재가 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SAUSAGE_C004",
+          "nameKo": "곡물",
+          "nameEn": "grains",
+          "raw": "grains",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SAUSAGE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sausage"
+          ],
+          "evidenceKo": "소시지는 보통 간 고기·소금·향신료로 만들며 곡물·빵가루를 넣을 수 있다. 고기 종과 케이싱 소재가 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SAUSAGE_C005",
+          "nameKo": "빵가루",
+          "nameEn": "breadcrumbs",
+          "raw": "breadcrumbs",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SAUSAGE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sausage"
+          ],
+          "evidenceKo": "소시지는 보통 간 고기·소금·향신료로 만들며 곡물·빵가루를 넣을 수 있다. 고기 종과 케이싱 소재가 달라진다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "돼지·소·가금류의 실제 종류 또는 혼합 비율 미확인.",
+        "케이싱의 동물 종·합성 여부 미확인.",
+        "고기 대체 소시지 및 개별 명명 소시지는 별도 정의가 필요하다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1252",
+          "raw": "sausage",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_1753",
+          "raw": "sausages",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_1253",
+          "raw": "sausage meat",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 38,
+      "linkedFoodCount": 38
+    },
+    {
+      "id": "R41_COMPONENT_DOUGH",
+      "nameKo": "반죽",
+      "nameEn": "dough",
+      "exactRawNames": [
+        "dough",
+        "bread dough",
+        "flour dough",
+        "thin dough"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_DOUGH"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Dough"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_DOUGH_C001",
+          "nameKo": "가루",
+          "nameEn": "flour",
+          "raw": "flour",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_DOUGH"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dough"
+          ],
+          "evidenceKo": "반죽은 주로 가루와 물 또는 다른 액체를 섞은 것으로 효모·팽창제·지방·향료가 추가될 수 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_DOUGH_C002",
+          "nameKo": "물 또는 다른 액체",
+          "nameEn": "water or other liquid",
+          "raw": "water or other liquid",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_DOUGH"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dough"
+          ],
+          "evidenceKo": "반죽은 주로 가루와 물 또는 다른 액체를 섞은 것으로 효모·팽창제·지방·향료가 추가될 수 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_DOUGH_C003",
+          "nameKo": "효모",
+          "nameEn": "yeast",
+          "raw": "yeast",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_DOUGH"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dough"
+          ],
+          "evidenceKo": "반죽은 주로 가루와 물 또는 다른 액체를 섞은 것으로 효모·팽창제·지방·향료가 추가될 수 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_DOUGH_C004",
+          "nameKo": "지방",
+          "nameEn": "fat",
+          "raw": "fat",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_DOUGH"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Dough"
+          ],
+          "evidenceKo": "반죽은 주로 가루와 물 또는 다른 액체를 섞은 것으로 효모·팽창제·지방·향료가 추가될 수 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "곡물 종류·달걀·유제품·지방 종류 미확인.",
+        "unleavened dough에는 효모 일반예시를 실제 성분으로 적용하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0423",
+          "raw": "dough",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_0155",
+          "raw": "bread dough",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_0540",
+          "raw": "flour dough",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_1436",
+          "raw": "thin dough",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 33,
+      "linkedFoodCount": 33
+    },
+    {
+      "id": "R41_COMPONENT_BATTER",
+      "nameKo": "묽은 반죽",
+      "nameEn": "batter",
+      "exactRawNames": [
+        "batter",
+        "flour batter"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_BATTER"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Batter_(cooking)"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_BATTER_C001",
+          "nameKo": "가루",
+          "nameEn": "flour",
+          "raw": "flour",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BATTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Batter_(cooking)"
+          ],
+          "evidenceKo": "묽은 반죽은 가루와 액체를 섞으며 물·우유·달걀을 쓰거나 곡물을 불려 갈 수 있다. 설탕·소금·팽창제·맥주 등은 유형에 따른다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BATTER_C002",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BATTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Batter_(cooking)"
+          ],
+          "evidenceKo": "묽은 반죽은 가루와 액체를 섞으며 물·우유·달걀을 쓰거나 곡물을 불려 갈 수 있다. 설탕·소금·팽창제·맥주 등은 유형에 따른다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BATTER_C003",
+          "nameKo": "우유",
+          "nameEn": "milk",
+          "raw": "milk",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BATTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Batter_(cooking)"
+          ],
+          "evidenceKo": "묽은 반죽은 가루와 액체를 섞으며 물·우유·달걀을 쓰거나 곡물을 불려 갈 수 있다. 설탕·소금·팽창제·맥주 등은 유형에 따른다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BATTER_C004",
+          "nameKo": "달걀",
+          "nameEn": "eggs",
+          "raw": "eggs",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BATTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Batter_(cooking)"
+          ],
+          "evidenceKo": "묽은 반죽은 가루와 액체를 섞으며 물·우유·달걀을 쓰거나 곡물을 불려 갈 수 있다. 설탕·소금·팽창제·맥주 등은 유형에 따른다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BATTER_C005",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BATTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Batter_(cooking)"
+          ],
+          "evidenceKo": "묽은 반죽은 가루와 액체를 섞으며 물·우유·달걀을 쓰거나 곡물을 불려 갈 수 있다. 설탕·소금·팽창제·맥주 등은 유형에 따른다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BATTER_C006",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BATTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Batter_(cooking)"
+          ],
+          "evidenceKo": "묽은 반죽은 가루와 액체를 섞으며 물·우유·달걀을 쓰거나 곡물을 불려 갈 수 있다. 설탕·소금·팽창제·맥주 등은 유형에 따른다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BATTER_C007",
+          "nameKo": "팽창제",
+          "nameEn": "leavening agent",
+          "raw": "leavening agent",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BATTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Batter_(cooking)"
+          ],
+          "evidenceKo": "묽은 반죽은 가루와 액체를 섞으며 물·우유·달걀을 쓰거나 곡물을 불려 갈 수 있다. 설탕·소금·팽창제·맥주 등은 유형에 따른다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BATTER_C008",
+          "nameKo": "맥주",
+          "nameEn": "beer",
+          "raw": "beer",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BATTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Batter_(cooking)"
+          ],
+          "evidenceKo": "묽은 반죽은 가루와 액체를 섞으며 물·우유·달걀을 쓰거나 곡물을 불려 갈 수 있다. 설탕·소금·팽창제·맥주 등은 유형에 따른다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "달걀·우유·밀·맥주를 모든 튀김옷/반죽의 필수로 적용하지 않는다.",
+        "지역별·음식별 구체 반죽 조리형 미확인."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0074",
+          "raw": "batter",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_1608",
+          "raw": "flour batter",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 8,
+      "linkedFoodCount": 8
+    },
+    {
+      "id": "R41_COMPONENT_KIMCHI",
+      "nameKo": "김치",
+      "nameEn": "kimchi",
+      "exactRawNames": [
+        "kimchi",
+        "sliced kimchi"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_KIMCHI"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kimchi"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_KIMCHI_C001",
+          "nameKo": "채소",
+          "nameEn": "vegetables",
+          "raw": "vegetables",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_KIMCHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kimchi"
+          ],
+          "evidenceKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_KIMCHI_C002",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_KIMCHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kimchi"
+          ],
+          "evidenceKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_KIMCHI_C003",
+          "nameKo": "배추",
+          "nameEn": "napa cabbage",
+          "raw": "napa cabbage",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_KIMCHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kimchi"
+          ],
+          "evidenceKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_KIMCHI_C004",
+          "nameKo": "무",
+          "nameEn": "radish",
+          "raw": "radish",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_KIMCHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kimchi"
+          ],
+          "evidenceKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_KIMCHI_C005",
+          "nameKo": "고춧가루",
+          "nameEn": "red chili powder",
+          "raw": "red chili powder",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_KIMCHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kimchi"
+          ],
+          "evidenceKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_KIMCHI_C006",
+          "nameKo": "파",
+          "nameEn": "scallion",
+          "raw": "scallion",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_KIMCHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kimchi"
+          ],
+          "evidenceKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_KIMCHI_C007",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_KIMCHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kimchi"
+          ],
+          "evidenceKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_KIMCHI_C008",
+          "nameKo": "생강",
+          "nameEn": "ginger",
+          "raw": "ginger",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_KIMCHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kimchi"
+          ],
+          "evidenceKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_KIMCHI_C009",
+          "nameKo": "젓갈",
+          "nameEn": "salted seafood",
+          "raw": "salted seafood",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_KIMCHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kimchi"
+          ],
+          "evidenceKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_KIMCHI_C010",
+          "nameKo": "액젓",
+          "nameEn": "fish sauce",
+          "raw": "fish sauce",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_KIMCHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kimchi"
+          ],
+          "evidenceKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_FISHSAUCE"
+        },
+        {
+          "id": "R41_COMPONENT_KIMCHI_C011",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_KIMCHI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Kimchi"
+          ],
+          "evidenceKo": "김치는 다양한 채소와 양념을 쓴다. 배추·무가 흔하고 고춧가루·파·마늘·생강·젓갈·액젓 등은 흔한 양념이나 변형에 따라 달라진다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "김치 유형 미상: 배추·무·젓갈 등 예시를 전부 동시에 넣는 것으로 확정하지 않는다.",
+        "흰김치·지역형·채식형 등 실제 사용 김치의 문맥 확인이 필요하다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0732",
+          "raw": "kimchi",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_1607",
+          "raw": "sliced kimchi",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 4,
+      "linkedFoodCount": 4
+    },
+    {
+      "id": "R41_COMPONENT_YOGURT",
+      "nameKo": "요구르트",
+      "nameEn": "yogurt",
+      "exactRawNames": [
+        "yogurt",
+        "yoghurt"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_YOGURT"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Yogurt"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_YOGURT_C001",
+          "nameKo": "동물성 유즙",
+          "nameEn": "dairy milk",
+          "raw": "dairy milk",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_YOGURT"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Yogurt"
+          ],
+          "evidenceKo": "요구르트는 우유를 세균으로 발효해 만든다. 소젖이 흔하나 다른 포유동물의 젖도 사용한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_YOGURT_C002",
+          "nameKo": "발효 배양균",
+          "nameEn": "bacterial culture",
+          "raw": "bacterial culture",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_YOGURT"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Yogurt"
+          ],
+          "evidenceKo": "요구르트는 우유를 세균으로 발효해 만든다. 소젖이 흔하나 다른 포유동물의 젖도 사용한다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "원유 종·향료·감미료 미확인.",
+        "식물성 요구르트 대체품은 별도 제품 확인이 필요하다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1584",
+          "raw": "yogurt",
+          "language": "en"
+        },
+        {
+          "termId": "WP9_EU_T0027",
+          "raw": "yoghurt",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 30,
+      "linkedFoodCount": 30
+    },
+    {
+      "id": "R41_COMPONENT_BECHAMEL",
+      "nameKo": "베샤멜소스",
+      "nameEn": "béchamel sauce",
+      "exactRawNames": [
+        "bechamel sauce",
+        "béchamel sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_BECHAMEL"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/B%C3%A9chamel_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_BECHAMEL_C001",
+          "nameKo": "버터",
+          "nameEn": "butter",
+          "raw": "butter",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BECHAMEL"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A9chamel_sauce"
+          ],
+          "evidenceKo": "베샤멜은 버터·가루 루에 우유 또는 크림을 더하고 육두구로 맛낸 흰 소스다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_BUTTER"
+        },
+        {
+          "id": "R41_COMPONENT_BECHAMEL_C002",
+          "nameKo": "가루",
+          "nameEn": "flour",
+          "raw": "flour",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BECHAMEL"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A9chamel_sauce"
+          ],
+          "evidenceKo": "베샤멜은 버터·가루 루에 우유 또는 크림을 더하고 육두구로 맛낸 흰 소스다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BECHAMEL_C003",
+          "nameKo": "우유",
+          "nameEn": "milk",
+          "raw": "milk",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BECHAMEL"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A9chamel_sauce"
+          ],
+          "evidenceKo": "베샤멜은 버터·가루 루에 우유 또는 크림을 더하고 육두구로 맛낸 흰 소스다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_BECHAMEL_liquid",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_BECHAMEL_C004",
+          "nameKo": "크림",
+          "nameEn": "cream",
+          "raw": "cream",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BECHAMEL"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A9chamel_sauce"
+          ],
+          "evidenceKo": "베샤멜은 버터·가루 루에 우유 또는 크림을 더하고 육두구로 맛낸 흰 소스다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_BECHAMEL_liquid",
+          "choiceOperator": "OR",
+          "componentDefinitionId": "R41_COMPONENT_CREAM"
+        },
+        {
+          "id": "R41_COMPONENT_BECHAMEL_C005",
+          "nameKo": "육두구",
+          "nameEn": "nutmeg",
+          "raw": "nutmeg",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BECHAMEL"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/B%C3%A9chamel_sauce"
+          ],
+          "evidenceKo": "베샤멜은 버터·가루 루에 우유 또는 크림을 더하고 육두구로 맛낸 흰 소스다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "가루 종류·제품 대체 배합 미확인.",
+        "white sauce는 다른 소스도 가리키므로 연결하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "alternativeGroups": [
+        {
+          "id": "R41_COMPONENT_BECHAMEL_liquid",
+          "operator": "OR",
+          "required": true,
+          "exhaustive": false,
+          "componentIds": [
+            "R41_COMPONENT_BECHAMEL_C003",
+            "R41_COMPONENT_BECHAMEL_C004"
+          ],
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BECHAMEL"
+          ],
+          "scopeNoteKo": "우유/크림의 조합 가능; 특정 제품 레시피 미확인."
+        }
+      ],
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0080",
+          "raw": "bechamel sauce",
+          "language": "en"
+        },
+        {
+          "termId": "WP7_EU_T0223",
+          "raw": "béchamel sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 5,
+      "linkedFoodCount": 5
+    },
+    {
+      "id": "R41_COMPONENT_CONDENSED",
+      "nameKo": "연유",
+      "nameEn": "condensed milk",
+      "exactRawNames": [
+        "condensed milk"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_CONDENSED"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Condensed_milk"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_CONDENSED_C001",
+          "nameKo": "우유",
+          "nameEn": "cow milk",
+          "raw": "cow milk",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CONDENSED"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Condensed_milk"
+          ],
+          "evidenceKo": "연유는 수분을 줄인 우유이며 오늘날 설탕을 넣는 가당 연유를 가리키는 일이 흔하다. 무가당 농축유는 구별해야 한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_CONDENSED_C002",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CONDENSED"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Condensed_milk"
+          ],
+          "evidenceKo": "연유는 수분을 줄인 우유이며 오늘날 설탕을 넣는 가당 연유를 가리키는 일이 흔하다. 무가당 농축유는 구별해야 한다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "condensed milk 일반명만으로 가당 여부를 확정하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0336",
+          "raw": "condensed milk",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 5,
+      "linkedFoodCount": 5
+    },
+    {
+      "id": "R41_COMPONENT_SWEETCONDENSED",
+      "nameKo": "가당 연유",
+      "nameEn": "sweetened condensed milk",
+      "exactRawNames": [
+        "sweetened condensed milk"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_CONDENSED"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Condensed_milk"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_SWEETCONDENSED_C001",
+          "nameKo": "우유",
+          "nameEn": "cow milk",
+          "raw": "cow milk",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CONDENSED"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Condensed_milk"
+          ],
+          "evidenceKo": "연유는 수분을 줄인 우유이며 오늘날 설탕을 넣는 가당 연유를 가리키는 일이 흔하다. 무가당 농축유는 구별해야 한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SWEETCONDENSED_C002",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CONDENSED"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Condensed_milk"
+          ],
+          "evidenceKo": "연유는 수분을 줄인 우유이며 오늘날 설탕을 넣는 가당 연유를 가리키는 일이 흔하다. 무가당 농축유는 구별해야 한다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "제품의 안정제·추가 성분 미확인."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1406",
+          "raw": "sweetened condensed milk",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 3,
+      "linkedFoodCount": 3
+    },
+    {
+      "id": "R41_COMPONENT_EVAPORATED",
+      "nameKo": "무가당 농축유",
+      "nameEn": "evaporated milk",
+      "exactRawNames": [
+        "evaporated milk"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_EVAPORATED"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Evaporated_milk"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_EVAPORATED_C001",
+          "nameKo": "우유",
+          "nameEn": "cow milk",
+          "raw": "cow milk",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_EVAPORATED"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Evaporated_milk"
+          ],
+          "evidenceKo": "무가당 농축유는 우유의 수분을 줄여 보존 처리한 것으로 가당 연유와 구별된다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "제조사별 첨가물과 지방 함량은 확인되지 않았다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0488",
+          "raw": "evaporated milk",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 4,
+      "linkedFoodCount": 4
+    },
+    {
+      "id": "R41_COMPONENT_BREAD",
+      "nameKo": "빵",
+      "nameEn": "bread",
+      "exactRawNames": [
+        "bread"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_BREAD"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bread"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_BREAD_C001",
+          "nameKo": "가루",
+          "nameEn": "flour",
+          "raw": "flour",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BREAD"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bread"
+          ],
+          "evidenceKo": "빵은 가루와 물을 기본으로 만들며 효모를 흔히 사용한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BREAD_C002",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BREAD"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bread"
+          ],
+          "evidenceKo": "빵은 가루와 물을 기본으로 만들며 효모를 흔히 사용한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BREAD_C003",
+          "nameKo": "효모",
+          "nameEn": "yeast",
+          "raw": "yeast",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BREAD"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Bread"
+          ],
+          "evidenceKo": "빵은 가루와 물을 기본으로 만들며 효모를 흔히 사용한다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "곡물 종류와 달걀·유제품·지방·설탕의 첨가는 음식별 빵 종류를 확인해야 한다.",
+        "일반 정의는 빵의 전체 레시피가 아니다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0153",
+          "raw": "bread",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 65,
+      "linkedFoodCount": 65
+    },
+    {
+      "id": "R41_COMPONENT_NOODLE",
+      "nameKo": "국수",
+      "nameEn": "noodles",
+      "exactRawNames": [
+        "noodles"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_NOODLE"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Noodle"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_NOODLE_C001",
+          "nameKo": "무발효 반죽",
+          "nameEn": "unleavened dough",
+          "raw": "unleavened dough",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_NOODLE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Noodle"
+          ],
+          "evidenceKo": "국수는 흔히 무발효 반죽을 길게 잘라 만들며 다양한 형태와 종류가 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "가루·전분 종류·달걀 첨가 여부 미확인.",
+        "국수라는 일반명만으로 밀국수나 달걀국수로 확정하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0921",
+          "raw": "noodles",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 44,
+      "linkedFoodCount": 44
+    },
+    {
+      "id": "R41_COMPONENT_PASTA",
+      "nameKo": "파스타",
+      "nameEn": "pasta",
+      "exactRawNames": [
+        "pasta"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_PASTA"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pasta"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_PASTA_C001",
+          "nameKo": "밀가루",
+          "nameEn": "wheat flour",
+          "raw": "wheat flour",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PASTA"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pasta"
+          ],
+          "evidenceKo": "파스타는 보통 밀가루 반죽에 물 또는 달걀을 섞는다. 쌀가루나 콩류 등 대체 원료 파스타도 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PASTA_C002",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PASTA"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pasta"
+          ],
+          "evidenceKo": "파스타는 보통 밀가루 반죽에 물 또는 달걀을 섞는다. 쌀가루나 콩류 등 대체 원료 파스타도 있다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_PASTA_liquid",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_PASTA_C003",
+          "nameKo": "달걀",
+          "nameEn": "eggs",
+          "raw": "eggs",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PASTA"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pasta"
+          ],
+          "evidenceKo": "파스타는 보통 밀가루 반죽에 물 또는 달걀을 섞는다. 쌀가루나 콩류 등 대체 원료 파스타도 있다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_PASTA_liquid",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_PASTA_C004",
+          "nameKo": "쌀가루",
+          "nameEn": "rice flour",
+          "raw": "rice flour",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PASTA"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pasta"
+          ],
+          "evidenceKo": "파스타는 보통 밀가루 반죽에 물 또는 달걀을 섞는다. 쌀가루나 콩류 등 대체 원료 파스타도 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PASTA_C005",
+          "nameKo": "콩류",
+          "nameEn": "legumes",
+          "raw": "legumes",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PASTA"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Pasta"
+          ],
+          "evidenceKo": "파스타는 보통 밀가루 반죽에 물 또는 달걀을 섞는다. 쌀가루나 콩류 등 대체 원료 파스타도 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "모든 파스타의 밀·달걀을 필수로 간주하지 않는다.",
+        "건조·생면 및 제품 종류 미확인."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "alternativeGroups": [
+        {
+          "id": "R41_COMPONENT_PASTA_liquid",
+          "operator": "OR",
+          "required": true,
+          "exhaustive": false,
+          "componentIds": [
+            "R41_COMPONENT_PASTA_C002",
+            "R41_COMPONENT_PASTA_C003"
+          ],
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PASTA"
+          ],
+          "scopeNoteKo": "문헌의 대표 반죽 액체 대안, 혼합도 가능하다."
+        }
+      ],
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0997",
+          "raw": "pasta",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 26,
+      "linkedFoodCount": 26
+    },
+    {
+      "id": "R41_COMPONENT_TOFU",
+      "nameKo": "두부",
+      "nameEn": "tofu",
+      "exactRawNames": [
+        "tofu",
+        "bean curd"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_TOFU"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tofu"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_TOFU_C001",
+          "nameKo": "두유",
+          "nameEn": "soy milk",
+          "raw": "soy milk",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_TOFU"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tofu"
+          ],
+          "evidenceKo": "두부는 두유를 응고시켜 나온 응유를 누른 식품이다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_SOYMILK"
+        },
+        {
+          "id": "R41_COMPONENT_TOFU_C002",
+          "nameKo": "응고제",
+          "nameEn": "coagulant",
+          "raw": "coagulant",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_TOFU"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tofu"
+          ],
+          "evidenceKo": "두부는 두유를 응고시켜 나온 응유를 누른 식품이다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "응고제의 구체 종류와 첨가물 미확인.",
+        "달걀두부 등 다른 명명 제품을 tofu 정확명으로 치환하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1442",
+          "raw": "tofu",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_1699",
+          "raw": "bean curd",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 25,
+      "linkedFoodCount": 25
+    },
+    {
+      "id": "R41_COMPONENT_SWEETSOY",
+      "nameKo": "단 간장",
+      "nameEn": "sweet soy sauce",
+      "exactRawNames": [
+        "sweet soy sauce",
+        "kecap manis"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_SWEETSOY"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sweet_soy_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_SWEETSOY_C001",
+          "nameKo": "대두",
+          "nameEn": "soybeans",
+          "raw": "soybeans",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SWEETSOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sweet_soy_sauce"
+          ],
+          "evidenceKo": "케찹 마니스는 콩·곡물·염수로 발효한 소스에 야자당을 더하며 향신료가 추가되기도 한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SWEETSOY_C002",
+          "nameKo": "곡물",
+          "nameEn": "grain",
+          "raw": "grain",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SWEETSOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sweet_soy_sauce"
+          ],
+          "evidenceKo": "케찹 마니스는 콩·곡물·염수로 발효한 소스에 야자당을 더하며 향신료가 추가되기도 한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SWEETSOY_C003",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SWEETSOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sweet_soy_sauce"
+          ],
+          "evidenceKo": "케찹 마니스는 콩·곡물·염수로 발효한 소스에 야자당을 더하며 향신료가 추가되기도 한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SWEETSOY_C004",
+          "nameKo": "야자당",
+          "nameEn": "palm sugar",
+          "raw": "palm sugar",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SWEETSOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sweet_soy_sauce"
+          ],
+          "evidenceKo": "케찹 마니스는 콩·곡물·염수로 발효한 소스에 야자당을 더하며 향신료가 추가되기도 한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SWEETSOY_C005",
+          "nameKo": "향신료",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SWEETSOY"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Sweet_soy_sauce"
+          ],
+          "evidenceKo": "케찹 마니스는 콩·곡물·염수로 발효한 소스에 야자당을 더하며 향신료가 추가되기도 한다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "케찹 마니스 기준 일반 정의이며 다른 문화권 단 간장은 별도 확인한다.",
+        "곡물의 종류·밀 사용 여부 미확인."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1401",
+          "raw": "sweet soy sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 5,
+      "linkedFoodCount": 5
+    },
+    {
+      "id": "R41_COMPONENT_TAHINI",
+      "nameKo": "타히니",
+      "nameEn": "tahini",
+      "exactRawNames": [
+        "tahini"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_TAHINI"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Tahini"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_TAHINI_C001",
+          "nameKo": "참깨",
+          "nameEn": "sesame seeds",
+          "raw": "sesame seeds",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_TAHINI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Tahini"
+          ],
+          "evidenceKo": "타히니는 참깨를 간 페이스트이며 볶음·생참깨, 껍질 유무의 변형이 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "타히니 소스는 레몬·마늘 등 추가 배합이 있을 수 있어 타히니 자체와 구별한다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1411",
+          "raw": "tahini",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 5,
+      "linkedFoodCount": 5
+    },
+    {
+      "id": "R41_COMPONENT_HOISIN",
+      "nameKo": "호이신소스",
+      "nameEn": "hoisin sauce",
+      "exactRawNames": [
+        "hoisin sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_HOISIN"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Hoisin_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_HOISIN_C001",
+          "nameKo": "대두",
+          "nameEn": "soybeans",
+          "raw": "soybeans",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_HOISIN"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Hoisin_sauce"
+          ],
+          "evidenceKo": "호이신은 지역별 변형이 있고 흔히 대두·회향·고추·마늘을 쓰며 식초·오향분·설탕도 첨가한다. 이름의 해산물 의미만으로 수산물을 연결하지 않는다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_HOISIN_C002",
+          "nameKo": "회향",
+          "nameEn": "fennel",
+          "raw": "fennel",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_HOISIN"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Hoisin_sauce"
+          ],
+          "evidenceKo": "호이신은 지역별 변형이 있고 흔히 대두·회향·고추·마늘을 쓰며 식초·오향분·설탕도 첨가한다. 이름의 해산물 의미만으로 수산물을 연결하지 않는다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_HOISIN_C003",
+          "nameKo": "붉은 고추",
+          "nameEn": "red chili peppers",
+          "raw": "red chili peppers",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_HOISIN"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Hoisin_sauce"
+          ],
+          "evidenceKo": "호이신은 지역별 변형이 있고 흔히 대두·회향·고추·마늘을 쓰며 식초·오향분·설탕도 첨가한다. 이름의 해산물 의미만으로 수산물을 연결하지 않는다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_HOISIN_C004",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_HOISIN"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Hoisin_sauce"
+          ],
+          "evidenceKo": "호이신은 지역별 변형이 있고 흔히 대두·회향·고추·마늘을 쓰며 식초·오향분·설탕도 첨가한다. 이름의 해산물 의미만으로 수산물을 연결하지 않는다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_HOISIN_C005",
+          "nameKo": "식초",
+          "nameEn": "vinegar",
+          "raw": "vinegar",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_HOISIN"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Hoisin_sauce"
+          ],
+          "evidenceKo": "호이신은 지역별 변형이 있고 흔히 대두·회향·고추·마늘을 쓰며 식초·오향분·설탕도 첨가한다. 이름의 해산물 의미만으로 수산물을 연결하지 않는다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_HOISIN_C006",
+          "nameKo": "오향분",
+          "nameEn": "five-spice powder",
+          "raw": "five-spice powder",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_HOISIN"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Hoisin_sauce"
+          ],
+          "evidenceKo": "호이신은 지역별 변형이 있고 흔히 대두·회향·고추·마늘을 쓰며 식초·오향분·설탕도 첨가한다. 이름의 해산물 의미만으로 수산물을 연결하지 않는다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_HOISIN_C007",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_HOISIN"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Hoisin_sauce"
+          ],
+          "evidenceKo": "호이신은 지역별 변형이 있고 흔히 대두·회향·고추·마늘을 쓰며 식초·오향분·설탕도 첨가한다. 이름의 해산물 의미만으로 수산물을 연결하지 않는다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "제조 제품의 세부 원료와 오향분의 배합 미확인.",
+        "어원은 식이 성분 근거가 아니다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "WP7_OT_T184",
+          "raw": "hoisin sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 1,
+      "linkedFoodCount": 1
+    },
+    {
+      "id": "R41_COMPONENT_ROUX",
+      "nameKo": "루",
+      "nameEn": "roux",
+      "exactRawNames": [
+        "roux"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_ROUX"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Roux"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_ROUX_C001",
+          "nameKo": "가루",
+          "nameEn": "flour",
+          "raw": "flour",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_ROUX"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Roux"
+          ],
+          "evidenceKo": "루는 가루와 지방을 익혀 만든 증점 재료다. 버터·베이컨 지방·라드·식물성 기름 등 여러 지방이 사용된다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_ROUX_C002",
+          "nameKo": "버터",
+          "nameEn": "butter",
+          "raw": "butter",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_ROUX"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Roux"
+          ],
+          "evidenceKo": "루는 가루와 지방을 익혀 만든 증점 재료다. 버터·베이컨 지방·라드·식물성 기름 등 여러 지방이 사용된다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_ROUX_fat",
+          "choiceOperator": "OR",
+          "componentDefinitionId": "R41_COMPONENT_BUTTER"
+        },
+        {
+          "id": "R41_COMPONENT_ROUX_C003",
+          "nameKo": "라드",
+          "nameEn": "lard",
+          "raw": "lard",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_ROUX"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Roux"
+          ],
+          "evidenceKo": "루는 가루와 지방을 익혀 만든 증점 재료다. 버터·베이컨 지방·라드·식물성 기름 등 여러 지방이 사용된다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_ROUX_fat",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_ROUX_C004",
+          "nameKo": "식물성 기름",
+          "nameEn": "vegetable oil",
+          "raw": "vegetable oil",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_ROUX"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Roux"
+          ],
+          "evidenceKo": "루는 가루와 지방을 익혀 만든 증점 재료다. 버터·베이컨 지방·라드·식물성 기름 등 여러 지방이 사용된다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_ROUX_fat",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_ROUX_C005",
+          "nameKo": "베이컨 지방",
+          "nameEn": "bacon drippings",
+          "raw": "bacon drippings",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_ROUX"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Roux"
+          ],
+          "evidenceKo": "루는 가루와 지방을 익혀 만든 증점 재료다. 버터·베이컨 지방·라드·식물성 기름 등 여러 지방이 사용된다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_ROUX_fat",
+          "choiceOperator": "OR"
+        }
+      ],
+      "uncertainties": [
+        "가루와 지방의 실제 종류를 음식별로 확인한다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "alternativeGroups": [
+        {
+          "id": "R41_COMPONENT_ROUX_fat",
+          "operator": "OR",
+          "required": true,
+          "exhaustive": false,
+          "componentIds": [
+            "R41_COMPONENT_ROUX_C002",
+            "R41_COMPONENT_ROUX_C003",
+            "R41_COMPONENT_ROUX_C004",
+            "R41_COMPONENT_ROUX_C005"
+          ],
+          "sourceIds": [
+            "R41_COMPONENT_SRC_ROUX"
+          ],
+          "scopeNoteKo": "문헌의 예시 지방들로 전체 가능 대안은 아니다."
+        }
+      ],
+      "exactTerms": [],
+      "linkedAssertionCount": 0,
+      "linkedFoodCount": 0
+    },
+    {
+      "id": "R41_COMPONENT_REDBEAN",
+      "nameKo": "팥 페이스트",
+      "nameEn": "red bean paste",
+      "exactRawNames": [
+        "red bean paste",
+        "adzuki bean paste",
+        "azuki bean paste",
+        "sweetened azuki bean paste"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_REDBEAN"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Red_bean_paste"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_REDBEAN_C001",
+          "nameKo": "팥",
+          "nameEn": "adzuki beans",
+          "raw": "adzuki beans",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDBEAN"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_bean_paste"
+          ],
+          "evidenceKo": "팥 페이스트는 팥을 기본으로 하고 설탕 또는 꿀로 단맛을 낸 형태를 설명한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_REDBEAN_C002",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDBEAN"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_bean_paste"
+          ],
+          "evidenceKo": "팥 페이스트는 팥을 기본으로 하고 설탕 또는 꿀로 단맛을 낸 형태를 설명한다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_REDBEAN_sweet",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_REDBEAN_C003",
+          "nameKo": "꿀",
+          "nameEn": "honey",
+          "raw": "honey",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDBEAN"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Red_bean_paste"
+          ],
+          "evidenceKo": "팥 페이스트는 팥을 기본으로 하고 설탕 또는 꿀로 단맛을 낸 형태를 설명한다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_REDBEAN_sweet",
+          "choiceOperator": "OR"
+        }
+      ],
+      "uncertainties": [
+        "무가당·지역형·지방 첨가 여부는 개별 페이스트 확인이 필요하다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "alternativeGroups": [
+        {
+          "id": "R41_COMPONENT_REDBEAN_sweet",
+          "operator": "OR",
+          "required": false,
+          "exhaustive": false,
+          "componentIds": [
+            "R41_COMPONENT_REDBEAN_C002",
+            "R41_COMPONENT_REDBEAN_C003"
+          ],
+          "sourceIds": [
+            "R41_COMPONENT_SRC_REDBEAN"
+          ],
+          "scopeNoteKo": "달게 만드는 형태에 대한 대안이며 모든 팥앙금의 감미료 필수 확정은 아니다."
+        }
+      ],
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1160",
+          "raw": "red bean paste",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_0005",
+          "raw": "adzuki bean paste",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_0054",
+          "raw": "azuki bean paste",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_1405",
+          "raw": "sweetened azuki bean paste",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 9,
+      "linkedFoodCount": 9
+    },
+    {
+      "id": "R41_COMPONENT_SOYMILK",
+      "nameKo": "두유",
+      "nameEn": "soy milk",
+      "exactRawNames": [
+        "soy milk"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_SOYMILK"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Soy_milk"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_SOYMILK_C001",
+          "nameKo": "대두",
+          "nameEn": "soybeans",
+          "raw": "soybeans",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOYMILK"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_milk"
+          ],
+          "evidenceKo": "두유는 대두를 불려 갈고 끓인 뒤 고형물을 거른 식물성 음료다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_SOYMILK_C002",
+          "nameKo": "물",
+          "nameEn": "water",
+          "raw": "water",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_SOYMILK"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Soy_milk"
+          ],
+          "evidenceKo": "두유는 대두를 불려 갈고 끓인 뒤 고형물을 거른 식물성 음료다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "설탕·향료·유화제 등 제품 첨가물 미확인."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_1632",
+          "raw": "soy milk",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 2,
+      "linkedFoodCount": 2
+    },
+    {
+      "id": "R41_COMPONENT_PEANUTBUTTER",
+      "nameKo": "땅콩버터",
+      "nameEn": "peanut butter",
+      "exactRawNames": [
+        "peanut butter"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_PEANUTBUTTER"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Peanut_butter"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_PEANUTBUTTER_C001",
+          "nameKo": "땅콩",
+          "nameEn": "peanuts",
+          "raw": "peanuts",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTBUTTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_butter"
+          ],
+          "evidenceKo": "땅콩버터는 볶아 간 땅콩으로 만들며 소금·감미료·유화제가 추가되기도 한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTBUTTER_C002",
+          "nameKo": "소금",
+          "nameEn": "salt",
+          "raw": "salt",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTBUTTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_butter"
+          ],
+          "evidenceKo": "땅콩버터는 볶아 간 땅콩으로 만들며 소금·감미료·유화제가 추가되기도 한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTBUTTER_C003",
+          "nameKo": "감미료",
+          "nameEn": "sweetener",
+          "raw": "sweetener",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTBUTTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_butter"
+          ],
+          "evidenceKo": "땅콩버터는 볶아 간 땅콩으로 만들며 소금·감미료·유화제가 추가되기도 한다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_PEANUTBUTTER_C004",
+          "nameKo": "유화제",
+          "nameEn": "emulsifier",
+          "raw": "emulsifier",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_PEANUTBUTTER"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Peanut_butter"
+          ],
+          "evidenceKo": "땅콩버터는 볶아 간 땅콩으로 만들며 소금·감미료·유화제가 추가되기도 한다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "감미료와 유화제의 구체 원료 미확인."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [],
+      "linkedAssertionCount": 0,
+      "linkedFoodCount": 0
+    },
+    {
+      "id": "R41_COMPONENT_CHILI",
+      "nameKo": "칠리소스·페이스트",
+      "nameEn": "chili sauce / paste",
+      "exactRawNames": [
+        "chili sauce",
+        "chili pepper sauce",
+        "chili paste"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_CHILI"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chili_sauce_and_paste"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_CHILI_C001",
+          "nameKo": "고추",
+          "nameEn": "chili peppers",
+          "raw": "chili peppers",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CHILI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chili_sauce_and_paste"
+          ],
+          "evidenceKo": "칠리소스와 칠리 페이스트는 고추를 사용하며 단맛·토마토·발효콩 등의 변형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_CHILI_C002",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "optional",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CHILI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chili_sauce_and_paste"
+          ],
+          "evidenceKo": "칠리소스와 칠리 페이스트는 고추를 사용하며 단맛·토마토·발효콩 등의 변형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_CHILI_C003",
+          "nameKo": "토마토",
+          "nameEn": "tomatoes",
+          "raw": "tomatoes",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CHILI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chili_sauce_and_paste"
+          ],
+          "evidenceKo": "칠리소스와 칠리 페이스트는 고추를 사용하며 단맛·토마토·발효콩 등의 변형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_CHILI_C004",
+          "nameKo": "발효 콩",
+          "nameEn": "fermented beans",
+          "raw": "fermented beans",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_CHILI"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Chili_sauce_and_paste"
+          ],
+          "evidenceKo": "칠리소스와 칠리 페이스트는 고추를 사용하며 단맛·토마토·발효콩 등의 변형이 있다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "고추장·두반장 등 구체 장의 배합을 일반 칠리소스에 자동 적용하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0273",
+          "raw": "chili sauce",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_0270",
+          "raw": "chili pepper sauce",
+          "language": "en"
+        },
+        {
+          "termId": "QA_TERM_1667",
+          "raw": "chili paste",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 7,
+      "linkedFoodCount": 7
+    },
+    {
+      "id": "R41_COMPONENT_BBQ",
+      "nameKo": "바비큐소스",
+      "nameEn": "barbecue sauce",
+      "exactRawNames": [
+        "barbecue sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_BBQ"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Barbecue_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_BBQ_C001",
+          "nameKo": "식초",
+          "nameEn": "vinegar",
+          "raw": "vinegar",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BBQ"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Barbecue_sauce"
+          ],
+          "evidenceKo": "바비큐소스는 지역에 따라 식초·토마토 페이스트 등의 베이스와 향신료·감미료가 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BBQ_C002",
+          "nameKo": "토마토 페이스트",
+          "nameEn": "tomato paste",
+          "raw": "tomato paste",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BBQ"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Barbecue_sauce"
+          ],
+          "evidenceKo": "바비큐소스는 지역에 따라 식초·토마토 페이스트 등의 베이스와 향신료·감미료가 달라진다.",
+          "definitionOnly": true,
+          "componentDefinitionId": "R41_COMPONENT_TOMATOPASTE"
+        },
+        {
+          "id": "R41_COMPONENT_BBQ_C003",
+          "nameKo": "양파 가루",
+          "nameEn": "onion powder",
+          "raw": "onion powder",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BBQ"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Barbecue_sauce"
+          ],
+          "evidenceKo": "바비큐소스는 지역에 따라 식초·토마토 페이스트 등의 베이스와 향신료·감미료가 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BBQ_C004",
+          "nameKo": "향신료",
+          "nameEn": "spices",
+          "raw": "spices",
+          "language": "en",
+          "presence": "typical",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BBQ"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Barbecue_sauce"
+          ],
+          "evidenceKo": "바비큐소스는 지역에 따라 식초·토마토 페이스트 등의 베이스와 향신료·감미료가 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BBQ_C005",
+          "nameKo": "설탕",
+          "nameEn": "sugar",
+          "raw": "sugar",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BBQ"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Barbecue_sauce"
+          ],
+          "evidenceKo": "바비큐소스는 지역에 따라 식초·토마토 페이스트 등의 베이스와 향신료·감미료가 달라진다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_BBQ_C006",
+          "nameKo": "당밀",
+          "nameEn": "molasses",
+          "raw": "molasses",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_BBQ"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Barbecue_sauce"
+          ],
+          "evidenceKo": "바비큐소스는 지역에 따라 식초·토마토 페이스트 등의 베이스와 향신료·감미료가 달라진다.",
+          "definitionOnly": true
+        }
+      ],
+      "uncertainties": [
+        "국가·지역·브랜드별 배합을 확인해야 한다.",
+        "마요네즈형 등 변형이 있어 이 목록을 완전 구성으로 쓰지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0066",
+          "raw": "barbecue sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 3,
+      "linkedFoodCount": 3
+    },
+    {
+      "id": "R41_COMPONENT_GARLICSAUCE",
+      "nameKo": "마늘소스",
+      "nameEn": "garlic sauce",
+      "exactRawNames": [
+        "garlic sauce"
+      ],
+      "language": "en",
+      "sourceIds": [
+        "R41_COMPONENT_SRC_GARLICSAUCE"
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Garlic_sauce"
+      ],
+      "status": "source_reviewed",
+      "components": [
+        {
+          "id": "R41_COMPONENT_GARLICSAUCE_C001",
+          "nameKo": "마늘",
+          "nameEn": "garlic",
+          "raw": "garlic",
+          "language": "en",
+          "presence": "core",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GARLICSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Garlic_sauce"
+          ],
+          "evidenceKo": "마늘소스는 마늘이 주재료이며 기름·버터·마요네즈 등으로 유화하는 유형이 있다.",
+          "definitionOnly": true
+        },
+        {
+          "id": "R41_COMPONENT_GARLICSAUCE_C002",
+          "nameKo": "기름",
+          "nameEn": "oil",
+          "raw": "oil",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GARLICSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Garlic_sauce"
+          ],
+          "evidenceKo": "마늘소스는 마늘이 주재료이며 기름·버터·마요네즈 등으로 유화하는 유형이 있다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_GARLICSAUCE_base",
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "R41_COMPONENT_GARLICSAUCE_C003",
+          "nameKo": "버터",
+          "nameEn": "butter",
+          "raw": "butter",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GARLICSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Garlic_sauce"
+          ],
+          "evidenceKo": "마늘소스는 마늘이 주재료이며 기름·버터·마요네즈 등으로 유화하는 유형이 있다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_GARLICSAUCE_base",
+          "choiceOperator": "OR",
+          "componentDefinitionId": "R41_COMPONENT_BUTTER"
+        },
+        {
+          "id": "R41_COMPONENT_GARLICSAUCE_C004",
+          "nameKo": "마요네즈",
+          "nameEn": "mayonnaise",
+          "raw": "mayonnaise",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "component",
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GARLICSAUCE"
+          ],
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Garlic_sauce"
+          ],
+          "evidenceKo": "마늘소스는 마늘이 주재료이며 기름·버터·마요네즈 등으로 유화하는 유형이 있다.",
+          "definitionOnly": true,
+          "choiceGroupId": "R41_COMPONENT_GARLICSAUCE_base",
+          "choiceOperator": "OR",
+          "componentDefinitionId": "R41_COMPONENT_MAYO"
+        }
+      ],
+      "uncertainties": [
+        "마늘소스라는 이름만으로 달걀·유제품 포함 여부를 확정하지 않는다."
+      ],
+      "scopeNoteKo": "이 재료의 일반 정의와 문헌에 나온 변형이다. 음식에 들어간 구체 제품·레시피의 구성은 별도 확인해야 한다. 하위 재료를 음식의 확정 재료로 자동 승계하지 않는다.",
+      "definitionOnly": true,
+      "inheritToDietaryEngine": false,
+      "recipeCompleteness": "not_established",
+      "alternativeGroups": [
+        {
+          "id": "R41_COMPONENT_GARLICSAUCE_base",
+          "operator": "OR",
+          "required": false,
+          "exhaustive": false,
+          "componentIds": [
+            "R41_COMPONENT_GARLICSAUCE_C002",
+            "R41_COMPONENT_GARLICSAUCE_C003",
+            "R41_COMPONENT_GARLICSAUCE_C004"
+          ],
+          "sourceIds": [
+            "R41_COMPONENT_SRC_GARLICSAUCE"
+          ],
+          "scopeNoteKo": "문헌의 예시 베이스이며 다른 배합도 가능하다."
+        }
+      ],
+      "exactTerms": [
+        {
+          "termId": "QA_TERM_0578",
+          "raw": "garlic sauce",
+          "language": "en"
+        }
+      ],
+      "linkedAssertionCount": 4,
+      "linkedFoodCount": 4
+    }
+  ],
+  "meta": {
+    "foodCount": 2244,
+    "assertionCount": 9770,
+    "exactNameLanguageCount": 2403,
+    "termIdCount": 2418,
+    "newlyReadDefinitionSources": 45,
+    "definitions": 48,
+    "linkedExactNameLanguageCount": 74,
+    "linkedAssertions": 950,
+    "linkedFoods": 753,
+    "registryTermCount": 2422,
+    "unusedRegistryTermCount": 4,
+    "flaggedExactNames": 728,
+    "flaggedAssertions": 2874,
+    "flaggedFoods": 1522,
+    "flagsByExactName": {
+      "category_or_open_ended_component": 49,
+      "compound_or_processed_name_candidate": 515,
+      "choice_expression_needs_scope_review": 223,
+      "grouped_expression_needs_scope_review": 51
+    },
+    "dishRecipesNewlyReviewedByThisComponentTask": 0,
+    "recipeCompleteness": "not_established"
+  }
+}

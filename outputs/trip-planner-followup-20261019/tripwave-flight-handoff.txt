@@ -1,0 +1,104 @@
+- banner:
+  - button "기본 메뉴":
+  - link "Google":
+    - /url: /?authuser=0
+  - button "주요 콘텐츠로 이동":
+    - generic: 주요 콘텐츠로 이동
+  - button "접근성 관련 의견 보내기":
+    - generic: 접근성 관련 의견 보내기
+  - navigation:
+    - link "살펴보기":
+      - generic: 살펴보기
+    - link "항공편":
+      - generic: 항공편
+    - link "호텔":
+      - generic: 호텔
+    - link "공유숙박":
+      - generic: 공유숙박
+  - button "테마 변경":
+  - tooltip: 테마 변경
+  - button "Google 앱":
+  - 'button "Google 계정: Jeongyun Shin ([account email omitted])"':
+- generic: 결과 로드 중
+- progressbar
+- search:
+  - heading "항공편 검색" [level=1]
+  - combobox "티켓 유형을 변경합니다. 왕복":
+    - generic: 왕복
+  - button "승객 1명, 승객 수를 변경합니다.":
+    - generic: "1"
+  - combobox "좌석 등급을 변경합니다. 이코노미":
+    - generic: 이코노미
+  - combobox "출발지가 어디인가요?": 청주시
+  - generic: 청주시
+  - button "출발지와 목적지를 바꿉니다.":
+  - combobox "목적지가 어디인가요?": 서울특별시
+  - generic: 서울특별시
+  - textbox "출발": 10월 19일 (월)
+  - button [disabled]:
+  - button:
+  - textbox "도착": 10월 25일 (일)
+  - button:
+  - button:
+  - heading "필터" [level=2]
+  - button "모든 필터":
+    - generic: 모든 필터
+  - button "경유, 선택되지 않음":
+    - generic: 경유
+  - button "항공사, 선택되지 않음":
+    - generic: 항공사
+  - button "수하물, 선택되지 않음":
+    - generic: 수하물
+  - button "가격, 선택되지 않음":
+    - generic: 가격
+  - button "시간대, 선택되지 않음":
+    - generic: 시간대
+  - button "탄소 배출량, 선택되지 않음":
+    - generic: 탄소 배출량
+  - button "경유 공항, 선택되지 않음":
+    - generic: 경유 공항
+  - button "이동 시간, 선택되지 않음":
+    - generic: 이동 시간
+- main:
+  - heading "검색 결과" [level=2]
+  - generic: 반환된 결과가 없습니다.
+  - link "고려해 볼 만한 기차편 목적지와 더 가까운 곳에 도착할 수 있습니다"
+  - text: 고려해 볼 만한 기차편
+  - button "Climate friendly":
+  - generic: ·
+  - text: 목적지와 더 가까운 곳에 도착할 수 있습니다
+  - 'generic "출발 시간: 오전 10:23"': 오전 10:23
+  - text: –
+  - 'generic "도착 시간: 오전 11:05"': 오전 11:05
+  - generic: 오송 – 용산
+  - text: ·
+  - generic: 41분
+  - generic: 직행
+  - link "열차 옵션 더보기":
+    - text: 열차 옵션 더보기
+  - heading "검색어와 일치하는 옵션 없음" [level=3]
+  - generic: 날짜 또는 목적지를 변경하여 검색결과를 확인해 보세요
+- contentinfo:
+  - button "언어·한국어":
+    - generic: 언어·한국어
+  - button "위치·대한민국":
+    - generic: 위치·대한민국
+  - button "통화 KRW":
+    - generic: 통화·KRW
+  - link "Google 여행 정보":
+    - /url: https://about.google/?hl=ko
+    - text: 정보
+  - link "개인정보처리방침":
+    - /url: https://policies.google.com/privacy?hl=ko
+  - link "서비스 약관":
+    - /url: https://policies.google.com/terms?hl=ko
+  - link "의견":
+    - /url: ./#0
+  - link "고객센터":
+    - /url: https://support.google.com/travel/?hl=ko#topic=2475360
+  - paragraph:
+    - text: 표시된 통화가 항공편 구매 시 사용하는 통화와 다를 수 있습니다.
+    - link "통화 자세히 알아보기":
+      - /url: https://www.google.com/googlefinance/disclaimer?hl=ko&gl=KR
+      - text: 자세히 알아보기
+  - paragraph: 티켓은 항공사 또는 여행사가 판매합니다. Google은 통신판매의 중개자이며, 통신판매의 당사자가 아닙니다.

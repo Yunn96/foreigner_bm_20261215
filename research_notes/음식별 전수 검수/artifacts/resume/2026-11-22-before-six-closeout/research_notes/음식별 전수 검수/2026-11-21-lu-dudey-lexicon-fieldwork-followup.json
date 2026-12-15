@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-21",
+  "foodId": "WP_D1237",
+  "name": "Lu Dudey",
+  "status": "partial_source_review_retained",
+  "changesRuntime": false,
+  "changesDietaryResults": false,
+  "sources": [
+    {
+      "url": "https://dictionary.ge/ka/word/chard/",
+      "publisher": "დიდი ინგლისურ-ქართული ონლაინლექსიკონი / Tinatin Margalitadze",
+      "status": "directly_read",
+      "locator": "30–34",
+      "meaningRead": "chard는 მანგოლდი·ფოთლოვანი ჭარხალი·წითელი მხალი 및 Beta vulgaris var. cicla로 정의된다.",
+      "limit": "마지막 표기는 მხალი이며 현재 영문 음식행의 red Pkhali와 정확히 같은 조리/식물 문맥이라는 증명은 아니다. chard를 기존 음식 재료로 바로 치환하지 않는다."
+    },
+    {
+      "url": "https://dictionary.ge/ka/about/",
+      "status": "directly_read",
+      "locator": "11–15·21–23",
+      "finding": "국립 트빌리시대학 영문학과에서 시작된 사전 편찬 이력과 현 발행자/편집진을 직접 확인. 현 사전 자체를 정부 레시피 발간물로 부르지 않는다."
+    },
+    {
+      "url": "https://i-rep.emu.edu.tr/items/d7f55f68-d2e1-4ca8-a2b0-aa96736ebd6e/full",
+      "status": "directly_read",
+      "finding": "Nazan Bayramin,2014,Doğu Akdeniz Üniversitesi의 언어학 석사논문;2012–2013 Derecik 현장 구술 자료. 대학이 승인한 공개 학위논문이지 전문 조리기관의 표준 레시피 인증이 아니다."
+    },
+    {
+      "url": "https://i-rep.emu.edu.tr/server/api/core/bitstreams/ff4b16b8-8c95-47ab-a104-0068c5f4e05d/content",
+      "title": "Artvin İli Arhavi İlçesi Derecik Köyü Ağzı (İnceleme, Metinler ve Sözvarlığı)",
+      "author": "Nazan Bayramin",
+      "year": 2014,
+      "publisher": "Doğu Akdeniz Üniversitesi 공개 저장소",
+      "status": "direct_text_and_page_image_read",
+      "locator": "PDF1–2 표제/심사정보·PDF133 대화3의103–122행·PDF134 대화3의123–134행",
+      "pages": 315,
+      "bytes": 1678046,
+      "sha256": "0cf6ada33a36d89ca41a196cbc1857710893971f262ffac59c4634049918657d",
+      "scopeLimit": "선택 페이지와 구간을 읽었으며315쪽 전체 의미 검수가 아님. 대학 보관 사실을 음식의 공통 배합 인증으로 삼지 않음."
+    },
+    {
+      "url": "https://artvinli.com/lezzet/dudey",
+      "status": "directly_read",
+      "role": "기관 원문 탐색의 단서로만 사용",
+      "finding": "지역 포털의 설명을 따라 원 학위논문을 찾았다. 포털은 곁들임이 명시되지 않았다고 하지만 실제 논문134쪽에는 옥수수빵·오이·아이란이 있다. 따라서 포털 요약을 원문 전체와 동일하게 취급하지 않음."
+    }
+  ],
+  "unmappedNamedForms": [
+    {
+      "name": "Dudeyi / Lahana yemeği",
+      "region": "튀르키예 Artvin·Arhavi·Derecik",
+      "sourceUrl": "https://i-rep.emu.edu.tr/server/api/core/bitstreams/ff4b16b8-8c95-47ab-a104-0068c5f4e05d/content",
+      "ingredientsKo": [
+        "검은 잎양배추(karalahana)",
+        "바르부냐콩(있으면 먼저 익혀 추가)",
+        "풋깍지콩",
+        "근대 잎(pazı)",
+        "감자",
+        "물",
+        "버터",
+        "동물성 내장지방 또는 꼬리지방(alima·축종 전체는 미명시)"
+      ],
+      "accompanimentsKo": [
+        "옥수수빵",
+        "오이",
+        "아이란"
+      ],
+      "methodScope": "첫 삶은 물을 버리고 다른 채소/콩과 익혀 나무 도구로 으깬다. 내장/꼬리지방 설명 중 양 꼬리지방을 언급하지만 모든 내장지방을 양으로 닫지 않는다.",
+      "mappedToRuntime": false,
+      "limit": "기존 Sarpi Lu Dudey의 navy beans/red Pkhali/onions/leeks와 정확 명명·범위 연결은 아직 미해결. 이 형태를 아자리아2024/2026 두형과 하나의 필수 레시피로 합치지 않는다. 인접 멸치빵의 양파·토마토 및 다음 별도 가루요리의 밀가루를 옮기지 않는다."
+    }
+  ],
+  "accessFailures": [
+    {
+      "url": "https://iverieli.nplg.gov.ge/bitstream/1234/496939/1/Mebostneoba_Tbilisis_Sanaxebshi_1959.pdf",
+      "status": "web_timeout_then_direct_http_410",
+      "action": "본문 미확인, 재료/사전 정의 근거로 채택하지 않음. 사라진 공개 PDF로 기록하고 반복 시도하지 않는다."
+    },
+    {
+      "url": "https://bibliotekanauki.pl/articles/59144.pdf",
+      "status": "http_403",
+      "action": "우회/재시도하지 않음. 검색 스니펫의 식물명 비교는 직접 판독으로 세지 않는다."
+    },
+    {
+      "url": "https://i-rep.emu.edu.tr/server/api/core/bitstreams/ff4b16b8-8c95-47ab-a104-0068c5f4e05d/content",
+      "status": "web_pdf_screenshot_cache_miss",
+      "action": "동일 공개 원문을 정상 다운로드한 뒤 PDF1/2/133/134를 로컬 이미지로 직접 확인."
+    }
+  ],
+  "remainingEvidenceNeeded": "red Pkhali가 현재 음식행에서 가리키는 대상과 Lu Dudey/기관 Luqu Dudei/Lukududei의 명명 조리형 관계. 어휘 유사성과 지역 포털 요약만으로 기존 재료를 치환하거나 검수 완료로 세지 않는다."
+}

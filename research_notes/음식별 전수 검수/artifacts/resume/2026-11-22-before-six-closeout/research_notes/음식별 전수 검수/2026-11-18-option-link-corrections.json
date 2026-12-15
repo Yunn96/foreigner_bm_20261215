@@ -1,0 +1,70 @@
+{
+  "reviewDate": "2026-11-18",
+  "scope": "R43 review copy; live inputs unchanged",
+  "reason": "Dairy conflicts with E001/E004; eggs conflict with E001/E003. Three R43 records had new dairy-to-E002 mapping errors. The fourth case retains an older R37 possible exclusion but removes cream from its E003 proof set; valid meat/egg proofs remain. These are proof/option-link corrections, not new ingredient discoveries. Prior R37 decision and ingredient snapshot are preserved in replacedPriorDecisions.",
+  "policySource": "mvp/food-roulette/src/policy.js#REVIEWED_PROFILES",
+  "cases": [
+    {
+      "foodId": "WP_D040",
+      "ingredient": "reduced fat milk",
+      "before": {
+        "E001": "possible",
+        "E002": "possible",
+        "E004": "notDocumented"
+      },
+      "after": {
+        "E001": "possible",
+        "E002": "notDocumented",
+        "E004": "possible"
+      }
+    },
+    {
+      "foodId": "WP_D684",
+      "ingredient": "milk",
+      "before": {
+        "E001": "possible",
+        "E002": "possible",
+        "E004": "unknown origin: cha accompaniment"
+      },
+      "after": {
+        "E001": "possible",
+        "E002": "unknown origin: cha accompaniment",
+        "E004": "possible"
+      }
+    },
+    {
+      "foodId": "WP_D685",
+      "ingredient": "sweetened condensed milk",
+      "before": {
+        "E001": "possible",
+        "E002": "possible",
+        "E004": "notDocumented"
+      },
+      "after": {
+        "E001": "possible",
+        "E002": "notDocumented",
+        "E004": "possible"
+      }
+    },
+    {
+      "foodId": "WP7_EU_005",
+      "optionId": "E003",
+      "before": [
+        "possible",
+        "beef",
+        "salmon",
+        "fried egg",
+        "cream"
+      ],
+      "after": [
+        "possible",
+        "beef",
+        "salmon",
+        "fried egg"
+      ],
+      "reason": "Cream is not an E003 exclusion; other valid exclusion evidence stays."
+    }
+  ],
+  "prevention": "profile-guard.mjs checks exact unambiguous dairy/egg terms against permitted option IDs before building; four regression tests in profile-guard.test.mjs.",
+  "limits": "Guard covers only its enumerated exact terms. Passing does not establish recipe completeness, source truth, overall accuracy, or absence of other mapping errors. No new positive suitability decision is produced. Final pool results are in validation.json."
+}

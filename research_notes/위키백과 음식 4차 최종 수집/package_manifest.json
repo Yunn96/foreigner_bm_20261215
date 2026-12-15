@@ -1,0 +1,173 @@
+{
+  "date": "2026-10-30",
+  "stage": "final_research_sample_not_production",
+  "production_eligible": false,
+  "collection_closed": true,
+  "automatic_fifth_collection": false,
+  "validation_status": "passed",
+  "original_options": {
+    "path_from_package": "../음식 룰렛 식이 규칙과 데이터/option_catalog.json",
+    "sha256": "a22e35f1f0037eeb2081827893d690500d14411e4f80e8fcbf7e080fc4ed345b",
+    "count": 119
+  },
+  "original_contract": {
+    "path_from_package": "../음식 룰렛 식이 규칙과 데이터/food_data_contract.json",
+    "sha256": "9ad52886e246d913517c13fe6041f74cc0123b5ac7ac2ad4f0357f8bf237334a"
+  },
+  "outputs": [
+    {
+      "path": "food_catalog.json",
+      "role": "cumulative historical descriptive catalog; mandatory joins to effective views",
+      "sha256": "6849bc2a12f5d55bf530d9079f779ecc9d6cc0294679d8270b2520dd7a2590d8"
+    },
+    {
+      "path": "food_catalog.md",
+      "role": "human-readable cumulative historical index",
+      "sha256": "a24b83331b0927967ed48a4288e64959520faa811e65bc6a763b9374725cb84c"
+    },
+    {
+      "path": "fourth_batch_foods.md",
+      "role": "all 280 new named compositions",
+      "sha256": "2b6e55665cc0699b8453f728262b9632ac4c8a34def151ca3a351e660762d0d1"
+    },
+    {
+      "path": "baseline_audit_catalog.json",
+      "role": "exact preserved baseline identity/country/ingredient audit",
+      "sha256": "2f86b979f54bf2fae91cc3aa17a7c78e357becb2c9a537842d27a1ffeab98b2f"
+    },
+    {
+      "path": "baseline_dietary_audit.json",
+      "role": "exact preserved baseline FALSE audit",
+      "sha256": "336debd54eddb4a46f0a637ba1caf226eddb5787d08c1cb03ff9543c78eebe26"
+    },
+    {
+      "path": "country_associations_reviewed.json",
+      "role": "authoritative effective research country association view",
+      "sha256": "b3f5cea661d5f8c401ad3d00dd7cdf10288133b4a66bb26a58b5c8d1d16b1ccb"
+    },
+    {
+      "path": "country_coverage_reviewed.json",
+      "role": "effective country counts and IDs",
+      "sha256": "4b2447440119a62b58dcb4fe8139be37dcd37dd05ba23035b9f45fafb210644a"
+    },
+    {
+      "path": "country_coverage_reviewed.md",
+      "role": "human-readable 73-context country counts",
+      "sha256": "1facc54abea81801bce9b40f8d790a2beb59c25de5027e5e6465490a17c13b86"
+    },
+    {
+      "path": "ingredient_catalog.json",
+      "role": "stable exact-label term candidates; not synonym or rule authority",
+      "sha256": "d97308a1776275aecb3b444d2ab959a2db2ca7544ebb9063f6e7dde5e101a32a"
+    },
+    {
+      "path": "ingredient_catalog.md",
+      "role": "human-readable term candidate index",
+      "sha256": "e1f640cd21f9d3155ef1e5accc2e03fee14fcc3a5bd5f2f813e24cbb2a276c56"
+    },
+    {
+      "path": "food_ingredient_links.json",
+      "role": "contextual assertions and audit statuses, choices, pending translations",
+      "sha256": "e217f9e4a9f5faac6aca58fbf57f575ac1659239d44f49b5e0650ab4f659e6a4"
+    },
+    {
+      "path": "dietary_evaluations.json",
+      "role": "authoritative audit-gated research matrix",
+      "sha256": "3c853519ac53c26590dbfe4c9edd1f81d1d621c49fa00d739c8fc776a2741bb4"
+    },
+    {
+      "path": "dietary_evaluations_summary.json",
+      "role": "original/effective/new/cumulative result denominators",
+      "sha256": "6c55ca3240447a03335b072e891b54c0182f0af5ee45d86c683d85e9bfb20983"
+    },
+    {
+      "path": "feasibility_summary.json",
+      "role": "regional candidate, observation and path accounting",
+      "sha256": "2dff492242c5712db9145ca6bf436807886ddb847bf10539f2cccc738c8dd0bc"
+    },
+    {
+      "path": "id_crosswalk.json",
+      "role": "new regional to global ID mappings",
+      "sha256": "6521c84b87bff60467281abe573832fcade4719145d15d705d4884366212ebcb"
+    },
+    {
+      "path": "historical_reference_resolutions.json",
+      "role": "exact pointer mappings for 26 old local-ID occurrences",
+      "sha256": "ae3e50afa2a4470746e869a6dc268565983116e53f0a7fbe599422654d6216a2"
+    },
+    {
+      "path": "integration_adjustments.json",
+      "role": "explicit integration decisions",
+      "sha256": "96e2a3dfaf6b27650ffe4bf9b8a4d3d7118e8010b300568e0866d175f255e6fd"
+    },
+    {
+      "path": "data_dictionary.md",
+      "role": "authoritative-view joins, semantics and limits",
+      "sha256": "cc2087f7f8d2ea70055067242843da8eafb18e893944d0ef08537678bf9a70ee"
+    },
+    {
+      "path": "ingredient_option_design.md",
+      "role": "proposal for ingredient exclude/require/prefer preparation",
+      "sha256": "a0d11618957ffbade7d7270730b4901749bafa1f84186d9787742e67a63f71a7"
+    },
+    {
+      "path": "merge_final.py",
+      "role": "offline deterministic-value rebuild helper",
+      "sha256": "d1c5ddfc12deda3d899237965c39af0c17c72fe4dd5494fc40bb07dde557a314"
+    },
+    {
+      "path": "validate_final.py",
+      "role": "structural, integrity and declared-scope validation helper",
+      "sha256": "e115b7c8c9c8941727c11ed2c215b4125628345a3a3e7e8c2c9674092ac30919"
+    },
+    {
+      "path": "build_summary.json",
+      "role": "build statistics and input hashes",
+      "sha256": "d19ab4234b9f80762de425fc47694538903997cf5750315708ad7351f9b5d6db"
+    },
+    {
+      "path": "baseline_integrity.json",
+      "role": "132 immutable prior file hashes",
+      "sha256": "2f3b87d6b96ec122e2489f50f3d2eecfa858000feccd378d0342ff224f9df426"
+    },
+    {
+      "path": "regional_integrity.json",
+      "role": "14 immutable regional file hashes",
+      "sha256": "92d7ef8014efc96c6f9c99a754489360c41d0d9ccbd99b0a5833accdf5ebbbac"
+    },
+    {
+      "path": "validation_summary.json",
+      "role": "current validation results",
+      "sha256": "0d7a143ca3fed8728c62c856a2369329675789158520bfbc7c63b6a00ad0e084"
+    },
+    {
+      "path": "reports/위키백과 음식 4차 최종 수집.md",
+      "path_base": "project_root",
+      "role": "final Korean research report",
+      "sha256": "cb0a6e49face80c339abdf81b2f8e4bf504a1a716dfcadc13f50521b26a96925"
+    },
+    {
+      "path": "research/29_wikipedia_fourth_final_food_collection.md",
+      "path_base": "project_root",
+      "role": "repository research index",
+      "sha256": "bfe2ead8c708bb152828b6964f5cdf050d90e8acd4a7749b5ec719e8dd0c1fc1"
+    }
+  ],
+  "immutable_regional_inputs": {
+    "asia_build.py": "110c1fa3e3a5bbbbe202a5695358578c6f80fed619ab100ee2216bd66389da59",
+    "asia_delta.json": "2e68d21a60998e6c94d22170c4c9c68dfa5765e93e7faaccae42c6acef905819",
+    "asia_delta.md": "071f894867b997242e3a1917e0cc73879cbf9394ec6b741688a6e957b3ede783",
+    "asia_validation.json": "7b965f9b655af78b569d919d683643584d73b8a87bf9ea4c59c17c782aa7485f",
+    "europe_build.py": "d21a66ee63e138ac73622695411d22d47b45037d05bb9ebdf7702c8492c85f87",
+    "europe_delta.json": "e56902bd8a95af78f67eb10fe9fbcf3f5a02258fe36b1c84a8c333141a50f4e1",
+    "europe_delta.md": "6ce0c2dd5383b3fb4fe18d9712696311211dff6b0bf7754738742e511f971c36",
+    "other_build.py": "fd6e99240d61d04c1b7033966f3de6c4de2ff2deee3e3029ac56ac7fbcb0cdc3",
+    "other_fetch.py": "f635ca5cad0eb7d917ee244b679c378fa080ed7faf364d1eb906add81559a364",
+    "other_manifest.json": "ada47cf79afc819487a2580842ee7d372a3a7f524504da937ab39732f5442af1",
+    "other_observations.json": "13b04ebc67fba6039abefdd84be416868b5e7c587075517f9405d626ab38ff7e",
+    "other_regions_delta.json": "22dea42d29f9bc73aba2af0b54a2eef24c4539296c90ccb393a700adb8886b7c",
+    "other_regions_delta.md": "5dbc7d435faa8a20815553c5cf4c662ef2f870712049c4fdda591727bcaa34e8",
+    "other_validation.json": "082bd99eb1b01cf58d6070366a22abbc6de91d1af6b48bdf56ca3c77ffd28269"
+  },
+  "baseline_integrity": "baseline_integrity.json"
+}

@@ -1,0 +1,541 @@
+{
+  "auditId": "BiteTrip-repair-holdout-2026-11-04-v1",
+  "packet": "a",
+  "options": [
+    {
+      "id": "E001",
+      "scopeEn": "Exclude animal body ingredients, eggs, dairy and honey. The complete composition remains unverified.",
+      "scopeKo": "동물 몸에서 나온 재료·달걀·유제품·꿀을 제외합니다. 원료가 모두 확인됐다는 뜻은 아닙니다."
+    },
+    {
+      "id": "E002",
+      "scopeEn": "Exclude animal flesh and slaughter-derived ingredients. Eggs and dairy are outside this ingredient exclusion.",
+      "scopeKo": "동물의 살·도축 유래 재료를 제외합니다. 달걀·유제품은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "id": "E003",
+      "scopeEn": "Exclude animal flesh, slaughter-derived ingredients and eggs. Dairy is outside this ingredient exclusion.",
+      "scopeKo": "동물의 살·도축 유래 재료와 달걀을 제외합니다. 유제품은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "id": "E004",
+      "scopeEn": "Exclude animal flesh, slaughter-derived ingredients and dairy. Eggs are outside this ingredient exclusion.",
+      "scopeKo": "동물의 살·도축 유래 재료와 유제품을 제외합니다. 달걀은 이 원료 제외 조건에 포함하지 않습니다."
+    },
+    {
+      "id": "E005",
+      "scopeEn": "Exclude land-animal flesh and body ingredients. Personal permissions for seafood, eggs and dairy remain unset.",
+      "scopeKo": "육상 동물의 고기·몸에서 나온 재료를 제외합니다. 해산물·달걀·유제품 등의 개인 허용 범위는 미설정입니다."
+    },
+    {
+      "id": "P001",
+      "scopeEn": "Exclude pork and explicit pig body ingredients, including offal, bones, fat and stock. This is not halal assessment.",
+      "scopeKo": "돼지고기·돼지 내장·뼈·지방·육수처럼 돼지 몸에서 나온 재료를 제외합니다. 할랄 판정은 아닙니다."
+    },
+    {
+      "id": "P002",
+      "scopeEn": "Exclude beef and explicit cattle body ingredients, including offal, bones, fat and stock. Milk is outside this exclusion.",
+      "scopeKo": "소고기·소 내장·뼈·지방·육수처럼 소 몸에서 나온 재료를 제외합니다. 우유는 이 조건에 포함하지 않습니다."
+    },
+    {
+      "id": "P003",
+      "scopeEn": "Exclude fish, crustacean and mollusc ingredients. Seaweed is outside this exclusion. Allergy suitability is not assessed.",
+      "scopeKo": "어류·갑각류·연체동물에서 나온 재료를 제외합니다. 해조류는 제외하지 않으며 알레르기 적합 판정은 아닙니다."
+    },
+    {
+      "id": "P008",
+      "scopeEn": "Exclude explicitly named garlic, onion, scallion, leek, shallot and chive parts. Unspecified seasonings and flavoured oils remain unknown.",
+      "scopeKo": "마늘·양파·파·리크·샬롯·차이브의 명시된 부분을 제외합니다. 복합 조미료·향미유 내부는 미확인입니다."
+    }
+  ],
+  "instructionsFile": "protocol_blind.md",
+  "outputSchema": "output_schema.json",
+  "cases": [
+    {
+      "caseId": "BTH001",
+      "assignmentRole": "primary",
+      "dishNameEn": "Undu walalu / pani walalu",
+      "dishNameKo": "운두 왈랄루",
+      "localNames": [],
+      "compositionScope": "Wikipedia의 해당 조리 설명 또는 명명된 변형. optional/typical/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "LK",
+        "countryNameEn": "Sri Lanka",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Sri_Lankan_cuisine"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTH003",
+      "assignmentRole": "primary",
+      "dishNameEn": "Dibi",
+      "dishNameKo": "Dibi",
+      "localNames": [],
+      "compositionScope": "해당 국가·지역의 문서 명명 음식. 일부 재료만 기록하며 모든 레시피를 대표하지 않음.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "SN",
+        "countryNameEn": "Senegal",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Senegalese_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Senegalese_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTH006",
+      "assignmentRole": "primary",
+      "dishNameEn": "Red red",
+      "dishNameKo": "레드레드",
+      "localNames": [],
+      "compositionScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "GH",
+        "countryNameEn": "Ghana",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Red_red"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Ghanaian_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTH007",
+      "assignmentRole": "primary",
+      "dishNameEn": "Quanta",
+      "dishNameKo": "콴타",
+      "localNames": [],
+      "compositionScope": "Wikipedia 해당 문서·행의 명시 구성. typical/optional/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "ET",
+        "countryNameEn": "Ethiopia",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Ethiopian_cuisine"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTH008",
+      "assignmentRole": "primary",
+      "dishNameEn": "Enchilada",
+      "dishNameKo": "엔칠라다",
+      "localNames": [],
+      "compositionScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "MX",
+        "countryNameEn": "Mexico",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Enchilada"
+        ],
+        "usage": [
+          "https://es.wikipedia.org/wiki/Enchilada"
+        ]
+      }
+    },
+    {
+      "caseId": "BTH010",
+      "assignmentRole": "primary",
+      "dishNameEn": "Chifrijo with pork chicharrón",
+      "dishNameKo": "돼지고기 치프리호",
+      "localNames": [
+        "chifrijo"
+      ],
+      "compositionScope": "Costa Rica chifrijo의 돼지고기 chicharrón 조리형. 원문의 vegetarian replacements는 별도 조리 범위이며 이 core 모델에 합산하지 않음. 읽은 조리 목록의 pico de gallo 하위 성분을 명시적으로 분리. rice·avocado optional, tortilla/patacón 선택은 별도 미모델링.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "CR",
+        "countryNameEn": "Costa Rica",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://es.wikipedia.org/wiki/Chifrijo"
+        ],
+        "usage": [
+          "https://es.wikipedia.org/wiki/Chifrijo"
+        ]
+      }
+    },
+    {
+      "caseId": "BTH020",
+      "assignmentRole": "primary",
+      "dishNameEn": "G'did",
+      "dishNameKo": "그디드",
+      "localNames": [],
+      "compositionScope": "Wikipedia G'did의 인용 위치에 기술된 부분 구성. 원문에 이름 붙은 조리형·대안·일반 성분 범위를 보존하며 모든 레시피나 업소 배합이 아님. ",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "MA",
+        "countryNameEn": "Morocco",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Moroccan_cuisine"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTH024",
+      "assignmentRole": "primary",
+      "dishNameEn": "Pyttipanna",
+      "dishNameKo": "Pyttipanna",
+      "localNames": [
+        {
+          "text": "Pyttipanna",
+          "language": "und"
+        }
+      ],
+      "compositionScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "SE",
+        "countryNameEn": "Sweden",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Swedish_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Swedish_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTH032",
+      "assignmentRole": "primary",
+      "dishNameEn": "Bamieh bi-zeit",
+      "dishNameKo": "바미에 비제이트",
+      "localNames": [],
+      "compositionScope": "Bamieh bi-zeit의 Stews L251–254 명명 구성. 기재된 부분 배합만이며 모든 조리법·업소의 고정 레시피가 아님.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "LB",
+        "countryNameEn": "Lebanon",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Lebanese_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Lebanese_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTH033",
+      "assignmentRole": "primary",
+      "dishNameEn": "Paella",
+      "dishNameKo": "파에야",
+      "localNames": [],
+      "compositionScope": "Wikipedia 문서의 명시 구성. optional/typical/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "ES",
+        "countryNameEn": "Spain",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Paella"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Spanish_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTH035",
+      "assignmentRole": "primary",
+      "dishNameEn": "Gambas al ajillo",
+      "dishNameKo": "감바스 알 아히요",
+      "localNames": [],
+      "compositionScope": "Wikipedia 문서의 명시 구성. optional/typical/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "ES",
+        "countryNameEn": "Spain",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Gambas_al_ajillo"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTH039",
+      "assignmentRole": "primary",
+      "dishNameEn": "Dhokla",
+      "dishNameKo": "도클라",
+      "localNames": [],
+      "compositionScope": "Wikipedia described composition, not every recipe or venue",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "IN",
+        "countryNameEn": "India",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Dhokla"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTH044",
+      "assignmentRole": "primary",
+      "dishNameEn": "Chilaquiles",
+      "dishNameKo": "칠라킬레스",
+      "localNames": [],
+      "compositionScope": "Wikipedia described composition, not every recipe or venue. 멕시코의 바삭한 토르티야 조각을 살사로 익히는 음식. 닭고기는 선택이고 크림·치즈 고명이 흔하다.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "MX",
+        "countryNameEn": "Mexico",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Chilaquiles"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTH045",
+      "assignmentRole": "primary",
+      "dishNameEn": "Mallung",
+      "dishNameKo": "말룽",
+      "localNames": [
+        {
+          "text": "මැල්ලුම්",
+          "language": "si"
+        }
+      ],
+      "compositionScope": "Wikipedia described composition; partial; not every variant or restaurant",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "LK",
+        "countryNameEn": "Sri Lanka",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Mallung"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTH046",
+      "assignmentRole": "primary",
+      "dishNameEn": "Limun bel-Qerfa",
+      "dishNameKo": "리문 벨케르파",
+      "localNames": [],
+      "compositionScope": "Wikipedia Limun bel-Qerfa의 인용 위치에 기술된 부분 구성. 원문에 이름 붙은 조리형·대안·일반 성분 범위를 보존하며 모든 레시피나 업소 배합이 아님. ",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "MA",
+        "countryNameEn": "Morocco",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/List_of_Moroccan_dishes"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTH052",
+      "assignmentRole": "primary",
+      "dishNameEn": "İmam bayıldı",
+      "dishNameKo": "이맘 바이을드",
+      "localNames": [
+        {
+          "text": "İmam bayıldı",
+          "language": "tr"
+        }
+      ],
+      "compositionScope": "Wikipedia described composition, not every recipe or venue",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "TR",
+        "countryNameEn": "Türkiye",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/%C4%B0mam_bay%C4%B1ld%C4%B1"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTH055",
+      "assignmentRole": "primary",
+      "dishNameEn": "Perde pilavı",
+      "dishNameKo": "페르데 필라브",
+      "localNames": [],
+      "compositionScope": "Perde pilavı의 Pilav and pasta table L550 명명 구성. 기재된 부분 배합만이며 모든 조리법·업소의 고정 레시피가 아님.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "TR",
+        "countryNameEn": "Türkiye",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Turkish_cuisine"
+        ],
+        "usage": []
+      }
+    },
+    {
+      "caseId": "BTH056",
+      "assignmentRole": "primary",
+      "dishNameEn": "Flammekueche",
+      "dishNameKo": "플람쿠헨",
+      "localNames": [],
+      "compositionScope": "Wikipedia 문서의 명시 구성. optional/typical/variant_only는 모든 조리법의 고정 성분이 아님.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "FR",
+        "countryNameEn": "France",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Flammekueche"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Alsatian_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTH057",
+      "assignmentRole": "primary",
+      "dishNameEn": "Lechon manok",
+      "dishNameKo": "레촌마녹",
+      "localNames": [],
+      "compositionScope": "Wikipedia의 명명된 부분 구성이며 모든 업소·레시피를 대표하지 않음.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "PH",
+        "countryNameEn": "Philippines",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Filipino_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Filipino_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTH059",
+      "assignmentRole": "primary",
+      "dishNameEn": "Grilled cheese",
+      "dishNameKo": "Grilled cheese",
+      "localNames": [
+        {
+          "text": "Grilled cheese",
+          "language": "und"
+        }
+      ],
+      "compositionScope": "Wikipedia 문서의 명명된 음식·부분 구성. 문서에 없는 재료 부재는 추론하지 않음.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "US",
+        "countryNameEn": "United States",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/American_cuisine"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/American_cuisine"
+        ]
+      }
+    },
+    {
+      "caseId": "BTH060",
+      "assignmentRole": "overlap_quality_check",
+      "dishNameEn": "Ajiaco santafereño",
+      "dishNameKo": "보고타 아히아코",
+      "localNames": [],
+      "compositionScope": "보고타의 닭고기·세 종류 감자·구아스카형. 쿠바 및 페루의 동명 요리와 분리.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "CO",
+        "countryNameEn": "Colombia",
+        "claimToAssess": "food identity plus use as a familiar local meal at this destination"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Ajiaco"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Ajiaco"
+        ]
+      }
+    },
+    {
+      "caseId": "BTH013",
+      "assignmentRole": "overlap_quality_check",
+      "dishNameEn": "Okpa",
+      "dishNameKo": "옥파",
+      "localNames": [],
+      "compositionScope": "해당 본문이 명시한 조리 구성을 기록한 부분 모델. core는 이 구성에서만 필수이며 전체 음식군·모든 변형의 보편 성분을 뜻하지 않음. variants의 대안은 동시에 합산하지 않음.",
+      "variantScope": "Audit the exact named dish and any qualifier in its name. If a broad page contains multiple regional or optional forms, reconstruct them separately; do not merge them. If the name cannot identify the intended form, mark scope unresolved.",
+      "selectedContext": {
+        "countryCode": "NG",
+        "countryNameEn": "Nigeria",
+        "claimToAssess": "food identity and culinary country association; no everyday-meal claim"
+      },
+      "sourceLocators": {
+        "foodFacts": [
+          "https://en.wikipedia.org/wiki/Okpa"
+        ],
+        "usage": [
+          "https://en.wikipedia.org/wiki/Nigerian_cuisine"
+        ]
+      }
+    }
+  ]
+}

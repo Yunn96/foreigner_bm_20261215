@@ -1,0 +1,30 @@
+{
+  "definedAt": "2026-11-04T04:11:39.873124+00:00",
+  "protocolSha256": "4b308784913214d871664981da243f140066b902583f3f98e71b4e3d6cf83fec",
+  "supportedPredicates": [
+    "E001",
+    "E002",
+    "E003",
+    "E004",
+    "E005",
+    "P001",
+    "P002",
+    "P003",
+    "P008"
+  ],
+  "implementationAcceptance": [
+    "all confirmed past and current defects have expected fail/hold and zero actual candidate visibility",
+    "no new TRUE/absence/venue suitability inference",
+    "all source-backed possible guards remain UNKNOWN and withheld",
+    "all source/correction scopes and negative controls preserved",
+    "full population no-filter counts and historical files unchanged",
+    "appropriate automated tests and browser flow pass"
+  ],
+  "freshDietaryGate": {
+    "definiteExplorationExposedPairs": 0,
+    "possibleReferenceAppFailUnadjudicatedPairs": 0,
+    "requiredSourceScopeUnassessedExplorationVisiblePairs": 0
+  },
+  "freshInterpretation": "Reference differences are unadjudicated. A gate failure blocks dietary reliability readiness; a zero is a small-sample observation, not overall accuracy or venue safety.",
+  "usabilityTesting": "Functional test readiness and dietary reliability readiness reported separately; no recruitment or actual testing in this task."
+}

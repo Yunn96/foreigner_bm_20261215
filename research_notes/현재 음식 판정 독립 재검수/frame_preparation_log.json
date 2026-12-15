@@ -1,0 +1,24 @@
+{
+  "selectionPerformed": false,
+  "history": [
+    {
+      "step": 1,
+      "initialExclusionCount": 1612,
+      "exclusionCount": 1890,
+      "eligibleCount": 354,
+      "broadSourceOnlyQuarantine": 230,
+      "eligibleSharedBroadWithDedicated": 14,
+      "reason": "Current source URLs, original28IDs, all previous sample/correction IDs, stage41semantic IDs and conservative family/name/source closure."
+    },
+    {
+      "step": 2,
+      "initialExclusionCount": 1612,
+      "exclusionCount": 1913,
+      "eligibleCount": 331,
+      "broadSourceOnlyQuarantine": 251,
+      "eligibleSharedBroadWithDedicated": 15,
+      "reason": "Also include original28source receipt URLs and previous35–38reference/adjudication/source-read URLs plus41semantic sourceURLs; these can differ from current food links."
+    }
+  ],
+  "note": "All frame preparation precedes first fresh random selection. Final references may add source identity edges before final candidate freeze."
+}

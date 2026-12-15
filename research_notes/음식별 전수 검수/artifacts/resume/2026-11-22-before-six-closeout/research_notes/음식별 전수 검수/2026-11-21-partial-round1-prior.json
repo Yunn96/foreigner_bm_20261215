@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-21",
+  "status": "superseded_partial_readings_preserved",
+  "prior": [
+    {
+      "catalog": "catalog-jordan-israel-meals.mjs",
+      "record": {
+        "id": "WP5_OTX_034",
+        "name": "Jordanian al-rashoof",
+        "scope": "라슈프의 유제품·렌틸 구성 및 곡물 표현 쟁점",
+        "sources": [
+          "jilJordan",
+          "jilRash"
+        ],
+        "add": [
+          [
+            "onion",
+            "양파",
+            "variant_only",
+            "jilRash",
+            "재료307·방법318"
+          ],
+          [
+            "jameed",
+            "자미드",
+            "variant_only",
+            "jilRash",
+            "재료304"
+          ],
+          [
+            "laban rayeb",
+            "라반라예브",
+            "variant_only",
+            "jilRash",
+            "재료304"
+          ],
+          [
+            "cracked wheat",
+            "분쇄 밀알",
+            "variant_only",
+            "jilRash",
+            "재료306"
+          ],
+          [
+            "coarse bulgur",
+            "굵은 불구르",
+            "variant_only",
+            "jilRash",
+            "재료306"
+          ],
+          [
+            "rice alternative",
+            "쌀 대안",
+            "variant_only",
+            "jilRash",
+            "지역형310"
+          ],
+          [
+            "olive oil",
+            "올리브유",
+            "variant_only",
+            "jilRash",
+            "방법318"
+          ],
+          [
+            "local samneh",
+            "현지 삼네",
+            "variant_only",
+            "jilRash",
+            "재료308"
+          ],
+          [
+            "salt",
+            "소금",
+            "variant_only",
+            "jilRash",
+            "재료309"
+          ],
+          [
+            "spices",
+            "향신료",
+            "variant_only",
+            "jilRash",
+            "재료309"
+          ],
+          [
+            "bread variant",
+            "빵 추가형",
+            "variant_only",
+            "jilRash",
+            "지역형310"
+          ],
+          [
+            "water",
+            "물",
+            "variant_only",
+            "jilRash",
+            "재료304"
+          ]
+        ],
+        "decisions": [
+          [
+            "E001",
+            "core",
+            "yogurt"
+          ],
+          [
+            "E004",
+            "core",
+            "yogurt"
+          ],
+          [
+            "P008",
+            "possible",
+            "onion"
+          ]
+        ],
+        "priorities": [
+          "grain_identity_scope_conflict"
+        ],
+        "gap": "영어의 coarse wheat flour와 아랍어의 분쇄 밀알/굵은 불구르가 같은 조리형인지 미해결. 기존 밀가루를 임의 동의어로 바꾸지 않고 부분 검수로 남김. 유제품과 파류 근거는 별도 기록했으며 지역 대안과 전체 레시피 완결성은 미확정."
+      },
+      "sources": {
+        "jilJordan": [
+          "https://en.wikipedia.org/wiki/Jordanian_cuisine",
+          "en",
+          "Main dishes171–195",
+          "명명된 개별 음식 행만 대조. 국가 공통 향채·육종 설명을 모든 음식에 복사하지 않음.",
+          "Wikipedia contributors",
+          "2026-11-18"
+        ],
+        "jilRash": [
+          "https://ar.wikipedia.org/wiki/%D8%B1%D8%B4%D9%88%D9%81",
+          "ar",
+          "재료302–310·방법315–318",
+          "분쇄밀/굵은 불구르·쌀 대체와 영어 국가 문서의 coarse wheat flour 표현 차이는 미해결. 조리책식 서술 경고를 보존.",
+          "Wikipedia contributors",
+          "2026-11-18"
+        ]
+      }
+    },
+    {
+      "catalog": "catalog-mx-final.mjs",
+      "record": {
+        "id": "WP7_OT_068",
+        "name": "Caldillo duranguense",
+        "scope": "두랑고 명명 쇠고기/고추 국물의 원문 확인과 조미 배합 대기",
+        "sources": [
+          "mx4Country"
+        ],
+        "add": [],
+        "decisions": [],
+        "priorities": [],
+        "gap": "Wikipedia Mexican cuisine436의 쇠고기/고추 국물은 직접 재확인했다. 개별 영어 문서는 redlink이며 스페인어 조회도 캐시 실패했다. 두랑고 관광청 본문502/직접다운로드시간초과, IMSS PDF 오류화면, INBA 공개 두 주소403, CDMX 안내서시간초과로 추가 양념 원문을 확보하지 못했다. 검색 스니펫의 양파/마늘/조리표를 확인으로 세지 않는다. 기존 제외를 유지하고 부분 검수로 남긴다."
+      },
+      "sources": {
+        "mx4Country": [
+          "https://en.wikipedia.org/wiki/Mexican_cuisine",
+          "en",
+          "Northern408–414·Durango436·Veracruz445·Western456·459",
+          "기존 명명 음식별 구간. 국가 일반 향신료 설명을 개별 음식에 복사하지 않음.",
+          "Wikipedia contributors",
+          "2026-11-20"
+        ]
+      }
+    },
+    {
+      "catalog": "catalog-ie-be.mjs",
+      "record": {
+        "id": "WP7_EU_018",
+        "name": "Waterzooi",
+        "scope": "기록 생선/닭 국물의 재료 재독과 바닷가재형 범위 충돌 검토",
+        "sources": [
+          "ib1Water",
+          "ib1Belg"
+        ],
+        "add": [],
+        "decisions": [],
+        "priorities": [],
+        "gap": "본문135·145·150·155는 생선 또는 닭과 달걀노른자/크림/채소를 설명하지만 대표사진131는 lobster waterzooi다. 기존 E002의 생선/닭 완결 대안 그룹이 모든 명명 변형을 포괄하는지 미해결이다. 기존 제외와 표시를 보존하고 검수완료로 세지 않는다. 파류 R42 필수와 R41 typical의 역할 차이도 다음 재판정에서 함께 다룬다."
+      },
+      "sources": {
+        "ib1Water": [
+          "https://en.wikipedia.org/wiki/Waterzooi",
+          "en",
+          "정의131–145·Fish150·Meat155",
+          "본문은 생선/닭 대안을 명시하나 대표사진은 바닷가재형이다. 완결 대안 범위 충돌을 별도 보류로 기록.",
+          "Wikipedia contributors",
+          "2026-11-20"
+        ],
+        "ib1Belg": [
+          "https://en.wikipedia.org/wiki/Belgian_cuisine",
+          "en",
+          "명명 음식240–252·튀김278–280",
+          "각 음식의 기존 구성과 벨기에 감자튀김의 동물/식물 유지 가능. 다른 메뉴 소스 목록은 개별 음식에 합치지 않음.",
+          "Wikipedia contributors",
+          "2026-11-20"
+        ]
+      }
+    }
+  ]
+}

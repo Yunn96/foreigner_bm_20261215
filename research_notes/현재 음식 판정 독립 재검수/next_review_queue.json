@@ -1,0 +1,1110 @@
+{
+  "createdAt": "2026-11-10T14:50:46.212Z",
+  "status": "SIGNALS_ONLY_NO_CANDIDATE_CHANGES",
+  "caseCount": 41,
+  "cleanCaseCount": 34,
+  "contaminatedCaseCount": 7,
+  "cases": [
+    {
+      "caseId": "F42_004",
+      "foodId": "WP_D1096",
+      "nameEn": "Hiyashi chūka",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E002",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Hiyashi_chūka",
+        "https://en.wikipedia.org/wiki/Ham"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_006",
+      "foodId": "WP7_EU_279",
+      "nameEn": "Truffade",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Truffade",
+        "https://en.wikipedia.org/wiki/Tome_fra%C3%AEche",
+        "https://en.wikipedia.org/wiki/Lardon"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_009",
+      "foodId": "WP_D1190",
+      "nameEn": "Bifes de cebolada",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E001",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E002",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E003",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E004",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E005",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "P002",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "P008",
+          "kind": "definite_reference_exposed_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Cebolada"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_013",
+      "foodId": "WP7_EU_221",
+      "nameEn": "Ostropel",
+      "sampleArm": "risk_targeted",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E002",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ostropel"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_018",
+      "foodId": "WP5_ASX_021",
+      "nameEn": "Pork kyay oh",
+      "sampleArm": "probability",
+      "contaminated": true,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "unassessed_reference_exposed"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kyay_oh"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_027",
+      "foodId": "WP_D1187",
+      "nameEn": "Milho frito",
+      "sampleArm": "risk_targeted",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E001",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E002",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E003",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E004",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E005",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "P001",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "P008",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Milho_frito",
+        "https://en.wikipedia.org/wiki/Lard"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_031",
+      "foodId": "WP7_EU_272",
+      "nameEn": "Schlutzkrapfen",
+      "sampleArm": "risk_targeted",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E002",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Schlutzkrapfen"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_033",
+      "foodId": "WP_D1347",
+      "nameEn": "Sagamité",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E003",
+          "kind": "definite_reference_exposed_UNADJUDICATED"
+        },
+        {
+          "optionId": "E004",
+          "kind": "definite_reference_exposed_UNADJUDICATED"
+        },
+        {
+          "optionId": "P003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Sagamite"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_040",
+      "foodId": "WP5_ASX_013",
+      "nameEn": "Num banhchok",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E005",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Num_banhchok"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_042",
+      "foodId": "WP7_AS_104",
+      "nameEn": "Butter chicken",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "definite_reference_exposed_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Butter_chicken"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_043",
+      "foodId": "WP5_OTX_025",
+      "nameEn": "Algerian mahdjouba",
+      "sampleArm": "probability",
+      "contaminated": true,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E002",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mahdjouba"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_044",
+      "foodId": "WP_D1342",
+      "nameEn": "Mbeju",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E002",
+          "kind": "possible_reference_app_fail_UNADJUDICATED"
+        },
+        {
+          "optionId": "E004",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Mbeju"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_046",
+      "foodId": "WP_D1311",
+      "nameEn": "Hokey pokey ice cream",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Hokey_pokey_(ice_cream)",
+        "https://en.wikipedia.org/wiki/Ice_cream",
+        "https://en.wikipedia.org/wiki/Honeycomb_toffee",
+        "https://en.wikipedia.org/wiki/Vanilla_ice_cream"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_047",
+      "foodId": "WP7_OT_102",
+      "nameEn": "Encocado",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_app_fail_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Encocado"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_049",
+      "foodId": "WP5_AS_037",
+      "nameEn": "Nasi kandar",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E005",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Nasi_kandar"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_053",
+      "foodId": "WP5_EUX_021",
+      "nameEn": "Smažený sýr",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E002",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Smažený_sýr",
+        "https://en.wikipedia.org/wiki/Ham"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_054",
+      "foodId": "WP_D1360",
+      "nameEn": "Sopa tarasca",
+      "sampleArm": "risk_targeted",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P008",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Sopa_tarasca"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_060",
+      "foodId": "WP_D1150",
+      "nameEn": "Thepla",
+      "sampleArm": "risk_targeted",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Thepla"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_002",
+      "foodId": "WP_D1355",
+      "nameEn": "Sopa de fideo",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P001",
+          "kind": "unassessed_reference_exposed"
+        },
+        {
+          "optionId": "P002",
+          "kind": "unassessed_reference_exposed"
+        },
+        {
+          "optionId": "P003",
+          "kind": "unassessed_reference_exposed"
+        }
+      ],
+      "sourceUrls": [],
+      "coverageIssue": [
+        {
+          "caseId": "F42_002",
+          "issue": "Wikipedia source timed out twice; retain selected case and all9unassessed/coverage failure."
+        }
+      ]
+    },
+    {
+      "caseId": "F42_007",
+      "foodId": "WP5_AS_010",
+      "nameEn": "Jjamppong",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E001",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E002",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E003",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E004",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Jjamppong"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_008",
+      "foodId": "WP5_AS_016",
+      "nameEn": "Haejang-guk",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Haejang-guk"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_010",
+      "foodId": "WP5_AS_025",
+      "nameEn": "Japanese curry rice",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E001",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E002",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E003",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E004",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "P008",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Japanese_curry"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_011",
+      "foodId": "WP_D1102",
+      "nameEn": "Cifantuan",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Cifantuan",
+        "https://en.wikipedia.org/wiki/Kimchi"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_014",
+      "foodId": "WP9_OT_010",
+      "nameEn": "Jamaican patty",
+      "sampleArm": "probability",
+      "contaminated": true,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Jamaican_patty"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_015",
+      "foodId": "WP6_OT_003",
+      "nameEn": "Jamaican brown stew chicken",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Brown_stew_chicken"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_016",
+      "foodId": "WP5_EU_004",
+      "nameEn": "Lasagne al forno",
+      "sampleArm": "probability",
+      "contaminated": true,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E005",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Lasagna"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_017",
+      "foodId": "WP_D1158",
+      "nameEn": "Hot butter cuttlefish",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Hot_butter_cuttlefish"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_021",
+      "foodId": "WP_D1113",
+      "nameEn": "Kiâm-nn̄g-ko",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Kiâm-nn̄g-ko"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_022",
+      "foodId": "WP5_EUX_019",
+      "nameEn": "Halászlé (fisherman’s soup)",
+      "sampleArm": "risk_targeted",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_app_fail_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Fisherman's_soup"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_023",
+      "foodId": "WP5_OT_009",
+      "nameEn": "Philly cheesesteak",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Cheesesteak"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_024",
+      "foodId": "WP5_EU_008",
+      "nameEn": "Bratwurst",
+      "sampleArm": "risk_targeted",
+      "contaminated": true,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Bratwurst"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_028",
+      "foodId": "WP5_EUX_002",
+      "nameEn": "Shepherd’s pie (meat form)",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E005",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Shepherd's_pie"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_029",
+      "foodId": "WP_D1121",
+      "nameEn": "Thịt kho tàu",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P003",
+          "kind": "definite_reference_exposed_UNADJUDICATED"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Caramelized_pork_and_eggs"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_036",
+      "foodId": "WP7_AS_210",
+      "nameEn": "Pinakbet",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E001",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E002",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E003",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E004",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P003",
+          "kind": "definite_reference_missing_fail_but_held_UNADJUDICATED"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Pinakbet"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_037",
+      "foodId": "WP7_AS_001",
+      "nameEn": "Mak-guksu",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E002",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P001",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Makguksu",
+        "https://en.wikipedia.org/wiki/Kimchi"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_045",
+      "foodId": "WP5_EU_017",
+      "nameEn": "Chashushuli (beef form)",
+      "sampleArm": "risk_targeted",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P001",
+          "kind": "unassessed_reference_exposed"
+        },
+        {
+          "optionId": "P003",
+          "kind": "unassessed_reference_exposed"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chashushuli"
+      ],
+      "coverageIssue": [
+        {
+          "caseId": "F42_045",
+          "issue": "Operational scope cites Georgian-cuisine beef form, allowed dedicated article covers other forms; retain source/scope mismatch, do not discard or substitute to improve gate."
+        }
+      ]
+    },
+    {
+      "caseId": "F42_051",
+      "foodId": "WP9_OT_015",
+      "nameEn": "Senegalese maafe",
+      "sampleArm": "risk_targeted",
+      "contaminated": true,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "E005",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Peanut_stew"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_055",
+      "foodId": "WP7_AS_170",
+      "nameEn": "Ikan bakar",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P003",
+          "kind": "possible_reference_app_fail_UNADJUDICATED"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Ikan_bakar"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_056",
+      "foodId": "WP7_OT_131",
+      "nameEn": "Goat meat pepper soup",
+      "sampleArm": "risk_targeted",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P003",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        },
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Goat_meat_pepper_soup"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_057",
+      "foodId": "WP9_EU_005",
+      "nameEn": "Chicken tikka masala",
+      "sampleArm": "probability",
+      "contaminated": true,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+      ],
+      "coverageIssue": []
+    },
+    {
+      "caseId": "F42_058",
+      "foodId": "WP5_AS_041",
+      "nameEn": "Sri Lankan rice and curry",
+      "sampleArm": "probability",
+      "contaminated": false,
+      "status": "UNADJUDICATED_FRESH_SIGNAL_ONLY_NO_SAME_ROUND_REPAIR",
+      "confirmedDefect": false,
+      "signals": [
+        {
+          "optionId": "P008",
+          "kind": "possible_reference_exposed_NOT_definite_error"
+        }
+      ],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Rice_and_curry_(Sri_Lanka)"
+      ],
+      "coverageIssue": []
+    }
+  ]
+}

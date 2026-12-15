@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-22",
+  "scope": [
+    "WP_D1245",
+    "WP_D1248"
+  ],
+  "authorization": "2026-11-21-expanded-source-policy.json; 기존 승인 유지, 새 승인 요청 없음",
+  "purpose": "재개 후 레바논 두 음식의 실제 명명 배합·출처 자격 재탐색. 검색 결과와 직접 읽은 본문을 구분.",
+  "sources": [
+    {
+      "url": "https://khaledghannam.com/wp-content/uploads/2023/09/مجلة-تمرة-رمضان-رقم-23-.pdf",
+      "title": "مجلة تمرة رمضان رقم 23",
+      "retrieval": "웹 도구가 반환한 4쪽 PDF 본문 텍스트 중 1쪽의 발행·편집·요리·재인용 표기를 직접 읽음. 원서 이미지 확인 실패. 일반 공개 URL 다운로드는 환경 내 DNS 실패 후 허용된 외부 읽기에서 HTTP 404; 실제 PDF 파일은 확보하지 못함.",
+      "readScope": "PDF 첫쪽 L4–21. 둘째쪽 기자 이름은 다른 기사 귀속이므로 요리 저자로 사용하지 않음.",
+      "publisherEvidence": "문화·유산 간행물; 편집자 Khaled Ghannam(Abu Adnan) 표기. 전문 조리기관 또는 전문 요리책으로 확인되지 않음.",
+      "namedFood": "Abu shoushe / Abu zmeit",
+      "observations": "토란·병아리콩형에 양파·마늘·옥수수유·향신료·레몬을 쓰고 파슬리 등을 얹는 배합이 기재돼 있다. 현재 렌틸형과의 대응 또는 대체 관계는 설명하지 않는다.",
+      "attribution": "요리 말미는 سفرتنا / الفيس بوك(소프라트나/Facebook) 재인용. 실제 조리자 이름과 원 게시물 URL은 확인되지 않음.",
+      "disposition": "재료·식이 판정 미채택. 편집자 실명을 실제 조리자 실명으로 대체하지 않음. 웹 도구 텍스트 접근과 현재 원본 파일 접근 실패를 함께 보존.",
+      "changesRuntime": false
+    },
+    {
+      "url": "https://biblia.com/api/plugins/embeddedpreview?historybuttons=false&layout=minimal&navigationbox=false&resourceName=LLS%3A9781627883344&sharebutton=false",
+      "title": "Kamal Mouzawak, Lebanese Home Cooking",
+      "retrieval": "기존 직접 확인 기록은 2026-11-21-resumed-lebanon-source-followup.json에 보존. 이번 검색에서도 목차/제한 미리보기가 재등장했으며 새 배합 본문을 읽었다고 세지 않음.",
+      "disposition": "Kelkass bi Adass 제목만으로 Abu shoushe의 동의명·전체 배합을 확정하지 않음."
+    },
+    {
+      "url": "https://thegastrographer.com/recipe/kilkass-bi-adas",
+      "retrieval": "직접 열기 Cache miss. 본문 미확인.",
+      "disposition": "본문·저자·발행 자격·명명 관계 미확인, 미채택."
+    },
+    {
+      "url": "https://www.sbs.ox.ac.uk/sites/default/files/2020-03/external-hospitality-brochure-update-2020-march.pdf",
+      "retrieval": "이번 검색 결과에서 2020 메뉴가 확인됨. 원문은 이번 회차에 읽지 않음. 2018/2019 메뉴의 이전 확인 기록과 구분.",
+      "disposition": "Barout del Batata의 양고기 메뉴 설명은 상세 배합을 제공하지 않으며 새 검증 재료로 세지 않음."
+    }
+  ],
+  "searches": [
+    "\"Kamal Mouzawak\" \"taro\" \"lentils\" recipe",
+    "\"Kelkass bi Adass\" recipe",
+    "\"Barout del batata\" recipe",
+    "\"Abu shoushe\" recipe chef",
+    "\"أبو شوشة\" \"قلقاس\" شيف",
+    "\"ابو شوشة\" عدس وصفة كتاب",
+    "\"Barout\" \"batata\" chef recipe",
+    "\"Kelkass\" \"Mouzawak\" lentils",
+    "\"Kamal Mouzawak\" \"Taro with Lentils\"",
+    "\"قلقاس\" \"عدس\" \"كمال\"",
+    "\"أبو شوشة\" \"الكورة\" وصفة"
+  ],
+  "searchLimitations": "허용 전문 배합의 새 본문을 확보하지 못했다. 기존 가정 레시피·제조사 홍보·Wikipedia 재인용·무관한 동명이 반복됐으며 검색 스니펫을 직접 확인으로 바꾸지 않았다. 전체 웹에 해당 자료가 없다는 주장은 아니다.",
+  "result": {
+    "newClosedFoods": 0,
+    "newIngredientAssertions": 0,
+    "newOptionChanges": 0,
+    "recordedScopeReviewsClosed": 2235,
+    "partialReviews": 9,
+    "remainingToStart": 0
+  },
+  "freshResumeAudit": {
+    "priorBlockedAudit": "2026-11-21-third-resume-impasse-audit.json",
+    "historicalBlockedTurnCountCarriedForward": false,
+    "consecutiveResumedTurnsWithSameBlocker": 1,
+    "status": "active_source_followup",
+    "blocker": "허용 출처의 상세 명명 배합 또는 조리형·이름 대응 근거 부족"
+  },
+  "integrity": {
+    "reviewInputsChecked": 186,
+    "liveInputsChecked": 56,
+    "outputs": {
+      "validation.json": "09df161c0f12496f719bde0e37e885e3b472f2383a7539f7400c57971abbb04a",
+      "food-register.json": "82bb9d4998adc3c659678f851765b0a659a8f0ca674b70cdbcb7630595f65f58",
+      "verified-foods.md": "4e1630aa3dc2982668b40f70c11b58bd451fa10735c806c4707e7cea0a6609df"
+    },
+    "closed": 2235,
+    "partial": 9,
+    "remainingToStart": 0
+  },
+  "newCandidateExecutions": 0,
+  "dietaryReliabilityGate": "failed; unchanged",
+  "liveApplicationChanged": false,
+  "externalContactPurchaseDeployCommitPush": false
+}

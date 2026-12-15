@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-21",
+  "reason": "국립대학 보고서 추가 대조 전 부분검수 이력 보존",
+  "pendingSource": [
+    "{id:'WP_D822',name:'Riz bi-djaj',scope:'레바논 닭·밥의 부분 구성',sources:['lbLocal'],add:[],decisions:L.split(' ').map(c=>[c,'core','chicken']),priorities:['source_recipe_gap'],gap:'Chicken 절의 닭/밥만 직접 확인. 지방·육수·양념 구성이 부족하고 FHF 메뉴의 이름만으로 재료를 보완할 수 없다. 다른 이름 Lebanese mansaf의 고기밥 배합을 복사하지 않음.'},",
+    "{id:'WP_D825',name:'Daoukieh',scope:'베이루트 다우키예의 부분 구성',sources:['lbLocal'],add:[],decisions:[],priorities:['source_recipe_gap'],gap:'Sweets의 세몰리나·피스타치오·ashta만 확인. 반죽·크림·시럽 배합을 명명 조리형으로 추가 확인할 필요가 있어 부분 검수 유지.'},"
+  ],
+  "register": [
+    {
+      "foodId": "WP_D822",
+      "compositionId": "WP_C822",
+      "nameKo": "리즈 비드자즈",
+      "nameEn": "Riz bi-djaj",
+      "cultureCountries": [
+        "LB"
+      ],
+      "destinations": [
+        "LB"
+      ],
+      "mealDestinations": [],
+      "documentedScope": "Wikipedia의 기재 구성 또는 이름에 적은 구체 형태만. 완전 레시피가 아니며 optional에는 선택 성분과 대안군을 포함한다. 일반형 전체의 고정 배합으로 간주하지 않음.",
+      "originalSources": [
+        "https://en.wikipedia.org/wiki/Lebanese_cuisine"
+      ],
+      "currentAssertions": [
+        {
+          "id": "WP_C822_I001",
+          "raw": "chicken",
+          "presence": "core",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lebanese_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C822_I002",
+          "raw": "rice",
+          "presence": "core",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lebanese_cuisine"
+          ]
+        }
+      ],
+      "partialAddedAssertions": [],
+      "previousFoodAdjudication": null,
+      "priorQueueCase": null,
+      "reviewStatus": "partial_source_review",
+      "newSourceKeys": [
+        "lbLocal"
+      ],
+      "newReviewScope": "레바논 닭·밥의 부분 구성",
+      "openIssue": "Chicken 절의 닭/밥만 직접 확인. 지방·육수·양념 구성이 부족하고 FHF 메뉴의 이름만으로 재료를 보완할 수 없다. 다른 이름 Lebanese mansaf의 고기밥 배합을 복사하지 않음.",
+      "recordedScopeReview": "pending",
+      "completeRecipe": "unverified",
+      "detailedReview": null,
+      "liveOptionResults": {
+        "E001": "exclude",
+        "E002": "exclude",
+        "E003": "exclude",
+        "E004": "exclude",
+        "E005": "exclude",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "unknown"
+      },
+      "candidateOptionResults": {
+        "E001": "exclude",
+        "E002": "exclude",
+        "E003": "exclude",
+        "E004": "exclude",
+        "E005": "exclude",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "unknown"
+      },
+      "candidatePools": {
+        "LB": {
+          "all": {
+            "strict": [],
+            "explore": [
+              "P001",
+              "P002",
+              "P003",
+              "P008"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "foodId": "WP_D825",
+      "compositionId": "WP_C825",
+      "nameKo": "다우키예",
+      "nameEn": "Daoukieh",
+      "cultureCountries": [
+        "LB"
+      ],
+      "destinations": [
+        "LB"
+      ],
+      "mealDestinations": [],
+      "documentedScope": "Wikipedia의 기재 구성 또는 이름에 적은 구체 형태만. 완전 레시피가 아니며 optional에는 선택 성분과 대안군을 포함한다. 일반형 전체의 고정 배합으로 간주하지 않음.",
+      "originalSources": [
+        "https://en.wikipedia.org/wiki/Lebanese_cuisine"
+      ],
+      "currentAssertions": [
+        {
+          "id": "WP_C825_I001",
+          "raw": "semolina",
+          "presence": "core",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lebanese_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C825_I002",
+          "raw": "pistachio",
+          "presence": "core",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lebanese_cuisine"
+          ]
+        },
+        {
+          "id": "WP_C825_I003",
+          "raw": "ashta",
+          "presence": "core",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lebanese_cuisine"
+          ]
+        }
+      ],
+      "partialAddedAssertions": [],
+      "previousFoodAdjudication": null,
+      "priorQueueCase": null,
+      "reviewStatus": "partial_source_review",
+      "newSourceKeys": [
+        "lbLocal"
+      ],
+      "newReviewScope": "베이루트 다우키예의 부분 구성",
+      "openIssue": "Sweets의 세몰리나·피스타치오·ashta만 확인. 반죽·크림·시럽 배합을 명명 조리형으로 추가 확인할 필요가 있어 부분 검수 유지.",
+      "recordedScopeReview": "pending",
+      "completeRecipe": "unverified",
+      "detailedReview": null,
+      "liveOptionResults": {
+        "E001": "unknown",
+        "E002": "unknown",
+        "E003": "unknown",
+        "E004": "unknown",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "unknown"
+      },
+      "candidateOptionResults": {
+        "E001": "unknown",
+        "E002": "unknown",
+        "E003": "unknown",
+        "E004": "unknown",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "unknown"
+      },
+      "candidatePools": {
+        "LB": {
+          "all": {
+            "strict": [],
+            "explore": [
+              "E001",
+              "E002",
+              "E003",
+              "E004",
+              "E005",
+              "P001",
+              "P002",
+              "P003",
+              "P008"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

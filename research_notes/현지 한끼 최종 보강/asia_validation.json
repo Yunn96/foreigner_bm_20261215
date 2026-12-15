@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "countryAuditCount": 20,
+  "reviewCount": 26,
+  "promotedExisting": 18,
+  "newIncludedAssociations": 4,
+  "newFoods": 2,
+  "newCountryLinks": 2,
+  "roleClarifications": 4,
+  "negativeFindings": 6,
+  "dietaryTrueCount": 0,
+  "sourceStatus": {
+    "read": 42,
+    "relevant_text_not_verified": 6,
+    "unavailable": 3
+  },
+  "checks": [
+    "unique country-food review keys",
+    "exact previousInclude/previousTier against fifth",
+    "usage evidence IDs and URLs resolve to read sources",
+    "twenty country prioritized audits",
+    "no supplied dietary evaluations",
+    "all negative findings attach only core ingredients"
+  ]
+}

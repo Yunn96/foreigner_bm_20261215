@@ -1,0 +1,5152 @@
+{
+  "metadata": {
+    "title": "음식 룰렛 윤리·종교·생활·개인 요청 조건 사전",
+    "date": "2026-10-28",
+    "scope": "research/02의 ①②⑦⑧ 42개 표 행과 관련 산문 후보; 전체 식이 조건 총수 아님",
+    "status": "연구자 제안; 구현/지원 확정/의학 처방/식당 검증 결과 아님",
+    "source_row_count": 42,
+    "catalog_entry_count": 64,
+    "new_web_pages_opened_successfully": 12,
+    "prior_baseline_date": "2026-10-06",
+    "source_recheck_note": "JSON의 today_verification_date가 있는 URL만 오늘 본문 확인. 기존 출처 전체를 다시 읽었다고 주장하지 않는다. 원본 표 라벨은 추적 목적의 전사.",
+    "feasibility_enum": [
+      "ingredient rule only",
+      "quantity",
+      "certification-process",
+      "time",
+      "individual plan",
+      "not standardized"
+    ],
+    "kind_enum": [
+      "preset",
+      "constraint",
+      "context",
+      "unresolved"
+    ],
+    "common_rule_semantics": "합성 시 필수 제약 모두 AND. 중복 제외는 합치되 원래 이유·근거를 유지. 허용은 다른 제약의 금지를 취소하지 않는다. 정의가 변형된 프리셋은 원명 인증/준수 배지를 유지하지 않는다.",
+    "cross_contact_and_origin": "animal_origin, allergen_protein_presence, cross_contact는 독립 사실. 하나에서 나머지를 추론하지 않는다."
+  },
+  "source_coverage": [
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 49,
+      "exact_label": "비건 / vegan",
+      "kind": "table",
+      "mapped_ids": [
+        "E001",
+        "P012"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 50,
+      "exact_label": "락토오보 채식 / lacto-ovo vegetarian",
+      "kind": "table",
+      "mapped_ids": [
+        "E002",
+        "P012"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 51,
+      "exact_label": "락토 채식 / lacto vegetarian",
+      "kind": "table",
+      "mapped_ids": [
+        "E003"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 52,
+      "exact_label": "오보 채식 / ovo vegetarian",
+      "kind": "table",
+      "mapped_ids": [
+        "E004"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 53,
+      "exact_label": "페스커테리언 / pescatarian",
+      "kind": "table",
+      "mapped_ids": [
+        "E005",
+        "P012"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 54,
+      "exact_label": "플렉시테리언 / flexitarian, semi-vegetarian",
+      "kind": "table",
+      "mapped_ids": [
+        "E006"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 55,
+      "exact_label": "리듀스테리언 / reducetarian",
+      "kind": "table",
+      "mapped_ids": [
+        "E007"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 56,
+      "exact_label": "식물성 중심 / plant-based",
+      "kind": "table",
+      "mapped_ids": [
+        "E008"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 66,
+      "exact_label": "할랄 / halal",
+      "kind": "table",
+      "mapped_ids": [
+        "R001"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 67,
+      "exact_label": "라마단 금식 / Ramadan fasting",
+      "kind": "table",
+      "mapped_ids": [
+        "R002"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 68,
+      "exact_label": "코셔 / kosher",
+      "kind": "table",
+      "mapped_ids": [
+        "R003"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 69,
+      "exact_label": "유월절 코셔 / kosher for Passover",
+      "kind": "table",
+      "mapped_ids": [
+        "R004"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 70,
+      "exact_label": "유월절 kitniyot 회피",
+      "kind": "table",
+      "mapped_ids": [
+        "R005"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 71,
+      "exact_label": "힌두교의 소고기 회피 / beef avoidance",
+      "kind": "table",
+      "mapped_ids": [
+        "R006"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 72,
+      "exact_label": "사트빅 / sattvic, sāttvika",
+      "kind": "table",
+      "mapped_ids": [
+        "R007",
+        "P016",
+        "P017"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 73,
+      "exact_label": "자이나교 식이 / Jain",
+      "kind": "table",
+      "mapped_ids": [
+        "R008",
+        "P016"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 74,
+      "exact_label": "자이나교의 일몰 뒤 식사 회피",
+      "kind": "table",
+      "mapped_ids": [
+        "R009"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 75,
+      "exact_label": "불교 사찰식·오신채 회피 / temple food",
+      "kind": "table",
+      "mapped_ids": [
+        "R010"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 76,
+      "exact_label": "가톨릭 금육·금식 / abstinence, fasting",
+      "kind": "table",
+      "mapped_ids": [
+        "R011",
+        "R012"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 77,
+      "exact_label": "정교회 금식 / Orthodox fasting",
+      "kind": "table",
+      "mapped_ids": [
+        "R013"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 78,
+      "exact_label": "제칠일안식일예수재림교 식이 실천",
+      "kind": "table",
+      "mapped_ids": [
+        "R014"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 79,
+      "exact_label": "후기 성도 교회의 차·커피 회피",
+      "kind": "table",
+      "mapped_ids": [
+        "R015"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 176,
+      "exact_label": "저탄수화물·일반 키토 / low carb, keto",
+      "kind": "table",
+      "mapped_ids": [
+        "L001",
+        "L002"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 177,
+      "exact_label": "저지방·매우 저지방 / low fat, very low fat",
+      "kind": "table",
+      "mapped_ids": [
+        "L003",
+        "L004"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 178,
+      "exact_label": "팔레오 / paleo",
+      "kind": "table",
+      "mapped_ids": [
+        "L005"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 179,
+      "exact_label": "카니보어·육식 / carnivore",
+      "kind": "table",
+      "mapped_ids": [
+        "L006"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 180,
+      "exact_label": "생식·로푸드 / raw food",
+      "kind": "table",
+      "mapped_ids": [
+        "L007"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 181,
+      "exact_label": "유기농 / organic",
+      "kind": "table",
+      "mapped_ids": [
+        "L008"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 182,
+      "exact_label": "운동 영양·고단백 / sports nutrition, high protein",
+      "kind": "table",
+      "mapped_ids": [
+        "L009",
+        "L010"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 183,
+      "exact_label": "열량·분량 조절 / calorie controlled",
+      "kind": "table",
+      "mapped_ids": [
+        "L011",
+        "L012"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 184,
+      "exact_label": "간헐적 단식·시간제한 식사 / intermittent fasting, time-restricted eating",
+      "kind": "table",
+      "mapped_ids": [
+        "L013",
+        "L014"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 185,
+      "exact_label": "최소가공 식품 중심 / whole-food, minimally processed",
+      "kind": "table",
+      "mapped_ids": [
+        "L015"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 186,
+      "exact_label": "매크로바이오틱 / macrobiotic",
+      "kind": "table",
+      "mapped_ids": [
+        "L016"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 187,
+      "exact_label": "클린 이팅·디톡스·주스 클렌즈 / clean eating, detox, juice cleanse",
+      "kind": "table",
+      "mapped_ids": [
+        "L017",
+        "L018",
+        "L019"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 197,
+      "exact_label": "돼지고기 제외 / pork-free",
+      "kind": "table",
+      "mapped_ids": [
+        "P001",
+        "P018"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 198,
+      "exact_label": "소고기 제외 / beef-free",
+      "kind": "table",
+      "mapped_ids": [
+        "P002",
+        "P018"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 199,
+      "exact_label": "해산물 제외 / seafood-free",
+      "kind": "table",
+      "mapped_ids": [
+        "P003",
+        "P018"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 200,
+      "exact_label": "알코올 제외 / alcohol-free",
+      "kind": "table",
+      "mapped_ids": [
+        "P004",
+        "P005"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 201,
+      "exact_label": "카페인 제외·제한 / caffeine-free, low caffeine",
+      "kind": "table",
+      "mapped_ids": [
+        "P006",
+        "P007"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 202,
+      "exact_label": "마늘·양파·파류 제외 / no garlic/onion, allium-free",
+      "kind": "table",
+      "mapped_ids": [
+        "P008"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 203,
+      "exact_label": "맵기 조절 / non-spicy, mild",
+      "kind": "table",
+      "mapped_ids": [
+        "P009"
+      ]
+    },
+    {
+      "path": "research/02_dietary_requirements_landscape.md",
+      "line": 204,
+      "exact_label": "특정 향·재료·식감 회피 / ingredient, sensory preferences",
+      "kind": "table",
+      "mapped_ids": [
+        "P010",
+        "P011",
+        "P018"
+      ]
+    }
+  ],
+  "today_source_checks": [
+    {
+      "url": "https://www.vegansociety.com/go-vegan/definition-veganism",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "식이상 동물 유래 제외 정의만"
+    },
+    {
+      "url": "https://vegsoc.org/trademarks/trademark-criteria/",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "해당 기관의 채식/비건/Plant-Based 인증 기준; 일반 식단 전체의 의무로 복제하지 않음"
+    },
+    {
+      "url": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "기본 식단 구분; 2021 자료 및 현재 검토 중 표시"
+    },
+    {
+      "url": "https://ifancahalal.pk/faq/",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "기관의 원료/도축/공정 설명과 해석 차이; 세계 공통 판정표 아님"
+    },
+    {
+      "url": "https://www.hinduamerican.org/requesting-dietary-accommodations/",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "편의 요청 양식의 선택 항목과 개인 수정 필요"
+    },
+    {
+      "url": "https://oukosher.org/the-kosher-primer/",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "OU 기준의 원료 외 공정/감독·식품 조합 경계"
+    },
+    {
+      "url": "https://jainworld.jainworld.com/society/jainfood/jainfood.htm",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "종교적 회피 규범 설명만; 생물학/건강 설명 채택 안 함"
+    },
+    {
+      "url": "https://www.koreatemplefood.com/EN/temple-food/feature/feature",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "한국사찰음식 설명 중 유제품 예외와 오신채 명칭; 건강 홍보 채택 안 함"
+    },
+    {
+      "url": "https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "지역/날짜/개인 실천 차이와 비건으로 치환 불가"
+    },
+    {
+      "url": "https://oukosher.org/passover/food-items/",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "일반 코셔/글루텐프리와 유월절 적합성 구별·kitniyot; 개별 제품 최신 적합성 조사 안 함"
+    },
+    {
+      "url": "https://www.muis.gov.sg/resources/khutbah-and-religious-advice/fatwa/ethanol--english/",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "향료 용매 한정 파트와; 전 세계 수치 기본값으로 채택 안 함"
+    },
+    {
+      "url": "https://www.vegansociety.com/news/blog/TM2021/allergen-vs-vegan-labelling",
+      "date": "2026-10-28",
+      "status": "확인",
+      "scope": "비건과 알레르기 기준 구별; 2021 법률 부분의 최신성 주장 안 함"
+    },
+    {
+      "url": "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label",
+      "date": "2026-10-28",
+      "status": "확인 불가",
+      "reason": "두 번 직접 open 시 timeout; 우회하지 않음. 법정 무첨가당 기준 근거로 사용하지 않음."
+    }
+  ],
+  "entries": [
+    {
+      "id": "E001",
+      "name_ko": "비건",
+      "name_en": "Vegan",
+      "aliases": [],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 49,
+          "exact_label": "비건 / vegan",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "동물 몸체 및 모든 동물 유래 식품·원료·가공 보조제"
+      ],
+      "requirements": [
+        "동물 유래가 없다는 범위 있는 근거"
+      ],
+      "required_user_parameters": [
+        "추가 알레르기/인증/교차접촉 요구는 별도 선택"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "원료별 animal_origin; 미생물/식물/합성/혼합/미상 구별"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "곤충·해산물·유제품·달걀·꿀도 제외. 비건 여부로 알레르겐 단백질 부재를 추론하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.vegansociety.com/resources/general-faqs",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        },
+        {
+          "url": "https://www.vegansociety.com/news/blog/TM2021/allergen-vs-vegan-labelling",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "비건과 알레르기 기준 구별; 2021 법률 부분의 최신성 주장 안 함"
+        },
+        {
+          "url": "https://www.vegansociety.com/go-vegan/definition-veganism",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": null,
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "식이상 동물 유래 제외 정의만"
+        },
+        {
+          "url": "https://vegsoc.org/trademarks/trademark-criteria/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "해당 기관의 채식/비건/Plant-Based 인증 기준; 일반 식단 전체의 의무로 복제하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 49,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "E002",
+      "name_ko": "락토오보 채식",
+      "name_en": "Lacto-ovo vegetarian",
+      "aliases": [
+        "ovo-lacto vegetarian"
+      ],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 50,
+          "exact_label": "락토오보 채식 / lacto-ovo vegetarian",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "동물 몸체·도축 유래 원료(육류·가금류·어류·갑각류·연체동물 등)"
+      ],
+      "requirements": [
+        "달걀·유제품은 이 프리셋에서 허용"
+      ],
+      "required_user_parameters": [
+        "벌 유래 기타 재료·교차접촉·특정 인증 추가 요구"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "동물성 지방·육수·젤라틴·레닛의 유래"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "유제품 허용은 동물성 레닛 허용과 다르다. 특정 인증의 방사란/GMO 조건을 모든 채식인 기본값으로 복제하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기본 식단 구분; 2021 자료 및 현재 검토 중 표시"
+        },
+        {
+          "url": "https://vegsoc.org/trademarks/trademark-criteria/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "해당 기관의 채식/비건/Plant-Based 인증 기준; 일반 식단 전체의 의무로 복제하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 50,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "E003",
+      "name_ko": "락토 채식",
+      "name_en": "Lacto vegetarian",
+      "aliases": [],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 51,
+          "exact_label": "락토 채식 / lacto vegetarian",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "E002의 몸체/도축 유래 원료",
+        "달걀 및 그 파생 원료"
+      ],
+      "requirements": [
+        "유제품 허용"
+      ],
+      "required_user_parameters": [
+        "벌 유래 기타 재료·교차접촉·인증 추가 요구"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "반죽·소스의 달걀 및 치즈 응고제 유래"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "유제품을 허용하더라도 모든 치즈가 통과하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기본 식단 구분; 2021 자료 및 현재 검토 중 표시"
+        },
+        {
+          "url": "https://vegsoc.org/trademarks/trademark-criteria/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "해당 기관의 채식/비건/Plant-Based 인증 기준; 일반 식단 전체의 의무로 복제하지 않음"
+        }
+      ],
+      "related_ids": [
+        "E002"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 51,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "E004",
+      "name_ko": "오보 채식",
+      "name_en": "Ovo vegetarian",
+      "aliases": [],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 52,
+          "exact_label": "오보 채식 / ovo vegetarian",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "E002의 몸체/도축 유래 원료",
+        "유제품 및 그 파생 원료"
+      ],
+      "requirements": [
+        "달걀 허용"
+      ],
+      "required_user_parameters": [
+        "벌 유래 기타 재료·교차접촉·인증 추가 요구"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "유청·카세인·버터 등 우유 유래"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "달걀 허용을 우유 허용으로 확장하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기본 식단 구분; 2021 자료 및 현재 검토 중 표시"
+        },
+        {
+          "url": "https://vegsoc.org/trademarks/trademark-criteria/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "해당 기관의 채식/비건/Plant-Based 인증 기준; 일반 식단 전체의 의무로 복제하지 않음"
+        }
+      ],
+      "related_ids": [
+        "E002"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 52,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "E005",
+      "name_ko": "페스커테리언",
+      "name_en": "Pescatarian",
+      "aliases": [
+        "pescetarian"
+      ],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 53,
+          "exact_label": "페스커테리언 / pescatarian",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "선택한 어패류 외 동물 몸체/육류·가금류 유래"
+      ],
+      "requirements": [
+        "허용 해산물 범위를 명시"
+      ],
+      "required_user_parameters": [
+        "어류/갑각류/연체동물 각각 허용 여부",
+        "달걀·유제품·꿀 등 허용 여부"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "해산물 종·유래; 육수의 모든 원료"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "물속 동물 전부를 자동 허용하지 않는다. 개인 선택 전에는 어패류 세부 범위 unknown.",
+      "sources": [
+        {
+          "url": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기본 식단 구분; 2021 자료 및 현재 검토 중 표시"
+        },
+        {
+          "url": "https://vegsoc.org/trademarks/trademark-criteria/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "해당 기관의 채식/비건/Plant-Based 인증 기준; 일반 식단 전체의 의무로 복제하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 53,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "E006",
+      "name_ko": "플렉시테리언",
+      "name_en": "Flexitarian",
+      "aliases": [
+        "semi-vegetarian"
+      ],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 54,
+          "exact_label": "플렉시테리언 / flexitarian, semi-vegetarian",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "이번 끼니의 실제 제외 또는 선호 규칙으로 변환"
+      ],
+      "required_user_parameters": [
+        "이번 식사의 동물성 허용 범위",
+        "필수 제외 또는 선호 여부"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "not standardized",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "명칭만으로 고기를 전부 제외하지 않는다. 빈도 감축은 단일 음식의 통과/실패와 다르다.",
+      "sources": [
+        {
+          "url": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기본 식단 구분; 2021 자료 및 현재 검토 중 표시"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 54,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "E007",
+      "name_ko": "리듀스테리언",
+      "name_en": "Reducetarian",
+      "aliases": [],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 55,
+          "exact_label": "리듀스테리언 / reducetarian",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "사용자가 정한 감소 목표 또는 이번 끼니 선택"
+      ],
+      "required_user_parameters": [
+        "줄일 식품군",
+        "한 끼 제외인지 섭취 빈도/양 목표인지"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "감소를 계산하려면 기준 기간·실제 섭취 기록"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "individual plan",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "기존 소비 대비 줄인다는 말에서 영구 금지표를 만들지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.reducetarian.org/english",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 55,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "E008",
+      "name_ko": "식물성 중심",
+      "name_en": "Plant-based",
+      "aliases": [
+        "플랜트 베이스드"
+      ],
+      "kind": "unresolved",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 56,
+          "exact_label": "식물성 중심 / plant-based",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "일반 식사 패턴인지 특정 인증인지 먼저 구별"
+      ],
+      "required_user_parameters": [
+        "동물성 허용 범위",
+        "인증을 뜻하면 기관·규격·버전"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "특정 인증을 요구하면 대상 제품/메뉴 인증 근거"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "not standardized",
+        "additional": [
+          "certification-process"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "일반 문구를 비건과 동의어로 쓰지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기본 식단 구분; 2021 자료 및 현재 검토 중 표시"
+        },
+        {
+          "url": "https://vegsoc.org/trademarks/trademark-criteria/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "해당 기관의 채식/비건/Plant-Based 인증 기준; 일반 식단 전체의 의무로 복제하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 56,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R001",
+      "name_ko": "할랄",
+      "name_en": "Halal",
+      "aliases": [],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 66,
+          "exact_label": "할랄 / halal",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 채택한 규범의 비허용 원료"
+      ],
+      "requirements": [
+        "인정한 기준의 원료·도축·제조·조리 관리 충족"
+      ],
+      "required_user_parameters": [
+        "인정 기관/규범",
+        "인증 필수 범위",
+        "해산물·알코올/향료·도축·접촉의 개인 기준"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "인증기관/인증번호·대상/지점/제품·유효기간·규격 버전",
+        "동물 종·도축·조리 분리·원료 공급 근거"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "certification-process",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "돼지고기 없음·채식·코셔를 할랄로 치환하지 않는다. MUIS 향료 기준은 한정된 제도로만 보관한다.",
+      "sources": [
+        {
+          "url": "https://ifancahalal.pk/faq/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기관의 원료/도축/공정 설명과 해석 차이; 세계 공통 판정표 아님"
+        },
+        {
+          "url": "https://www.muis.gov.sg/resources/khutbah-and-religious-advice/fatwa/ethanol--english/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "향료 용매 한정 파트와; 전 세계 수치 기본값으로 채택 안 함"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 66,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R002",
+      "name_ko": "라마단 금식",
+      "name_en": "Ramadan fasting",
+      "aliases": [],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 67,
+          "exact_label": "라마단 금식 / Ramadan fasting",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "사용자가 선택한 금식일·식사 허용 시간"
+      ],
+      "required_user_parameters": [
+        "여행 중 적용 여부",
+        "날짜·현지 위치/시간대",
+        "사용할 현지 시간표/직접 입력",
+        "나중에 먹을 음식 탐색인지 지금 식사인지"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "해당 날짜·지역 기준의 금식 시간표 출처와 버전"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "time",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "앱이 여행자 예외나 금식 의무를 결정하지 않는다. 금식 중 미래 식사 탐색을 막을 필요는 없다.",
+      "sources": [
+        {
+          "url": "https://islamic-relief.org/ramadan/iftar/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "R001"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 67,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R003",
+      "name_ko": "코셔",
+      "name_en": "Kosher",
+      "aliases": [],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 68,
+          "exact_label": "코셔 / kosher",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "선택한 규범의 금지 동물/재료·금지 조합"
+      ],
+      "requirements": [
+        "인정 기준의 감독·공정·육류/유제품 구별 및 분리"
+      ],
+      "required_user_parameters": [
+        "인정 인증기관/규범",
+        "추가 관행",
+        "이전 식사와 간격 규칙이 필요하면 개인 계획"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "인증 대상/범위/유효기간",
+        "meat/dairy/pareve 분류와 근거",
+        "설비/공정·조합·필요시 이전 식사 시각"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "certification-process",
+        "additional": [
+          "time"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "음식 성분표만으로 코셔를 판정하지 않는다. pareve가 비건이라는 뜻도 아니다.",
+      "sources": [
+        {
+          "url": "https://oukosher.org/the-kosher-primer/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "OU 기준의 원료 외 공정/감독·식품 조합 경계"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 68,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R004",
+      "name_ko": "유월절 코셔",
+      "name_en": "Kosher for Passover",
+      "aliases": [],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 69,
+          "exact_label": "유월절 코셔 / kosher for Passover",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "선택한 기준의 chametz"
+      ],
+      "requirements": [
+        "R003와 유월절용 검증을 함께 충족"
+      ],
+      "required_user_parameters": [
+        "적용 날짜·공동체/개인 기준",
+        "인정 기관",
+        "kitniyot 별도 요구"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "해당 기간/제품/공정의 유월절 감독 근거"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "certification-process",
+        "additional": [
+          "time"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "글루텐프리·일반 코셔와 동의어가 아니다. 모든 발효식품을 chametz로 표시하지 않는다.",
+      "sources": [
+        {
+          "url": "https://oukosher.org/passover/articles/what-is-kosher-for-passover/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        },
+        {
+          "url": "https://oukosher.org/passover/food-items/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "일반 코셔/글루텐프리와 유월절 적합성 구별·kitniyot; 개별 제품 최신 적합성 조사 안 함"
+        }
+      ],
+      "related_ids": [
+        "R003",
+        "R005"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 69,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R005",
+      "name_ko": "유월절 킷니요트 회피",
+      "name_en": "Kitniyot avoidance",
+      "aliases": [
+        "kitniyos"
+      ],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 70,
+          "exact_label": "유월절 kitniyot 회피",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 채택한 목록의 곡물·씨앗·콩류 및 요구한 유래 성분"
+      ],
+      "requirements": [
+        "채택 목록과 규격 버전 명시"
+      ],
+      "required_user_parameters": [
+        "회피를 적용하는지",
+        "인정 목록/전통·유래/가공 범위",
+        "기간"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "목록별 항목 ID·파생 원료·인증"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [
+          "certification-process",
+          "time"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "모든 유대인에게 적용하지 않는다. 간단한 쌀/콩 두 항목으로 목록 전체를 대체하지 않는다.",
+      "sources": [
+        {
+          "url": "https://oukosher.org/passover/food-items/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "일반 코셔/글루텐프리와 유월절 적합성 구별·kitniyot; 개별 제품 최신 적합성 조사 안 함"
+        },
+        {
+          "url": "https://oukosher.org/blog/consumer-kosher/ou-kosher-answers-your-top-ten-pesach-faqs/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "R004"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 70,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R006",
+      "name_ko": "힌두교 맥락의 소고기 회피",
+      "name_en": "Beef avoidance in Hindu practice",
+      "aliases": [],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 71,
+          "exact_label": "힌두교의 소고기 회피 / beef avoidance",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "개인이 지정한 소고기·소 유래 범위"
+      ],
+      "requirements": [
+        "P002로 구체화"
+      ],
+      "required_user_parameters": [
+        "고기/육수/지방/젤라틴 등 범위",
+        "다른 동물성 식품 범위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "종교·국적으로 자동 선택하지 않는다. 소고기 회피가 전체 채식은 아니다.",
+      "sources": [
+        {
+          "url": "https://www.hinduamerican.org/media-toolkit",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        },
+        {
+          "url": "https://www.hinduamerican.org/requesting-dietary-accommodations/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "편의 요청 양식의 선택 항목과 개인 수정 필요"
+        }
+      ],
+      "related_ids": [
+        "P002"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 71,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R007",
+      "name_ko": "사트빅",
+      "name_en": "Sattvic",
+      "aliases": [
+        "sāttvika"
+      ],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 72,
+          "exact_label": "사트빅 / sattvic, sāttvika",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "채택한 HAF 예시에서는 유제품 외 동물 유래·알코올 유래·지정 양파/마늘류"
+      ],
+      "requirements": [
+        "프리셋 출처와 개인 적용 범위 확인"
+      ],
+      "required_user_parameters": [
+        "정확한 식물 목록",
+        "뿌리채소 제외 여부",
+        "접촉 조건",
+        "유제품 허용 및 개인 추가 규칙"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "식물 종·사용 부위·원료/가공 유래"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [
+          "certification-process"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "HAF 편의 요청 예시이며 모든 요가/아유르베다 식사의 통일 정의가 아니다.",
+      "sources": [
+        {
+          "url": "https://www.hinduamerican.org/requesting-dietary-accommodations/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "편의 요청 양식의 선택 항목과 개인 수정 필요"
+        }
+      ],
+      "related_ids": [
+        "P008",
+        "P016",
+        "P017"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 72,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R008",
+      "name_ko": "자이나교 식이",
+      "name_en": "Jain dietary practice",
+      "aliases": [],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 73,
+          "exact_label": "자이나교 식이 / Jain",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "개인이 채택한 육류·달걀·술·꿀·뿌리채소 등의 제외 목록"
+      ],
+      "requirements": [
+        "종교 설명을 개인별 재료/시간/공정 조건으로 확정"
+      ],
+      "required_user_parameters": [
+        "유제품 여부",
+        "뿌리/지하부·식물 목록",
+        "물/보관/발효 등 추가 규칙",
+        "절기·일몰 규칙"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "식물 종·먹는 부위·원료 유래",
+        "추가 실천을 요구하면 그 공정/시간 정보"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "individual plan",
+        "additional": [
+          "ingredient rule only"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "Jain World 한 설명의 종교 규범만 사용. 그 본문의 생물학적 주장·전 공동체 상세표를 채택하지 않는다.",
+      "sources": [
+        {
+          "url": "https://jainworld.jainworld.com/society/jainfood/jainfood.htm",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "종교적 회피 규범 설명만; 생물학/건강 설명 채택 안 함"
+        }
+      ],
+      "related_ids": [
+        "R009",
+        "P016"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 73,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R009",
+      "name_ko": "자이나교의 야간 식사 회피",
+      "name_en": "No eating after sunset in Jain practice",
+      "aliases": [],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 74,
+          "exact_label": "자이나교의 일몰 뒤 식사 회피",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "개인이 선택한 일출/일몰 기반 식사 시간"
+      ],
+      "required_user_parameters": [
+        "실천 여부",
+        "현지 위치·시간대·날짜·개인 시간표"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "선택한 시간표와 식사 예정 시각"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "time",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "한 사찰 설명으로 모든 신도의 의무를 정하지 않는다.",
+      "sources": [
+        {
+          "url": "https://ambajogaijainmandir.com/dharma/jain-aahar",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "R008"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 74,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R010",
+      "name_ko": "한국 사찰식·오신채 회피",
+      "name_en": "Korean temple-food pattern",
+      "aliases": [],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 75,
+          "exact_label": "불교 사찰식·오신채 회피 / temple food",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "선택한 한국사찰음식 설명의 유제품 외 동물성·오신채"
+      ],
+      "requirements": [
+        "사용자에게 실제 제외 식물과 유제품 요구를 확인"
+      ],
+      "required_user_parameters": [
+        "유제품 허용 여부",
+        "오신채의 정확한 종/현지 이름 목록",
+        "개별 접촉 조건"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "식물별 ID와 유제품·동물 유래 성분"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "한국사찰음식 정의를 전 세계 불교 식사로 확장하지 않는다. 오신채와 allium-free의 동의어 처리 금지.",
+      "sources": [
+        {
+          "url": "https://www.koreatemplefood.com/EN/temple-food/feature/feature",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "한국사찰음식 설명 중 유제품 예외와 오신채 명칭; 건강 홍보 채택 안 함"
+        },
+        {
+          "url": "https://bswa.org/teaching/vunaya-buddha-says-eating-meat/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "P008"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 75,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R011",
+      "name_ko": "가톨릭 금육",
+      "name_en": "Catholic abstinence",
+      "aliases": [],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 76,
+          "exact_label": "가톨릭 금육·금식 / abstinence, fasting",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "채택한 해당 날짜 규범의 금육 대상"
+      ],
+      "requirements": [
+        "교회·지역·개인 실천에 따른 재료 규칙 확정"
+      ],
+      "required_user_parameters": [
+        "교파/지역 기준(정체성 수집 대신 기준 선택 가능)",
+        "적용 날짜",
+        "육수·지방·해산물 등의 구체 허용 범위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "규범 근거·날짜",
+        "원료별 유래"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "individual plan",
+        "additional": [
+          "time"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "USCCB 미국 라틴 가톨릭 안내를 동방 가톨릭이나 모든 나라에 적용하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/lent/catholic-information-on-lenten-fast-and-abstinence",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "R012"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 76,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R012",
+      "name_ko": "가톨릭 금식",
+      "name_en": "Catholic fasting",
+      "aliases": [],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 76,
+          "exact_label": "가톨릭 금육·금식 / abstinence, fasting",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "사용자가 채택한 식사량/횟수/시간 계획"
+      ],
+      "required_user_parameters": [
+        "기간·식사 횟수·분량 조건",
+        "개인이 정한 예외"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "해당 끼니 분량·기존 섭취 정보(이 기능을 지원할 때만)"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "individual plan",
+        "additional": [
+          "quantity",
+          "time"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "앱이 연령·건강·종교적 의무 또는 예외를 대신 판정하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/lent/catholic-information-on-lenten-fast-and-abstinence",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "R011"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 76,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R013",
+      "name_ko": "정교회 금식",
+      "name_en": "Orthodox fasting",
+      "aliases": [],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 77,
+          "exact_label": "정교회 금식 / Orthodox fasting",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "날짜·지역·개인 기준으로 정한 육류/달걀/유제품/어류/기름/술 등"
+      ],
+      "requirements": [
+        "완화일·종류 차이·섭취 시각을 반영한 개인 규칙"
+      ],
+      "required_user_parameters": [
+        "사용할 달력과 날짜",
+        "오일 종류·어류와 패류·꿀 범위",
+        "개인 실천/완화"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "식재료·기름 종류",
+        "날짜/달력·식사 시각"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "individual plan",
+        "additional": [
+          "time"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "일부 패류·꿀 허용 사례 때문에 비건 프리셋과 같지 않다.",
+      "sources": [
+        {
+          "url": "https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "지역/날짜/개인 실천 차이와 비건으로 치환 불가"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 77,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R014",
+      "name_ko": "제칠일안식일예수재림교 식이 실천",
+      "name_en": "Seventh-day Adventist dietary practice",
+      "aliases": [],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 78,
+          "exact_label": "제칠일안식일예수재림교 식이 실천",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "개인이 선택한 채식 유형·알코올 등 실제 규칙"
+      ],
+      "required_user_parameters": [
+        "식단 유형",
+        "구체 제외 식품·음료"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "individual plan",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "소속으로 비건/모든 금지 목록을 추정하지 않는다. 과거 카페인 상세 페이지 404는 여전히 검증 공백.",
+      "sources": [
+        {
+          "url": "https://adventist.org/impact/health",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 78,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R015",
+      "name_ko": "후기 성도 교회의 차·커피 회피",
+      "name_en": "Tea and coffee avoidance in Latter-day Saint practice",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 79,
+          "exact_label": "후기 성도 교회의 차·커피 회피",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "개인이 적용하는 커피 및 차 원료"
+      ],
+      "requirements": [
+        "차 식물/커피와 허브 음료 구분"
+      ],
+      "required_user_parameters": [
+        "음료 외 커피/차 함유 식품의 범위",
+        "다른 음료/알코올 추가 규칙"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "커피/차/허브의 정확한 원료; 혼합 음료 조성"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "디카페인은 커피/차 원료 없음이 아니다. 카페인 전체 제한과 분리한다.",
+      "sources": [
+        {
+          "url": "https://faq.churchofjesuschrist.org/can-mormons-drink-coffee",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        },
+        {
+          "url": "https://www.churchofjesuschrist.org/study/new-era/2008/04/to-the-point/is-there-anything-wrong-with-drinking-sodas-with-caffeine-in-them-is-caffeine-bad-the-word-of-wisdom-doesnt-mention-it?id=html&lang=eng",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "P006",
+        "P007"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 79,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "R016",
+      "name_ko": "종교적 임시 제한·금식일",
+      "name_en": "Temporary religious restrictions",
+      "aliases": [],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 62,
+          "exact_label": "이 절은 종교기관이 설명하는 규범과 실천 유형을 정리했다. **종교나 국적으로 개인의 식사 조건을 추측하지 않는다.** 할랄·코셔의 세부 해석과 인정하는 인증, 같은 교파 안의 실천도 달라질 수 있다. ([IFANCA Pakistan](https://ifancahalal.pk/faq/), [HAF 개인별 요청 양식](https://www.hinduamerican.org/requesting-dietary-accommodations/), [OCA](https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church))",
+          "kind": "prose"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "사용자가 정한 일시 규칙의 시작/종료"
+      ],
+      "required_user_parameters": [
+        "구체 제한 목록",
+        "적용 시작/종료·시간대·달력 출처"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "기간과 기본 프로필 대비 활성 규칙"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "time",
+        "additional": [
+          "individual plan"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "일시적 제한을 영구 식단으로 저장하지 않는다. 교파 세부 기준은 별도 검증 전 자동 생성하지 않는다.",
+      "sources": [
+        {
+          "url": "https://ifancahalal.pk/faq/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기관의 원료/도축/공정 설명과 해석 차이; 세계 공통 판정표 아님"
+        },
+        {
+          "url": "https://www.hinduamerican.org/requesting-dietary-accommodations/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "편의 요청 양식의 선택 항목과 개인 수정 필요"
+        },
+        {
+          "url": "https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "지역/날짜/개인 실천 차이와 비건으로 치환 불가"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 62,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L001",
+      "name_ko": "저탄수화물",
+      "name_en": "Low carbohydrate",
+      "aliases": [
+        "low carb"
+      ],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 176,
+          "exact_label": "저탄수화물·일반 키토 / low carb, keto",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "개인이 정한 탄수화물량/비율 기준"
+      ],
+      "required_user_parameters": [
+        "기준치·단위·1회/하루 등 기간",
+        "총/순탄수 정의",
+        "분량·엄격/선호"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "제공량별 탄수화물·식이섬유/당알코올 등 필요한 산식 자료"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "quantity",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "앱이 임의 임계값을 부여하지 않는다. 일반 레시피 평균을 실제 식당 1인분으로 대체하지 않는다.",
+      "sources": [
+        {
+          "url": "https://professional.heart.org/en/science-news/popular-dietary-patterns-alignment-with-american-heart-association-2021-dietary-guidance/top-things-to-know",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 176,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L002",
+      "name_ko": "일반 키토",
+      "name_en": "Non-therapeutic keto",
+      "aliases": [
+        "keto",
+        "ketogenic"
+      ],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 176,
+          "exact_label": "저탄수화물·일반 키토 / low carb, keto",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "사용자가 정한 영양소 제약을 L001 및 별도 정량 규칙에 연결"
+      ],
+      "required_user_parameters": [
+        "탄수화물·지방·단백질 기준",
+        "기간·분량·계산 정의"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "제공량별 영양소와 불확실성"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "quantity",
+        "additional": [
+          "individual plan"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "의료용 케톤식과 구별. 음식의 이름만으로 케토시스 또는 치료 적합성을 보장하지 않는다.",
+      "sources": [
+        {
+          "url": "https://professional.heart.org/en/science-news/popular-dietary-patterns-alignment-with-american-heart-association-2021-dietary-guidance/top-things-to-know",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "L001"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 176,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L003",
+      "name_ko": "저지방",
+      "name_en": "Low fat",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 177,
+          "exact_label": "저지방·매우 저지방 / low fat, very low fat",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "개인이 정한 총지방량/비율"
+      ],
+      "required_user_parameters": [
+        "수치·단위·분량·끼니/기간"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "총지방 및 비율을 쓰면 열량"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "quantity",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "포화지방 회피와 다르다. 지방이 적어 보인다는 설명은 정량 근거가 아니다.",
+      "sources": [
+        {
+          "url": "https://professional.heart.org/en/science-news/popular-dietary-patterns-alignment-with-american-heart-association-2021-dietary-guidance/top-things-to-know",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 177,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L004",
+      "name_ko": "매우 저지방",
+      "name_en": "Very low fat",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 177,
+          "exact_label": "저지방·매우 저지방 / low fat, very low fat",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "개인이 선택한 별도 총지방 기준"
+      ],
+      "required_user_parameters": [
+        "수치·단위·분량·기간"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "총지방·열량·분량"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "quantity",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "명칭에서 임계값을 자동 대입하지 않는다.",
+      "sources": [
+        {
+          "url": "https://professional.heart.org/en/science-news/popular-dietary-patterns-alignment-with-american-heart-association-2021-dietary-guidance/top-things-to-know",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "L003"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 177,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L005",
+      "name_ko": "팔레오",
+      "name_en": "Paleo",
+      "aliases": [],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 178,
+          "exact_label": "팔레오 / paleo",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [
+        "기본 후보: 곡물·콩류·유제품; 채택 버전에 맞춰 확정"
+      ],
+      "requirements": [
+        "사용자가 선택한 규칙 목록과 버전"
+      ],
+      "required_user_parameters": [
+        "정확한 식품군·가공/첨가당/예외 허용 범위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "복합 재료·분류·가공 정보"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [
+          "not standardized"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "단일 통일 규격으로 표시하지 않는다. 재료 규칙을 정한 범위까지만 적용한다.",
+      "sources": [
+        {
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/paleo-diet/art-20111182",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 178,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L006",
+      "name_ko": "카니보어·육식",
+      "name_en": "Carnivore",
+      "aliases": [],
+      "kind": "unresolved",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 179,
+          "exact_label": "카니보어·육식 / carnivore",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [
+        "사용자가 제외하기로 정한 식물성 원료"
+      ],
+      "requirements": [
+        "허용/제외 목록을 개인이 지정"
+      ],
+      "required_user_parameters": [
+        "유제품·달걀·양념·커피 등 허용 범위",
+        "식물성 가공 보조제 범위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "원료/가공 유래"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "not standardized",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "건강 효과/장기 안전성 입증 프리셋으로 소개하지 않는다. 2021 연구는 기존에 초록만 확인했다.",
+      "sources": [
+        {
+          "url": "https://repository.lsu.edu/pbrc_basic_science_pubs/222/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 179,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L007",
+      "name_ko": "생식·로푸드",
+      "name_en": "Raw food",
+      "aliases": [
+        "raw diet"
+      ],
+      "kind": "unresolved",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 180,
+          "exact_label": "생식·로푸드 / raw food",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [
+        "선택한 기준을 넘는 가열·가공"
+      ],
+      "requirements": [
+        "온도·처리방법·비중 기준을 개인이 확정"
+      ],
+      "required_user_parameters": [
+        "최대 가열 온도/처리 허용",
+        "전 재료 적용인지 식사 비중인지",
+        "동물성 허용 별도"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "재료별 열처리·살균·건조·발효 등 공정",
+        "정량 비중 필요시 구성량"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "not standardized",
+        "additional": [
+          "certification-process",
+          "quantity"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "일률 온도 숫자를 만들지 않는다. 생식이 비건 또는 식품안전 충족을 뜻하지 않는다.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35565694/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 180,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L008",
+      "name_ko": "유기농",
+      "name_en": "Organic",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 181,
+          "exact_label": "유기농 / organic",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "인정한 생산/인증 기준과 제품 범위 충족"
+      ],
+      "required_user_parameters": [
+        "관할/인증기관·규격",
+        "식사 전체/주재료 등 요구 범위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "제품/원료별 인증·유효기간·추적 정보"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "certification-process",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "비건/알레르겐 없음/저당과 독립. USDA 예시를 다른 나라 공통 기준으로 쓰지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.ams.usda.gov/publications/content/what-organic",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 181,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L009",
+      "name_ko": "운동 영양",
+      "name_en": "Sports nutrition",
+      "aliases": [],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 182,
+          "exact_label": "운동 영양·고단백 / sports nutrition, high protein",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "사용자가 가진 운동 전후 식사 계획을 구체 제약으로 표현"
+      ],
+      "required_user_parameters": [
+        "개인 목표 영양소·분량·시각"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "필요 영양소·제공량·식사 예정 시각"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "individual plan",
+        "additional": [
+          "quantity",
+          "time"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "운동한다는 정보로 동일한 고단백·저탄수화물 수치를 넣지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "L010"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 182,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L010",
+      "name_ko": "고단백",
+      "name_en": "High protein",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 182,
+          "exact_label": "운동 영양·고단백 / sports nutrition, high protein",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "개인이 지정한 단백질량/비율 이상 등 구체 조건"
+      ],
+      "required_user_parameters": [
+        "기준치·단위·분량/기간"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "제공량별 단백질·필요시 열량"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "quantity",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "이름이 고단백이어도 실제 제공량 데이터가 없으면 unknown.",
+      "sources": [
+        {
+          "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 182,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L011",
+      "name_ko": "열량 조절",
+      "name_en": "Calorie controlled",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 183,
+          "exact_label": "열량·분량 조절 / calorie controlled",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "개인 열량 범위"
+      ],
+      "required_user_parameters": [
+        "열량 상하한·단위·분량·끼니/기간"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "실제 제공량의 열량과 오차/범위"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "quantity",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "앱이 체중·진단에서 목표 열량을 처방하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/weight-management/adult-overweight-obesity/eating-physical-activity",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 183,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L012",
+      "name_ko": "분량 조절",
+      "name_en": "Portion controlled",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 183,
+          "exact_label": "열량·분량 조절 / calorie controlled",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "개인이 정한 제공량 범위"
+      ],
+      "required_user_parameters": [
+        "g/mL/개 등 단위",
+        "최대/최소·소스 포함 여부"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "실제 제공량 또는 조절 가능한 제공 옵션의 근거"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "quantity",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "작은 접시/사진만으로 분량을 확정하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/weight-management/adult-overweight-obesity/eating-physical-activity",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "L011"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 183,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L013",
+      "name_ko": "간헐적 단식",
+      "name_en": "Intermittent fasting",
+      "aliases": [],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 184,
+          "exact_label": "간헐적 단식·시간제한 식사 / intermittent fasting, time-restricted eating",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "개인이 정한 섭취/금식 기간"
+      ],
+      "required_user_parameters": [
+        "기간·현지 시간대·예외·당일 계획"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "사용자 시간표·예정 식사 시각"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "time",
+        "additional": [
+          "individual plan"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "식사 시간의 활성 여부이며 음식 재료 적합성 자체를 바꾸지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/patients-intermittent-fasting",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "L014"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 184,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L014",
+      "name_ko": "시간제한 식사",
+      "name_en": "Time-restricted eating",
+      "aliases": [
+        "TRE"
+      ],
+      "kind": "context",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 184,
+          "exact_label": "간헐적 단식·시간제한 식사 / intermittent fasting, time-restricted eating",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "개인이 정한 하루 식사 허용 시간대"
+      ],
+      "required_user_parameters": [
+        "시작/종료 시각·시간대·날짜"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "현재/예정 시각"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "time",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "여행지 변경 시 현지 시각/기존 시간 기준을 명시. 자동으로 시간대를 바꾸지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/patients-intermittent-fasting",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "L013"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 184,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L015",
+      "name_ko": "최소가공 식품 중심",
+      "name_en": "Whole-food / minimally processed",
+      "aliases": [],
+      "kind": "unresolved",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 185,
+          "exact_label": "최소가공 식품 중심 / whole-food, minimally processed",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [
+        "사용자가 제외한 가공 유형/재료"
+      ],
+      "requirements": [
+        "판정에 쓸 가공 분류 또는 명시 목록"
+      ],
+      "required_user_parameters": [
+        "통곡/정제·가열·발효·분리 추출 등 허용 범위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "공정 단계·제품 성분"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "not standardized",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "가공 정도를 동물성 또는 알레르겐의 대리 변수로 쓰지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.heart.org/en/news/2023/04/27/heres-how-10-popular-diets-scored-for-heart-health",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 185,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L016",
+      "name_ko": "매크로바이오틱",
+      "name_en": "Macrobiotic",
+      "aliases": [],
+      "kind": "unresolved",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 186,
+          "exact_label": "매크로바이오틱 / macrobiotic",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "사용자가 가진 구체 규칙 제공 또는 별도 정의 검증"
+      ],
+      "required_user_parameters": [
+        "허용/제외·분량·가공 계획"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "계획에 필요한 데이터; 현재 범위 미확정"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "not standardized",
+        "additional": [
+          "individual plan"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "기존 조사에서 명칭과 치료 근거 한계만 확인. 임의 표준 식단을 생성하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss/nutrition-hp-pdq",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 186,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L017",
+      "name_ko": "클린 이팅",
+      "name_en": "Clean eating",
+      "aliases": [],
+      "kind": "unresolved",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 187,
+          "exact_label": "클린 이팅·디톡스·주스 클렌즈 / clean eating, detox, juice cleanse",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "구체 제외 재료·공정으로 재표현"
+      ],
+      "required_user_parameters": [
+        "사용자가 뜻하는 clean의 정확한 규칙"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "규칙 확정 후 필요한 재료/공정 자료"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "not standardized",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "통일 정의 미확인. 건강함/안전함의 포괄 배지로 만들지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 187,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L018",
+      "name_ko": "디톡스",
+      "name_en": "Detox",
+      "aliases": [],
+      "kind": "unresolved",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 187,
+          "exact_label": "클린 이팅·디톡스·주스 클렌즈 / clean eating, detox, juice cleanse",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "사용자 요청이 있으면 실제 음식/재료 조건만 저장"
+      ],
+      "required_user_parameters": [
+        "실제 제외/허용 목록"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "구체화된 규칙의 자료"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "not standardized",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "독소 제거 효과를 조건으로 판정하거나 보증하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 187,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L019",
+      "name_ko": "주스 클렌즈",
+      "name_en": "Juice cleanse",
+      "aliases": [],
+      "kind": "unresolved",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 187,
+          "exact_label": "클린 이팅·디톡스·주스 클렌즈 / clean eating, detox, juice cleanse",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "사용자가 의도한 액상/재료/가공 조건으로 분해"
+      ],
+      "required_user_parameters": [
+        "허용 음료·재료·기간·질감"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "재료·가공·형태"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "not standardized",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "의료용 액체식/연하곤란 질감과 동일시하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "L018"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 187,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L020",
+      "name_ko": "무첨가당 요청",
+      "name_en": "No added sugar request",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 189,
+          "exact_label": "‘무첨가당’ 같은 요청도 이 묶음과 함께 등장할 수 있지만, 이 조사에서는 각 나라 표시 규정이나 공통 수치 기준까지 검증하지 않았다. 사용자 표현을 곧바로 의학적 식사법이나 정해진 영양소량으로 변환하지 않는 것이 맞다. raw vegan은 비건과 생식의 조건이 겹치는 표현으로 이해할 수 있지만, fruitarian 등 추가 명칭의 세부 규칙은 이번에 독립 검증하지 않았다.",
+          "kind": "prose"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [
+        "사용자가 지정한 첨가 감미 원료"
+      ],
+      "requirements": [
+        "첨가 과정과 선택한 정의에 맞춰 확인"
+      ],
+      "required_user_parameters": [
+        "설탕·시럽·꿀·농축과즙 등 대상",
+        "국가 표시 규격 요구인지 개인 재료 회피인지"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "복합 소스/음료의 첨가 원료",
+        "법정 표시 요구시 해당 관할 규정 근거"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [
+          "not standardized"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "당류 0g·저탄수·당뇨 식사 적합성을 뜻하지 않는다. FDA 관련 페이지 오늘 두 번 타임아웃; 법정 무첨가당 규정 미검증.",
+      "sources": [
+        {
+          "url": "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label",
+          "role": "추가 정의 확인 시도; 규칙 근거로 채택하지 않음",
+          "prior_verification_date": null,
+          "today_verification_date": null,
+          "today_attempt_date": "2026-10-28",
+          "today_status": "확인 불가",
+          "verification_scope": "두 번 timeout. 법정 무첨가당 표시 기준 미검증."
+        }
+      ],
+      "related_ids": [
+        "L001"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 189,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ],
+      "evidence_gap": "이 산문 후보에 직접 연결된 독립 정의 원문 없음. 위 원문 라벨·공백과 개인의 명시적 규칙만 보존하며, 표준 판정으로 승격하지 않는다."
+    },
+    {
+      "id": "L021",
+      "name_ko": "생식 비건",
+      "name_en": "Raw vegan",
+      "aliases": [],
+      "kind": "preset",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 189,
+          "exact_label": "‘무첨가당’ 같은 요청도 이 묶음과 함께 등장할 수 있지만, 이 조사에서는 각 나라 표시 규정이나 공통 수치 기준까지 검증하지 않았다. 사용자 표현을 곧바로 의학적 식사법이나 정해진 영양소량으로 변환하지 않는 것이 맞다. raw vegan은 비건과 생식의 조건이 겹치는 표현으로 이해할 수 있지만, fruitarian 등 추가 명칭의 세부 규칙은 이번에 독립 검증하지 않았다.",
+          "kind": "prose"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [
+        "E001과 L007에서 확정된 제외 조건의 합집합"
+      ],
+      "requirements": [
+        "비건 원료 조건과 개인 생식 공정 조건을 모두 충족"
+      ],
+      "required_user_parameters": [
+        "L007의 가열/처리 기준"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "원료 유래·공정 정보"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [
+          "certification-process"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "두 조건의 결합으로 표현한 설계. raw의 통일 온도 기준이나 안전 보증을 추가하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.vegansociety.com/go-vegan/definition-veganism",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": null,
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "식이상 동물 유래 제외 정의만"
+        }
+      ],
+      "related_ids": [
+        "E001",
+        "L007"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 189,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "L022",
+      "name_ko": "과일식",
+      "name_en": "Fruitarian",
+      "aliases": [],
+      "kind": "unresolved",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 189,
+          "exact_label": "‘무첨가당’ 같은 요청도 이 묶음과 함께 등장할 수 있지만, 이 조사에서는 각 나라 표시 규정이나 공통 수치 기준까지 검증하지 않았다. 사용자 표현을 곧바로 의학적 식사법이나 정해진 영양소량으로 변환하지 않는 것이 맞다. raw vegan은 비건과 생식의 조건이 겹치는 표현으로 이해할 수 있지만, fruitarian 등 추가 명칭의 세부 규칙은 이번에 독립 검증하지 않았다.",
+          "kind": "prose"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/medical.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "자기 정의를 구체 식품·분량 규칙으로 확인"
+      ],
+      "required_user_parameters": [
+        "과일의 의미/허용 다른 식품·가공·비중"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "개인 규칙 정의 후 필요한 자료"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "not standardized",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "기존 조사·이번 조사 모두 독립된 통일 규격 미검증. 기본 금지표를 만들지 않는다.",
+      "sources": [],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 189,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ],
+      "evidence_gap": "이 산문 후보에 직접 연결된 독립 정의 원문 없음. 위 원문 라벨·공백과 개인의 명시적 규칙만 보존하며, 표준 판정으로 승격하지 않는다."
+    },
+    {
+      "id": "P001",
+      "name_ko": "돼지고기 제외",
+      "name_en": "Pork-free",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 197,
+          "exact_label": "돼지고기 제외 / pork-free",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 지정한 돼지고기/돼지 유래 원료"
+      ],
+      "requirements": [
+        "선택한 유래 범위에 대한 근거"
+      ],
+      "required_user_parameters": [
+        "고기만/육수·라드·젤라틴·가공 보조제 포함 범위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "porcine_origin의 근거"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "이것만 선택하면 할랄 필터가 적용된 것으로 표시하지 않는다.",
+      "sources": [
+        {
+          "url": "https://ifancahalal.pk/faq/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기관의 원료/도축/공정 설명과 해석 차이; 세계 공통 판정표 아님"
+        }
+      ],
+      "related_ids": [
+        "R001"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 197,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "name_ko": "소고기 제외",
+      "name_en": "Beef-free",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 198,
+          "exact_label": "소고기 제외 / beef-free",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 지정한 소고기/소 몸체 유래 원료"
+      ],
+      "requirements": [
+        "선택한 유래 범위에 대한 근거"
+      ],
+      "required_user_parameters": [
+        "소고기·육수·지방·젤라틴 범위",
+        "우유는 별도 허용 여부"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "bovine_origin과 몸체/유제품 구분"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "소 유래 전체 회피와 소고기만 회피는 다르다. 힌두교/채식으로 추정하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.hinduamerican.org/requesting-dietary-accommodations/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "편의 요청 양식의 선택 항목과 개인 수정 필요"
+        }
+      ],
+      "related_ids": [
+        "R006"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 198,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "name_ko": "해산물 제외",
+      "name_en": "Seafood-free",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 199,
+          "exact_label": "해산물 제외 / seafood-free",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 고른 어류/갑각류/연체동물/기타 수생동물군과 파생 원료"
+      ],
+      "requirements": [
+        "군 또는 종 단위로 범위 확정"
+      ],
+      "required_user_parameters": [
+        "피할 동물군/종",
+        "육수·소스·어란 등 범위",
+        "알레르기 요건은 별도"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "수생 동물 분류와 원료 유래"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "해조류를 동물성 해산물과 자동 묶지 않는다. 생선·갑각류·연체동물 알레르기를 하나로 합치지 않는다.",
+      "sources": [
+        {
+          "url": "https://acaai.org/allergies/allergic-conditions/food/shellfish/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 199,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "name_ko": "술 음료 제외",
+      "name_en": "No alcoholic beverages",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 200,
+          "exact_label": "알코올 제외 / alcohol-free",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 지정한 주류 음료"
+      ],
+      "requirements": [
+        "조리술/향료 요구는 P005로 별도 명시"
+      ],
+      "required_user_parameters": [
+        "음료 범위·잔류/비알코올 표시 제품 기준"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "음료 유형·제품의 확인된 알코올 정보"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [
+          "quantity"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "술 음료 회피를 모든 발효식품 회피로 확대하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.muis.gov.sg/resources/khutbah-and-religious-advice/fatwa/ethanol--english/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "향료 용매 한정 파트와; 전 세계 수치 기본값으로 채택 안 함"
+        }
+      ],
+      "related_ids": [
+        "P005"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 200,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "name_ko": "조리술·향료·발효 알코올 조건",
+      "name_en": "Alcohol ingredients / residual ethanol restriction",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 200,
+          "exact_label": "알코올 제외 / alcohol-free",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "선택한 술 원료·향료 용매·발효/잔류 에탄올 범위"
+      ],
+      "requirements": [
+        "선택 기준에 맞는 원료·공정·필요시 잔류량 검증"
+      ],
+      "required_user_parameters": [
+        "어떤 원료/공정 제외인지",
+        "잔류량 기준이 있는지 및 출처",
+        "따르는 인증/종교 기준"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "원료와 투입량·공정·검증된 잔류량",
+        "필요시 적용 인증"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [
+          "quantity",
+          "certification-process"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "가열하면 전부 없어진다고 추정하지 않는다. MUIS 한정 규격을 모든 사용자에게 적용하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.muis.gov.sg/resources/khutbah-and-religious-advice/fatwa/ethanol--english/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "향료 용매 한정 파트와; 전 세계 수치 기본값으로 채택 안 함"
+        }
+      ],
+      "related_ids": [
+        "R001",
+        "P004"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 200,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "name_ko": "카페인 제외",
+      "name_en": "Caffeine avoidance",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 201,
+          "exact_label": "카페인 제외·제한 / caffeine-free, low caffeine",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 지정한 카페인 원료 또는 검증된 함량 기준 초과"
+      ],
+      "requirements": [
+        "원료 회피인지 분석량 기준인지 구별"
+      ],
+      "required_user_parameters": [
+        "커피/차/기타 원료 범위",
+        "절대 제외 표현을 어떤 확인 기준으로 사용할지"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "복합 음료·소스·디저트의 카페인 원료; 필요시 함량"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [
+          "quantity"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "디카페인 라벨을 카페인 0의 근거로 자동 해석하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.churchofjesuschrist.org/study/new-era/2008/04/to-the-point/is-there-anything-wrong-with-drinking-sodas-with-caffeine-in-them-is-caffeine-bad-the-word-of-wisdom-doesnt-mention-it?id=html&lang=eng",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        },
+        {
+          "url": "https://www.nhs.uk/conditions/food-intolerance/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "R015",
+        "P007"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 201,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "name_ko": "카페인량 제한",
+      "name_en": "Caffeine limit",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 201,
+          "exact_label": "카페인 제외·제한 / caffeine-free, low caffeine",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "사용자가 정한 함량 상한"
+      ],
+      "required_user_parameters": [
+        "mg·1회/기간·제공량·남은 허용량(필요시)"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "해당 제공량별 카페인 정량"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "quantity",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "종교적 차·커피 회피와 별개다. 앱이 건강상 상한을 처방하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.churchofjesuschrist.org/study/new-era/2008/04/to-the-point/is-there-anything-wrong-with-drinking-sodas-with-caffeine-in-them-is-caffeine-bad-the-word-of-wisdom-doesnt-mention-it?id=html&lang=eng",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        },
+        {
+          "url": "https://www.nhs.uk/conditions/food-intolerance/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "P006"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 201,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "name_ko": "마늘·양파·파류 제외",
+      "name_en": "No garlic / onion / alliums",
+      "aliases": [
+        "allium-free"
+      ],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 202,
+          "exact_label": "마늘·양파·파류 제외 / no garlic/onion, allium-free",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 지정한 식물 종 및 원료 형태"
+      ],
+      "requirements": [
+        "개별 식물과 형태를 ID로 분해"
+      ],
+      "required_user_parameters": [
+        "마늘·양파·대파·쪽파·리크·샬롯·부추 등 중 실제 대상",
+        "분말·추출물·기름·흰/초록 부분 등 범위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "식물 ID·부위·가공 형태; 소스/육수 성분"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "오신채·Jain·사트빅·저FODMAP을 동일한 규칙으로 변환하지 않는다. 향미유/부위 예외는 개인 계획 근거가 있어야 한다.",
+      "sources": [
+        {
+          "url": "https://www.hinduamerican.org/requesting-dietary-accommodations/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "편의 요청 양식의 선택 항목과 개인 수정 필요"
+        },
+        {
+          "url": "https://www.monashfodmap.com/about-fodmap-and-ibs/frequently-asked-questions/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "R007",
+        "R008",
+        "R010"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 202,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "name_ko": "맵기 조절",
+      "name_en": "Non-spicy / mild",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 203,
+          "exact_label": "맵기 조절 / non-spicy, mild",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "개인이 지정한 매운 원료 또는 정한 강도 초과"
+      ],
+      "requirements": [
+        "어떤 매움/강도인지 구체화"
+      ],
+      "required_user_parameters": [
+        "고추·후추·겨자·와사비 등 대상",
+        "완전 제외/소량/소스 별도 등"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "실제 레시피 원료·분량·소스 분리 여부",
+        "필요시 해당 메뉴 강도 근거"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [
+          "not standardized"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "보편적 mild 안전 임계값은 없다. 소스 제거 제안은 실제 확인된 변형이어야 한다.",
+      "sources": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition%20",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 203,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "name_ko": "특정 재료·향 회피",
+      "name_en": "Specific ingredient avoidance",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 204,
+          "exact_label": "특정 향·재료·식감 회피 / ingredient, sensory preferences",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "선택한 정확한 재료/파생 원료"
+      ],
+      "requirements": [
+        "고수 등 자유 입력을 검증된 성분 ID에 연결"
+      ],
+      "required_user_parameters": [
+        "현지명/동의어 확인",
+        "씨앗/잎·생/가열·분말/추출물 범위",
+        "필수 제외 또는 선호"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "정확한 재료·부위·복합 구성"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "자유 입력을 저장만 하고 적용됐다고 표시하지 않는다. 고명 제거 가능성을 자동 추정하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 204,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "name_ko": "감각·식감 회피",
+      "name_en": "Sensory / texture preferences",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 204,
+          "exact_label": "특정 향·재료·식감 회피 / ingredient, sensory preferences",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 지정한 향·질감·온도·혼합 형태"
+      ],
+      "requirements": [
+        "관찰 가능한 특징으로 조건을 명시"
+      ],
+      "required_user_parameters": [
+        "냄새·끈적함·바삭함·덩어리·혼합질감 등 실제 대상"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "해당 변형의 제공 상태/질감 관찰 근거"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "individual plan",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "사진만으로 판정하지 않는다. ARFID·연하곤란은 단순 선호와 합치지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 204,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "name_ko": "고기 없음 표현 해소",
+      "name_en": "No meat clarification",
+      "aliases": [],
+      "kind": "unresolved",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 49,
+          "exact_label": "비건 / vegan",
+          "kind": "table"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 50,
+          "exact_label": "락토오보 채식 / lacto-ovo vegetarian",
+          "kind": "table"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 53,
+          "exact_label": "페스커테리언 / pescatarian",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "비건/채식/생선 허용/특정 고기만 제외 중 실제 뜻을 선택"
+      ],
+      "required_user_parameters": [
+        "육류·가금류·어패류·육수/지방·달걀·우유·꿀 각 범위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "범위 확정 후 원료 그래프"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "not standardized",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "no meat를 비건 또는 무알레르겐으로 번역하지 않는다. 신규 독립 식단이 아니라 모호한 입력 처리.",
+      "sources": [
+        {
+          "url": "https://www.vegansociety.com/resources/general-faqs",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        },
+        {
+          "url": "https://www.vegansociety.com/news/blog/TM2021/allergen-vs-vegan-labelling",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "비건과 알레르기 기준 구별; 2021 법률 부분의 최신성 주장 안 함"
+        },
+        {
+          "url": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기본 식단 구분; 2021 자료 및 현재 검토 중 표시"
+        },
+        {
+          "url": "https://vegsoc.org/trademarks/trademark-criteria/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "해당 기관의 채식/비건/Plant-Based 인증 기준; 일반 식단 전체의 의무로 복제하지 않음"
+        },
+        {
+          "url": "https://www.vegansociety.com/go-vegan/definition-veganism",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": null,
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "식이상 동물 유래 제외 정의만"
+        }
+      ],
+      "related_ids": [
+        "E001",
+        "E002",
+        "E005"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 49,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 50,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 53,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "name_ko": "MSG 회피 요청",
+      "name_en": "MSG avoidance request",
+      "aliases": [
+        "monosodium glutamate"
+      ],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 206,
+          "exact_label": "살리실산염·벤조산염·MSG 등의 회피 요구도 불내증 안내에 등장한다. 그러나 **이름이 목록에 있다는 사실만으로 각 물질에 대한 확진 기전·검사·제거식 효과가 동일하게 입증되었다고 해석하지 않았다.** 해당 항목별 심층 검증은 남아 있다. ([NHS 식품 불내증](https://www.nhs.uk/conditions/food-intolerance/))",
+          "kind": "prose"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 지정한 첨가 MSG 및 확정한 범위"
+      ],
+      "requirements": [
+        "원료 ID/동의어와 실제 요청 범위를 확인"
+      ],
+      "required_user_parameters": [
+        "첨가 MSG만인지 다른 성분도 별도 피하는지",
+        "형태/양·의료 계획 연결 필요 여부"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "복합 양념·첨가물 내역"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "의학적 기전·진단·제거식 효과가 검증됐다는 뜻이 아니다. 글루탐산이 존재하는 모든 식품으로 자동 확대하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/conditions/food-intolerance/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 206,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P014",
+      "name_ko": "벤조산염 회피 요청",
+      "name_en": "Benzoate avoidance request",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 206,
+          "exact_label": "살리실산염·벤조산염·MSG 등의 회피 요구도 불내증 안내에 등장한다. 그러나 **이름이 목록에 있다는 사실만으로 각 물질에 대한 확진 기전·검사·제거식 효과가 동일하게 입증되었다고 해석하지 않았다.** 해당 항목별 심층 검증은 남아 있다. ([NHS 식품 불내증](https://www.nhs.uk/conditions/food-intolerance/))",
+          "kind": "prose"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 지정한 벤조산/벤조산염 성분"
+      ],
+      "requirements": [
+        "선택한 첨가물과 적용 범위 명시"
+      ],
+      "required_user_parameters": [
+        "정확한 화합물·첨가/자연 함유 범위",
+        "개인 계획 및 함량 기준 필요 여부"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "첨가물명·지역별 코드·제품 원료; 필요시 검증 함량"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [
+          "quantity"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "명칭 존재를 확진 불내증/치료 효과로 간주하지 않는다. 모든 보존제로 자동 확장하지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/conditions/food-intolerance/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 206,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P015",
+      "name_ko": "살리실산염 회피 요청",
+      "name_en": "Salicylate avoidance request",
+      "aliases": [],
+      "kind": "unresolved",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 206,
+          "exact_label": "살리실산염·벤조산염·MSG 등의 회피 요구도 불내증 안내에 등장한다. 그러나 **이름이 목록에 있다는 사실만으로 각 물질에 대한 확진 기전·검사·제거식 효과가 동일하게 입증되었다고 해석하지 않았다.** 해당 항목별 심층 검증은 남아 있다. ([NHS 식품 불내증](https://www.nhs.uk/conditions/food-intolerance/))",
+          "kind": "prose"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "개인 계획의 구체 대상/허용량을 먼저 확인"
+      ],
+      "required_user_parameters": [
+        "식품·첨가 성분·자연 함량의 범위",
+        "개인 계획 기준·단위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "검증된 식품/제공량/가공별 함량 또는 개인 지정 재료 목록"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "individual plan",
+        "additional": [
+          "quantity"
+        ],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "정의·개인 규칙 확정 필요",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "일반 음식 이름 기반의 일률 저살리실산 표는 미검증. 의료 담당의 불내증 목록과 참조 연결하고 별도 질환 수로 세지 않는다.",
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/conditions/food-intolerance/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 206,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P016",
+      "name_ko": "뿌리·지하부 식물 제외",
+      "name_en": "Root / underground plant-part avoidance",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 72,
+          "exact_label": "사트빅 / sattvic, sāttvika",
+          "kind": "table"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 73,
+          "exact_label": "자이나교 식이 / Jain",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 정한 식물·먹는 부위와 그 파생 원료"
+      ],
+      "requirements": [
+        "식물학적 root 이름과 실제 종교 실천의 대상을 구별"
+      ],
+      "required_user_parameters": [
+        "감자·당근·무 등 구체 대상",
+        "뿌리/덩이줄기/구근/분말 등 포함 범위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "식물 ID·섭취 부위·분말/추출 원료"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "뿌리채소와 allium-free는 다른 집합. 자이나교의 전 세부 목록은 미확정.",
+      "sources": [
+        {
+          "url": "https://www.hinduamerican.org/requesting-dietary-accommodations/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "편의 요청 양식의 선택 항목과 개인 수정 필요"
+        },
+        {
+          "url": "https://jainworld.jainworld.com/society/jainfood/jainfood.htm",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "종교적 회피 규범 설명만; 생물학/건강 설명 채택 안 함"
+        }
+      ],
+      "related_ids": [
+        "R007",
+        "R008"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 72,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 73,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P017",
+      "name_ko": "접촉·공용 조리 관리 요구",
+      "name_en": "Contact / shared preparation requirement",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 62,
+          "exact_label": "이 절은 종교기관이 설명하는 규범과 실천 유형을 정리했다. **종교나 국적으로 개인의 식사 조건을 추측하지 않는다.** 할랄·코셔의 세부 해석과 인정하는 인증, 같은 교파 안의 실천도 달라질 수 있다. ([IFANCA Pakistan](https://ifancahalal.pk/faq/), [HAF 개인별 요청 양식](https://www.hinduamerican.org/requesting-dietary-accommodations/), [OCA](https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church))",
+          "kind": "prose"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 72,
+          "exact_label": "사트빅 / sattvic, sāttvika",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [],
+      "requirements": [
+        "사용자가 지정한 원료와의 접촉·기구 공유 기준 충족"
+      ],
+      "required_user_parameters": [
+        "피할 원료·공유 기름/불판/도구/시설 범위",
+        "인정하는 관리 근거"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "실제 업소/시설·기구·공정별 확인과 날짜"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "certification-process",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "윤리/종교 접촉 조건과 알레르겐 교차접촉은 다른 판단 축. 레시피 수준에서는 확인할 수 없다.",
+      "sources": [
+        {
+          "url": "https://ifancahalal.pk/faq/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기관의 원료/도축/공정 설명과 해석 차이; 세계 공통 판정표 아님"
+        },
+        {
+          "url": "https://www.hinduamerican.org/requesting-dietary-accommodations/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "편의 요청 양식의 선택 항목과 개인 수정 필요"
+        },
+        {
+          "url": "https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "지역/날짜/개인 실천 차이와 비건으로 치환 불가"
+        },
+        {
+          "url": "https://www.vegansociety.com/news/blog/TM2021/allergen-vs-vegan-labelling",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "비건과 알레르기 기준 구별; 2021 법률 부분의 최신성 주장 안 함"
+        }
+      ],
+      "related_ids": [],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 62,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 72,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    },
+    {
+      "id": "P018",
+      "name_ko": "동물 종·부위 지정 제외",
+      "name_en": "Specified animal / body-part avoidance",
+      "aliases": [],
+      "kind": "constraint",
+      "prior_rows": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 197,
+          "exact_label": "돼지고기 제외 / pork-free",
+          "kind": "table"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 198,
+          "exact_label": "소고기 제외 / beef-free",
+          "kind": "table"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 199,
+          "exact_label": "해산물 제외 / seafood-free",
+          "kind": "table"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 204,
+          "exact_label": "특정 향·재료·식감 회피 / ingredient, sensory preferences",
+          "kind": "table"
+        }
+      ],
+      "supporting_local_notes": [
+        "research_notes/여행자를 위한 식이 조건 지도/ethics_religion.md"
+      ],
+      "exclusions": [
+        "사용자가 선택한 종·부위·파생 원료"
+      ],
+      "requirements": [
+        "그룹·종·먹는 부위를 명시"
+      ],
+      "required_user_parameters": [
+        "돼지/소/가금/포유류/곤충/내장/피 등 정확한 목록",
+        "육수/가공 유래 범위"
+      ],
+      "required_data": [
+        "음식 종류가 아닌 검토 대상 레시피/메뉴 변형의 ID·버전",
+        "복합 재료·소스·육수·고명·조리유·사용한 가공 보조제와 원료 유래의 근거",
+        "근거의 적용 범위·작성/확인 날짜·누락 및 상충 정보",
+        "동물 종·부위·성분 유래"
+      ],
+      "automatic_filter_feasibility": {
+        "primary": "ingredient rule only",
+        "additional": [],
+        "scope": "조건을 구성하는 데이터가 검증됐을 때만 해당 범위 판정; 음식명/대표 레시피에서 식당 적합성을 확장하지 않음"
+      },
+      "support_status": "규칙 초안 정의됨; 실제 음식 데이터·구현 지원은 미검증",
+      "unknown_policy": {
+        "hard_requirement": "필수 입력이나 필요한 사실이 없거나 상충하면 unknown; 충족 추첨에 넣지 않는다. 알려진 불충족 하나가 있으면 fail.",
+        "preference": "선호 점수와 불확실성을 표시할 수 있으나 충족으로 바꾸지 않는다. 필수 조건을 점수로 상쇄하지 않는다.",
+        "unresolved_input": "입력/정의 해결 전 적용됨으로 표시하지 않는다."
+      },
+      "key_caveats": "일반 포괄 입력 수단으로 제안. 특정 종교·진단명 또는 세계의 수요 빈도를 추정하지 않는다.",
+      "sources": [
+        {
+          "url": "https://ifancahalal.pk/faq/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "기관의 원료/도축/공정 설명과 해석 차이; 세계 공통 판정표 아님"
+        },
+        {
+          "url": "https://www.hinduamerican.org/requesting-dietary-accommodations/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": "2026-10-28",
+          "today_status": "확인",
+          "verification_scope": "편의 요청 양식의 선택 항목과 개인 수정 필요"
+        },
+        {
+          "url": "https://acaai.org/allergies/allergic-conditions/food/shellfish/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        },
+        {
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/",
+          "role": "배경·정의; 여행자 수요 근거 아님",
+          "prior_verification_date": "2026-10-06",
+          "today_verification_date": null,
+          "today_status": "이번 회차 재열람하지 않음",
+          "verification_scope": "기존 문서에 보존된 요약/열람 범위만 재사용. 오늘 유효성이나 전문 재검증을 주장하지 않음"
+        }
+      ],
+      "related_ids": [
+        "P001",
+        "P002",
+        "P003",
+        "P010"
+      ],
+      "rule_authoring_date": "2026-10-28",
+      "rule_status": "연구자 설계 제안·사용자 확정 아님",
+      "provenance_links": [
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 197,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 198,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 199,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        },
+        {
+          "path": "research/02_dietary_requirements_landscape.md",
+          "line": 204,
+          "basis": "기존 조사에서 해당 이름/공백을 다뤘다는 근거; 확정된 외부 정의라는 뜻 아님"
+        }
+      ]
+    }
+  ]
+}

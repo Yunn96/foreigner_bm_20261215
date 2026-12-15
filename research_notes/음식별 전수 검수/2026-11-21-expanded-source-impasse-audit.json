@@ -1,0 +1,274 @@
+{
+  "date": "2026-11-21",
+  "objective": "부분 검수 8개를 먼저 마친 뒤 현재 수록 음식 2,244개 전부의 조리형·국가 근거·표시 및 누락 재료·9개 식이 조건과 실제 후보를 동일한 43단계 기준으로 음식별 원문 대조하고, 확인 범위와 미해결을 대장에 기록할 때까지 계속 진행한다.",
+  "completionClaim": false,
+  "decision": "blocked audit satisfied; additional source evidence needed",
+  "criterionSource": "research/43_food_by_food_verification.md:495–497",
+  "authoritativeState": {
+    "foods": 2244,
+    "reviewStatuses": {
+      "recorded_scope_checked": 2235,
+      "partial_source_review": 9
+    },
+    "remainingToStart": 0,
+    "reviewedDecisions": 16054,
+    "optionPairs": 20196,
+    "previousBlockedPreserved": 8817,
+    "newBlocks": 7301,
+    "priorCandidateChecks": 684540,
+    "inScopePriorCandidateChecks": 559710,
+    "newCandidateChecksThisTurn": 0
+  },
+  "requirementAssessment": [
+    {
+      "requirement": "최초 부분8개를 마침",
+      "assessment": "현재 대장8개 모두 recorded_scope_checked; 전체 레시피는 별도 unverified",
+      "foodIds": [
+        "WP_D1347",
+        "WP7_AS_104",
+        "WP_D1121",
+        "WP_D1342",
+        "WP7_OT_102",
+        "WP5_EUX_019",
+        "WP7_AS_170",
+        "WP_D1355"
+      ],
+      "evidence": [
+        "2026-11-13/priority-corrections.json",
+        "food-register.json",
+        "research/43_food_by_food_verification.md:491–511"
+      ]
+    },
+    {
+      "requirement": "전체2,244개의 같은 기준 검수 완료",
+      "assessment": "incomplete;2235완료·9부분. 미착수0은 전부 완료의 증거가 아님",
+      "evidence": [
+        "food-register.json",
+        "2026-11-21-remaining-resolution-checkpoint.json"
+      ]
+    },
+    {
+      "requirement": "음식별 출처·국가·명명 범위·표시 및 누락 재료 대조",
+      "assessment": "남은9개는 상세 배합 또는 원문 간 명명/범위 충돌이 미해결. 전체 완료 주장 불가",
+      "evidence": [
+        "food-register.json",
+        "2026-11-21-remaining-resolution-checkpoint.json"
+      ]
+    },
+    {
+      "requirement": "9조건과 실제 후보 비교",
+      "assessment": "직전 검수 입력의20,196쌍·684,540후보 비교 결과 보존. 이는 실행 일치 검증이며9개 원문 공백을 해소하거나 식이 정확도를 인증하지 않음",
+      "evidence": [
+        "validation.json",
+        "2026-11-21-resumed-source-followup.json"
+      ]
+    },
+    {
+      "requirement": "확인 범위와 미해결 대장 기록",
+      "assessment": "현재9개 상태·판정·추가 원문 요건이 대장과 일치. 기록을 남긴 것만으로 부분검수 완료로 바꾸지 않음",
+      "evidence": [
+        "food-register.json",
+        "2026-11-21-remaining-resolution-checkpoint.json"
+      ]
+    }
+  ],
+  "blockedAudit": {
+    "lastAppliedProgress": "2026-11-21-resumed-source-followup.json",
+    "previousTurnClassification": "no_progress_toward_closure",
+    "consecutiveTurnsWithSameBlocker": 3,
+    "turnRecords": [
+      "2026-11-21-residual-library-followup.json",
+      "2026-11-21-residual-name-collision-followup.json",
+      "2026-11-21-expanded-source-impasse-audit.json"
+    ],
+    "sameCondition": "남은9개의 허용 상세 배합 또는 명명/구성 충돌 해소 원문 부족",
+    "authorizationIsNotTheBlocker": true,
+    "sourceExpansionAlreadyApplied": true,
+    "notAnApprovalRejection": true,
+    "notClaimed": "웹 전체를 빠짐없이 검색했거나 관련 자료가 세상에 없다는 주장이 아님",
+    "whyNoSafeDependentAction": "읽지 못한 요리책 본문, 서로 대응이 불명확한 명칭, 허용 요건을 확인하지 못한 개인 배합을 근거로 음식/판정을 확정하면 기존 정확성 기준을 위반한다. 확보된 자료를 반복 조회하거나 같은 소개를 누적해도 이 공백이 해소되지 않는다.",
+    "resumeCondition": "위 개별 요건을 만족하는 새 원문/적법한 본문 접근 또는 발행자·명명 조리형을 설명하는 확인 자료 확보",
+    "scopeNotReduced": true
+  },
+  "foods": [
+    {
+      "foodId": "WP_D785",
+      "name": "Malakhto",
+      "reviewStatus": "partial_source_review",
+      "candidateOptionResults": {
+        "E001": "hold",
+        "E002": "unknown",
+        "E003": "unknown",
+        "E004": "hold",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "hold"
+      },
+      "evidenceRecord": "2026-11-21-resumed-source-evidence.json",
+      "evidenceNeeded": "국가관광청의 치즈 설명과 지역 기관의 콩형 관계를 설명하는 원문 또는 발행기관 정정. 정제버터 콩형은 이미 기록됨."
+    },
+    {
+      "foodId": "WP_D1237",
+      "name": "Lu Dudey",
+      "reviewStatus": "partial_source_review",
+      "candidateOptionResults": {
+        "E001": "hold",
+        "E002": "hold",
+        "E003": "hold",
+        "E004": "hold",
+        "E005": "hold",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "exclude"
+      },
+      "evidenceRecord": "2026-11-21-resumed-source-evidence.json",
+      "evidenceNeeded": "현재 Sarpi Lu Dudey에서 red pkhali가 무엇인지 직접 설명하는 원문과 Luqu Dudei/Lukududei의 지역·명칭 관계. 이미 확보한 가축 지방 가능성은 보존."
+    },
+    {
+      "foodId": "WP_D1245",
+      "name": "Abu shoushe",
+      "reviewStatus": "partial_source_review",
+      "candidateOptionResults": {
+        "E001": "unknown",
+        "E002": "unknown",
+        "E003": "unknown",
+        "E004": "unknown",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "unknown"
+      },
+      "evidenceRecord": "2026-11-21-resumed-source-evidence.json",
+      "evidenceNeeded": "Abu shoushe의 토란·렌틸형 또는 명확하게 대응되는 조리형에서 조리유·양념을 밝힌 허용 출처. 다른 뿌리채소/병아리콩형과의 관계도 구별."
+    },
+    {
+      "foodId": "WP_D1248",
+      "name": "Barout del batata",
+      "reviewStatus": "partial_source_review",
+      "candidateOptionResults": {
+        "E001": "exclude",
+        "E002": "exclude",
+        "E003": "exclude",
+        "E004": "exclude",
+        "E005": "exclude",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "unknown"
+      },
+      "evidenceRecord": "2026-11-21-resumed-source-evidence.json",
+      "evidenceNeeded": "Barout del batata를 직접 명명한 양고기·감자 요리의 조리유·양념 원문. batata harra의 레시피로 대체하지 않음."
+    },
+    {
+      "foodId": "WP_D1251",
+      "name": "Dampokhtak",
+      "reviewStatus": "partial_source_review",
+      "candidateOptionResults": {
+        "E001": "hold",
+        "E002": "unknown",
+        "E003": "hold",
+        "E004": "hold",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "hold"
+      },
+      "evidenceRecord": "2026-11-21-residual-name-collision-followup.json",
+      "evidenceNeeded": "리마콩/잠두 조리형의 범위와 무인용 다짐육 정보상자의 관계를 풀 수 있는 허용 원문·출처 해명. 현재 잠두형 배합은 이미 기록됨."
+    },
+    {
+      "foodId": "WP_D1288",
+      "name": "Emo dokonu",
+      "reviewStatus": "partial_source_review",
+      "candidateOptionResults": {
+        "E001": "unknown",
+        "E002": "unknown",
+        "E003": "unknown",
+        "E004": "unknown",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "unknown"
+      },
+      "evidenceRecord": "2026-11-21-residual-library-followup.json",
+      "evidenceNeeded": "Ghanaian Favourite Dishes1995의 Emo Dokon16쪽 등 적법하게 열람 가능한 실제 목표 레시피 또는 동일 이름·구성을 설명하는 허용 출처.1969·2006 판본은 쪽수를 별도로 확인."
+    },
+    {
+      "foodId": "WP7_AS_130",
+      "name": "Zow shungo",
+      "reviewStatus": "partial_source_review",
+      "candidateOptionResults": {
+        "E001": "unknown",
+        "E002": "unknown",
+        "E003": "unknown",
+        "E004": "unknown",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "unknown"
+      },
+      "evidenceRecord": "2026-11-21-residual-library-followup.json",
+      "evidenceNeeded": "Zow shungo를 직접 명명하고 남은 채소의 상태·양념·재가열 지방을 설명하는 허용 기관/전문 책/실명 조리자 현장 취재. 책 수록 여부부터 미확인."
+    },
+    {
+      "foodId": "WP7_OT_073",
+      "name": "Chispola",
+      "reviewStatus": "partial_source_review",
+      "candidateOptionResults": {
+        "E001": "exclude",
+        "E002": "exclude",
+        "E003": "exclude",
+        "E004": "exclude",
+        "E005": "exclude",
+        "P001": "unknown",
+        "P002": "exclude",
+        "P003": "unknown",
+        "P008": "unknown"
+      },
+      "evidenceRecord": "2026-11-21-residual-name-collision-followup.json",
+      "evidenceNeeded": "Chispola 자체의 상세 명명 조리표 또는 Shishpolá 등과의 동의명·지역형 관계를 직접 설명하는 허용 원문. 기존 주요3재료는 확인됨."
+    },
+    {
+      "foodId": "WP9_OT_014",
+      "name": "Khanz u-bnin",
+      "reviewStatus": "partial_source_review",
+      "candidateOptionResults": {
+        "E001": "unknown",
+        "E002": "unknown",
+        "E003": "unknown",
+        "E004": "unknown",
+        "E005": "unknown",
+        "P001": "unknown",
+        "P002": "unknown",
+        "P003": "unknown",
+        "P008": "unknown"
+      },
+      "evidenceRecord": "2026-11-21-residual-library-followup.json",
+      "evidenceNeeded": "Khanz u-bnin의 명명 조리형과 속·소스를 밝힌 허용 기관/전문 책/실제 조리자 실명 취재. 운영자 실명·자체 메뉴만으로 대체하지 않음."
+    }
+  ],
+  "integrity": {
+    "reviewInputHashesChecked": 186,
+    "liveInputHashesChecked": 56,
+    "preservedArtifacts": {
+      "validation.json": "09df161c0f12496f719bde0e37e885e3b472f2383a7539f7400c57971abbb04a",
+      "food-register.json": "82bb9d4998adc3c659678f851765b0a659a8f0ca674b70cdbcb7630595f65f58",
+      "verified-foods.md": "4e1630aa3dc2982668b40f70c11b58bd451fa10735c806c4707e7cea0a6609df"
+    },
+    "noFilterComparisonsPreserved": 166
+  },
+  "newCompletedReviews": 0,
+  "newIngredientAssertions": 0,
+  "newOptionChanges": 0,
+  "dietaryReliabilityGate": "failed; unchanged",
+  "liveApplicationChanged": false,
+  "externalContactOrPurchase": false,
+  "remoteDeployCommitPush": false
+}

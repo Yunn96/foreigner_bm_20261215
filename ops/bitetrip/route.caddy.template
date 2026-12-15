@@ -1,0 +1,7 @@
+redir __PREVIEW_PATH__ __PREVIEW_PATH__/ 308
+handle_path __PREVIEW_PATH__/* {
+	root * /srv/meal/bitetrip/current/site
+	file_server {
+		precompressed gzip
+	}
+}

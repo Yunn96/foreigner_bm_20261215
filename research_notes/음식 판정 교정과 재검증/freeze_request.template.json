@@ -1,0 +1,13 @@
+{
+  "authorization": "WAITING_FOR_PARENT_FREEZE",
+  "sourceReadFoodIdsComplete": false,
+  "sourceReadFoodIds": [],
+  "changedScopeFoodIds": [],
+  "runtimePipeline": [
+    {"module":"mvp/food-roulette/src/catalog.js","exportName":"applyMealScope","data":"mvp/food-roulette/public/data/meal-scope-country.json"},
+    {"module":"mvp/food-roulette/src/catalog.js","exportName":"applyDiningScope","data":"mvp/food-roulette/public/data/dining-scope-census.json"},
+    {"module":"mvp/food-roulette/src/corrections.js","exportName":"applyDietaryCorrections","data":"mvp/food-roulette/public/data/dietary-corrections.json"}
+  ],
+  "additionalInputs": [],
+  "note": "Copy to freeze_request.json only after coordinator FREEZE, completed source-read ID list and finished repairs. Retain old120 automatically. New source review must not start before snapshot completes."
+}

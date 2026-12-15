@@ -1,0 +1,15 @@
+# Reader A fresh holdout notes
+
+All 33 assigned foods (30 primary and 3 overlap) received nine judgments from actual permitted Wikipedia text. This is an AI source review, not external human verification. No candidate, app output, initial adjudication, or other reader reference was accessed.
+
+Scope metadata was supplied before reading. The review is outcome-blind, not fully uninformed: F42_025 supplied a typical-filling classification, F42_043 supplied typical/regional ingredient classifications, and F42_032 supplied minimum composition. These cues are reported without treating them as source facts. No earlier hold status was seen. Generic instructions limiting core claims to a described composition were also visible.
+
+F42_018 has prior food-composition exposure from the initial Burmese cuisine adjacent row. F42_024 has weaker incidental bratwurst name/category exposure from the initial Swiss cuisine paragraph. Both remain selected and fully assessed, but are flagged ineligible for clean metrics under root’s instruction. They were not replaced. Initial ledger timestamp14:07:17Z is consolidated; exact original request times were not captured. Detection occurred in the fresh reading session before14:36:55Z. These exposure records are distinct from the scope cues.
+
+All food identities and source access were resolved. Partial ingredient coverage is not case-level unassessed. F42_018/P008 is option-level unassessed because the garlic statement follows an excluded dry variant and cannot confidently be assigned to pork soup. F42_032 and F42_048 have particularly sparse ingredient information; their no_documented results indicate evidence insufficiency. Generic animal fat/meat does not establish land animal, pig or cattle. No food has a complete negative recipe certificate.
+
+Variable toppings/fillings and regional forms remain possible. The bratwurst source definition supplies a mandatory meat alternative set; pork/cattle individually remain possible. Mbeju pork fat is scoped to its traditional formulation, while general dairy evidence is separately represented. Unqualified Num banhchok and Encocado were not reduced to mandatory animal-bearing variants. Sagamité animal fat follows its generic lead; the shorter Caddo text does not establish absence. Honeycomb is not treated as honey; ice-cream definitions retain typical/variant qualifiers. Serving accompaniments are labelled.
+
+One failed definition URL (Tomme fraîche) is logged; the directly linked Tome fraîche page succeeded. No site block was bypassed. No institutional supplement was used. Direct food and definition reads total41 source records including that failure. Request-level timestamps were not individually recorded; source accessedAt is the consolidated end-of-reading timestamp. Tool crawl dates and displayed revision availability differ, so this is not a claim that every response came from a fresh HTTP revision.
+
+No absence, TRUE, safety, allergy suitability, actual restaurant suitability or population accuracy is inferred. Frozen files must not be edited after comparison; subsequent corrections require a separate amendment.

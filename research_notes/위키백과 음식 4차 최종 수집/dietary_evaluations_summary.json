@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "date": "2026-10-30",
+    "production_eligible": false
+  },
+  "options": 119,
+  "profiles": 248,
+  "rows": 162197,
+  "original_baseline_results": {
+    "UNKNOWN": 126297,
+    "FALSE": 2580
+  },
+  "old_audit_decisions": {
+    "retain": 2458,
+    "downgrade_to_unknown": 91,
+    "not_reassessed": 31
+  },
+  "effective_baseline_results": {
+    "UNKNOWN": 126419,
+    "FALSE": 2458
+  },
+  "new_results": {
+    "FALSE": 293,
+    "UNKNOWN": 33027,
+    "TRUE": 0
+  },
+  "cumulative_results": {
+    "FALSE": 2751,
+    "UNKNOWN": 159446,
+    "TRUE": 0
+  },
+  "new_region_results": {
+    "asia_delta.json": {
+      "FALSE": 196,
+      "UNKNOWN": 8729
+    },
+    "europe_delta.json": {
+      "UNKNOWN": 12138
+    },
+    "other_regions_delta.json": {
+      "FALSE": 97,
+      "UNKNOWN": 12160
+    }
+  }
+}

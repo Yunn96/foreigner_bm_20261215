@@ -1,0 +1,171 @@
+- banner:
+  - link "Rondinello":
+    - /url: /
+    - generic: Rondinello
+  - navigation:
+    - link "About":
+      - /url: /about
+    - link "Free Resources":
+      - /url: /free-resources
+    - link "Explore":
+      - /url: /explore
+  - button "Language EN":
+    - generic: language
+    - generic: Language
+    - generic: 🇬🇧
+    - text: EN
+    - generic: expand_more
+  - link "Plan for free":
+    - /url: /create
+    - generic: Plan for free
+- main:
+  - generic: F
+  - paragraph: Follow-up A Vegan is already in!
+  - heading "The Vibes" [level=1]
+  - paragraph: Interests & Pace
+  - generic: Step 3 of 3
+  - link "Skip to Dashboard":
+    - /url: /room/C2KYVQ/dashboard
+    - text: Skip to Dashboard
+    - generic: arrow_forward
+  - heading "Schedule Style" [level=3]
+  - button "Early Bird (start by 8am)"
+  - button "Night Owl (start after 11am)" [pressed]
+  - heading "Top Interests" [level=3]
+  - generic: Select up to 3
+  - button "hiking Adventure":
+    - generic: hiking
+    - generic: Adventure
+  - button "museum Culture" [pressed]:
+    - generic: museum
+    - generic: Culture
+  - button "restaurant Foodie" [pressed]:
+    - generic: restaurant
+    - generic: Foodie
+  - button "nightlife Nightlife":
+    - generic: nightlife
+    - generic: Nightlife
+  - button "beach_access Relaxation" [pressed]:
+    - generic: beach_access
+    - generic: Relaxation
+  - button "local_mall Shopping":
+    - generic: local_mall
+    - generic: Shopping
+  - heading "tune Extended Preferences" [level=3]:
+    - generic: tune
+    - text: Extended Preferences
+  - generic: Where do you like to stay?
+  - button "savings Budget Hostels, budget hotels":
+    - generic: savings
+    - generic: Budget
+    - generic: Hostels, budget hotels
+  - button "hotel Mid-Range 3-4 star hotels" [pressed]:
+    - generic: hotel
+    - generic: Mid-Range
+    - generic: 3-4 star hotels
+  - button "villa Luxury 5 star, boutique":
+    - generic: villa
+    - generic: Luxury
+    - generic: 5 star, boutique
+  - button "home Local Ryokan, Riad, etc.":
+    - generic: home
+    - generic: Local
+    - generic: Ryokan, Riad, etc.
+  - generic: Physical Activity Level
+  - slider "Physical Activity Level": "3"
+  - generic: Minimal
+  - generic: Moderate
+  - generic: Extreme
+  - generic: Trip style
+  - button "landscape Classic highlights Landmarks and postcard stops" [pressed]:
+    - generic: landscape
+    - generic: Classic highlights
+    - generic: Landmarks and postcard stops
+  - button "explore Local gems Neighborhoods and lower-key finds":
+    - generic: explore
+    - generic: Local gems
+    - generic: Neighborhoods and lower-key finds
+  - generic: Famous spots or hidden gems?
+  - button "photo_camera Famous Only":
+    - generic: photo_camera
+    - generic: Famous Only
+  - button "balance Mix of Both" [pressed]:
+    - generic: balance
+    - generic: Mix of Both
+  - button "explore Hidden Gems":
+    - generic: explore
+    - generic: Hidden Gems
+  - generic: Crowd Tolerance
+  - slider "Crowd Tolerance": "3"
+  - generic: Skip if crowded
+  - generic: Don't mind waiting
+  - generic: Food Experience
+  - button "Quick Meals Sightseeing first":
+    - generic: Quick Meals
+    - generic: Sightseeing first
+  - button "1 Nice/Day Balanced":
+    - generic: 1 Nice/Day
+    - generic: Balanced
+  - button "Foodie Trip Food is main event" [pressed]:
+    - generic: Foodie Trip
+    - generic: Food is main event
+  - generic: Group vs Solo Time
+  - button "Always Together" [pressed]
+  - button "Some Free Time"
+  - button "Parallel Activities"
+  - generic: Have you visited before?
+  - button "star First Time" [pressed]:
+    - generic: star
+    - generic: First Time
+  - button "replay Been Before":
+    - generic: replay
+    - generic: Been Before
+  - button "favorite Regular Visitor":
+    - generic: favorite
+    - generic: Regular Visitor
+  - group "Required places":
+    - generic: Required places
+    - paragraph: Add up to 8 exact places that must be scheduled. Use the city or area shown in your route. Availability and access still need checking.
+    - button "Add required place"
+  - generic: star
+  - text: Interests and other requests
+  - paragraph: Choose interests here. Add places that must be visited to Required places above.
+  - button "museum Museums":
+    - generic: museum
+    - text: Museums
+  - button "restaurant Local Food":
+    - generic: restaurant
+    - text: Local Food
+  - button "nightlife Nightlife":
+    - generic: nightlife
+    - text: Nightlife
+  - button "shopping_bag Shopping":
+    - generic: shopping_bag
+    - text: Shopping
+  - button "explore Hidden Gems":
+    - generic: explore
+    - text: Hidden Gems
+  - button "park Parks":
+    - generic: park
+    - text: Parks
+  - button "architecture Architecture":
+    - generic: architecture
+    - text: Architecture
+  - button "music_note Live Music":
+    - generic: music_note
+    - text: Live Music
+  - textbox "Interests and other requests":
+    - /placeholder: Add anything else...
+  - generic: edit_note
+  - text: Personal Notes
+  - paragraph: Any special requests, context, or things the AI should know
+  - textbox "Personal Notes" [active]:
+    - /placeholder: e.g. We're celebrating our anniversary, my mom has trouble with stairs, we love coffee shops...
+    - text: I eat all foods. A must-have is real beef bulgogi or Korean BBQ at least once, not vegan imitation. A and B must eat lunch AND dinner together at the same restaurants; A is strict vegan and wants bibimbap or tofu. Seoul 23 October 2026, 11:00-20:00; Gyeongbokgung and Hongdae, 45-minute cafe rest, short walks, taxi/transit, USD 50-100 each. Show both menu choices and explain any unresolved conflict.
+  - generic: eco
+  - text: Eco-Mode
+  - generic: Prioritize walking-friendly & low-carbon options
+  - checkbox "eco Eco-Mode Prioritize walking-friendly & low-carbon options"
+  - button "Back"
+  - button "Complete & Join"
+- alert

@@ -1,0 +1,17 @@
+import{makeFood}from'./record.mjs';
+const S=(u,l,s,n,a)=>[u,l,s,n,a,'2026-11-21'];
+const G=(k,l,o='',a='')=>[k,l,[...o.split('|').filter(Boolean),...a.split('|').filter(Boolean).map(s=>{const[r,n,p='variant_only']=s.split('=');return[r,n,p]})]];
+export const sources={
+ plbWiki:S('https://en.wikipedia.org/wiki/Lebanese_cuisine','en','356·395','닭고기밥의 포괄 명칭과 베이루트 다우키예의 세몰리나·피스타치오·아슈타 구성 재확인. 인접 음식 배합은 전파하지 않음.','Wikipedia contributors'),
+ plbReport:S('https://ul.edu.lb/files/ann/20210422-LU-RePa-Report.pdf','en/ar','인쇄4·14–16·58–59·61–62 / PDF6·16–18·60–61·63–64','레바논 국립대학 발행·WHO 지원 보고서의 저자/방법을 읽음. 이름표와 Daoukia 및 Riz a dajaj 재료행을 PDF60·61·63·64에서 시각 대조했다. 영문판 부록은 아랍어판과 다르게 재료표를 포함한다. 명명 조리형의 부분 구성표이며 정량 조리법·업소별 전성분 또는 전국 공통 필수의 증명은 아니다.','Lebanese University / Maha Hoteit and Edwina Zoghbi; WHO supported report'),
+ plbAuthority:S('https://ul.edu.lb/en/mission-objectives','en','기관 소개 첫 문단','web 시간초과 후 같은 공식 URL을 정상 다운로드해 공공 고등교육기관임을 직접 확인했다.','Lebanese University'),
+ plbQishta:S('https://en.wikipedia.org/wiki/Qishta','en','117–134','ashta 동의어 및 가열 신선유로 만든 유제품 정의. 오렌지꽃수 가능형을 분리하고 별도 전분 푸딩/제품 배합을 모든 아슈타에 강제하지 않음.','Wikipedia contributors')
+};
+export const foods=[makeFood({id:'WP_D825',name:'Daoukieh',readDate:'2026-11-21',scope:'베이루트의 아슈타 곁들임 다우키예와 국립대학이 명명한 Daoukia 배합',country:'Wikipedia의 아랍어 داعوقية와 대학 부록59쪽의 Daoukia/داعوقية를 글자·지역·핵심 재료로 대조했다.',limits:'대학 부록62쪽의 우유·버터·설탕·꽃수·색소는 그 명명 배합의 가능 구성으로 분리한다. 녹색색소 원료와 어느 재료가 반죽/크림/시럽에 들어가는지는 원문에서 구분하지 않아 추정하지 않았다. 기존 아슈타 곁들임 명시형은 신선유 정의를 대조하며 유지한다. 다른 디저트의 달걀·전분·꿀을 복사하지 않는다. 당의 정제 과정·제품 전성분·누락 성분 부재·전국 모든 변형과 업소 안전은 미확인이다.',refs:['plbAuthority'],groups:[G('plbWiki','395','semolina|pistachio|ashta'),G('plbReport','Annex4 p62/PDF64 Daoukia','','sugar Daoukia LU recipe=대학 다우키예 배합 설탕|milk Daoukia LU recipe=대학 다우키예 배합 우유|orange blossom water Daoukia LU recipe=대학 다우키예 배합 오렌지꽃수|rose water Daoukia LU recipe=대학 다우키예 배합 장미수|butter Daoukia LU recipe=대학 다우키예 배합 버터|green colorant Daoukia LU recipe unspecified=대학 다우키예 녹색색소 원료미상'),G('plbQishta','125·130','','fresh milk ashta Daoukieh definition=다우키예 아슈타 신선유 정의|orange flower water ashta Daoukieh possible=다우키예 아슈타 오렌지꽃수 가능')],predicates:[['E001 E004','core','ashta'],['E002 E003 E005 P001 P002 P003 P008','unknown','green colorant Daoukia LU recipe unspecified']],unknown:''})];
+
+// The previous unresolved named form is retained below for traceability.
+// Its explicit Arabic name bridge and separate variant scope are adjudicated in
+// catalog-partial-riz-final.mjs; the two recipe forms are not merged into one.
+const riceAdds=[['chicken breast Riz a dajaj LU form','국립대학 리즈아다자즈형 닭가슴살'],['basmati rice Riz a dajaj LU form','국립대학 리즈아다자즈형 바스마티쌀'],['carrot Riz a dajaj LU form','국립대학 리즈아다자즈형 당근'],['onion Riz a dajaj LU form','국립대학 리즈아다자즈형 양파'],['tomato juice Riz a dajaj LU form','국립대학 리즈아다자즈형 토마토즙'],['black peppercorn Riz a dajaj LU form','국립대학 리즈아다자즈형 통흑후추'],['green cardamom Riz a dajaj LU form','국립대학 리즈아다자즈형 그린카르다몸'],['cinnamon Riz a dajaj LU form','국립대학 리즈아다자즈형 계피'],['cloves Riz a dajaj LU form','국립대학 리즈아다자즈형 정향'],['cumin Riz a dajaj LU form','국립대학 리즈아다자즈형 쿠민'],['vegetable oils Riz a dajaj LU form unspecified','국립대학 리즈아다자즈형 식물유 종류미상'],['salt Riz a dajaj LU form','국립대학 리즈아다자즈형 소금']];
+export const mappedNamedForms=[{candidateFoodId:'WP_D822',name:'Riz a dajaj',sourceKey:'plbReport',section:'Annex3 p61/PDF63',ingredients:riceAdds,mappedToRuntime:true,resolutionCatalog:'catalog-partial-riz-final.mjs',reason:'아랍어 이름 병기와 대학 직접 전사표를 대조해 한 명명 배합으로 연결했다. 모든 Riz bi-djaj의 배합 동일성이나 추가 재료의 필수성은 주장하지 않는다.'}];
+export const pending=[];

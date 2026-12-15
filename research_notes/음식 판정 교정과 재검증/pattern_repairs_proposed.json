@@ -1,0 +1,2199 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-04",
+  "status": "source_reviewed_proposal_not_applied",
+  "baselineSha256": "a5ffa920b9fbd3ee74bedc56c8bb7ba7be35a85f2b8c352b68902d1c13dbffea",
+  "counts": {
+    "foods": 29,
+    "decisions": 90,
+    "byKind": {
+      "core": 76,
+      "required_any_of": 4,
+      "possible": 10
+    }
+  },
+  "selection": "Targeted same-pattern source review of three high-yield shared Wikipedia pages; not probability sample.",
+  "limits": [
+    "No all-population accuracy estimate.",
+    "Only explicitly source-reviewed scoped compositions are patched.",
+    "All other lexical flags remain unreviewed."
+  ],
+  "terms": [
+    {
+      "id": "R36_TERM_BUTTERY_CREAM",
+      "nameKo": "버터성 크림",
+      "nameEn": "buttery cream",
+      "raw": "buttery cream",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    },
+    {
+      "id": "R36_TERM_PORK_CURRY",
+      "nameKo": "돼지고기 커리",
+      "nameEn": "pork curry",
+      "raw": "pork curry",
+      "language": "en",
+      "groupIds": [],
+      "conflict": false,
+      "translationPending": false
+    }
+  ],
+  "foods": [
+    {
+      "foodId": "WP_D1200",
+      "compositionId": "WP_C1200",
+      "nameEn": "Sfougato",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Greek_cuisine의 Appetizers L269에 기재된 Sfougato 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Sfougato composition in Greek_cuisine, Appetizers L269; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [
+        {
+          "id": "WP_C1200_I005",
+          "termId": "QA_TERM_1786",
+          "nameKo": "페타 치즈",
+          "nameEn": "feta cheese",
+          "raw": "feta cheese",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "not_specified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "choiceGroupId": "WP_C1200_OR01",
+          "choiceGroupIds": [
+            "WP_C1200_OR01"
+          ],
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP_C1200_I006",
+          "termId": "QA_TERM_1787",
+          "nameKo": "케팔로티리",
+          "nameEn": "kefalotyri",
+          "raw": "kefalotyri",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "not_specified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "choiceGroupId": "WP_C1200_OR01",
+          "choiceGroupIds": [
+            "WP_C1200_OR01"
+          ],
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP_C1200_I007",
+          "termId": "QA_TERM_1788",
+          "nameKo": "기타 치즈",
+          "nameEn": "other cheese",
+          "raw": "other cheese",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "not_specified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "choiceGroupId": "WP_C1200_OR01",
+          "choiceGroupIds": [
+            "WP_C1200_OR01"
+          ],
+          "choiceOperator": "OR"
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1200_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1200_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P008",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1200_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP_C1200_I005",
+            "WP_C1200_I006",
+            "WP_C1200_I007"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese",
+            "https://en.wikipedia.org/wiki/Feta"
+          ],
+          "reasonKo": "기재된 필수 대안 모두가 해당 제외 범위와 충돌한다. 특정 대안의 단독 필수성은 추론하지 않는다.",
+          "reasonEn": "Every documented required alternative conflicts; no one alternative is treated as mandatory.",
+          "status": "source_reviewed",
+          "choiceGroup": {
+            "id": "WP_C1200_OR01",
+            "required": true,
+            "exhaustive": true,
+            "scopeKo": "Greek_cuisine의 Appetizers L269에 기재된 Sfougato 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Greek_cuisine"
+            ],
+            "alternatives": [
+              {
+                "ingredientIds": [
+                  "WP_C1200_I005"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP_C1200_I006"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP_C1200_I007"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Appetizers L269",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L314–323",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Feta",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead L180–186",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1202",
+      "compositionId": "WP_C1202",
+      "nameEn": "Staka me ayga",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Greek_cuisine의 Appetizers L274에 기재된 Staka me ayga 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Staka me ayga composition in Greek_cuisine, Appetizers L274; not all recipes or venues.",
+      "addIngredients": [
+        {
+          "id": "WP_C1202_R36_BUTTERY_CREAM",
+          "termId": "R36_TERM_BUTTERY_CREAM",
+          "nameKo": "버터성 크림",
+          "nameEn": "buttery cream",
+          "raw": "buttery cream",
+          "language": "en",
+          "presence": "core",
+          "role": "source-explicit subcomponent",
+          "form": "원문 명시 구성; 기타 하위 성분 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "parentIngredientId": "WP_C1202_I002"
+        }
+      ],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1202_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1202_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1202_R36_BUTTERY_CREAM"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Appetizers L274",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1203",
+      "compositionId": "WP_C1203",
+      "nameEn": "Skordopsomo",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Greek_cuisine의 Appetizers L277에 기재된 Skordopsomo 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Skordopsomo composition in Greek_cuisine, Appetizers L277; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "P008",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1203_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Appetizers L277",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1204",
+      "compositionId": "WP_C1204",
+      "nameEn": "Garides saganaki",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Greek_cuisine의 Appetizers L278에 기재된 Garides saganaki 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Garides saganaki composition in Greek_cuisine, Appetizers L278; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1204_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1204_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1204_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1204_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1204_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Appetizers L278",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1205",
+      "compositionId": "WP_C1205",
+      "nameEn": "Htapodi ksidato",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Greek_cuisine의 Appetizers L265에 기재된 Htapodi ksidato 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Htapodi ksidato composition in Greek_cuisine, Appetizers L265; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1205_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1205_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1205_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1205_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1205_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Appetizers L265",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1207",
+      "compositionId": "WP_C1207",
+      "nameEn": "Kotosoupa",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Greek_cuisine의 Soups L344에 기재된 Kotosoupa 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Kotosoupa composition in Greek_cuisine, Soups L344; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1207_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1207_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1207_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1207_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E005",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1207_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Greek_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Greek_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Soups L344",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D783",
+      "compositionId": "WP_C783",
+      "nameEn": "Borano",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Georgian_cuisine의 Adjara L191에 기재된 Borano 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Borano composition in Georgian_cuisine, Adjara L191; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C783_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C783_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Adjara L191",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L314–323",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D786",
+      "compositionId": "WP_C786",
+      "nameEn": "Khavitsi (Adjarian corn form)",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Georgian_cuisine의 Adjara L191에 기재된 Khavitsi (Adjarian corn form) 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Khavitsi (Adjarian corn form) composition in Georgian_cuisine, Adjara L191; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C786_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Ghee"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C786_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Ghee"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Adjara L191",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghee",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead and Description L187–192",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D788",
+      "compositionId": "WP_C788",
+      "nameEn": "Brinjula",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Georgian_cuisine의 Guria L196에 기재된 Brinjula 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Brinjula composition in Georgian_cuisine, Guria L196; not all recipes or venues.",
+      "addIngredients": [
+        {
+          "id": "WP_C788_R36_EGG",
+          "termId": "WP9_OT_T0029",
+          "nameKo": "달걀",
+          "nameEn": "egg",
+          "raw": "egg",
+          "language": "en",
+          "presence": "core",
+          "role": "source-explicit subcomponent",
+          "form": "원문 명시 구성; 기타 하위 성분 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Omelette"
+          ],
+          "parentIngredientId": "WP_C788_I002"
+        }
+      ],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C788_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C788_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C788_R36_EGG"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Omelette"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Guria L196",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L314–323",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Omelette",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L202–207",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D792",
+      "compositionId": "WP_C792",
+      "nameEn": "Gebzhalia",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Georgian_cuisine의 Samegrelo L235에 기재된 Gebzhalia 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Gebzhalia composition in Georgian_cuisine, Samegrelo L235; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C792_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C792_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Samegrelo L235",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L314–323",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D796",
+      "compositionId": "WP_C796",
+      "nameEn": "Chakhrakina",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Georgian_cuisine의 Kartli L216 and Khachapuri L321에 기재된 Chakhrakina 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Chakhrakina composition in Georgian_cuisine, Kartli L216 and Khachapuri L321; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C796_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C796_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Kartli L216 and Khachapuri L321",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L314–323",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D797",
+      "compositionId": "WP_C797",
+      "nameEn": "Achma",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Georgian_cuisine의 Appetizers L271에 기재된 Achma 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Achma composition in Georgian_cuisine, Appetizers L271; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C797_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C797_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Appetizers L271",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L314–323",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1234",
+      "compositionId": "WP_C1234",
+      "nameEn": "Gresta",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Georgian_cuisine의 Lazeti L223에 기재된 Gresta 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Gresta composition in Georgian_cuisine, Lazeti L223; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [
+        {
+          "id": "WP_C1234_I003",
+          "termId": "QA_TERM_0242",
+          "nameKo": "닭고기",
+          "nameEn": "chicken",
+          "raw": "chicken",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "not_specified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "choiceGroupId": "WP_C1234_OR01",
+          "choiceGroupIds": [
+            "WP_C1234_OR01"
+          ],
+          "choiceOperator": "OR"
+        },
+        {
+          "id": "WP_C1234_I004",
+          "termId": "QA_TERM_0081",
+          "nameKo": "소고기",
+          "nameEn": "beef",
+          "raw": "beef",
+          "language": "en",
+          "presence": "core",
+          "role": "article-described component",
+          "form": "not_specified",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "choiceGroupId": "WP_C1234_OR01",
+          "choiceGroupIds": [
+            "WP_C1234_OR01"
+          ],
+          "choiceOperator": "OR"
+        }
+      ],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1234_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1234_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E002",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP_C1234_I003",
+            "WP_C1234_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "기재된 필수 대안 모두가 해당 제외 범위와 충돌한다. 특정 대안의 단독 필수성은 추론하지 않는다.",
+          "reasonEn": "Every documented required alternative conflicts; no one alternative is treated as mandatory.",
+          "status": "source_reviewed",
+          "choiceGroup": {
+            "id": "WP_C1234_OR01",
+            "required": true,
+            "exhaustive": true,
+            "scopeKo": "Georgian_cuisine의 Lazeti L223에 기재된 Gresta 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Georgian_cuisine"
+            ],
+            "alternatives": [
+              {
+                "ingredientIds": [
+                  "WP_C1234_I003"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP_C1234_I004"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "optionId": "E003",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP_C1234_I003",
+            "WP_C1234_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "기재된 필수 대안 모두가 해당 제외 범위와 충돌한다. 특정 대안의 단독 필수성은 추론하지 않는다.",
+          "reasonEn": "Every documented required alternative conflicts; no one alternative is treated as mandatory.",
+          "status": "source_reviewed",
+          "choiceGroup": {
+            "id": "WP_C1234_OR01",
+            "required": true,
+            "exhaustive": true,
+            "scopeKo": "Georgian_cuisine의 Lazeti L223에 기재된 Gresta 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Georgian_cuisine"
+            ],
+            "alternatives": [
+              {
+                "ingredientIds": [
+                  "WP_C1234_I003"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP_C1234_I004"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "optionId": "E005",
+          "kind": "required_any_of",
+          "ingredientIds": [
+            "WP_C1234_I003",
+            "WP_C1234_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "기재된 필수 대안 모두가 해당 제외 범위와 충돌한다. 특정 대안의 단독 필수성은 추론하지 않는다.",
+          "reasonEn": "Every documented required alternative conflicts; no one alternative is treated as mandatory.",
+          "status": "source_reviewed",
+          "choiceGroup": {
+            "id": "WP_C1234_OR01",
+            "required": true,
+            "exhaustive": true,
+            "scopeKo": "Georgian_cuisine의 Lazeti L223에 기재된 Gresta 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+            "sourceUrls": [
+              "https://en.wikipedia.org/wiki/Georgian_cuisine"
+            ],
+            "alternatives": [
+              {
+                "ingredientIds": [
+                  "WP_C1234_I003"
+                ]
+              },
+              {
+                "ingredientIds": [
+                  "WP_C1234_I004"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1234_I004"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "쇠고기는 닭고기와의 대안 중 하나다.",
+          "reasonEn": "Beef is an alternative to chicken.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lazeti L223",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L314–323",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1235",
+      "compositionId": "WP_C1235",
+      "nameEn": "Kapça Tağaney",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Georgian_cuisine의 Lazeti L224에 기재된 Kapça Tağaney 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Kapça Tağaney composition in Georgian_cuisine, Lazeti L224; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1235_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1235_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1235_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1235_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1235_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lazeti L224",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1236",
+      "compositionId": "WP_C1236",
+      "nameEn": "Kapça Princoni",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Georgian_cuisine의 Lazeti L225에 기재된 Kapça Princoni 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Kapça Princoni composition in Georgian_cuisine, Lazeti L225; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1236_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1236_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1236_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1236_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1236_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lazeti L225",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1237",
+      "compositionId": "WP_C1237",
+      "nameEn": "Lu Dudey",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Georgian_cuisine의 Lazeti L227에 기재된 Lu Dudey 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Lu Dudey composition in Georgian_cuisine, Lazeti L227; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "P008",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1237_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lazeti L227",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1240",
+      "compositionId": "WP_C1240",
+      "nameEn": "Kibo Kindzit",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "Georgian_cuisine의 Fish L384에 기재된 Kibo Kindzit 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Kibo Kindzit composition in Georgian_cuisine, Fish L384; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1240_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1240_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1240_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1240_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1240_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Georgian_cuisine"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Georgian_cuisine",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Fish L384",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1325",
+      "compositionId": "WP_C1325",
+      "nameEn": "Adobo de chancho",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "List_of_Peruvian_dishes의 Traditional dishes L117에 기재된 Adobo de chancho 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Adobo de chancho composition in List_of_Peruvian_dishes, Traditional dishes L117; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1325_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1325_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E005",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1325_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P001",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1325_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P008",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1325_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Traditional dishes L117",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1326",
+      "compositionId": "WP_C1326",
+      "nameEn": "Choclo con queso",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "List_of_Peruvian_dishes의 Traditional dishes L157에 기재된 Choclo con queso 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Choclo con queso composition in List_of_Peruvian_dishes, Traditional dishes L157; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1326_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Traditional dishes L157",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L314–323",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1327",
+      "compositionId": "WP_C1327",
+      "nameEn": "Choros a la chalaca",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "List_of_Peruvian_dishes의 Traditional dishes L159에 기재된 Choros a la chalaca 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Choros a la chalaca composition in List_of_Peruvian_dishes, Traditional dishes L159; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1327_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1327_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1327_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P008",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1327_I002"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Traditional dishes L159",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1328",
+      "compositionId": "WP_C1328",
+      "nameEn": "Chuño cola",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "List_of_Peruvian_dishes의 Traditional dishes L161에 기재된 Chuño cola 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Chuño cola composition in List_of_Peruvian_dishes, Traditional dishes L161; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1328_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1328_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E005",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1328_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P002",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1328_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Traditional dishes L161",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1331",
+      "compositionId": "WP_C1331",
+      "nameEn": "Inchicapi",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "List_of_Peruvian_dishes의 Traditional dishes L179에 기재된 Inchicapi 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Inchicapi composition in List_of_Peruvian_dishes, Traditional dishes L179; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1331_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1331_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E005",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1331_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Traditional dishes L179",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1333",
+      "compositionId": "WP_C1333",
+      "nameEn": "Kapchi",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "List_of_Peruvian_dishes의 Traditional dishes L186에 기재된 Kapchi 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Kapchi composition in List_of_Peruvian_dishes, Traditional dishes L186; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1333_I005"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1333_I006"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Traditional dishes L186",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L314–323",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1334",
+      "compositionId": "WP_C1334",
+      "nameEn": "Locro de zapallo",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "List_of_Peruvian_dishes의 Traditional dishes L190에 기재된 Locro de zapallo 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Locro de zapallo composition in List_of_Peruvian_dishes, Traditional dishes L190; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1334_I003"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+            "https://en.wikipedia.org/wiki/Cheese"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Traditional dishes L190",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheese",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L314–323",
+          "readScope": "정의의 해당 절만 읽음; 다른 제품 배합을 이 음식에 전용하지 않음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1336",
+      "compositionId": "WP_C1336",
+      "nameEn": "Patarashca",
+      "phase": "same_pattern_source_review",
+      "scopeNoteKo": "List_of_Peruvian_dishes의 Traditional dishes L210에 기재된 Patarashca 구성만. 다른 조리형·업소 전체를 뜻하지 않는다.",
+      "scopeNoteEn": "Only the named Patarashca composition in List_of_Peruvian_dishes, Traditional dishes L210; not all recipes or venues.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1336_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1336_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P003",
+          "kind": "core",
+          "ingredientIds": [
+            "WP_C1336_I001"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes"
+          ],
+          "reasonKo": "원문에서 재확인한 이 명명 구성의 재료가 해당 제외 범위와 충돌한다.",
+          "reasonEn": "Source-reviewed ingredients in this named composition conflict with the selected exclusion.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Peruvian_dishes",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Traditional dishes L210",
+          "readScope": "해당 음식 항목 직접 읽음. 페이지 전체 재검수 아님."
+        }
+      ]
+    },
+    {
+      "foodId": "WP7_EU_278",
+      "compositionId": "WP7_EU_278_C",
+      "nameEn": "Parmo",
+      "phase": "same_pattern_possible_conflict",
+      "scopeNoteKo": "기존 명명 구성의 확정 충돌은 유지하며 문서의 명시 대안·선택 성분은 가능성으로만 분리한다.",
+      "scopeNoteEn": "Existing named-composition conflicts remain; explicit alternatives are recorded only as possible conflicts.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP7_EU_278_C_R36_PORK"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Parmo"
+          ],
+          "reasonKo": "돼지는 닭과의 대안이며 필수 돼지고기로 고정하지 않는다.",
+          "reasonEn": "Pork is an alternative to chicken, not a mandatory ingredient.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Parmo",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Lead / Infobox L121–124",
+          "readScope": "해당 대안·선택 성분 진술만 직접 읽음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP8_OT_001",
+      "compositionId": "WP8_OT_C001",
+      "nameEn": "Ghanaian fried rice",
+      "phase": "same_pattern_possible_conflict",
+      "scopeNoteKo": "기존 명명 구성의 확정 충돌은 유지하며 문서의 명시 대안·선택 성분은 가능성으로만 분리한다.",
+      "scopeNoteEn": "Existing named-composition conflicts remain; explicit alternatives are recorded only as possible conflicts.",
+      "addIngredients": [],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E005",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP8_OT_001_I004",
+            "WP8_OT_001_I005"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "reasonKo": "닭·소 선택은 육상동물이지만 새우 선택도 있어 가능 충돌만 기록한다.",
+          "reasonEn": "Chicken and beef choices conflict, but shrimp is also an alternative.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP8_OT_001_I005"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "reasonKo": "소고기는 선택 대안 중 하나다.",
+          "reasonEn": "Beef is one of the alternative choices.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P003",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP8_OT_001_I006"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Fried_rice"
+          ],
+          "reasonKo": "새우는 선택 대안 중 하나다.",
+          "reasonEn": "Shrimp is one of the alternative choices.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fried_rice",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Ghana L432",
+          "readScope": "해당 대안·선택 성분 진술만 직접 읽음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP_D1138",
+      "compositionId": "WP_C1138",
+      "nameEn": "Perkedel",
+      "phase": "same_pattern_possible_conflict",
+      "scopeNoteKo": "기존 명명 구성의 확정 충돌은 유지하며 문서의 명시 대안·선택 성분은 가능성으로만 분리한다.",
+      "scopeNoteEn": "Existing named-composition conflicts remain; explicit alternatives are recorded only as possible conflicts.",
+      "addIngredients": [
+        {
+          "id": "WP_C1138_R36_CORNED_BEEF",
+          "termId": "QA_TERM_0351",
+          "nameKo": "콘비프",
+          "nameEn": "corned beef",
+          "raw": "corned beef",
+          "language": "en",
+          "presence": "optional",
+          "role": "source-explicit optional ingredient",
+          "form": "원문 명시 구성; 기타 하위 성분 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Perkedel"
+          ]
+        }
+      ],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "E002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1138_I005"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Perkedel"
+          ],
+          "reasonKo": "기재 감자 형태에 다진 고기는 생략 가능하여 가능 충돌로만 기록한다.",
+          "reasonEn": "Ground meat may be omitted from the described potato form.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E004",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1138_I005"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Perkedel"
+          ],
+          "reasonKo": "기재 감자 형태에 다진 고기는 생략 가능하여 가능 충돌로만 기록한다.",
+          "reasonEn": "Ground meat may be omitted from the described potato form.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "E005",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1138_R36_CORNED_BEEF"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Perkedel"
+          ],
+          "reasonKo": "콘비프를 넣는 선택형이 명시되지만 모든 패티에 든다고 보지 않는다.",
+          "reasonEn": "Corned beef is documented as an optional ingredient, not universal.",
+          "status": "source_reviewed"
+        },
+        {
+          "optionId": "P002",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP_C1138_R36_CORNED_BEEF"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Perkedel"
+          ],
+          "reasonKo": "콘비프를 넣는 선택형이 명시되지만 모든 패티에 든다고 보지 않는다.",
+          "reasonEn": "Corned beef is documented as an optional ingredient, not universal.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Perkedel",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Ingredients L140–143",
+          "readScope": "해당 대안·선택 성분 진술만 직접 읽음."
+        }
+      ]
+    },
+    {
+      "foodId": "WP5_ASX_026",
+      "compositionId": "WP5_ASX_C026",
+      "nameEn": "Nan gyi thoke",
+      "phase": "same_pattern_possible_conflict",
+      "scopeNoteKo": "기존 명명 구성의 확정 충돌은 유지하며 문서의 명시 대안·선택 성분은 가능성으로만 분리한다.",
+      "scopeNoteEn": "Existing named-composition conflicts remain; explicit alternatives are recorded only as possible conflicts.",
+      "addIngredients": [
+        {
+          "id": "WP5_ASX_C026_R36_PORK_CURRY",
+          "termId": "R36_TERM_PORK_CURRY",
+          "nameKo": "돼지고기 커리",
+          "nameEn": "pork curry",
+          "raw": "pork curry",
+          "language": "en",
+          "presence": "variant_only",
+          "role": "alternative recipe; not co-present with the chicken curry",
+          "form": "원문 명시 구성; 기타 하위 성분 미추론",
+          "status": "supported",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+          ]
+        }
+      ],
+      "ingredientPatches": [],
+      "decisions": [
+        {
+          "optionId": "P001",
+          "kind": "possible",
+          "ingredientIds": [
+            "WP5_ASX_C026_R36_PORK_CURRY"
+          ],
+          "evidenceUrls": [
+            "https://en.wikipedia.org/wiki/Nan_gyi_thoke"
+          ],
+          "reasonKo": "인포박스의 돼지 커리 대안만 기록하며 기존 닭고기 조리형에 동시에 넣지 않는다.",
+          "reasonEn": "The infobox pork-curry alternative is not merged into the chicken preparation.",
+          "status": "source_reviewed"
+        }
+      ],
+      "sourceReads": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nan_gyi_thoke",
+          "status": "read",
+          "readDate": "2026-11-04",
+          "section": "Infobox L128 versus chicken preparation L155–178",
+          "readScope": "해당 대안·선택 성분 진술만 직접 읽음."
+        }
+      ]
+    }
+  ]
+}

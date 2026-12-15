@@ -1,0 +1,1711 @@
+{
+  "master_sha256": "0ae1c1e87a2bd5e7f39c57edc3634227413476a505b6095d2463fac008e42e15",
+  "counts": {
+    "catalog": 155,
+    "korea": 48,
+    "global": 107,
+    "news": 33,
+    "coverage": 21,
+    "excluded_candidates": 18,
+    "source_urls": 236
+  },
+  "tables": [
+    {
+      "sheet": "한국",
+      "name": "KoreaCatalog",
+      "range": "A5:AE53",
+      "data_count": 48,
+      "ids": [
+        "K001",
+        "K002",
+        "K003",
+        "K004",
+        "K005",
+        "K006",
+        "K007",
+        "K008",
+        "K009",
+        "K010",
+        "K011",
+        "K012",
+        "K013",
+        "K014",
+        "K015",
+        "K016",
+        "K017",
+        "K018",
+        "K019",
+        "K020",
+        "K021",
+        "K022",
+        "K023",
+        "K024",
+        "K025",
+        "K026",
+        "K027",
+        "K028",
+        "K029",
+        "K030",
+        "K031",
+        "K032",
+        "K033",
+        "K034",
+        "K035",
+        "K036",
+        "K037",
+        "K038",
+        "K039",
+        "K040",
+        "K041",
+        "K042",
+        "K043",
+        "K044",
+        "K045",
+        "K046",
+        "K047",
+        "K048"
+      ],
+      "headers": [
+        "ID",
+        "이름",
+        "대상 식이",
+        "핵심 기능 / 설명",
+        "한국 이용 범위",
+        "제공 형태",
+        "운영 상태 · 기준일 현재",
+        "원문 검증",
+        "언어",
+        "제공 범위",
+        "기원 / 제공 권역",
+        "세부 분류",
+        "주제",
+        "한계 / 미확인",
+        "가격 / 비용",
+        "확인일",
+        "관련 뉴스 ID",
+        "집계 구분",
+        "본래 유형",
+        "운영 분류",
+        "서비스 관계",
+        "근거 보존 메모",
+        "원본 ID",
+        "자료 성격",
+        "원본 자료 파일",
+        "그 밖의 원본 필드",
+        "주출처 열기",
+        "근거 1 · 제목 / 열람 / URL",
+        "근거 2 · 제목 / 열람 / URL",
+        "근거 3 · 제목 / 열람 / URL",
+        "근거 4 · 제목 / 열람 / URL"
+      ]
+    },
+    {
+      "sheet": "국외",
+      "name": "GlobalCatalog",
+      "range": "A5:AE112",
+      "data_count": 107,
+      "ids": [
+        "T001",
+        "T002",
+        "T003",
+        "T004",
+        "T005",
+        "T006",
+        "T007",
+        "T008",
+        "T009",
+        "T010",
+        "T011",
+        "T012",
+        "T013",
+        "T014",
+        "T015",
+        "T016",
+        "T017",
+        "T018",
+        "T019",
+        "T020",
+        "T021",
+        "T022",
+        "T023",
+        "T024",
+        "T025",
+        "T026",
+        "T027",
+        "T028",
+        "T029",
+        "T030",
+        "T031",
+        "T032",
+        "T033",
+        "T034",
+        "T035",
+        "T036",
+        "T037",
+        "T038",
+        "T039",
+        "T040",
+        "T041",
+        "T042",
+        "T043",
+        "T044",
+        "T045",
+        "R001",
+        "R002",
+        "R003",
+        "R004",
+        "R005",
+        "R006",
+        "R007",
+        "R008",
+        "R009",
+        "R010",
+        "R011",
+        "R012",
+        "R013",
+        "R014",
+        "R015",
+        "R016",
+        "R017",
+        "R018",
+        "R019",
+        "R020",
+        "R021",
+        "R022",
+        "R023",
+        "R024",
+        "R025",
+        "R026",
+        "R027",
+        "R028",
+        "R029",
+        "R030",
+        "R031",
+        "R032",
+        "R033",
+        "R034",
+        "R035",
+        "R036",
+        "R037",
+        "R038",
+        "R039",
+        "R040",
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R045",
+        "R046",
+        "R047",
+        "R048",
+        "R049",
+        "R050",
+        "R051",
+        "R052",
+        "R053",
+        "R054",
+        "R055",
+        "R056",
+        "R057",
+        "R058",
+        "R059",
+        "R060",
+        "R061",
+        "R062"
+      ],
+      "headers": [
+        "ID",
+        "이름",
+        "대상 식이",
+        "핵심 기능 / 설명",
+        "한국 이용 범위",
+        "제공 형태",
+        "운영 상태 · 기준일 현재",
+        "원문 검증",
+        "언어",
+        "제공 범위",
+        "기원 / 제공 권역",
+        "세부 분류",
+        "주제",
+        "한계 / 미확인",
+        "가격 / 비용",
+        "확인일",
+        "관련 뉴스 ID",
+        "집계 구분",
+        "본래 유형",
+        "운영 분류",
+        "서비스 관계",
+        "근거 보존 메모",
+        "원본 ID",
+        "자료 성격",
+        "원본 자료 파일",
+        "그 밖의 원본 필드",
+        "주출처 열기",
+        "근거 1 · 제목 / 열람 / URL",
+        "근거 2 · 제목 / 열람 / URL",
+        "근거 3 · 제목 / 열람 / URL",
+        "근거 4 · 제목 / 열람 / URL"
+      ]
+    },
+    {
+      "sheet": "뉴스",
+      "name": "DietaryNews",
+      "range": "A5:AA38",
+      "data_count": 33,
+      "ids": [
+        "KN001",
+        "KN002",
+        "KN003",
+        "KN004",
+        "KN005",
+        "KN006",
+        "KN007",
+        "KN008",
+        "KN009",
+        "KN010",
+        "KN011",
+        "KN012",
+        "TN001",
+        "TN002",
+        "TN003",
+        "TN004",
+        "TN005",
+        "TN006",
+        "TN007",
+        "TN008",
+        "RN001",
+        "RN002",
+        "RN003",
+        "RN004",
+        "RN005",
+        "RN006",
+        "RN007",
+        "RN008",
+        "RN009",
+        "RN010",
+        "RN011",
+        "RN012",
+        "RN013"
+      ],
+      "headers": [
+        "ID",
+        "기사 / 발표 제목",
+        "지역",
+        "원문 검증",
+        "발행일",
+        "사건일 / 적용일",
+        "현재 상태 / 단계",
+        "요약",
+        "한계 / 미확인",
+        "관련 목록 ID",
+        "대상 식이",
+        "형태",
+        "언어",
+        "관련 권역",
+        "한국 관련성",
+        "확인일",
+        "자료 성격",
+        "분류",
+        "원본 ID",
+        "원본 자료 파일",
+        "원본 집계 구분",
+        "그 밖의 원본 필드",
+        "기사 / 발표 열기",
+        "근거 1 · 제목 / 열람 / URL",
+        "근거 2 · 제목 / 열람 / URL",
+        "근거 3 · 제목 / 열람 / URL",
+        "근거 4 · 제목 / 열람 / URL"
+      ]
+    },
+    {
+      "sheet": "조사범위",
+      "name": "CoverageMatrix",
+      "range": "A7:I28",
+      "data_count": 21,
+      "ids": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C013",
+        "C014",
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021"
+      ],
+      "headers": [
+        "ID",
+        "식이 조건",
+        "지역",
+        "자료 / 서비스 유형",
+        "실제 검색 범위",
+        "미확보 범위",
+        "조사 한계",
+        "관련 목록 ID",
+        "연결 항목 수"
+      ]
+    },
+    {
+      "sheet": "조사범위",
+      "name": "ExcludedCandidates",
+      "range": "A33:J51",
+      "data_count": 18,
+      "ids": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "E005",
+        "E006",
+        "E007",
+        "E008",
+        "E009",
+        "E010",
+        "E011",
+        "E012",
+        "E013",
+        "E014",
+        "E015",
+        "E016",
+        "E017",
+        "E018"
+      ],
+      "headers": [
+        "ID",
+        "후보 이름",
+        "지역",
+        "원문 검증",
+        "미검토 / 제외 사유",
+        "출발 자료",
+        "카탈로그 집계 여부",
+        "주출처 열기",
+        "근거 1 · 제목 / 열람 / URL",
+        "근거 2 · 제목 / 열람 / URL"
+      ]
+    },
+    {
+      "sheet": "조사범위",
+      "name": "DedupNotes",
+      "range": "A56:C72",
+      "data_count": 16,
+      "ids": [
+        "D001",
+        "D002",
+        "D003",
+        "D004",
+        "D005",
+        "D006",
+        "D007",
+        "D008",
+        "D009",
+        "D010",
+        "D011",
+        "D012",
+        "D013",
+        "D014",
+        "D015",
+        "D016"
+      ],
+      "headers": [
+        "ID",
+        "관련 목록 ID",
+        "관계·중복 판단"
+      ]
+    },
+    {
+      "sheet": "조사범위",
+      "name": "ReadingNotes",
+      "range": "A77:C84",
+      "data_count": 7,
+      "ids": [
+        "범위",
+        "검증",
+        "집계",
+        "스키마",
+        "시간대",
+        "고유 URL",
+        "기준일"
+      ],
+      "headers": [
+        "구분",
+        "기준",
+        "설명"
+      ]
+    }
+  ],
+  "renders": [
+    {
+      "sheet": "한국",
+      "range": "A2:H8",
+      "file": "한국_앞부분.png"
+    },
+    {
+      "sheet": "한국",
+      "range": "C5:H8",
+      "file": "한국_설명.png"
+    },
+    {
+      "sheet": "국외",
+      "range": "A2:H8",
+      "file": "국외_앞부분.png"
+    },
+    {
+      "sheet": "국외",
+      "range": "C5:H8",
+      "file": "국외_설명.png"
+    },
+    {
+      "sheet": "뉴스",
+      "range": "A2:I8",
+      "file": "뉴스_앞부분.png"
+    },
+    {
+      "sheet": "조사범위",
+      "range": "A2:G10",
+      "file": "조사범위_앞부분.png"
+    },
+    {
+      "sheet": "조사범위",
+      "range": "A31:G36",
+      "file": "미검토_후보.png"
+    },
+    {
+      "sheet": "한국",
+      "range": "AA5:AC7",
+      "file": "근거_링크.png"
+    }
+  ],
+  "native_excel_tested": false,
+  "urls": [
+    "https://play.google.com/store/apps/details?id=com.BeyondNext.VRestaurant",
+    "https://apps.apple.com/kr/app/%EB%B9%84%EA%B1%B4%EB%A1%9C%EB%93%9C/id1486297435",
+    "https://veganspotskorea.com/index.html",
+    "https://mediahub.seoul.go.kr/archives/2000444",
+    "https://map.seoul.go.kr/smgis2/short/6O2jn",
+    "https://data.campaigns.do/datasets/oppHKM",
+    "https://tasteofseoul.visitseoul.net/",
+    "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261006_0003814960",
+    "https://www.vege.or.kr/",
+    "https://www.vegan-korea.com/",
+    "https://vegankorea.imweb.me/aboutus",
+    "https://www.actasia.org/plant-forward-2026-south-korea/",
+    "https://www.koreavegan.co.kr/company_info02",
+    "https://koreavegan0175007.imweb.me/business_01",
+    "https://www.vegannews.co.kr/",
+    "https://vegedoctor365.cafe24.com/",
+    "https://veganfesta.kr/main/?mc_code=1011",
+    "https://www.koreatemplefood.com/",
+    "https://chinese.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=600&page=1&sContsTtl=&sort=regDt&vcontsId=187854",
+    "https://www.beyondkimchee.com/vegan-kimchi/",
+    "https://nyamdi.com/en",
+    "https://play.google.com/store/apps/details?id=com.safebite.safebite",
+    "https://play.google.com/store/apps/details?hl=ko&id=com.mycompany.heresigngo",
+    "https://www.korlens.app/tools/menu-translate",
+    "https://bal.pe.kr/tools/foodcard/guide",
+    "https://play.google.com/store/apps/details?id=kr.co.artd.artaryup",
+    "https://foodlab.ai.kr/",
+    "https://foodlab.ai.kr/about",
+    "https://aldam.kr/service-info",
+    "https://mufko.com/2020/10/13/about-mufko/",
+    "https://play.google.com/store/apps/details?hl=en&id=com.halalseoul.app",
+    "https://english.visitkorea.or.kr/svc/thingsToDo/subMuslimFriendly.do",
+    "https://english.visitseoul.net/hallyu/Seoul-Restaurant-Guide-for-Muslim-Tourists_/26295",
+    "https://www.youtube.com/watch?v=HKXw-MYCzHY",
+    "https://haikorea.org/en/halalcertification",
+    "https://haikorea.org/en/aboutus",
+    "https://koreahalal.kr/default/en2024/sub03/01.php",
+    "https://www.jewishkorea.com/Kosher.html",
+    "https://www.jewishkorea.com/",
+    "https://www.shejang.com/",
+    "https://www.fornur.com/about",
+    "https://dm.pulmuone.com/",
+    "https://www.greating.co.kr/planMeals/recommendMeals",
+    "https://shop.microsalts.com/",
+    "https://medisola.kr/",
+    "https://www.doctorkitchen.co.kr/",
+    "https://doctorkitchen-media.s3.amazonaws.com/common/docki-guide.pdf",
+    "https://www.newspim.com/news/view/20220419000483",
+    "https://www.koreanair.com/contents/plan-your-travel/in-flight-experience/meal/special-meal?hl=en",
+    "https://www.krfa.or.kr/suppservice/KGFCSupport",
+    "https://kgfc.krfa.or.kr/",
+    "https://www.foodsafetykorea.go.kr/main.do?menu=no",
+    "https://www.foodsafetykorea.go.kr/api/main.do",
+    "https://www.data.go.kr/data/15033307/openapi.do",
+    "https://portal.foodqr.kr/",
+    "https://www.korea.kr/news/policyNewsView.do?newsId=148937087",
+    "https://www.foodpolis.kr/resources/user/magazine/brochure/4_sauce_2025.pdf",
+    "https://various.foodsafetykorea.go.kr/nutrient/",
+    "https://www.foodinfo.or.kr/api/dailyInfo/guide.do?goMenuNo=9000002039&topMenuNo=9000001081&upperMenuNo=9000002038",
+    "https://gwaminboss.com/community/stomach-pedia/122895142",
+    "https://news.pulmuone.co.kr/pulmuone/newsroom/viewNewsroom.do?id=3848&menu=dataroom",
+    "https://news.pulmuone.co.kr/pulmuone/newsroom/viewNewsroom.do?id=3528",
+    "https://www.happycow.net/mobile",
+    "https://www.happycow.net/asia/south_korea/",
+    "https://www.abillion.com/",
+    "https://play.google.com/store/apps/details?hl=de&id=de.grunzeug.vanillabean",
+    "https://www.vanilla-bean.com/",
+    "https://vegoresto.fr/",
+    "https://pro.vegoresto.fr/wp-content/uploads/2023/02/1.pdf",
+    "https://www.petitfute.com/p1-france/c1172-pense-fute-services/c1160-information-medias/c1063-web/c393-site-d-information/1620293-vegoresto.html",
+    "https://vegewel.com/en/",
+    "https://vegewel.com/",
+    "https://apps.apple.com/jp/app/%E6%89%BE%E7%B4%A0/id1440411411",
+    "https://food.suiis.com/adv_search.aspx",
+    "https://food.suiis.com/",
+    "https://mobile.suiis.com/",
+    "https://www.berlin-vegan.de/bv-guide/",
+    "https://www.vegvisits.com/",
+    "https://www.vegvisits.com/page/how-to-travel",
+    "https://www.veggie-hotels.com/1-1-Home.html",
+    "https://www.vegan-welcome.com/en/home.html",
+    "https://www.vegan-welcome.com/en/faq.html",
+    "https://vegantravelasia.com/about/",
+    "https://vegantravelasia.com/",
+    "https://vegjauntsandjourneys.com/",
+    "https://www.greenladiesbcn.com/",
+    "https://www.veganvacations.ca/",
+    "https://www.findmeglutenfree.com/faq",
+    "https://www.findmeglutenfree.com/",
+    "https://www.findmeglutenfree.com/kr/seoul",
+    "https://apps.apple.com/gb/app/gluten-dude-gf-restaurants/id1500865981",
+    "https://glutendude.app/",
+    "https://www.atly.com/gluten-free-eats",
+    "https://www.atly.com/",
+    "https://www.atly.com/best/gluten-free/south-korea-seoul",
+    "https://www.spokin.com/about-the-spokin-app",
+    "https://www.spokin.com/verified-restaurants",
+    "https://www.allergyeats.com/",
+    "https://www.allergycompanions.com/",
+    "https://celicidad.net/comer-sin-gluten-fuera-de-casa/",
+    "https://play.google.com/store/apps/details?hl=es&id=ww.corp.celicidad",
+    "https://celigo.es/",
+    "https://equaleats.com/",
+    "https://equaleats.com/products/korean-celiac-disease-card",
+    "https://equaleats.com/en-ca/blogs/news/the-equal-eats-process",
+    "https://www.selectwisely.com/",
+    "https://allergictraveler.net/",
+    "https://www.celiactravel.com/cards/",
+    "https://www.legalnomads.com/gluten-free/",
+    "https://www.legalnomads.com/celiac-cards-affiliate/",
+    "https://www.vegansociety.com/resources/lifestyle/travel/vegan-passport",
+    "https://brokerfish.com/help/allergy-cards",
+    "https://www.halaltrip.com/",
+    "https://www.zabihah.com/",
+    "https://www.zabihah.com/subregion/5044e028-9f3a-11ef-956c-6045bdeb9f57/seoul",
+    "https://www.halal-navi.com/",
+    "https://halalgourmet.jp/",
+    "https://www.halalinjapan.com/",
+    "https://halalbooking.com/en/features",
+    "https://halalbooking.com/en/halal-friendly-holidays-south-korea/l/635",
+    "https://halalbooking.com/en/hotel-sunbee-insadong/p/81243",
+    "https://helpdesk.muslimpro.com/help/en/articles/mosques-halal-restaurant-in-muslim-pro-app",
+    "https://play.google.com/store/apps/details?hl=en_US&id=com.kosherNearMe",
+    "https://yeahthatskosher.com/2024/01/download-yeahthatskoshers-new-mobile-app-koshernearme/",
+    "https://directory.yeahthatskosher.com/",
+    "https://www.totallyjewishtravel.com/about_us",
+    "https://www.totallyjewishtravel.com/Kosher_Tours-TL2702-seoul_south_korea-Vacations.html",
+    "https://yeahthatskosher.com/",
+    "https://menuguide.pro/homepage/",
+    "https://static1.menuguide.pro/frequently-asked-questions/",
+    "https://menuguide.pro/",
+    "https://allergymenu.app/",
+    "https://allergymenu.uk/",
+    "https://www.kafoodle.com/products/digital-menus-for-pubs-restaurants",
+    "https://www.kafoodle.com/",
+    "https://www.menutech.com/en",
+    "https://www.menusano.com/menusano-features-list/",
+    "https://www.menusano.com/terms-of-use/",
+    "https://foodisgood.com/",
+    "https://foodisgood.com/support/where-is-the-fig-app-available/",
+    "https://spoonfulapp.com/",
+    "https://jordibruin.github.io/food-scanner/",
+    "https://yuka.io/en/app/",
+    "https://peeltheapp.com/",
+    "https://apps.apple.com/us/app/peel-the-app/id1475748617",
+    "https://openfoodfacts.github.io/openfoodfacts-server/api/",
+    "https://play.google.com/store/apps/details?id=shop.sifter.sifter_app",
+    "https://ecommerce.sifter.shop/",
+    "https://www.siftersolutions.com/grocery",
+    "https://www.spoon.guru/",
+    "https://about.greenchoicenow.com/",
+    "https://www.codecheck.info/",
+    "https://www.walmartcanada.ca/news/2021/11/30/walmart-canada-to-acquire-toronto-start-up-foodmaestro-to-enhance-online-experience-for-customers-and-to-help-them-live-better",
+    "https://www.foodmaestro.me/",
+    "https://developer.edamam.com/edamam-docs-recipe-api",
+    "https://fdc.nal.usda.gov/",
+    "https://spoonacular.com/food-api",
+    "https://www.monashfodmap.com/ibs-central/i-have-ibs/get-the-app/",
+    "https://fodmapfriendly.com/",
+    "https://www.fodmapeveryday.com/",
+    "https://realplans.com/",
+    "https://www.eatthismuch.com/",
+    "https://www.pickuplimes.com/",
+    "https://www.mealime.com/closing",
+    "https://www.mealime.com/",
+    "https://support.platejoy.com/platejoy-faqs",
+    "https://forksmealplanner.forksoverknives.com/",
+    "https://www.forksoverknives.com/recipes/",
+    "https://www.reddit.com/r/vegan/comments/1s8i9r0/warning_forks_over_knives_shutting_down_april_3/",
+    "https://www.vegansociety.com/",
+    "https://www.vegansociety.com/trademark",
+    "https://www.vegansociety.com/go-vegan/veguide",
+    "https://www.vegansociety.com/resources/nutrition-and-health/allergen-labelling",
+    "https://www.v-label.com/",
+    "https://veganuary.com/",
+    "https://proveg.org/",
+    "https://vegsoc.org/",
+    "https://www.peta.org/lifestyle/food/",
+    "https://plantbasednews.org/",
+    "https://vegnews.com/",
+    "https://vegconomist.com/",
+    "https://celiac.org/",
+    "https://www.beyondceliac.org/gluten-free-diet/",
+    "https://www.beyondceliac.org/",
+    "https://www.coeliac.org.uk/",
+    "https://www.aoecs.org/",
+    "https://gfco.org/about-us/",
+    "https://gfco.org/",
+    "https://gluten.org/",
+    "https://www.schaer.com/en-int",
+    "https://www.foodallergy.org/",
+    "https://www.foodallergy.org/resources/food-allergy-chef-cards",
+    "https://www.allergyuk.org/",
+    "https://anaphylaxis.org.uk/",
+    "https://foodallergycanada.ca/campaign/what-is-eosinophilic-esophagitis-eoe/resources/",
+    "https://allergyfacts.org.au/",
+    "https://oukosher.org/product-search/",
+    "https://www.ok.org/consumer-learning-center/",
+    "https://www.star-k.org/",
+    "https://ifanca.org/",
+    "https://www.halal.gov.my/",
+    "https://www.kidney.org/nutrition",
+    "https://www.diabetes.org.uk/living-with-diabetes/eating",
+    "https://diabetesfoodhub.org/",
+    "https://www.iddsi.org/",
+    "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance",
+    "https://aws.yja.org/recipes",
+    "https://www.jainrasoi.com/",
+    "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-questions-and-answers-regarding-food-allergen-labeling-edition-5",
+    "https://www.gov.uk/government/publications/allergen-information-for-non-prepacked-foods-best-practice",
+    "https://vital.allergenbureau.net/",
+    "https://codex.fao.org/news/news-detail/2026/05/17/ccfl49-spirit-of-cooperation-and-respect-sees-allergens-multipack-formats-and-emergency-labelling-all-forwarded",
+    "https://theveganreview.com/",
+    "https://www.tarladalal.com/recipes-for-jain-34",
+    "https://www.hak.gov.tr/data/62e9be6d13b876c20c0c7cfb/KMF.html",
+    "https://www.halal.or.th/en/foreign_halal_cb/detail/117",
+    "https://m.korea.kr/news/policyNewsView.do?newsId=148958022",
+    "https://morningcalm.koreanair.com/en/issues/nov-dec-2025/ke-news-nov2025",
+    "https://kgfc.krfa.or.kr/information/notice/64",
+    "https://kgfc.krfa.or.kr/information/notice/67",
+    "https://www.prnewswire.co.uk/news-releases/atly-launches-gluten-free-eats-map-offering-the-most-comprehensive-map-for-gluten-free-and-celiac-dining-302075531.html",
+    "https://www.fda.gov/food/hfp-constituent-updates/fda-releases-allergen-food-safety-and-plant-based-alternative-labeling-guidances",
+    "https://www.vegansociety.com/news/news/vegan-society-reveals-fresh-new-look-worlds-original-vegan-trademark",
+    "https://veganuary.com/veganuary-2026-results/",
+    "https://veganuary.com/veganuary-2026-six-month-survey/",
+    "https://forum.openfoodfacts.org/t/new-tags-data-model-and-api-features/2278",
+    "https://vital.allergenbureau.net/vital-calculator-version-no-4-0-1-1/",
+    "https://www.food.gov.uk/news-alerts/news/fsa-launches-campaign-highlighting-risk-of-food-labelled-as-vegan-to-people-with-allergies?navref=quicklink",
+    "https://www.jainfoodie.com/",
+    "https://www.bsaci.org/",
+    "https://www.modifyhealth.com/",
+    "https://www.manjulaskitchen.com/about/",
+    "https://www.sattvicrecipe.com/",
+    "https://www.fooddocs.com/",
+    "https://play.google.com/store/apps/details?id=app.veganpassport",
+    "https://alleri.app/"
+  ],
+  "hyperlinks": [
+    {
+      "sheet": "한국",
+      "ref": "AA6",
+      "url": "https://play.google.com/store/apps/details?id=com.BeyondNext.VRestaurant"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA7",
+      "url": "https://apps.apple.com/kr/app/%EB%B9%84%EA%B1%B4%EB%A1%9C%EB%93%9C/id1486297435"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA8",
+      "url": "https://veganspotskorea.com/index.html"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA9",
+      "url": "https://mediahub.seoul.go.kr/archives/2000444"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA10",
+      "url": "https://data.campaigns.do/datasets/oppHKM"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA11",
+      "url": "https://tasteofseoul.visitseoul.net/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA12",
+      "url": "https://www.vege.or.kr/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA13",
+      "url": "https://www.vegan-korea.com/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA14",
+      "url": "https://www.koreavegan.co.kr/company_info02"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA15",
+      "url": "https://www.vegannews.co.kr/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA16",
+      "url": "https://vegedoctor365.cafe24.com/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA17",
+      "url": "https://veganfesta.kr/main/?mc_code=1011"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA18",
+      "url": "https://www.koreatemplefood.com/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA19",
+      "url": "https://chinese.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=600&page=1&sContsTtl=&sort=regDt&vcontsId=187854"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA20",
+      "url": "https://www.beyondkimchee.com/vegan-kimchi/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA21",
+      "url": "https://nyamdi.com/en"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA22",
+      "url": "https://play.google.com/store/apps/details?id=com.safebite.safebite"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA23",
+      "url": "https://play.google.com/store/apps/details?hl=ko&id=com.mycompany.heresigngo"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA24",
+      "url": "https://www.korlens.app/tools/menu-translate"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA25",
+      "url": "https://bal.pe.kr/tools/foodcard/guide"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA26",
+      "url": "https://play.google.com/store/apps/details?id=kr.co.artd.artaryup"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA27",
+      "url": "https://foodlab.ai.kr/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA28",
+      "url": "https://aldam.kr/service-info"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA29",
+      "url": "https://mufko.com/2020/10/13/about-mufko/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA30",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.halalseoul.app"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA31",
+      "url": "https://english.visitkorea.or.kr/svc/thingsToDo/subMuslimFriendly.do"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA32",
+      "url": "https://english.visitseoul.net/hallyu/Seoul-Restaurant-Guide-for-Muslim-Tourists_/26295"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA33",
+      "url": "https://haikorea.org/en/halalcertification"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA34",
+      "url": "https://koreahalal.kr/default/en2024/sub03/01.php"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA35",
+      "url": "https://www.jewishkorea.com/Kosher.html"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA36",
+      "url": "https://www.shejang.com/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA37",
+      "url": "https://dm.pulmuone.com/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA38",
+      "url": "https://www.greating.co.kr/planMeals/recommendMeals"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA39",
+      "url": "https://shop.microsalts.com/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA40",
+      "url": "https://medisola.kr/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA41",
+      "url": "https://www.doctorkitchen.co.kr/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA42",
+      "url": "https://www.newspim.com/news/view/20220419000483"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA43",
+      "url": "https://www.koreanair.com/contents/plan-your-travel/in-flight-experience/meal/special-meal?hl=en"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA44",
+      "url": "https://www.krfa.or.kr/suppservice/KGFCSupport"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA45",
+      "url": "https://www.foodsafetykorea.go.kr/main.do?menu=no"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA46",
+      "url": "https://www.foodsafetykorea.go.kr/api/main.do"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA47",
+      "url": "https://www.data.go.kr/data/15033307/openapi.do"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA48",
+      "url": "https://portal.foodqr.kr/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA49",
+      "url": "https://www.foodpolis.kr/resources/user/magazine/brochure/4_sauce_2025.pdf"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA50",
+      "url": "https://various.foodsafetykorea.go.kr/nutrient/"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA51",
+      "url": "https://www.foodinfo.or.kr/api/dailyInfo/guide.do?goMenuNo=9000002039&topMenuNo=9000001081&upperMenuNo=9000002038"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA52",
+      "url": "https://gwaminboss.com/community/stomach-pedia/122895142"
+    },
+    {
+      "sheet": "한국",
+      "ref": "AA53",
+      "url": "https://news.pulmuone.co.kr/pulmuone/newsroom/viewNewsroom.do?id=3848&menu=dataroom"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA6",
+      "url": "https://www.happycow.net/mobile"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA7",
+      "url": "https://www.abillion.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA8",
+      "url": "https://play.google.com/store/apps/details?hl=de&id=de.grunzeug.vanillabean"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA9",
+      "url": "https://vegoresto.fr/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA10",
+      "url": "https://vegewel.com/en/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA11",
+      "url": "https://apps.apple.com/jp/app/%E6%89%BE%E7%B4%A0/id1440411411"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA12",
+      "url": "https://food.suiis.com/adv_search.aspx"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA13",
+      "url": "https://www.berlin-vegan.de/bv-guide/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA14",
+      "url": "https://www.vegvisits.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA15",
+      "url": "https://www.veggie-hotels.com/1-1-Home.html"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA16",
+      "url": "https://www.vegan-welcome.com/en/home.html"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA17",
+      "url": "https://vegantravelasia.com/about/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA18",
+      "url": "https://vegjauntsandjourneys.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA19",
+      "url": "https://www.greenladiesbcn.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA20",
+      "url": "https://www.veganvacations.ca/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA21",
+      "url": "https://www.findmeglutenfree.com/faq"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA22",
+      "url": "https://apps.apple.com/gb/app/gluten-dude-gf-restaurants/id1500865981"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA23",
+      "url": "https://www.atly.com/gluten-free-eats"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA24",
+      "url": "https://www.spokin.com/about-the-spokin-app"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA25",
+      "url": "https://www.allergyeats.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA26",
+      "url": "https://www.allergycompanions.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA27",
+      "url": "https://celicidad.net/comer-sin-gluten-fuera-de-casa/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA28",
+      "url": "https://celigo.es/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA29",
+      "url": "https://equaleats.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA30",
+      "url": "https://www.selectwisely.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA31",
+      "url": "https://allergictraveler.net/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA32",
+      "url": "https://www.celiactravel.com/cards/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA33",
+      "url": "https://www.legalnomads.com/gluten-free/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA34",
+      "url": "https://www.vegansociety.com/resources/lifestyle/travel/vegan-passport"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA35",
+      "url": "https://brokerfish.com/help/allergy-cards"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA36",
+      "url": "https://www.halaltrip.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA37",
+      "url": "https://www.zabihah.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA38",
+      "url": "https://www.halal-navi.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA39",
+      "url": "https://halalgourmet.jp/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA40",
+      "url": "https://www.halalinjapan.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA41",
+      "url": "https://halalbooking.com/en/features"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA42",
+      "url": "https://helpdesk.muslimpro.com/help/en/articles/mosques-halal-restaurant-in-muslim-pro-app"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA43",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.kosherNearMe"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA44",
+      "url": "https://www.totallyjewishtravel.com/about_us"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA45",
+      "url": "https://yeahthatskosher.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA46",
+      "url": "https://menuguide.pro/homepage/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA47",
+      "url": "https://allergymenu.app/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA48",
+      "url": "https://www.kafoodle.com/products/digital-menus-for-pubs-restaurants"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA49",
+      "url": "https://www.menutech.com/en"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA50",
+      "url": "https://www.menusano.com/menusano-features-list/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA51",
+      "url": "https://foodisgood.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA52",
+      "url": "https://spoonfulapp.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA53",
+      "url": "https://jordibruin.github.io/food-scanner/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA54",
+      "url": "https://yuka.io/en/app/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA55",
+      "url": "https://peeltheapp.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA56",
+      "url": "https://openfoodfacts.github.io/openfoodfacts-server/api/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA57",
+      "url": "https://play.google.com/store/apps/details?id=shop.sifter.sifter_app"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA58",
+      "url": "https://www.spoon.guru/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA59",
+      "url": "https://about.greenchoicenow.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA60",
+      "url": "https://www.codecheck.info/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA61",
+      "url": "https://www.walmartcanada.ca/news/2021/11/30/walmart-canada-to-acquire-toronto-start-up-foodmaestro-to-enhance-online-experience-for-customers-and-to-help-them-live-better"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA62",
+      "url": "https://developer.edamam.com/edamam-docs-recipe-api"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA63",
+      "url": "https://fdc.nal.usda.gov/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA64",
+      "url": "https://spoonacular.com/food-api"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA65",
+      "url": "https://www.monashfodmap.com/ibs-central/i-have-ibs/get-the-app/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA66",
+      "url": "https://fodmapfriendly.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA67",
+      "url": "https://www.fodmapeveryday.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA68",
+      "url": "https://realplans.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA69",
+      "url": "https://www.eatthismuch.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA70",
+      "url": "https://www.pickuplimes.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA71",
+      "url": "https://www.mealime.com/closing"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA72",
+      "url": "https://support.platejoy.com/platejoy-faqs"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA73",
+      "url": "https://forksmealplanner.forksoverknives.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA74",
+      "url": "https://www.vegansociety.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA75",
+      "url": "https://www.v-label.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA76",
+      "url": "https://veganuary.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA77",
+      "url": "https://proveg.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA78",
+      "url": "https://vegsoc.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA79",
+      "url": "https://www.peta.org/lifestyle/food/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA80",
+      "url": "https://plantbasednews.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA81",
+      "url": "https://vegnews.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA82",
+      "url": "https://vegconomist.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA83",
+      "url": "https://celiac.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA84",
+      "url": "https://www.beyondceliac.org/gluten-free-diet/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA85",
+      "url": "https://www.coeliac.org.uk/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA86",
+      "url": "https://www.aoecs.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA87",
+      "url": "https://gfco.org/about-us/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA88",
+      "url": "https://gluten.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA89",
+      "url": "https://www.schaer.com/en-int"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA90",
+      "url": "https://www.foodallergy.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA91",
+      "url": "https://www.allergyuk.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA92",
+      "url": "https://anaphylaxis.org.uk/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA93",
+      "url": "https://foodallergycanada.ca/campaign/what-is-eosinophilic-esophagitis-eoe/resources/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA94",
+      "url": "https://allergyfacts.org.au/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA95",
+      "url": "https://oukosher.org/product-search/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA96",
+      "url": "https://www.ok.org/consumer-learning-center/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA97",
+      "url": "https://www.star-k.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA98",
+      "url": "https://ifanca.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA99",
+      "url": "https://www.halal.gov.my/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA100",
+      "url": "https://www.kidney.org/nutrition"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA101",
+      "url": "https://www.diabetes.org.uk/living-with-diabetes/eating"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA102",
+      "url": "https://diabetesfoodhub.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA103",
+      "url": "https://www.iddsi.org/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA104",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA105",
+      "url": "https://aws.yja.org/recipes"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA106",
+      "url": "https://www.jainrasoi.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA107",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-questions-and-answers-regarding-food-allergen-labeling-edition-5"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA108",
+      "url": "https://www.gov.uk/government/publications/allergen-information-for-non-prepacked-foods-best-practice"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA109",
+      "url": "https://vital.allergenbureau.net/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA110",
+      "url": "https://codex.fao.org/news/news-detail/2026/05/17/ccfl49-spirit-of-cooperation-and-respect-sees-allergens-multipack-formats-and-emergency-labelling-all-forwarded"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA111",
+      "url": "https://theveganreview.com/"
+    },
+    {
+      "sheet": "국외",
+      "ref": "AA112",
+      "url": "https://www.tarladalal.com/recipes-for-jain-34"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W6",
+      "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261006_0003814960"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W7",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148937087"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W8",
+      "url": "https://www.hak.gov.tr/data/62e9be6d13b876c20c0c7cfb/KMF.html"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W9",
+      "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148958022"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W10",
+      "url": "https://www.actasia.org/plant-forward-2026-south-korea/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W11",
+      "url": "https://veganfesta.kr/main/?mc_code=1011"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W12",
+      "url": "https://morningcalm.koreanair.com/en/issues/nov-dec-2025/ke-news-nov2025"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W13",
+      "url": "https://www.foodsafetykorea.go.kr/api/main.do"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W14",
+      "url": "https://kgfc.krfa.or.kr/information/notice/64"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W15",
+      "url": "https://kgfc.krfa.or.kr/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W16",
+      "url": "https://www.newspim.com/news/view/20220419000483"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W17",
+      "url": "https://www.shejang.com/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W18",
+      "url": "https://www.abillion.com/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W19",
+      "url": "https://www.allergyeats.com/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W20",
+      "url": "https://www.vegansociety.com/resources/lifestyle/travel/vegan-passport"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W21",
+      "url": "https://www.berlin-vegan.de/bv-guide/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W22",
+      "url": "https://www.prnewswire.co.uk/news-releases/atly-launches-gluten-free-eats-map-offering-the-most-comprehensive-map-for-gluten-free-and-celiac-dining-302075531.html"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W23",
+      "url": "https://yeahthatskosher.com/2024/01/download-yeahthatskoshers-new-mobile-app-koshernearme/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W24",
+      "url": "https://equaleats.com/en-ca/blogs/news/the-equal-eats-process"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W25",
+      "url": "https://www.legalnomads.com/gluten-free/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W26",
+      "url": "https://support.platejoy.com/platejoy-faqs"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W27",
+      "url": "https://www.mealime.com/closing"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W28",
+      "url": "https://www.fda.gov/food/hfp-constituent-updates/fda-releases-allergen-food-safety-and-plant-based-alternative-labeling-guidances"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W29",
+      "url": "https://www.gov.uk/government/publications/allergen-information-for-non-prepacked-foods-best-practice"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W30",
+      "url": "https://codex.fao.org/news/news-detail/2026/05/17/ccfl49-spirit-of-cooperation-and-respect-sees-allergens-multipack-formats-and-emergency-labelling-all-forwarded"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W31",
+      "url": "https://www.vegansociety.com/news/news/vegan-society-reveals-fresh-new-look-worlds-original-vegan-trademark"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W32",
+      "url": "https://veganuary.com/veganuary-2026-results/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W33",
+      "url": "https://veganuary.com/veganuary-2026-six-month-survey/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W34",
+      "url": "https://forum.openfoodfacts.org/t/new-tags-data-model-and-api-features/2278"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W35",
+      "url": "https://vital.allergenbureau.net/vital-calculator-version-no-4-0-1-1/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W36",
+      "url": "https://www.iddsi.org/"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W37",
+      "url": "https://www.walmartcanada.ca/news/2021/11/30/walmart-canada-to-acquire-toronto-start-up-foodmaestro-to-enhance-online-experience-for-customers-and-to-help-them-live-better"
+    },
+    {
+      "sheet": "뉴스",
+      "ref": "W38",
+      "url": "https://www.food.gov.uk/news-alerts/news/fsa-launches-campaign-highlighting-risk-of-food-labelled-as-vegan-to-people-with-allergies?navref=quicklink"
+    },
+    {
+      "sheet": "조사범위",
+      "ref": "H34",
+      "url": "https://www.jainfoodie.com/"
+    },
+    {
+      "sheet": "조사범위",
+      "ref": "H35",
+      "url": "https://www.bsaci.org/"
+    },
+    {
+      "sheet": "조사범위",
+      "ref": "H36",
+      "url": "https://www.modifyhealth.com/"
+    },
+    {
+      "sheet": "조사범위",
+      "ref": "H37",
+      "url": "https://www.manjulaskitchen.com/about/"
+    },
+    {
+      "sheet": "조사범위",
+      "ref": "H38",
+      "url": "https://www.sattvicrecipe.com/"
+    },
+    {
+      "sheet": "조사범위",
+      "ref": "H45",
+      "url": "https://www.fooddocs.com/"
+    },
+    {
+      "sheet": "조사범위",
+      "ref": "H46",
+      "url": "https://play.google.com/store/apps/details?id=app.veganpassport"
+    },
+    {
+      "sheet": "조사범위",
+      "ref": "H47",
+      "url": "https://alleri.app/"
+    }
+  ]
+}

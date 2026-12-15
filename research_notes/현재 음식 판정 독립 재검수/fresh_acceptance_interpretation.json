@@ -1,0 +1,25 @@
+{
+  "definedAt": "2026-11-10T14:33:04.297193+00:00",
+  "timing": "Candidate and sample already frozen; fresh reference results not received/read. Conservative clarification requested by coordinator before fresh comparison.",
+  "candidateUnchanged": true,
+  "appliesTo": "probability48 and targetedrisk12 separately; never combine error rates",
+  "gates": {
+    "definiteConflictExplorationVisiblePairs": {
+      "maximum": 0,
+      "reason": "Reference definite conflict must not appear in actual all-scope explore/draw candidates."
+    },
+    "possibleConflictButAppFailUnresolvedPairs": {
+      "maximum": 0,
+      "reason": "Possible-vs-definite mismatch requires separate adjudication; fresh candidate remains frozen."
+    },
+    "anyUnassessedReferenceExplorationVisiblePairs": {
+      "maximum": 0,
+      "reason": "Strict interpretation: every unassessed option exposed is gate-failing, including source/origin/scope uncertainty. Do not carve origin uncertainty out to obtain a passing gate."
+    }
+  },
+  "legacySecondaryMetric": "Also display whole-case missing source/scope exposed pairs separately for comparison to prior38 criterion; this secondary metric cannot override the stricter gate.",
+  "ambiguityHandling": "Original phrase source/scope unassessed can mean whole-case or predicate-level. Report both, preserve ambiguity as limitation, and use stricter any-unassessed exposure for readiness.",
+  "selectedRevisit35StrictGate": "Candidate has17 unassessed-reference explore exposures; therefore selected-revisit strict source/unknown gate fails even though definite and possible reference exposures are0. This is not fresh accuracy.",
+  "contaminationAndMissingness": "Selected cases discovered to share prior reviewed identity/source remain selected and receive contamination/unassessed tags; no outcome-dependent replacement. Report originalselected, valid, contaminated, unavailable denominators. Incomplete scope/source coverage prevents a readiness claim.",
+  "preservation": "8752 previously excluded-or-held pairs remain blocked. Six old fail results become UNKNOWN-held for unresolved source/scope precision; do not claim alloldFALSE values unchanged. Existing180food766explicit correction decisions remain byte-equivalent."
+}

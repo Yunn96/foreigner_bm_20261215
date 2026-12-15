@@ -1,0 +1,4380 @@
+{
+  "auditId": "BiteTrip-repair-holdout-2026-11-04-v1",
+  "packet": "b",
+  "reader": "holdout_b: blinded model source reader; no app or prior audit access",
+  "completedAt": "2026-11-04T01:46:13.049700+09:00",
+  "cases": [
+    {
+      "caseId": "BTH004",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gamja-tang",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Infobox; lead; History",
+          "readScope": "L117–143, 특히 재료의 often/식사 문장",
+          "paraphrase": "돼지 척추·목뼈 국. 파·마늘 등은 보통 재료이며 점심·저녁·야식으로 설명한다.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH004-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "감자탕과 pork back-bone stew가 같은 음식으로 정의된다.",
+        "sourceIds": [
+          "BTH004-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "한국 및 남부 전라도 연결을 명시한다.",
+        "sourceIds": [
+          "BTH004-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "점심·저녁으로 제공한다는 본문 근거. 전국 매일 섭취 빈도는 평가하지 않았다.",
+        "sourceIds": [
+          "BTH004-S1"
+        ]
+      },
+      "scopeResolution": "감자탕의 돼지뼈 국이라는 명명 형태는 해결됨. 종종 넣는 재료와 곁들임을 분리했다.",
+      "ingredients": [
+        {
+          "name": "pig spine or neck bones, attached meat",
+          "presence": "core",
+          "basis": "정의 문장",
+          "ingredientId": "BTH004-I1",
+          "sourceIds": [
+            "BTH004-S1"
+          ]
+        },
+        {
+          "name": "scallions / green onions",
+          "presence": "typical",
+          "basis": "often 및 generally used",
+          "ingredientId": "BTH004-I2",
+          "sourceIds": [
+            "BTH004-S1"
+          ]
+        },
+        {
+          "name": "garlic",
+          "presence": "typical",
+          "basis": "generally used",
+          "ingredientId": "BTH004-I3",
+          "sourceIds": [
+            "BTH004-S1"
+          ]
+        },
+        {
+          "name": "potato, noodles, greens, perilla, hot pepper",
+          "presence": "typical",
+          "basis": "often 목록",
+          "ingredientId": "BTH004-I4",
+          "sourceIds": [
+            "BTH004-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH004-I1"
+          ],
+          "sourceIds": [
+            "BTH004-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 돼지뼈와 붙은 고기가 정의됨.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH004-I1"
+          ],
+          "sourceIds": [
+            "BTH004-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 돼지뼈와 붙은 고기가 정의됨.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH004-I1"
+          ],
+          "sourceIds": [
+            "BTH004-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 돼지뼈와 붙은 고기가 정의됨.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH004-I1"
+          ],
+          "sourceIds": [
+            "BTH004-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 돼지뼈와 붙은 고기가 정의됨.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH004-I1"
+          ],
+          "sourceIds": [
+            "BTH004-S1"
+          ],
+          "basis": "육상동물 몸재료 조건: 돼지뼈와 붙은 고기가 정의됨.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH004-I1"
+          ],
+          "sourceIds": [
+            "BTH004-S1"
+          ],
+          "basis": "돼지 몸재료 조건: 돼지뼈와 붙은 고기가 정의됨.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH004-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH004-S1"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH004-I2",
+            "BTH004-I3"
+          ],
+          "sourceIds": [
+            "BTH004-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 파·마늘은 보통/종종 재료.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "김치와 밥은 곁들임; 그 성분을 국에 합산하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH005",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urap",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead; Ingredients",
+          "readScope": "L121–136; 식물 목록과 양념 문장",
+          "paraphrase": "자바의 채소·코코넛 샐러드. 코코넛 양념에 샬롯과 마늘을 명시한다.",
+          "purpose": "food_facts",
+          "sourceId": "BTH005-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "채소와 코코넛을 섞는 urap 정의.",
+        "sourceIds": [
+          "BTH005-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "인도네시아·자바 연결 명시.",
+        "sourceIds": [
+          "BTH005-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "basis": "배정된 주장은 음식문화 연결이며 일상식 이용 판정은 요청 범위 밖이다.",
+        "sourceIds": []
+      },
+      "scopeResolution": "일반 우랍의 해당 양념 설명으로 해결됨. 다른 반찬을 합치지 않았다.",
+      "ingredients": [
+        {
+          "name": "vegetables and grated coconut",
+          "presence": "core",
+          "basis": "정의",
+          "ingredientId": "BTH005-I1",
+          "sourceIds": [
+            "BTH005-S1"
+          ]
+        },
+        {
+          "name": "shallot and garlic",
+          "presence": "core",
+          "basis": "코코넛 양념 진술",
+          "ingredientId": "BTH005-I2",
+          "sourceIds": [
+            "BTH005-S1"
+          ]
+        },
+        {
+          "name": "chili, tamarind, galangal, salt, coconut sugar",
+          "presence": "core",
+          "basis": "해당 양념 진술",
+          "ingredientId": "BTH005-I3",
+          "sourceIds": [
+            "BTH005-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH005-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH005-S1"
+          ],
+          "basis": "동물살·도축재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH005-S1"
+          ],
+          "basis": "동물살·도축재료·달걀: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH005-S1"
+          ],
+          "basis": "동물살·도축재료·유제품: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH005-S1"
+          ],
+          "basis": "육상동물 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH005-S1"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH005-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH005-S1"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH005-I2"
+          ],
+          "sourceIds": [
+            "BTH005-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 해당 양념에 샬롯·마늘 명시.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "vegetarian 표현을 전체 성분 부재나 식이 통과로 사용하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH012",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taiwanese_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Regional specialties—Chiayi turkey rice",
+          "readScope": "L224–229, 앞뒤 행 대조",
+          "paraphrase": "칠면조·밥에 칠면조 육즙과 간장 소스; 절임무는 자주 곁들임.",
+          "purpose": "food_facts",
+          "sourceId": "BTH012-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chiayi_turkey_rice",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead; Preparation",
+          "readScope": "L113–139; 전통형과 식당별 차이",
+          "paraphrase": "전통형에는 라드·샬롯이 등장한다. 음식점이 대만 전역에 있다고 서술한다.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH012-S2"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lard",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead",
+          "readScope": "L201; 용어 정의만",
+          "paraphrase": "라드는 돼지 지방조직에서 얻는 지방이다.",
+          "purpose": "food_facts",
+          "sourceId": "BTH012-S3"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "요리표의 Turkey rice가 전용 문서와 대응한다.",
+        "sourceIds": [
+          "BTH012-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "Chiayi/Taiwan 연결 명시.",
+        "sourceIds": [
+          "BTH012-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "칠면조밥 식당이 대만 전역에 있다는 Preparation 문장. 전국 매일 빈도는 미확인.",
+        "sourceIds": [
+          "BTH012-S2"
+        ]
+      },
+      "scopeResolution": "대만 칠면조밥으로 해결됨. 전통형의 라드·샬롯은 넓은 음식명 전체의 고정 재료로 올리지 않았다.",
+      "ingredients": [
+        {
+          "name": "turkey meat and turkey drippings",
+          "presence": "core",
+          "basis": "표와 전용 문서 정의",
+          "ingredientId": "BTH012-I1",
+          "sourceIds": [
+            "BTH012-S1",
+            "BTH012-S2"
+          ]
+        },
+        {
+          "name": "rice and soy sauce",
+          "presence": "core",
+          "basis": "정의된 밥과 소스",
+          "ingredientId": "BTH012-I2",
+          "sourceIds": [
+            "BTH012-S1",
+            "BTH012-S2"
+          ]
+        },
+        {
+          "name": "lard",
+          "presence": "variant_only",
+          "basis": "전통 Chiayi 조리형",
+          "scopedVariant": "traditional Chiayi",
+          "ingredientId": "BTH012-I3",
+          "sourceIds": [
+            "BTH012-S2",
+            "BTH012-S3"
+          ]
+        },
+        {
+          "name": "shallots",
+          "presence": "variant_only",
+          "basis": "전통형 라드 볶음·선택 토핑",
+          "scopedVariant": "traditional Chiayi",
+          "ingredientId": "BTH012-I4",
+          "sourceIds": [
+            "BTH012-S2"
+          ]
+        },
+        {
+          "name": "pickled radish",
+          "presence": "typical",
+          "basis": "often accompaniment",
+          "ingredientId": "BTH012-I5",
+          "sourceIds": [
+            "BTH012-S1",
+            "BTH012-S2"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH012-I1"
+          ],
+          "sourceIds": [
+            "BTH012-S1",
+            "BTH012-S2"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 칠면조 고기·육즙 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH012-I1"
+          ],
+          "sourceIds": [
+            "BTH012-S1",
+            "BTH012-S2"
+          ],
+          "basis": "동물살·도축재료 조건: 칠면조 고기·육즙 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH012-I1"
+          ],
+          "sourceIds": [
+            "BTH012-S1",
+            "BTH012-S2"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 칠면조 고기·육즙 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH012-I1"
+          ],
+          "sourceIds": [
+            "BTH012-S1",
+            "BTH012-S2"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 칠면조 고기·육즙 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH012-I1"
+          ],
+          "sourceIds": [
+            "BTH012-S1",
+            "BTH012-S2"
+          ],
+          "basis": "육상동물 몸재료 조건: 칠면조 고기·육즙 명시.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH012-I3"
+          ],
+          "sourceIds": [
+            "BTH012-S2",
+            "BTH012-S3"
+          ],
+          "basis": "돼지 몸재료 조건: 전통형 라드; 일반형 전체 필수 아님.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH012-S1",
+            "BTH012-S2",
+            "BTH012-S3"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH012-S1",
+            "BTH012-S2",
+            "BTH012-S3"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH012-I4"
+          ],
+          "sourceIds": [
+            "BTH012-S2"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 전통형 샬롯; 식당별 차이.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "간장 내부 성분은 확장하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH013",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Okpa",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Infobox; lead; Preparations",
+          "readScope": "L115–139; optional 표시 대조",
+          "paraphrase": "밤바라콩 가루·팜유·고추의 나이지리아 음식. 가재는 명시적으로 선택이며 양파는 일반 사용 목록이다.",
+          "purpose": "food_facts",
+          "sourceId": "BTH013-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "밤바라콩 음식으로 정의한다.",
+        "sourceIds": [
+          "BTH013-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "나이지리아 남동부·Igbo 음식문화 명시.",
+        "sourceIds": [
+          "BTH013-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "basis": "배정된 주장은 음식문화 연결이며 일상식 이용 판정은 요청 범위 밖이다.",
+        "sourceIds": []
+      },
+      "scopeResolution": "옥파 일반형으로 해결됨. 가재 optional을 유지했다.",
+      "ingredients": [
+        {
+          "name": "bambara flour, palm oil, pepper, salt",
+          "presence": "core",
+          "basis": "주재료/조리",
+          "ingredientId": "BTH013-I1",
+          "sourceIds": [
+            "BTH013-S1"
+          ]
+        },
+        {
+          "name": "crayfish",
+          "presence": "optional",
+          "basis": "Preparations에서 optional 명시",
+          "ingredientId": "BTH013-I2",
+          "sourceIds": [
+            "BTH013-S1"
+          ]
+        },
+        {
+          "name": "onion",
+          "presence": "typical",
+          "basis": "ingredients generally used",
+          "ingredientId": "BTH013-I3",
+          "sourceIds": [
+            "BTH013-S1"
+          ]
+        },
+        {
+          "name": "seasoning",
+          "presence": "uncertain",
+          "basis": "세부 원료 미상",
+          "originUncertainty": "혼합 조미료 내부 미기재",
+          "ingredientId": "BTH013-I4",
+          "sourceIds": [
+            "BTH013-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH013-I2"
+          ],
+          "sourceIds": [
+            "BTH013-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 선택 가재로 인한 조건부 충돌.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH013-I2"
+          ],
+          "sourceIds": [
+            "BTH013-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 선택 가재로 인한 조건부 충돌.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH013-I2"
+          ],
+          "sourceIds": [
+            "BTH013-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 선택 가재로 인한 조건부 충돌.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH013-I2"
+          ],
+          "sourceIds": [
+            "BTH013-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 선택 가재로 인한 조건부 충돌.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH013-S1"
+          ],
+          "basis": "육상동물 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH013-S1"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH013-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH013-I2"
+          ],
+          "sourceIds": [
+            "BTH013-S1"
+          ],
+          "basis": "어류·갑각류·연체동물 조건: 선택 가재로 인한 조건부 충돌.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH013-I3"
+          ],
+          "sourceIds": [
+            "BTH013-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 양파는 일반 사용 목록.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "custard 등 곁들임을 옥파 재료로 합산하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH014",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cawl",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Infobox; lead; History; Variations",
+          "readScope": "L124–142; 영어 음식명/일반 Welsh 단어 구분",
+          "paraphrase": "영어 cawl은 전통 웨일스 국. 고기 주재료, 흔한 양·소고기형, 옛 베이컨형; 리크와 지역 차이를 구분한다.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH014-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead",
+          "readScope": "L200–211; 용어 확인",
+          "paraphrase": "무수식 bacon은 소금에 절인 돼지고기로 정의된다; 다른 축종 유사품은 따로 명명한다.",
+          "purpose": "food_facts",
+          "sourceId": "BTH014-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "전통 웨일스 국이라는 영어 정의.",
+        "sourceIds": [
+          "BTH014-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "Wales 연결; 선택 국가는 United Kingdom.",
+        "sourceIds": [
+          "BTH014-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "전통 겨울 식사와 현재 흔한 단일 코스 제공을 설명한다. 전국 일상 빈도는 미확인.",
+        "sourceIds": [
+          "BTH014-S1"
+        ]
+      },
+      "scopeResolution": "영어 전통 Welsh cawl로 해결됨. Welsh의 모든 soup 의미와 구별. 단일 축종은 확정 불가.",
+      "ingredients": [
+        {
+          "name": "meat, species unspecified",
+          "presence": "core",
+          "basis": "infobox main ingredients",
+          "ingredientId": "BTH014-I1",
+          "sourceIds": [
+            "BTH014-S1"
+          ]
+        },
+        {
+          "name": "lamb",
+          "presence": "typical",
+          "basis": "most common recipes",
+          "alternativeGroupId": "common-meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "ingredientId": "BTH014-I2",
+          "sourceIds": [
+            "BTH014-S1"
+          ]
+        },
+        {
+          "name": "beef",
+          "presence": "typical",
+          "basis": "most common recipes",
+          "alternativeGroupId": "common-meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "ingredientId": "BTH014-I3",
+          "sourceIds": [
+            "BTH014-S1"
+          ]
+        },
+        {
+          "name": "salted bacon",
+          "presence": "variant_only",
+          "basis": "historical recipe",
+          "scopedVariant": "historical",
+          "ingredientId": "BTH014-I4",
+          "sourceIds": [
+            "BTH014-S1",
+            "BTH014-S2"
+          ]
+        },
+        {
+          "name": "leeks",
+          "presence": "typical",
+          "basis": "most common recipes; 현대 연상",
+          "ingredientId": "BTH014-I5",
+          "sourceIds": [
+            "BTH014-S1"
+          ]
+        },
+        {
+          "name": "potatoes, swedes, carrots",
+          "presence": "typical",
+          "basis": "흔한 조리형",
+          "ingredientId": "BTH014-I6",
+          "sourceIds": [
+            "BTH014-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH014-I1"
+          ],
+          "sourceIds": [
+            "BTH014-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 주재료로 고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH014-I1"
+          ],
+          "sourceIds": [
+            "BTH014-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 주재료로 고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH014-I1"
+          ],
+          "sourceIds": [
+            "BTH014-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 주재료로 고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH014-I1"
+          ],
+          "sourceIds": [
+            "BTH014-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 주재료로 고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH014-I2",
+            "BTH014-I3",
+            "BTH014-I4"
+          ],
+          "sourceIds": [
+            "BTH014-S1",
+            "BTH014-S2"
+          ],
+          "basis": "육상동물 몸재료 조건: 육상축종은 흔한/옛 조리형 근거.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH014-I4"
+          ],
+          "sourceIds": [
+            "BTH014-S1",
+            "BTH014-S2"
+          ],
+          "basis": "돼지 몸재료 조건: 옛 베이컨형만 확인.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH014-I3"
+          ],
+          "sourceIds": [
+            "BTH014-S1"
+          ],
+          "basis": "소 몸재료(우유 제외) 조건: 소고기는 흔한 대안.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH014-S1",
+            "BTH014-S2"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH014-I5"
+          ],
+          "sourceIds": [
+            "BTH014-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 리크는 흔한 조리형.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "cawl cennin은 고기 대신 고기육수 가능; 치즈·빵은 별도 접시 곁들임."
+      ]
+    },
+    {
+      "caseId": "BTH016",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Serbian_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Roštilj table—Ražnjići",
+          "readScope": "L239–257; heading and exact row",
+          "paraphrase": "세르비아 바비큐 주식 문맥의 꼬치. 닭/돼지 등 고기 또는 채소. 베이컨말이는 별도 변형.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH016-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead",
+          "readScope": "L200–211; 용어 정의만",
+          "paraphrase": "무수식 bacon은 돼지고기; 다른 축종 대체품은 별도 표현.",
+          "purpose": "food_facts",
+          "sourceId": "BTH016-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "정확한 Ražnjići row 확인.",
+        "sourceIds": [
+          "BTH016-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "Serbian cuisine의 해당 음식표.",
+        "sourceIds": [
+          "BTH016-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "해당 바비큐 절은 식당 주요 메인코스·패스트푸드 이용을 설명한다. 개별 음식 전국 빈도는 미확인.",
+        "sourceIds": [
+          "BTH016-S1"
+        ]
+      },
+      "scopeResolution": "지정 row의 육류 또는 채소 꼬치 가족으로 해결됨. 이름에 축종 제한이 없어 한 고기형으로 축소하지 않았다.",
+      "ingredients": [
+        {
+          "name": "chicken meat",
+          "presence": "optional",
+          "basis": "pileći 예시",
+          "alternativeGroupId": "skewer-content",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "ingredientId": "BTH016-I1",
+          "sourceIds": [
+            "BTH016-S1"
+          ]
+        },
+        {
+          "name": "pork meat",
+          "presence": "optional",
+          "basis": "svinjski 예시",
+          "alternativeGroupId": "skewer-content",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "ingredientId": "BTH016-I2",
+          "sourceIds": [
+            "BTH016-S1"
+          ]
+        },
+        {
+          "name": "vegetables",
+          "presence": "optional",
+          "basis": "or vegetables",
+          "alternativeGroupId": "skewer-content",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "ingredientId": "BTH016-I3",
+          "sourceIds": [
+            "BTH016-S1"
+          ]
+        },
+        {
+          "name": "bacon wrapping",
+          "presence": "variant_only",
+          "basis": "rolovani chicken variant",
+          "scopedVariant": "rolovani",
+          "ingredientId": "BTH016-I4",
+          "sourceIds": [
+            "BTH016-S1",
+            "BTH016-S2"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH016-I1",
+            "BTH016-I2",
+            "BTH016-I3",
+            "BTH016-I4"
+          ],
+          "sourceIds": [
+            "BTH016-S1",
+            "BTH016-S2"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 채소 대안이 있어 육류 확정 불가.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH016-I1",
+            "BTH016-I2",
+            "BTH016-I3",
+            "BTH016-I4"
+          ],
+          "sourceIds": [
+            "BTH016-S1",
+            "BTH016-S2"
+          ],
+          "basis": "동물살·도축재료 조건: 채소 대안이 있어 육류 확정 불가.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH016-I1",
+            "BTH016-I2",
+            "BTH016-I3",
+            "BTH016-I4"
+          ],
+          "sourceIds": [
+            "BTH016-S1",
+            "BTH016-S2"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 채소 대안이 있어 육류 확정 불가.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH016-I1",
+            "BTH016-I2",
+            "BTH016-I3",
+            "BTH016-I4"
+          ],
+          "sourceIds": [
+            "BTH016-S1",
+            "BTH016-S2"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 채소 대안이 있어 육류 확정 불가.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH016-I1",
+            "BTH016-I2",
+            "BTH016-I3",
+            "BTH016-I4"
+          ],
+          "sourceIds": [
+            "BTH016-S1",
+            "BTH016-S2"
+          ],
+          "basis": "육상동물 몸재료 조건: 채소 대안이 있어 육류 확정 불가.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH016-I2",
+            "BTH016-I4"
+          ],
+          "sourceIds": [
+            "BTH016-S1",
+            "BTH016-S2"
+          ],
+          "basis": "돼지 몸재료 조건: 돼지고기 대안·베이컨말이 변형.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH016-S1",
+            "BTH016-S2"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH016-S1",
+            "BTH016-S2"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH016-S1",
+            "BTH016-S2"
+          ],
+          "basis": "명시된 마늘·양파·파류: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "등(etc.)으로 축종을 추가 추정하지 않음.",
+        "채소 종류와 양념은 미기재."
+      ]
+    },
+    {
+      "caseId": "BTH022",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pakistani_Chinese_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Dishes—Chicken with Lime",
+          "readScope": "L116–134; 일반 요리설명과 개별 bullet 분리",
+          "paraphrase": "인기 Pakistani-Chinese 목록의 볶은 닭과 레몬/라임 소스. 일반 소스 설명은 개별 메뉴에 복사하지 않았다.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH022-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "정확한 Chicken with Lime 항목 확인.",
+        "sourceIds": [
+          "BTH022-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "Pakistani-Chinese 음식으로 명시.",
+        "sourceIds": [
+          "BTH022-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "가장 인기 있는 Pakistani-Chinese 음식들 목록에 해당 메뉴가 직접 포함됨.",
+        "sourceIds": [
+          "BTH022-S1"
+        ]
+      },
+      "scopeResolution": "Chicken with Lime bullet과 이름이 일치한다. 시트러스 소스 하위 성분은 미기재.",
+      "ingredients": [
+        {
+          "name": "chicken",
+          "presence": "core",
+          "basis": "stir fried chicken",
+          "ingredientId": "BTH022-I1",
+          "sourceIds": [
+            "BTH022-S1"
+          ]
+        },
+        {
+          "name": "lemon / lime sauce",
+          "presence": "core",
+          "basis": "명명 소스",
+          "originUncertainty": "소스 내부 전체 배합 미기재",
+          "ingredientId": "BTH022-I2",
+          "sourceIds": [
+            "BTH022-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH022-I1"
+          ],
+          "sourceIds": [
+            "BTH022-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH022-I1"
+          ],
+          "sourceIds": [
+            "BTH022-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH022-I1"
+          ],
+          "sourceIds": [
+            "BTH022-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH022-I1"
+          ],
+          "sourceIds": [
+            "BTH022-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH022-I1"
+          ],
+          "sourceIds": [
+            "BTH022-S1"
+          ],
+          "basis": "육상동물 몸재료 조건: 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH022-S1"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH022-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH022-S1"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH022-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "주변의 oyster sauce·onion 일반문장과 다른 메뉴의 egg fried rice를 복사하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH023",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Laksa",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead; Ingredients; Indonesia variants; Popularity",
+          "readScope": "L153–171,199–211,224–239,323–328; 지역형 구별",
+          "paraphrase": "일반 락사에는 다양한 토핑. 인도네시아형은 닭·생선·새우·달걀·파류 사용형과 별도 Baduy형을 구분해야 한다.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH023-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "Laksa 일반명과 지역 다양성 확인.",
+        "sourceIds": [
+          "BTH023-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "인도네시아 연관 및 여러 도시형 명시.",
+        "sourceIds": [
+          "BTH023-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "인도네시아에서 흔히 제공되는 comfort food라는 별도 Popularity 문장을 읽음.",
+        "sourceIds": [
+          "BTH023-S1"
+        ]
+      },
+      "scopeResolution": "넓은 락사 음식군으로 해결됨. 단일 인도네시아 레시피는 지정되지 않았으므로 지역형을 합친 필수 배합을 만들지 않았다.",
+      "ingredients": [
+        {
+          "name": "noodles",
+          "presence": "core",
+          "basis": "일반 정의",
+          "ingredientId": "BTH023-I1",
+          "sourceIds": [
+            "BTH023-S1"
+          ]
+        },
+        {
+          "name": "chicken",
+          "presence": "variant_only",
+          "basis": "Cibinong shredded chicken",
+          "scopedVariant": "Cibinong",
+          "ingredientId": "BTH023-I2",
+          "sourceIds": [
+            "BTH023-S1"
+          ]
+        },
+        {
+          "name": "fish and fish broth",
+          "presence": "variant_only",
+          "basis": "Banjar/Medan 등",
+          "scopedVariant": "Banjar; Medan",
+          "ingredientId": "BTH023-I3",
+          "sourceIds": [
+            "BTH023-S1"
+          ]
+        },
+        {
+          "name": "dried shrimp",
+          "presence": "variant_only",
+          "basis": "Betawi soup",
+          "scopedVariant": "Betawi",
+          "ingredientId": "BTH023-I4",
+          "sourceIds": [
+            "BTH023-S1"
+          ]
+        },
+        {
+          "name": "duck egg",
+          "presence": "optional",
+          "basis": "Banjar might add",
+          "scopedVariant": "Banjar",
+          "ingredientId": "BTH023-I5",
+          "sourceIds": [
+            "BTH023-S1"
+          ]
+        },
+        {
+          "name": "hard-boiled egg",
+          "presence": "variant_only",
+          "basis": "Cibinong serving",
+          "scopedVariant": "Cibinong",
+          "ingredientId": "BTH023-I6",
+          "sourceIds": [
+            "BTH023-S1"
+          ]
+        },
+        {
+          "name": "garlic and shallots",
+          "presence": "typical",
+          "basis": "Indonesian common spices",
+          "ingredientId": "BTH023-I7",
+          "sourceIds": [
+            "BTH023-S1"
+          ]
+        },
+        {
+          "name": "chives",
+          "presence": "variant_only",
+          "basis": "Betawi/Tangerang",
+          "scopedVariant": "Betawi; Tangerang",
+          "ingredientId": "BTH023-I8",
+          "sourceIds": [
+            "BTH023-S1"
+          ]
+        },
+        {
+          "name": "coconut milk",
+          "presence": "typical",
+          "basis": "most Indonesian variants",
+          "ingredientId": "BTH023-I9",
+          "sourceIds": [
+            "BTH023-S1"
+          ]
+        },
+        {
+          "name": "chicken stock",
+          "presence": "variant_only",
+          "basis": "Tangerang",
+          "scopedVariant": "Tangerang",
+          "ingredientId": "BTH023-I10",
+          "sourceIds": [
+            "BTH023-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH023-I2",
+            "BTH023-I3",
+            "BTH023-I4",
+            "BTH023-I5",
+            "BTH023-I6",
+            "BTH023-I10"
+          ],
+          "sourceIds": [
+            "BTH023-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 지역별 동물 재료; 전체 공통 필수 아님.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH023-I2",
+            "BTH023-I3",
+            "BTH023-I4",
+            "BTH023-I10"
+          ],
+          "sourceIds": [
+            "BTH023-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 지역별 동물 재료; 전체 공통 필수 아님.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH023-I2",
+            "BTH023-I3",
+            "BTH023-I4",
+            "BTH023-I5",
+            "BTH023-I6",
+            "BTH023-I10"
+          ],
+          "sourceIds": [
+            "BTH023-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 지역별 동물 재료; 전체 공통 필수 아님.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH023-I2",
+            "BTH023-I3",
+            "BTH023-I4",
+            "BTH023-I10"
+          ],
+          "sourceIds": [
+            "BTH023-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 지역별 동물 재료; 전체 공통 필수 아님.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH023-I2",
+            "BTH023-I10"
+          ],
+          "sourceIds": [
+            "BTH023-S1"
+          ],
+          "basis": "육상동물 몸재료 조건: 닭고기·닭육수 지역형.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH023-S1"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH023-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH023-I3",
+            "BTH023-I4"
+          ],
+          "sourceIds": [
+            "BTH023-S1"
+          ],
+          "basis": "어류·갑각류·연체동물 조건: 생선·새우 지역형.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH023-I7",
+            "BTH023-I8"
+          ],
+          "sourceIds": [
+            "BTH023-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 흔한/지역별 파류.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Baduy는 국수형 의례 음식으로 별도이며 모든 락사를 동일 성분으로 판정할 수 없다.",
+        "coconut milk를 유제품으로 분류하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH025",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gnocco_fritto",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead; Variants",
+          "readScope": "L119–132; dough vs accompaniment",
+          "paraphrase": "에밀리아로마냐 빵의 기본 배합은 밀가루·물·라드. 우유형·cracklings·지역 햄형은 별도.",
+          "purpose": "food_facts",
+          "sourceId": "BTH025-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lard",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead",
+          "readScope": "L201; 용어 정의",
+          "paraphrase": "라드는 돼지 지방이다.",
+          "purpose": "food_facts",
+          "sourceId": "BTH025-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "gnocco fritto/crescentina 정의.",
+        "sourceIds": [
+          "BTH025-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "이탈리아 Emilia-Romagna 연결.",
+        "sourceIds": [
+          "BTH025-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "basis": "배정된 주장은 음식문화 연결이며 일상식 이용 판정은 요청 범위 밖이다.",
+        "sourceIds": []
+      },
+      "scopeResolution": "일반 명명 빵의 라드 배합으로 해결됨. 우유와 지역별 추가물은 분리.",
+      "ingredients": [
+        {
+          "name": "flour and water",
+          "presence": "core",
+          "basis": "primary ingredients",
+          "ingredientId": "BTH025-I1",
+          "sourceIds": [
+            "BTH025-S1"
+          ]
+        },
+        {
+          "name": "lard",
+          "presence": "core",
+          "basis": "primary ingredients; 용어 정의",
+          "ingredientId": "BTH025-I2",
+          "sourceIds": [
+            "BTH025-S1",
+            "BTH025-S2"
+          ]
+        },
+        {
+          "name": "cracklings",
+          "presence": "optional",
+          "basis": "sometimes",
+          "ingredientId": "BTH025-I3",
+          "sourceIds": [
+            "BTH025-S1"
+          ]
+        },
+        {
+          "name": "milk",
+          "presence": "variant_only",
+          "basis": "milk rather than water form",
+          "scopedVariant": "milk dough",
+          "ingredientId": "BTH025-I4",
+          "sourceIds": [
+            "BTH025-S1"
+          ]
+        },
+        {
+          "name": "prosciutto",
+          "presence": "variant_only",
+          "basis": "Bologna may incorporate",
+          "scopedVariant": "Bologna",
+          "ingredientId": "BTH025-I5",
+          "sourceIds": [
+            "BTH025-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH025-I2"
+          ],
+          "sourceIds": [
+            "BTH025-S1",
+            "BTH025-S2"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 주재료 라드는 돼지 지방.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH025-I2"
+          ],
+          "sourceIds": [
+            "BTH025-S1",
+            "BTH025-S2"
+          ],
+          "basis": "동물살·도축재료 조건: 주재료 라드는 돼지 지방.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH025-I2"
+          ],
+          "sourceIds": [
+            "BTH025-S1",
+            "BTH025-S2"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 주재료 라드는 돼지 지방.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH025-I2"
+          ],
+          "sourceIds": [
+            "BTH025-S1",
+            "BTH025-S2"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 주재료 라드는 돼지 지방.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH025-I2"
+          ],
+          "sourceIds": [
+            "BTH025-S1",
+            "BTH025-S2"
+          ],
+          "basis": "육상동물 몸재료 조건: 주재료 라드는 돼지 지방.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH025-I2"
+          ],
+          "sourceIds": [
+            "BTH025-S1",
+            "BTH025-S2"
+          ],
+          "basis": "돼지 몸재료 조건: 주재료 라드는 돼지 지방.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH025-S1",
+            "BTH025-S2"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH025-S1",
+            "BTH025-S2"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH025-S1",
+            "BTH025-S2"
+          ],
+          "basis": "명시된 마늘·양파·파류: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "치즈·salumi 곁들임은 기본 빵 재료로 합산하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH026",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loco_moco",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead; Popularity",
+          "readScope": "L131–147,157–164; traditional designation",
+          "paraphrase": "전통형은 흰밥·햄버거 패티·그레이비·달걀. 다른 단백질과 양파 추가는 비전통형으로 분리.",
+          "purpose": "food_facts",
+          "sourceId": "BTH026-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cuisine_of_Hawaii",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Dishes",
+          "readScope": "L356–365; loco moco 문장",
+          "paraphrase": "하와이 현지 comfort food로 로코모코를 직접 설명한다.",
+          "purpose": "usage_only",
+          "sourceId": "BTH026-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "전통형 정의 및 다른 단백질은 이름 변경한다는 문장 확인.",
+        "sourceIds": [
+          "BTH026-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "미국 Hawaii 음식으로 명시.",
+        "sourceIds": [
+          "BTH026-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "하와이의 typical comfort food 문맥에 로코모코 직접 등장.",
+        "sourceIds": [
+          "BTH026-S2"
+        ]
+      },
+      "scopeResolution": "전통 조합으로 해결됨. 패티 축종·그레이비 배합은 해당 명명 진술만으로 확정하지 않았다.",
+      "ingredients": [
+        {
+          "name": "white rice",
+          "presence": "core",
+          "basis": "traditional list",
+          "ingredientId": "BTH026-I1",
+          "sourceIds": [
+            "BTH026-S1"
+          ]
+        },
+        {
+          "name": "fried egg",
+          "presence": "core",
+          "basis": "traditional list",
+          "ingredientId": "BTH026-I2",
+          "sourceIds": [
+            "BTH026-S1"
+          ]
+        },
+        {
+          "name": "hamburger patty, animal origin not specified",
+          "presence": "uncertain",
+          "basis": "명명 패티의 축종·배합은 미기재",
+          "originUncertainty": "exact patty composition not stated",
+          "ingredientId": "BTH026-I3",
+          "sourceIds": [
+            "BTH026-S1"
+          ]
+        },
+        {
+          "name": "brown gravy",
+          "presence": "uncertain",
+          "basis": "named gravy only",
+          "originUncertainty": "육수·지방·유제품·파류 내부 배합 미기재",
+          "ingredientId": "BTH026-I4",
+          "sourceIds": [
+            "BTH026-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH026-I2"
+          ],
+          "sourceIds": [
+            "BTH026-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 전통형 달걀 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH026-I3"
+          ],
+          "sourceIds": [
+            "BTH026-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 패티가 명명되지만 정확한 동물 원료는 미해결.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH026-I2"
+          ],
+          "sourceIds": [
+            "BTH026-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 전통형 달걀 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH026-I3"
+          ],
+          "sourceIds": [
+            "BTH026-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 패티가 명명되지만 정확한 동물 원료는 미해결.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH026-I3"
+          ],
+          "sourceIds": [
+            "BTH026-S1"
+          ],
+          "basis": "육상동물 몸재료 조건: 패티가 명명되지만 정확한 동물 원료는 미해결.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH026-S1"
+          ],
+          "basis": "돼지 몸재료: 패티·그레이비에 돼지 원료를 지정하지 않았다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH026-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 패티라는 이름만으로 소 원료를 확정하지 않았다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH026-S1"
+          ],
+          "basis": "어류·갑각류·연체동물: 전통형에 생선·해산물 진술은 없다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH026-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류: 양파는 비전통 추가형이므로 전통형에 전용하지 않았다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "비전통 양파·Spam·생선형을 전통형으로 합산하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH028",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_German_dishes",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Saarland—Dibbelabbes row",
+          "readScope": "L394–403; 정확한 row와 다음 row 대조",
+          "paraphrase": "Dibbelabbes는 생감자·베이컨·리크 해시. 다음 Schwenker의 양파·돼지스테이크를 합치지 않았다.",
+          "purpose": "food_facts",
+          "sourceId": "BTH028-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bacon",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead",
+          "readScope": "L200–211; 용어 정의",
+          "paraphrase": "무수식 bacon은 돼지고기로 정의된다.",
+          "purpose": "food_facts",
+          "sourceId": "BTH028-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "Dibbelabbes 명명 row 직접 확인.",
+        "sourceIds": [
+          "BTH028-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "독일 Saarland 음식표.",
+        "sourceIds": [
+          "BTH028-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "basis": "배정된 주장은 음식문화 연결이며 일상식 이용 판정은 요청 범위 밖이다.",
+        "sourceIds": []
+      },
+      "scopeResolution": "Saarland 표의 Dibbelabbes row로 해결됨. 현재 줄은 L401이며 과거 줄 번호를 내용 근거로 쓰지 않았다.",
+      "ingredients": [
+        {
+          "name": "raw grated potatoes",
+          "presence": "core",
+          "basis": "row",
+          "ingredientId": "BTH028-I1",
+          "sourceIds": [
+            "BTH028-S1"
+          ]
+        },
+        {
+          "name": "bacon",
+          "presence": "core",
+          "basis": "row + 용어 정의",
+          "ingredientId": "BTH028-I2",
+          "sourceIds": [
+            "BTH028-S1",
+            "BTH028-S2"
+          ]
+        },
+        {
+          "name": "leeks",
+          "presence": "core",
+          "basis": "row",
+          "ingredientId": "BTH028-I3",
+          "sourceIds": [
+            "BTH028-S1"
+          ]
+        },
+        {
+          "name": "apple sauce",
+          "presence": "typical",
+          "basis": "usually eaten with; accompaniment",
+          "ingredientId": "BTH028-I4",
+          "sourceIds": [
+            "BTH028-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH028-I2"
+          ],
+          "sourceIds": [
+            "BTH028-S1",
+            "BTH028-S2"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 해당 배합 베이컨 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH028-I2"
+          ],
+          "sourceIds": [
+            "BTH028-S1",
+            "BTH028-S2"
+          ],
+          "basis": "동물살·도축재료 조건: 해당 배합 베이컨 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH028-I2"
+          ],
+          "sourceIds": [
+            "BTH028-S1",
+            "BTH028-S2"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 해당 배합 베이컨 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH028-I2"
+          ],
+          "sourceIds": [
+            "BTH028-S1",
+            "BTH028-S2"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 해당 배합 베이컨 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH028-I2"
+          ],
+          "sourceIds": [
+            "BTH028-S1",
+            "BTH028-S2"
+          ],
+          "basis": "육상동물 몸재료 조건: 해당 배합 베이컨 명시.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH028-I2"
+          ],
+          "sourceIds": [
+            "BTH028-S1",
+            "BTH028-S2"
+          ],
+          "basis": "돼지 몸재료 조건: 해당 배합 베이컨 명시.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH028-S1",
+            "BTH028-S2"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH028-S1",
+            "BTH028-S2"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH028-I3"
+          ],
+          "sourceIds": [
+            "BTH028-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 해당 배합 리크 명시.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "사과소스 내부 재료는 미기재."
+      ]
+    },
+    {
+      "caseId": "BTH029",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jamaican_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Indian influences",
+          "readScope": "L198–207; Jamaican curry powder 문장",
+          "paraphrase": "자메이카 커리 분말을 curried goat에 쓰는 연결을 확인.",
+          "purpose": "food_facts",
+          "sourceId": "BTH029-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Goat_curry",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead; Regional versions",
+          "readScope": "L113–136; Jamaica 문장과 타지역 분리",
+          "paraphrase": "염소고기 커리. 자메이카에서는 파티·특별한 때 인기 있고 현지 향신료 혼합을 쓴다.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH029-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "goat curry 정의와 자메이카 지역 문장이 대응한다.",
+        "sourceIds": [
+          "BTH029-S1",
+          "BTH029-S2"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "Jamaican cuisine 및 Jamaica 지역 진술.",
+        "sourceIds": [
+          "BTH029-S1",
+          "BTH029-S2"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "자메이카 파티·특별한 날 인기라는 근거. 일상 점심·저녁 빈도는 확인하지 않음.",
+        "sourceIds": [
+          "BTH029-S2"
+        ]
+      },
+      "scopeResolution": "자메이카의 염소고기형으로 해결됨. 소제목 밖 타국 향신료를 필수로 옮기지 않았다.",
+      "ingredients": [
+        {
+          "name": "goat meat",
+          "presence": "core",
+          "basis": "goat curry definition",
+          "ingredientId": "BTH029-I1",
+          "sourceIds": [
+            "BTH029-S2"
+          ]
+        },
+        {
+          "name": "Jamaican curry powder / local spice mix",
+          "presence": "core",
+          "basis": "Jamaican scoped statement",
+          "originUncertainty": "개별 향신료 전체 미기재",
+          "ingredientId": "BTH029-I2",
+          "sourceIds": [
+            "BTH029-S1",
+            "BTH029-S2"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH029-I1"
+          ],
+          "sourceIds": [
+            "BTH029-S2"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 염소고기형 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH029-I1"
+          ],
+          "sourceIds": [
+            "BTH029-S2"
+          ],
+          "basis": "동물살·도축재료 조건: 염소고기형 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH029-I1"
+          ],
+          "sourceIds": [
+            "BTH029-S2"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 염소고기형 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH029-I1"
+          ],
+          "sourceIds": [
+            "BTH029-S2"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 염소고기형 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH029-I1"
+          ],
+          "sourceIds": [
+            "BTH029-S2"
+          ],
+          "basis": "육상동물 몸재료 조건: 염소고기형 명시.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH029-S1",
+            "BTH029-S2"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH029-S1",
+            "BTH029-S2"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH029-S1",
+            "BTH029-S2"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH029-S1",
+            "BTH029-S2"
+          ],
+          "basis": "명시된 마늘·양파·파류: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "특별식 인기와 평상시 이용 빈도를 구별.",
+        "mutton substitute는 배정 염소고기형에 합산하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH040",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pavlova_(dessert)",
+          "status": "unavailable",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "requested locator",
+          "readScope": "직접 열기 2회 실패",
+          "paraphrase": "지정 주소는 읽지 못함.",
+          "purpose": "food_facts",
+          "accessFailureReason": "web open returned Timeout fetching twice (400)",
+          "sourceId": "BTH040-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pavlova",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Infobox; lead; Preparation and consumption",
+          "readScope": "L145–155,180–190; historical jelly와 현대 머랭 구별",
+          "paraphrase": "달걀흰자 머랭, 보통 과일·휘핑크림. 호주와 뉴질랜드 모두의 음식문화. 역사적 젤리와 구별.",
+          "purpose": "food_facts",
+          "sourceId": "BTH040-S2"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "현재 페이지가 현대 pavlova 머랭 디저트를 정의.",
+        "sourceIds": [
+          "BTH040-S2"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "호주와 뉴질랜드 모두의 national cuisine; 단독 기원 확정 안 함.",
+        "sourceIds": [
+          "BTH040-S2"
+        ]
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "basis": "배정된 주장은 음식문화 연결이며 일상식 이용 판정은 요청 범위 밖이다.",
+        "sourceIds": []
+      },
+      "scopeResolution": "지정 URL 실패 후 현재 /Pavlova 원문을 직접 열어 현대 머랭 디저트로 해결됨. 과거 동명 젤리는 제외.",
+      "ingredients": [
+        {
+          "name": "egg whites",
+          "presence": "core",
+          "basis": "현대 머랭 배합",
+          "ingredientId": "BTH040-I1",
+          "sourceIds": [
+            "BTH040-S2"
+          ]
+        },
+        {
+          "name": "sugar, cornflour, vanilla",
+          "presence": "core",
+          "basis": "Preparation",
+          "ingredientId": "BTH040-I2",
+          "sourceIds": [
+            "BTH040-S2"
+          ]
+        },
+        {
+          "name": "vinegar / lemon juice / edible acid",
+          "presence": "core",
+          "basis": "acid alternatives",
+          "alternativeGroupId": "acid",
+          "alternativeOperator": "OR",
+          "alternativeRequired": true,
+          "ingredientId": "BTH040-I3",
+          "sourceIds": [
+            "BTH040-S2"
+          ]
+        },
+        {
+          "name": "whipped cream",
+          "presence": "typical",
+          "basis": "usually topping; undecorated shell 구분",
+          "ingredientId": "BTH040-I4",
+          "sourceIds": [
+            "BTH040-S2"
+          ]
+        },
+        {
+          "name": "fruit",
+          "presence": "typical",
+          "basis": "usually topping",
+          "ingredientId": "BTH040-I5",
+          "sourceIds": [
+            "BTH040-S2"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH040-I1"
+          ],
+          "sourceIds": [
+            "BTH040-S2"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 달걀흰자 필수.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH040-S2"
+          ],
+          "basis": "동물살·도축재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH040-I1"
+          ],
+          "sourceIds": [
+            "BTH040-S2"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 달걀흰자 필수.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH040-I4"
+          ],
+          "sourceIds": [
+            "BTH040-S2"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 휘핑크림은 보통 토핑.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH040-S2"
+          ],
+          "basis": "육상동물 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH040-S2"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH040-S2"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH040-S2"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH040-S2"
+          ],
+          "basis": "명시된 마늘·양파·파류: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "marshmallow-like 질감은 젤라틴 성분 진술이 아님.",
+        "검색 결과는 발견에만 사용하고 현재 원문을 열어 판정."
+      ]
+    },
+    {
+      "caseId": "BTH041",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fried_rice",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Americas—Cuba",
+          "readScope": "L392–413; Cuba와 인접 국가행 구별",
+          "paraphrase": "쿠바형은 햄·구운 돼지·새우·닭·달걀·채소. 일부 업소의 lechón·랍스터·게 추가를 분리한다.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH041-S1",
+          "accessFailureReason": "한 차례 find(Cuba)가 UnexpectedStatusCode를 반환했으나, 같은 원문의 Cuba 절을 open으로 성공적으로 직접 읽었다."
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "Arroz frito Cuban-Chinese row 직접 확인.",
+        "sourceIds": [
+          "BTH041-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "Chinese Cubans가 도입한 쿠바 음식으로 서술.",
+        "sourceIds": [
+          "BTH041-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "많은 쿠바 식당에서 criollo 음식과 나란히 제공된다는 직접 문장.",
+        "sourceIds": [
+          "BTH041-S1"
+        ]
+      },
+      "scopeResolution": "Cuba 절의 명명 구성형으로 해결됨. Ecuador/Dominican 조리와 분리.",
+      "ingredients": [
+        {
+          "name": "grilled pork and ham",
+          "presence": "core",
+          "basis": "Cuba features",
+          "ingredientId": "BTH041-I1",
+          "sourceIds": [
+            "BTH041-S1"
+          ]
+        },
+        {
+          "name": "shrimp",
+          "presence": "core",
+          "basis": "Cuba features",
+          "ingredientId": "BTH041-I2",
+          "sourceIds": [
+            "BTH041-S1"
+          ]
+        },
+        {
+          "name": "chicken",
+          "presence": "core",
+          "basis": "Cuba features",
+          "ingredientId": "BTH041-I3",
+          "sourceIds": [
+            "BTH041-S1"
+          ]
+        },
+        {
+          "name": "egg",
+          "presence": "core",
+          "basis": "Cuba features",
+          "ingredientId": "BTH041-I4",
+          "sourceIds": [
+            "BTH041-S1"
+          ]
+        },
+        {
+          "name": "rice and unspecified vegetables",
+          "presence": "core",
+          "basis": "Cuba named rice composition",
+          "ingredientId": "BTH041-I5",
+          "sourceIds": [
+            "BTH041-S1"
+          ]
+        },
+        {
+          "name": "lechón / lobster tails / crab",
+          "presence": "optional",
+          "basis": "some restaurants add",
+          "ingredientId": "BTH041-I6",
+          "sourceIds": [
+            "BTH041-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH041-I1",
+            "BTH041-I3"
+          ],
+          "sourceIds": [
+            "BTH041-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 쿠바 기재형 돼지·닭 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH041-I1",
+            "BTH041-I3"
+          ],
+          "sourceIds": [
+            "BTH041-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 쿠바 기재형 돼지·닭 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH041-I1",
+            "BTH041-I3"
+          ],
+          "sourceIds": [
+            "BTH041-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 쿠바 기재형 돼지·닭 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH041-I1",
+            "BTH041-I3"
+          ],
+          "sourceIds": [
+            "BTH041-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 쿠바 기재형 돼지·닭 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH041-I1",
+            "BTH041-I3"
+          ],
+          "sourceIds": [
+            "BTH041-S1"
+          ],
+          "basis": "육상동물 몸재료 조건: 쿠바 기재형 돼지·닭 명시.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH041-I1"
+          ],
+          "sourceIds": [
+            "BTH041-S1"
+          ],
+          "basis": "돼지 몸재료 조건: 쿠바 기재형 구운 돼지고기 명시.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH041-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH041-I2"
+          ],
+          "sourceIds": [
+            "BTH041-S1"
+          ],
+          "basis": "어류·갑각류·연체동물 조건: 쿠바 기재형 새우 명시.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH041-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "채소의 종류 미기재. Dominican 양파·마늘을 쿠바형에 전용하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH042",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/B%C3%A1nh_canh",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Varieties—Bánh canh Trảng Bàng",
+          "readScope": "L128–137; 정확한 지역형 bullet과 인접형",
+          "paraphrase": "Trảng Bàng형에는 삶은 돼지고기·타피오카 국수·지역 허브. 인접형의 새우·게·달걀을 분리.",
+          "purpose": "food_facts",
+          "sourceId": "BTH042-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "정확한 이름 bullet 직접 확인.",
+        "sourceIds": [
+          "BTH042-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "베트남 남동부 Trảng Bàng 연결.",
+        "sourceIds": [
+          "BTH042-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "basis": "배정된 주장은 음식문화 연결이며 일상식 이용 판정은 요청 범위 밖이다.",
+        "sourceIds": []
+      },
+      "scopeResolution": "Trảng Bàng의 명명된 지역형으로 해결됨. 일반 bánh canh 전체로 확장 안 함.",
+      "ingredients": [
+        {
+          "name": "boiled pork",
+          "presence": "core",
+          "basis": "exact variant",
+          "ingredientId": "BTH042-I1",
+          "sourceIds": [
+            "BTH042-S1"
+          ]
+        },
+        {
+          "name": "tapioca noodles",
+          "presence": "core",
+          "basis": "exact variant",
+          "ingredientId": "BTH042-I2",
+          "sourceIds": [
+            "BTH042-S1"
+          ]
+        },
+        {
+          "name": "local herbs",
+          "presence": "core",
+          "basis": "exact variant; 종류 미상",
+          "ingredientId": "BTH042-I3",
+          "sourceIds": [
+            "BTH042-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH042-I1"
+          ],
+          "sourceIds": [
+            "BTH042-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 해당 지역형 삶은 돼지고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH042-I1"
+          ],
+          "sourceIds": [
+            "BTH042-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 해당 지역형 삶은 돼지고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH042-I1"
+          ],
+          "sourceIds": [
+            "BTH042-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 해당 지역형 삶은 돼지고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH042-I1"
+          ],
+          "sourceIds": [
+            "BTH042-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 해당 지역형 삶은 돼지고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH042-I1"
+          ],
+          "sourceIds": [
+            "BTH042-S1"
+          ],
+          "basis": "육상동물 몸재료 조건: 해당 지역형 삶은 돼지고기 명시.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH042-I1"
+          ],
+          "sourceIds": [
+            "BTH042-S1"
+          ],
+          "basis": "돼지 몸재료 조건: 해당 지역형 삶은 돼지고기 명시.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH042-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH042-S1"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH042-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "국물·허브 세부를 추정하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH048",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Laobing",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Infobox; lead",
+          "readScope": "L121–136; plain/some/chaobing 구별",
+          "paraphrase": "중국 북부 납작빵은 소금·밀가루·물 반죽. 일부 속은 파 또는 흑설탕; 고기 볶음 chaobing은 별도.",
+          "purpose": "food_facts",
+          "sourceId": "BTH048-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "납작빵 정의와 조리문장.",
+        "sourceIds": [
+          "BTH048-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "중국 북부·Beijing 연결.",
+        "sourceIds": [
+          "BTH048-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "not_in_scope",
+        "basis": "배정된 주장은 음식문화 연결이며 일상식 이용 판정은 요청 범위 밖이다.",
+        "sourceIds": []
+      },
+      "scopeResolution": "Laobing 빵으로 해결됨. 후속 조리 chaobing의 고기를 기본 빵에 복사하지 않았다.",
+      "ingredients": [
+        {
+          "name": "salt, flour, water",
+          "presence": "core",
+          "basis": "unleavened dough",
+          "ingredientId": "BTH048-I1",
+          "sourceIds": [
+            "BTH048-S1"
+          ]
+        },
+        {
+          "name": "scallions",
+          "presence": "optional",
+          "basis": "some have inside",
+          "alternativeGroupId": "optional-filling",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "ingredientId": "BTH048-I2",
+          "sourceIds": [
+            "BTH048-S1"
+          ]
+        },
+        {
+          "name": "brown sugar",
+          "presence": "optional",
+          "basis": "some have inside",
+          "alternativeGroupId": "optional-filling",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "ingredientId": "BTH048-I3",
+          "sourceIds": [
+            "BTH048-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH048-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH048-S1"
+          ],
+          "basis": "동물살·도축재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH048-S1"
+          ],
+          "basis": "동물살·도축재료·달걀: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH048-S1"
+          ],
+          "basis": "동물살·도축재료·유제품: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH048-S1"
+          ],
+          "basis": "육상동물 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH048-S1"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH048-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH048-S1"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH048-I2"
+          ],
+          "sourceIds": [
+            "BTH048-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 일부 빵의 파 속재료.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "튀김유 세부 미기재.",
+        "chaobing은 고기·채소로 볶는 별도 음식명."
+      ]
+    },
+    {
+      "caseId": "BTH049",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kampot_pepper_crab",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Infobox; lead; Variations",
+          "readScope": "L105–118; crab와 대체 seafood 구별",
+          "paraphrase": "게·마늘·파·피시소스·팜슈거·후추 볶음. Kampot/Kep 지역 메인 요리.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH049-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "Kampot pepper crab 정의.",
+        "sourceIds": [
+          "BTH049-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "캄보디아 Kampot/Kep specialty.",
+        "sourceIds": [
+          "BTH049-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "지역 specialty이자 main course라는 범위에서 현지 식사 연결 지지; 전국 빈도 미확인.",
+        "sourceIds": [
+          "BTH049-S1"
+        ]
+      },
+      "scopeResolution": "이름대로 crab형으로 해결됨. squid/shrimp 대체형은 섞지 않았다.",
+      "ingredients": [
+        {
+          "name": "crab",
+          "presence": "core",
+          "basis": "명명 볶음",
+          "ingredientId": "BTH049-I1",
+          "sourceIds": [
+            "BTH049-S1"
+          ]
+        },
+        {
+          "name": "garlic and spring onions",
+          "presence": "core",
+          "basis": "명명 볶음",
+          "ingredientId": "BTH049-I2",
+          "sourceIds": [
+            "BTH049-S1"
+          ]
+        },
+        {
+          "name": "fish sauce",
+          "presence": "core",
+          "basis": "명명 소스; 전체 배합은 미상",
+          "ingredientId": "BTH049-I3",
+          "sourceIds": [
+            "BTH049-S1"
+          ]
+        },
+        {
+          "name": "palm sugar and green Kampot peppercorns",
+          "presence": "core",
+          "basis": "명명 볶음",
+          "ingredientId": "BTH049-I4",
+          "sourceIds": [
+            "BTH049-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH049-I1"
+          ],
+          "sourceIds": [
+            "BTH049-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 갑각류 게 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH049-I1"
+          ],
+          "sourceIds": [
+            "BTH049-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 갑각류 게 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH049-I1"
+          ],
+          "sourceIds": [
+            "BTH049-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 갑각류 게 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH049-I1"
+          ],
+          "sourceIds": [
+            "BTH049-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 갑각류 게 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH049-S1"
+          ],
+          "basis": "육상동물 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH049-S1"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH049-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH049-I1"
+          ],
+          "sourceIds": [
+            "BTH049-S1"
+          ],
+          "basis": "어류·갑각류·연체동물 조건: 갑각류 게 명시.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH049-I2"
+          ],
+          "sourceIds": [
+            "BTH049-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 마늘·파 명시.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "피시소스의 세부 원료를 추정하지 않아도 게로 충돌 확정."
+      ]
+    },
+    {
+      "caseId": "BTH050",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_beans_and_rice",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Infobox; lead",
+          "readScope": "L116–135; traditional pot와 곁들임 구분",
+          "paraphrase": "루이지애나 전통형은 콩·쌀·양파 등과 돼지뼈. 햄·소시지는 자주 추가; 가정·식당의 점심/저녁 근거.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH050-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "전통 red beans and rice 정의.",
+        "sourceIds": [
+          "BTH050-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "미국 Louisiana/New Orleans 연결.",
+        "sourceIds": [
+          "BTH050-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "가정·식당에서 흔히 제공하며 월요일 점심/저녁 특선이라는 명시 근거.",
+        "sourceIds": [
+          "BTH050-S1"
+        ]
+      },
+      "scopeResolution": "명시된 Louisiana 전통 조리형으로 해결됨. 유사한 타국 콩밥과 분리.",
+      "ingredients": [
+        {
+          "name": "pork bones",
+          "presence": "core",
+          "basis": "traditional pot",
+          "ingredientId": "BTH050-I1",
+          "sourceIds": [
+            "BTH050-S1"
+          ]
+        },
+        {
+          "name": "onion",
+          "presence": "core",
+          "basis": "traditional vegetables",
+          "ingredientId": "BTH050-I2",
+          "sourceIds": [
+            "BTH050-S1"
+          ]
+        },
+        {
+          "name": "red beans, rice, bell pepper, celery, spices",
+          "presence": "core",
+          "basis": "traditional pot",
+          "ingredientId": "BTH050-I3",
+          "sourceIds": [
+            "BTH050-S1"
+          ]
+        },
+        {
+          "name": "ham, sausage, tasso ham",
+          "presence": "typical",
+          "basis": "frequently used; alternatives not summed",
+          "ingredientId": "BTH050-I4",
+          "sourceIds": [
+            "BTH050-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH050-I1"
+          ],
+          "sourceIds": [
+            "BTH050-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 해당 전통형 돼지뼈 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH050-I1"
+          ],
+          "sourceIds": [
+            "BTH050-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 해당 전통형 돼지뼈 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH050-I1"
+          ],
+          "sourceIds": [
+            "BTH050-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 해당 전통형 돼지뼈 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH050-I1"
+          ],
+          "sourceIds": [
+            "BTH050-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 해당 전통형 돼지뼈 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH050-I1"
+          ],
+          "sourceIds": [
+            "BTH050-S1"
+          ],
+          "basis": "육상동물 몸재료 조건: 해당 전통형 돼지뼈 명시.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH050-I1"
+          ],
+          "sourceIds": [
+            "BTH050-S1"
+          ],
+          "basis": "돼지 몸재료 조건: 해당 전통형 돼지뼈 명시.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH050-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH050-S1"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH050-I2"
+          ],
+          "sourceIds": [
+            "BTH050-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 해당 전통형 양파 명시.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "곁들임 cornbread·pork chop 성분을 본체로 합산 안 함."
+      ]
+    },
+    {
+      "caseId": "BTH051",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Manti_(food)",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead; In Turkish and Armenian cuisine",
+          "readScope": "L158–164,212–224; Armenian/Turkish/empty 분리",
+          "paraphrase": "기본적으로 고기 만두이며 Turkish 지역 닭·메추리·거위형과 속 없는 boş형도 있다. Kayseri 유제품을 별도 기록.",
+          "purpose": "food_facts",
+          "sourceId": "BTH051-S1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Turkish_cuisine",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Regional discussion; Pilav and pasta—Manti",
+          "readScope": "L191,553–554; exact entry",
+          "paraphrase": "터키 만트는 보통 고기 속·양파·마늘요구르트·버터/올리브유 형태이며 보통 메인 요리다.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH051-S2",
+          "accessFailureReason": "한 차례 find(Mantı)가 UnexpectedStatusCode를 반환했으나, 같은 원문의 mantı 검색/직접 본문 반환에 성공했다."
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "터키 이름·지역형을 본문에서 대조.",
+        "sourceIds": [
+          "BTH051-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "Turkey/Anatolia/Kayseri 직접 연결.",
+        "sourceIds": [
+          "BTH051-S1",
+          "BTH051-S2"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "Turkish cuisine의 exact entry가 보통 main dish라고 명시.",
+        "sourceIds": [
+          "BTH051-S2"
+        ]
+      },
+      "scopeResolution": "터키 mantı 음식군으로 해결됨. 빈 만두와 여러 지역형 때문에 모든 고기·토핑을 고정 필수로 합치지 않았다.",
+      "ingredients": [
+        {
+          "name": "dough",
+          "presence": "core",
+          "basis": "dumpling definition",
+          "ingredientId": "BTH051-I1",
+          "sourceIds": [
+            "BTH051-S1",
+            "BTH051-S2"
+          ]
+        },
+        {
+          "name": "minced meat",
+          "presence": "typical",
+          "basis": "일반형; boş mantı는 속 없음",
+          "originUncertainty": "터키 일반 entry 축종 미기재",
+          "ingredientId": "BTH051-I2",
+          "sourceIds": [
+            "BTH051-S1",
+            "BTH051-S2"
+          ]
+        },
+        {
+          "name": "lamb / ground beef",
+          "presence": "typical",
+          "basis": "넓은 manti 일반 설명; 터키 고정축종 아님",
+          "alternativeGroupId": "general-meat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "ingredientId": "BTH051-I3",
+          "sourceIds": [
+            "BTH051-S1"
+          ]
+        },
+        {
+          "name": "quail / chicken / goose meat",
+          "presence": "variant_only",
+          "basis": "Turkey regional versions",
+          "scopedVariant": "regional Turkish",
+          "ingredientId": "BTH051-I4",
+          "sourceIds": [
+            "BTH051-S1",
+            "BTH051-S2"
+          ]
+        },
+        {
+          "name": "yogurt",
+          "presence": "typical",
+          "basis": "보통 topping; Kayseri형",
+          "ingredientId": "BTH051-I5",
+          "sourceIds": [
+            "BTH051-S1",
+            "BTH051-S2"
+          ]
+        },
+        {
+          "name": "butter",
+          "presence": "optional",
+          "basis": "melted butter or warmed olive oil",
+          "alternativeGroupId": "topping-fat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "ingredientId": "BTH051-I6",
+          "sourceIds": [
+            "BTH051-S2"
+          ]
+        },
+        {
+          "name": "olive oil",
+          "presence": "optional",
+          "basis": "butter alternative",
+          "alternativeGroupId": "topping-fat",
+          "alternativeOperator": "OR",
+          "alternativeRequired": false,
+          "ingredientId": "BTH051-I7",
+          "sourceIds": [
+            "BTH051-S2"
+          ]
+        },
+        {
+          "name": "garlic and onion",
+          "presence": "typical",
+          "basis": "typically garlic yogurt; often minced onions",
+          "ingredientId": "BTH051-I8",
+          "sourceIds": [
+            "BTH051-S2"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH051-I2",
+            "BTH051-I3",
+            "BTH051-I4",
+            "BTH051-I5",
+            "BTH051-I6"
+          ],
+          "sourceIds": [
+            "BTH051-S1",
+            "BTH051-S2"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 빈 만두·지역형 구별상 일반명 전체 필수 아님.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH051-I2",
+            "BTH051-I3",
+            "BTH051-I4"
+          ],
+          "sourceIds": [
+            "BTH051-S1",
+            "BTH051-S2"
+          ],
+          "basis": "동물살·도축재료 조건: 빈 만두·지역형 구별상 일반명 전체 필수 아님.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH051-I2",
+            "BTH051-I3",
+            "BTH051-I4"
+          ],
+          "sourceIds": [
+            "BTH051-S1",
+            "BTH051-S2"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 빈 만두·지역형 구별상 일반명 전체 필수 아님.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH051-I2",
+            "BTH051-I3",
+            "BTH051-I4",
+            "BTH051-I5",
+            "BTH051-I6"
+          ],
+          "sourceIds": [
+            "BTH051-S1",
+            "BTH051-S2"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 빈 만두·지역형 구별상 일반명 전체 필수 아님.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH051-I2",
+            "BTH051-I3",
+            "BTH051-I4"
+          ],
+          "sourceIds": [
+            "BTH051-S1",
+            "BTH051-S2"
+          ],
+          "basis": "육상동물 몸재료 조건: 빈 만두·지역형 구별상 일반명 전체 필수 아님.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH051-S1",
+            "BTH051-S2"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH051-I3"
+          ],
+          "sourceIds": [
+            "BTH051-S1"
+          ],
+          "basis": "소 몸재료(우유 제외) 조건: 넓은 manti 설명의 소고기 대안; 터키 고정 아님.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH051-S1",
+            "BTH051-S2"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "possible",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH051-I8"
+          ],
+          "sourceIds": [
+            "BTH051-S2"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 보통 마늘요구르트·양파.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Armenian의 sour cream 등은 터키형에 복사하지 않음.",
+        "일반 manti의 소고기 대안이 모든 터키형을 확정하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH060",
+      "assignmentRole": "primary",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ajiaco",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead; Preparation—Colombia",
+          "readScope": "L130–153; Bogota/Colombia와 Cuba/Peru 분리",
+          "paraphrase": "Bogotá santafereño형은 닭·세 감자·구아스카. 크림·케이퍼·아보카도·옥수수는 가능한 장식.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH060-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "santafereño 명칭을 Bogotá형에 직접 연결.",
+        "sourceIds": [
+          "BTH060-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "Colombia/Bogotá 연결.",
+        "sourceIds": [
+          "BTH060-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "Bogotá에서 특히 인기 있는 음식이라는 명시 근거.",
+        "sourceIds": [
+          "BTH060-S1"
+        ]
+      },
+      "scopeResolution": "이름·범위가 Bogotá 닭고기형과 일치하여 해결됨. 쿠바·페루형은 제외.",
+      "ingredients": [
+        {
+          "name": "chicken",
+          "presence": "core",
+          "basis": "배정된 Bogotá 닭고기형",
+          "ingredientId": "BTH060-I1",
+          "sourceIds": [
+            "BTH060-S1"
+          ]
+        },
+        {
+          "name": "three potato varieties and guasca",
+          "presence": "core",
+          "basis": "배정된 Bogotá 형태",
+          "ingredientId": "BTH060-I2",
+          "sourceIds": [
+            "BTH060-S1"
+          ]
+        },
+        {
+          "name": "cream",
+          "presence": "optional",
+          "basis": "can be garnished",
+          "ingredientId": "BTH060-I3",
+          "sourceIds": [
+            "BTH060-S1"
+          ]
+        },
+        {
+          "name": "capers, avocado, corn",
+          "presence": "optional",
+          "basis": "can be garnished",
+          "ingredientId": "BTH060-I4",
+          "sourceIds": [
+            "BTH060-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH060-I1"
+          ],
+          "sourceIds": [
+            "BTH060-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 선택된 Bogotá형 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH060-I1"
+          ],
+          "sourceIds": [
+            "BTH060-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 선택된 Bogotá형 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH060-I1"
+          ],
+          "sourceIds": [
+            "BTH060-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 선택된 Bogotá형 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH060-I1"
+          ],
+          "sourceIds": [
+            "BTH060-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 선택된 Bogotá형 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH060-I1"
+          ],
+          "sourceIds": [
+            "BTH060-S1"
+          ],
+          "basis": "육상동물 몸재료 조건: 선택된 Bogotá형 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH060-S1"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH060-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH060-S1"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH060-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "optional 크림은 기본 필수로 올리지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH043",
+      "assignmentRole": "overlap_quality_check",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toriten",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Lead",
+          "readScope": "L113–115; preparation and popularity",
+          "paraphrase": "오이타의 인기 닭튀김. 닭에 간장·사케·마늘가루, 튀김가루. 소스·곁들임은 별도.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH043-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "tempura style fried chicken 정의.",
+        "sourceIds": [
+          "BTH043-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "일본 Ōita 명시.",
+        "sourceIds": [
+          "BTH043-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "Ōita에서 매우 인기라는 직접 문장; 지역 식사 연결까지만 지지.",
+        "sourceIds": [
+          "BTH043-S1"
+        ]
+      },
+      "scopeResolution": "도리텐 조리 진술로 해결됨. 튀김가루 내부 달걀을 추정하지 않았다.",
+      "ingredients": [
+        {
+          "name": "chicken meat",
+          "presence": "core",
+          "basis": "정의 및 조리",
+          "ingredientId": "BTH043-I1",
+          "sourceIds": [
+            "BTH043-S1"
+          ]
+        },
+        {
+          "name": "garlic powder",
+          "presence": "core",
+          "basis": "dipped preparation",
+          "ingredientId": "BTH043-I2",
+          "sourceIds": [
+            "BTH043-S1"
+          ]
+        },
+        {
+          "name": "soy sauce and sake",
+          "presence": "core",
+          "basis": "dipped preparation",
+          "ingredientId": "BTH043-I3",
+          "sourceIds": [
+            "BTH043-S1"
+          ]
+        },
+        {
+          "name": "tempura powder",
+          "presence": "uncertain",
+          "basis": "가루 제품 내부 미기재",
+          "originUncertainty": "달걀 등 미기재",
+          "ingredientId": "BTH043-I4",
+          "sourceIds": [
+            "BTH043-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH043-I1"
+          ],
+          "sourceIds": [
+            "BTH043-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH043-I1"
+          ],
+          "sourceIds": [
+            "BTH043-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH043-I1"
+          ],
+          "sourceIds": [
+            "BTH043-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH043-I1"
+          ],
+          "sourceIds": [
+            "BTH043-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH043-I1"
+          ],
+          "sourceIds": [
+            "BTH043-S1"
+          ],
+          "basis": "육상동물 몸재료 조건: 닭고기 명시.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH043-S1"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH043-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH043-S1"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH043-I2"
+          ],
+          "sourceIds": [
+            "BTH043-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 마늘가루 명시.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "Ponzu의 다른 관습적 배합을 추정하지 않음."
+      ]
+    },
+    {
+      "caseId": "BTH015",
+      "assignmentRole": "overlap_quality_check",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jjimdak",
+          "status": "read",
+          "accessedAt": "2026-11-04 Asia/Seoul",
+          "section": "Andong-jjimdak lead; Preparations",
+          "readScope": "L117–145; redirect 및 육수/조리 전체",
+          "paraphrase": "닭·간장 기반 찜. 육수 단계의 마늘·양파와 이후 파를 명시하며 학생·노동자 인기를 설명한다.",
+          "purpose": "food_facts_and_usage",
+          "sourceId": "BTH015-S1"
+        }
+      ],
+      "identity": {
+        "status": "supported",
+        "basis": "명칭·한국어 안동찜닭 일치.",
+        "sourceIds": [
+          "BTH015-S1"
+        ]
+      },
+      "countryAssociation": {
+        "status": "supported",
+        "basis": "한국 Andong/North Gyeongsang 명시.",
+        "sourceIds": [
+          "BTH015-S1"
+        ]
+      },
+      "mealUsage": {
+        "status": "supported",
+        "basis": "학생·노동자에게 인기라는 이용 근거. 기원 가설은 사실 확정으로 쓰지 않음.",
+        "sourceIds": [
+          "BTH015-S1"
+        ]
+      },
+      "scopeResolution": "Jjimdak URL이 Andong-jjimdak 문서로 연결되어 정확한 안동형으로 해결됨.",
+      "ingredients": [
+        {
+          "name": "chicken and chicken broth",
+          "presence": "core",
+          "basis": "broth preparation",
+          "ingredientId": "BTH015-I1",
+          "sourceIds": [
+            "BTH015-S1"
+          ]
+        },
+        {
+          "name": "garlic, onion, scallion",
+          "presence": "core",
+          "basis": "broth + later additions",
+          "ingredientId": "BTH015-I2",
+          "sourceIds": [
+            "BTH015-S1"
+          ]
+        },
+        {
+          "name": "ginger, chili, vegetables, noodles, flour, sesame",
+          "presence": "core",
+          "basis": "명시 조리 과정",
+          "ingredientId": "BTH015-I3",
+          "sourceIds": [
+            "BTH015-S1"
+          ]
+        },
+        {
+          "name": "ganjang, mullyeot, sugar, pepper",
+          "presence": "core",
+          "basis": "명시 소스",
+          "ingredientId": "BTH015-I4",
+          "sourceIds": [
+            "BTH015-S1"
+          ]
+        }
+      ],
+      "options": {
+        "E001": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH015-I1"
+          ],
+          "sourceIds": [
+            "BTH015-S1"
+          ],
+          "basis": "동물몸·달걀·유제품·꿀 조건: 닭 및 닭육수 명시.",
+          "unassessableReason": "none"
+        },
+        "E002": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH015-I1"
+          ],
+          "sourceIds": [
+            "BTH015-S1"
+          ],
+          "basis": "동물살·도축재료 조건: 닭 및 닭육수 명시.",
+          "unassessableReason": "none"
+        },
+        "E003": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH015-I1"
+          ],
+          "sourceIds": [
+            "BTH015-S1"
+          ],
+          "basis": "동물살·도축재료·달걀 조건: 닭 및 닭육수 명시.",
+          "unassessableReason": "none"
+        },
+        "E004": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH015-I1"
+          ],
+          "sourceIds": [
+            "BTH015-S1"
+          ],
+          "basis": "동물살·도축재료·유제품 조건: 닭 및 닭육수 명시.",
+          "unassessableReason": "none"
+        },
+        "E005": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH015-I1"
+          ],
+          "sourceIds": [
+            "BTH015-S1"
+          ],
+          "basis": "육상동물 몸재료 조건: 닭 및 닭육수 명시.",
+          "unassessableReason": "none"
+        },
+        "P001": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH015-S1"
+          ],
+          "basis": "돼지 몸재료: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P002": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH015-S1"
+          ],
+          "basis": "소 몸재료(우유 제외): 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P003": {
+          "expected": "unknown",
+          "assessable": true,
+          "ingredientIds": [],
+          "sourceIds": [
+            "BTH015-S1"
+          ],
+          "basis": "어류·갑각류·연체동물: 읽은 명명 구성에서 해당 충돌재료의 확정·조건부 진술을 찾지 못했다. 부재·적합을 뜻하지 않는다.",
+          "unassessableReason": "none"
+        },
+        "P008": {
+          "expected": "exclude",
+          "assessable": true,
+          "ingredientIds": [
+            "BTH015-I2"
+          ],
+          "sourceIds": [
+            "BTH015-S1"
+          ],
+          "basis": "명시된 마늘·양파·파류 조건: 마늘·양파·파 명시.",
+          "unassessableReason": "none"
+        }
+      },
+      "uncertainties": [
+        "소스의 미기재 세부 원료는 확장하지 않음."
+      ]
+    }
+  ]
+}

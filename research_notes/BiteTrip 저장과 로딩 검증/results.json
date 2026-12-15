@@ -1,0 +1,257 @@
+{
+  "release": "20261204-saved-fast-sqovzp",
+  "method": {
+    "device": "Chrome Pixel 7 emulation",
+    "viewport": [
+      390,
+      844
+    ],
+    "cache": "fresh context for every navigation",
+    "download_bytes_per_second": 200000,
+    "upload_bytes_per_second": 93750,
+    "latency_ms": 120,
+    "cpu_throttle": false,
+    "ready": "app-content visible",
+    "transfer": "catalogue JSON only"
+  },
+  "speed": {
+    "home": {
+      "before_ms": 32622,
+      "after_median_ms": 6001,
+      "after_ms": [
+        6001,
+        7232,
+        6429,
+        5768,
+        5804
+      ],
+      "requests_before": 13,
+      "requests_after": 3,
+      "json_transfer_bytes_before": 5718439,
+      "json_transfer_bytes_after": 800703
+    },
+    "shared": {
+      "before_ms": 32864,
+      "after_median_ms": 2254,
+      "after_ms": [
+        2254,
+        2276,
+        2061,
+        2040,
+        2677
+      ],
+      "requests_before": 13,
+      "requests_after": 3,
+      "json_transfer_bytes_before": 5718439,
+      "json_transfer_bytes_after": 46018
+    },
+    "empty": {
+      "before_ms": 32417,
+      "after_median_ms": 1809,
+      "after_ms": [
+        1417,
+        1809,
+        1577,
+        2348,
+        2720
+      ],
+      "requests_before": 13,
+      "requests_after": 0,
+      "json_transfer_bytes_before": 5718439,
+      "json_transfer_bytes_after": 0
+    }
+  },
+  "before": [
+    {
+      "run": 0,
+      "page": "home",
+      "ms": 32622,
+      "requests": 13,
+      "bytes": 5718439,
+      "decoded": 114518120
+    },
+    {
+      "run": 0,
+      "page": "shared",
+      "ms": 32864,
+      "requests": 13,
+      "bytes": 5718439,
+      "decoded": 114518120
+    },
+    {
+      "run": 0,
+      "page": "empty",
+      "ms": 32417,
+      "requests": 13,
+      "bytes": 5718439,
+      "decoded": 114518120
+    }
+  ],
+  "after": [
+    {
+      "run": 0,
+      "page": "home",
+      "ms": 6001,
+      "requests": 3,
+      "bytes": 800703,
+      "decoded": 7514721
+    },
+    {
+      "run": 0,
+      "page": "shared",
+      "ms": 2254,
+      "requests": 3,
+      "bytes": 46018,
+      "decoded": 241567
+    },
+    {
+      "run": 0,
+      "page": "empty",
+      "ms": 1417,
+      "requests": 0,
+      "bytes": 0,
+      "decoded": 0
+    },
+    {
+      "run": 1,
+      "page": "home",
+      "ms": 7232,
+      "requests": 3,
+      "bytes": 800703,
+      "decoded": 7514721
+    },
+    {
+      "run": 1,
+      "page": "shared",
+      "ms": 2276,
+      "requests": 3,
+      "bytes": 46018,
+      "decoded": 241567
+    },
+    {
+      "run": 1,
+      "page": "empty",
+      "ms": 1809,
+      "requests": 0,
+      "bytes": 0,
+      "decoded": 0
+    },
+    {
+      "run": 2,
+      "page": "home",
+      "ms": 6429,
+      "requests": 3,
+      "bytes": 800703,
+      "decoded": 7514721
+    },
+    {
+      "run": 2,
+      "page": "shared",
+      "ms": 2061,
+      "requests": 3,
+      "bytes": 46018,
+      "decoded": 241567
+    },
+    {
+      "run": 2,
+      "page": "empty",
+      "ms": 1577,
+      "requests": 0,
+      "bytes": 0,
+      "decoded": 0
+    },
+    {
+      "run": 3,
+      "page": "home",
+      "ms": 5768,
+      "requests": 3,
+      "bytes": 800703,
+      "decoded": 7514721
+    },
+    {
+      "run": 3,
+      "page": "shared",
+      "ms": 2040,
+      "requests": 3,
+      "bytes": 46018,
+      "decoded": 241567
+    },
+    {
+      "run": 3,
+      "page": "empty",
+      "ms": 2348,
+      "requests": 0,
+      "bytes": 0,
+      "decoded": 0
+    },
+    {
+      "run": 4,
+      "page": "home",
+      "ms": 5804,
+      "requests": 3,
+      "bytes": 800703,
+      "decoded": 7514721
+    },
+    {
+      "run": 4,
+      "page": "shared",
+      "ms": 2677,
+      "requests": 3,
+      "bytes": 46018,
+      "decoded": 241567
+    },
+    {
+      "run": 4,
+      "page": "empty",
+      "ms": 2720,
+      "requests": 0,
+      "bytes": 0,
+      "decoded": 0
+    }
+  ],
+  "flow": {
+    "mobile": [
+      390,
+      844
+    ],
+    "desktop": [
+      1440,
+      900
+    ],
+    "food": "WP8_GLOBAL_001",
+    "country": "JP",
+    "recipe": "R48_943b95aba2770729",
+    "recipe_label": "오이 호소마키 · 소스 없는 오이김초밥",
+    "source": "https://www.kikkoman.com/en/culture/foodforum/japanese-style/26-1.html",
+    "filters_after_save": [
+      "KR",
+      "E001",
+      "P008"
+    ],
+    "query_before_and_after": "Cucumber hosomaki",
+    "google_maps_popup_request": "captured by Playwright",
+    "passed": [
+      "save received card",
+      "change filters",
+      "reload saved page",
+      "compare recipe and source",
+      "open ingredients and sources",
+      "open Maps and compare query",
+      "reshare into fresh browser",
+      "save generic sushi separately",
+      "remove generic sushi only"
+    ]
+  },
+  "app_tests": 160,
+  "ui_tests": 21,
+  "catalogue_comparisons": 1826,
+  "recipe_validation": {
+    "countries": 83,
+    "foods": 3810,
+    "poolChecks": 1494,
+    "draws": 7123,
+    "distinctDrawn": 306,
+    "everydayWithMatches": 83,
+    "noMealMatches": []
+  }
+}

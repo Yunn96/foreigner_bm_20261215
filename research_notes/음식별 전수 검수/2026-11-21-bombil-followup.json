@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-21",
+  "scope": "봄빌 프라이의 명명 공개 조리형 완료 및 레바논 닭고기밥 새 각주 추적",
+  "sourcePolicy": "기존의 소속 확인된 전문 조리교육자 공식 공개 레시피 기준을 사용. 요리책·취재 매체 일반 확대 답변은 미수신.",
+  "bombil": {
+    "foodId": "WP7_AS_114",
+    "beforeStatus": "partial_source_review",
+    "afterStatus": "recorded_scope_checked",
+    "addedAssertions": 10,
+    "candidateAssertions": 11,
+    "newHoldOptions": [
+      "E005",
+      "P001",
+      "P002",
+      "P008"
+    ],
+    "candidateOptionResults": {
+      "E001": "exclude",
+      "E002": "exclude",
+      "E003": "exclude",
+      "E004": "exclude",
+      "E005": "hold",
+      "P001": "hold",
+      "P002": "hold",
+      "P003": "exclude",
+      "P008": "hold"
+    },
+    "candidatePools": {
+      "IN": {
+        "everyday": {
+          "strict": [],
+          "explore": []
+        },
+        "all": {
+          "strict": [],
+          "explore": []
+        }
+      }
+    },
+    "scopeLimit": "이 명명형에 대한 기록 검수 완료이며 전체 레시피나 모든 업소 안전 확정 아님. 사용 앱은 불변."
+  },
+  "readings": [
+    {
+      "foodId": "WP7_AS_114",
+      "url": "https://www.sanjeevkapoor.com/Recipe/Bombil-Fry.html",
+      "publisher": "Sanjeev Kapoor 공식 사이트",
+      "status": "directly_read",
+      "scope": "64–106 저자·Maharashtrian 명명형·재료·조리·고명",
+      "finding": "조리교육자 공개 배합의 10개 재료를 추가. 고수-마늘을 분리하고 세몰리나 피복·양파/레몬/민트 고명을 구분.",
+      "limit": "믹스 마살라 세부 배합·기름 기원·모든 변형·업소 성분 부재 미확인."
+    },
+    {
+      "foodId": "WP7_AS_114",
+      "url": "https://www.sanjeevkapoor.com/about-us",
+      "publisher": "Sanjeev Kapoor",
+      "status": "directly_read",
+      "scope": "72–76",
+      "finding": "레시피 저자가 sanjeevkapooracademy.com을 설립했다고 명시.",
+      "limit": "유명세·수상 자체를 레시피 정확도 근거로 사용하지 않음."
+    },
+    {
+      "foodId": "WP7_AS_114",
+      "url": "https://sanjeevkapooracademy.com/page/about",
+      "publisher": "Sanjeev Kapoor Academy",
+      "status": "directly_read",
+      "scope": "34–45·54",
+      "finding": "공식 온라인 조리교육기관과 동명 강사 확인.",
+      "limit": "유료 수업 등록·결제·내용 열람 없음."
+    },
+    {
+      "foodId": "WP7_AS_114",
+      "url": "https://www.ssca.edu.in/teaching-staff",
+      "publisher": "Symbiosis School of Culinary Arts and Nutritional Sciences",
+      "status": "directly_read",
+      "scope": "58–67",
+      "finding": "Sanjeev Kapoor를 Chair Professor, CA, SIU로 확인.",
+      "limit": "해당 봄빌 레시피가 학교 수업 교재에 포함되거나 학교가 인증했다는 뜻은 아님."
+    },
+    {
+      "foodId": "WP_D822",
+      "url": "https://ar.wikipedia.org/wiki/أرز_بالدجاج",
+      "publisher": "Wikipedia contributors",
+      "status": "directly_read",
+      "scope": "112–147·164–166",
+      "finding": "رز عَ دجاج/رز بالدجاج 이름과 소·양 다짐육/기름 대안·양파 등이 있는 관련 아랍어 조리형. 내부 링크 부족·고립 문서 경고와 참고문헌을 대조.",
+      "limit": "EN Riz bi-djaj의 정확한 명명 연결을 확정하지 않았다. 새 재료는 현재 음식 실행/표시로 전파하지 않음."
+    },
+    {
+      "foodId": "WP_D822",
+      "url": "https://www.sbs.com.au/food/recipe/lebanese-chicken-and-rice-riz-ala-dajaj/kd9ozceqy",
+      "publisher": "SBS Food; Sue Dahman",
+      "status": "directly_read",
+      "scope": "68–77·107–139",
+      "finding": "아랍어 Wikipedia 각주2의 실제 원문. riz ala dajaj 명명 배합을 직접 읽음.",
+      "limit": "레바논 공공기관 발행 자료가 아니며 이번에는 각주 추적용으로만 사용. 새 재료 채택 없음."
+    },
+    {
+      "foodId": "WP_D822",
+      "url": "https://app.samsungfood.com/recipes/10773e70276fe5248bcbb0fbd8efc051a43",
+      "publisher": "Samsung Food 사용자 Franco Namani",
+      "status": "directly_read",
+      "scope": "26–35·70–81·조리 단계",
+      "finding": "아랍어 Wikipedia 각주3의 사용자 작성 레시피 원문 확인.",
+      "limit": "삼성 발행이라는 이유로 전문 조리기관 작성으로 분류하지 않음. 별도 검증된 기관 원문 아님."
+    },
+    {
+      "foodId": "WP_D822",
+      "url": "https://smartrestro.com/food/lebanese-riz-bi-djej",
+      "status": "direct_open_failed",
+      "scope": "아랍어 Wikipedia 각주1 추적",
+      "finding": "검색 스니펫은 영어/아랍어 이름을 제시하지만 직접 열기는404.",
+      "limit": "스니펫의 역으로 Wikipedia를 참조하는 표현은 원문 미확인으로 남김. 독립 교차 근거 또는 확정 순환 인용으로 세지 않음."
+    }
+  ],
+  "riz": {
+    "foodId": "WP_D822",
+    "status": "partial_source_review",
+    "mapping": "unresolved",
+    "runtimeChanged": false,
+    "reason": "새 아랍어 이름/배합 문서는 있지만 원래 영문명과 국립대학 배합의 명명 연결·참고문헌 품질은 아직 해결하지 않음."
+  },
+  "buildValidation": {
+    "recordedScopeReviewsClosed": 2225,
+    "partialReviews": 19,
+    "remainingToStart": 0,
+    "reviewedDecisions": 16024,
+    "newBlocks": 7274,
+    "poolChecksIncludingCombinations": 683460,
+    "inScopeChecksIncludingCombinations": 558846,
+    "optionPairs": 20196,
+    "previousBlockedPreserved": 8817,
+    "noFilterComparisons": 166,
+    "liveInputHashesChecked": 56
+  },
+  "integrity": {
+    "reviewInputsChecked": 178,
+    "allMatch": true,
+    "changedPriorInputs": [
+      "readings/catalog-in-regional-meals.mjs"
+    ],
+    "newInputs": [
+      "readings/catalog-partial-bombil-final.mjs"
+    ],
+    "priorInputsUnchanged": 176
+  },
+  "firstBuildFailure": "새 unknown 결정에 원료 두 개를 동시에 연결하여 기존 단일 원료 스키마 검증에서 중단. 양 재료는 모두 표시로 유지하되 실행 보류 증거는 미상 튀김 기름 하나로 연결한 뒤 전체 빌드 성공. 검증기·엔진은 변경하지 않음."
+}

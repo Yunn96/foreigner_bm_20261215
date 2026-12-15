@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-21",
+  "baseline": "2026-11-21-resumed-source-before.json",
+  "evidence": "2026-11-21-resumed-source-evidence.json",
+  "before": {
+    "recordedScopeChecked": 2235,
+    "partial": 9
+  },
+  "after": {
+    "foods": 2244,
+    "countries": 83,
+    "recordedScopeReviewsClosed": 2235,
+    "partialReviews": 9,
+    "remainingToStart": 0,
+    "reviewedDecisions": 16054,
+    "newBlocks": 7301,
+    "previousBlockedPreserved": 8817,
+    "optionPairs": 20196,
+    "noFilterComparisons": 166,
+    "poolChecksIncludingCombinations": 684540,
+    "inScopeChecksIncludingCombinations": 559710,
+    "liveInputHashesChecked": 56
+  },
+  "newCompletedReviews": 0,
+  "newIngredientAssertions": 1,
+  "partiallySupplementedFoodIds": [
+    "WP_D1237"
+  ],
+  "incrementalOptionChanges": [
+    {
+      "id": "WP_D1237",
+      "option": "E001",
+      "before": "unknown",
+      "after": "hold"
+    },
+    {
+      "id": "WP_D1237",
+      "option": "E002",
+      "before": "unknown",
+      "after": "hold"
+    },
+    {
+      "id": "WP_D1237",
+      "option": "E003",
+      "before": "unknown",
+      "after": "hold"
+    },
+    {
+      "id": "WP_D1237",
+      "option": "E004",
+      "before": "unknown",
+      "after": "hold"
+    },
+    {
+      "id": "WP_D1237",
+      "option": "E005",
+      "before": "unknown",
+      "after": "hold"
+    }
+  ],
+  "newTrue": 0,
+  "newFalse": 0,
+  "priorChangedPairsPreserved": 8591,
+  "reviewInputHashesChecked": 186,
+  "unchangedPriorReviewInputs": 185,
+  "modifiedPriorReviewInputs": [
+    "readings/catalog-georgia-final.mjs"
+  ],
+  "foodStatusAndOptions": {
+    "foodId": "WP_D1237",
+    "nameEn": "Lu Dudey",
+    "reviewStatus": "partial_source_review",
+    "candidateOptionResults": {
+      "E001": "hold",
+      "E002": "hold",
+      "E003": "hold",
+      "E004": "hold",
+      "E005": "hold",
+      "P001": "unknown",
+      "P002": "unknown",
+      "P003": "unknown",
+      "P008": "exclude"
+    },
+    "candidatePools": {
+      "GE": {
+        "all": {
+          "strict": [],
+          "explore": [
+            "P001",
+            "P002",
+            "P003"
+          ]
+        }
+      }
+    }
+  },
+  "artifacts": {
+    "validation.json": "09df161c0f12496f719bde0e37e885e3b472f2383a7539f7400c57971abbb04a",
+    "food-register.json": "82bb9d4998adc3c659678f851765b0a659a8f0ca674b70cdbcb7630595f65f58",
+    "verified-foods.md": "4e1630aa3dc2982668b40f70c11b58bd451fa10735c806c4707e7cea0a6609df"
+  },
+  "application": "review copy only",
+  "dietaryReliabilityGate": "failed; unchanged",
+  "limitations": [
+    "실명 취재의 비교 문맥을 가축 지방 가능성으로 해석했다. 필수 재료·축종·모든 변형 적합성은 미확정.",
+    "잔여9개를 완료로 세지 않으며 검수 진행률을 정확도로 쓰지 않는다.",
+    "기존 기록 조리형 검수와 실제 업소의 전 배합 확인·안전 인증은 다르다."
+  ]
+}
